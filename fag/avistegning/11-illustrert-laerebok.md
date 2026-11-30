@@ -21,12 +21,35 @@
 
 Dekk til titlene. Beskriv handlingen i hver rute. Hva gjør M01 annerledes enn M05? Hvorfor er M04 både rollebytte og personifikasjon? Hvorfor er M06 ikke en overbevisende allusjon? Forklar hvilket konkret grep som må endres, uten å bare legge til en etikett.
 
+## Plansje 2 — motsetninger og komikk (K01–K06)
+
+**Status:** Undervisningsutkast, til faglig vurdering. Original KI-assistert plansje, 1536 × 1024 px. Motivene er konstruerte, ikke dokumenterte hendelser eller gjeldende saksbehandlingsregler.
+
+![Seks tegnede eksempler: husfasade og fuktskade, hektisk visningsscene, hus omgitt av prospekter, fjell av søknader, varsellys ved maskineri og hus på vei inn i en konvolutt.](bilder/K01-K06-motsetninger-og-komikk.webp)
+
+[Se hele plansjen](bilder/K01-K06-motsetninger-og-komikk.webp)
+
+| ID | Virkemiddel | Hva motivet viser | Lesning og forbedring |
+| --- | --- | --- | --- |
+| K01 | Kontrast | En velstelt husfasade og en gjennomskåret, fuktskadet vegg. | De to sidene gir hverandre mening: presentasjon og fysisk tilstand. Skaden er fiktiv; tegningen dokumenterer ikke en konkret bolig. |
+| K02 | Ironi | En scene med skiltet «Rolig visning» mens kulissearbeidet pågår. | Ordene og det synlige arbeidet motsier hverandre. Skiltet er oppdiktet satire, ikke et autentisk sitat. |
+| K03 | Paradoks | Et hus omgitt av en labyrint av boligprospekter. | Markedsføringen blir en fysisk hindring for å nå hjemmet. Den synlige stien gjør hindringen mindre entydig; en senere variant kan la prospektene blokkere tilgangen tydeligere. |
+| K04 | Overdrivelse | En søknadsskuff med et enormt fjell av dokumenter og permer. | Størrelsen gjør administrativt press synlig. Mengden er ikke en målt kø eller et faktisk saksvolum. |
+| K05 | Underdrivelse | Omfattende industrielt maskineri, et varsellys og skiltet «Liten utfordring». | Ordene nedtoner det som fremstilles som en teknisk utfordring. Maskinens størrelse alene beviser ikke at noe er galt; en tydeligere systemfeil kan styrke en ny versjon. |
+| K06 | Absurd logikk | Et hus fraktes mot en maskin som krever at det passer i en konvolutt. | En oppdiktet regel omgjøres til en bokstavelig, umulig handling. Kritikken gjelder regelens begrensning, ikke et eksisterende lovkrav. |
+
+### Sammenlign virkemidlene
+
+Dekk til titlene og forklar hva som skaper meningen. K01 trenger ingen verbal selvmotsigelse. K02 bygger på motsetningen mellom ord og handling. K05 er en særskilt form for nedtoning som også kan virke ironisk. K04 bruker fysisk skala, mens K06 utvikler en regel til en absurd konsekvens. K03 uttrykker at et middel kan motarbeide sitt eget formål.
+
+**Øvelse:** Velg en sak og lag tre varianter med kontrast, ironi og absurd logikk. Hold den redaksjonelle tesen konstant. La lesere beskrive forskjellen før de får se titlene.
+
 ## Produksjonsoversikt
 
 | Serie | Antall grep | Illustrasjoner |
 | --- | ---: | --- |
 | M: Metafor og symbolikk | 6 | 6 kandidater, M06 til revisjon |
-| K: Motsetninger og komikk | 6 | Ikke produsert |
+| K: Motsetninger og komikk | 6 | 6 kandidater, K03 og K05 til faglig skjerping |
 | R: Rom og komposisjon | 6 | Ikke produsert |
 | T: Tid og dramaturgi | 4 | Ikke produsert |
 | O: Ord og bilde | 2 | Ikke produsert |
