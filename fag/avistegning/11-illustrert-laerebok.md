@@ -44,13 +44,36 @@ Dekk til titlene og forklar hva som skaper meningen. K01 trenger ingen verbal se
 
 **Øvelse:** Velg en sak og lag tre varianter med kontrast, ironi og absurd logikk. Hold den redaksjonelle tesen konstant. La lesere beskrive forskjellen før de får se titlene.
 
+## Plansje 3 — rom og komposisjon (R01–R06)
+
+**Status:** Undervisningsutkast. Original KI-assistert plansje, 1536 × 1024 px. Motivene er symbolske og ikke dokumentasjon av bestemte møter, boliger eller nettanlegg.
+
+![Seks tegnede eksempler: møtebord med tomme stoler, lite hus foran stor reklameplakat, budrunde sett fra stuen, prospekt som åpner et dukkehus, rekke av boligprospekter og én tom kontakt blant tilkoblede kontakter.](bilder/R01-R06-rom-og-komposisjon.webp)
+
+[Se hele plansjen](bilder/R01-R06-rom-og-komposisjon.webp)
+
+| ID | Virkemiddel | Lesning og faglig vurdering |
+| --- | --- | --- |
+| R01 | Negativt rom | De tomme stolene og bordets store, ubesatte flate uttrykker fravær. Tegningen kombinerer negativt rom med symbolsk fravær; en senere øvelse kan la selve tomrommets form bære en enda tydeligere mening. |
+| R02 | Målestokk | Det lille huset står foran et enormt reklamebilde av boligdrømmen. Størrelsesforholdet setter den materielle boligen opp mot dens markedsførte forestilling, uten å vise målte økonomiske forhold. |
+| R03 | Perspektivskifte | Fra den rolige stuen ser vi budgivere utenfor vinduet. Interiøret minner oss om hjemmets bruksverdi mens budprosessen foregår utenfor. Det er et menneskelig perspektivskifte, ikke bare en ny kameravinkel. |
+| R04 | Gjennomskjæring | Prospektets ene side viser fasaden; den andre åpner huset og viser rommene. Formen gjør forskjellen mellom representasjon og innhold lesbar. Ingen skjulte feil påstås. |
+| R05 | Gjentakelse | Rekken av nesten identiske salgsprospekter skaper rytme og viser et standardisert uttrykk. Ulike hus bryter mønsteret nok til å unngå at alle eiendommer fremstår like. |
+| R06 | Isolasjon | Én tom kontakt skiller seg fra fem med tilkoblet plugg. Avviket styrer blikket uten piler. Motivet viser et komposisjonsgrep, ikke faktisk ledig nettkapasitet. |
+
+### Komposisjonslaboratorium
+
+Tegn den samme tesen med tre ulike grep. Fjern først én aktør og la fraværet forme scenen. Endre deretter størrelsesforholdet mellom hovedmotivet og omgivelsene. Flytt til slutt betrakterens ståsted slik at en annen interesse blir synlig. Sammenlign hva lesere faktisk utleder av de tre variantene.
+
+**Skille:** R02 bruker relativ størrelse for å prioritere to elementer; K04 forstørrer et fenomen komisk. R05 etablerer et mønster; R06 bryter det. R04 åpner en fysisk grense; R03 flytter betrakterens posisjon. De kan kombineres, men er ikke identiske.
+
 ## Produksjonsoversikt
 
 | Serie | Antall grep | Illustrasjoner |
 | --- | ---: | --- |
 | M: Metafor og symbolikk | 6 | 6 kandidater, M06 til revisjon |
 | K: Motsetninger og komikk | 6 | 6 kandidater, K03 og K05 til faglig skjerping |
-| R: Rom og komposisjon | 6 | Ikke produsert |
+| R: Rom og komposisjon | 6 | 6 kandidater, R01 kan skjerpes |
 | T: Tid og dramaturgi | 4 | Ikke produsert |
 | O: Ord og bilde | 2 | Ikke produsert |
 
