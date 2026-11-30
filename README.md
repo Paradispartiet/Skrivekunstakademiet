@@ -1,0 +1,16 @@
+# Skrivekunstakademiet
+
+Et faglig verksted for å utvikle budskap gjennom språk, fortelling, argumentasjon og bilder.
+
+## Fagområder
+
+- Skrivekunst og litterære virkemidler (planlagt)
+- Retorikk og argumentasjon (planlagt)
+- Journalistikk, essay og kommentar (planlagt)
+- [Avistegning og visuell retorikk](fag/avistegning/README.md) — første fagmodul
+
+## Arbeidsprinsipp
+
+Forstå stoffet før uttrykket velges. Skille fakta, tolkning og påstand. Utvikle selvstendige kunstneriske idéer og prøv dem mot leserens forståelse. Paradisavisa brukes som praktisk redaksjonelt verksted, men akademiets metoder skal være allmenne.
+
+Fagstoffet skiller kildebelagt historikk fra akademiets egne modeller og øvelser.
