@@ -14,3 +14,13 @@ Kildegrunnlag for første modul. Lenker kontrollert 30. november 2026. Ingen ori
 ## Videre arbeid
 
 Velg konkrete verk med sikker proveniens. Registrer dato, tittel, avis, kunstner, kontekst, rettigheter, kilde og en selvstendig analyse. Fordyp norsk vittighetspresse og nyere tegnere før det utvikles et større illustrert pensum.
+
+## Tillegg til verkstudier 1.1
+
+- [NB: Drawing the line](https://www.nb.no/artikler/drawing-the-line/) – utstillingsguide med verkopplysninger.
+- [SNL: Ragnvald Blix](https://snl.no/Ragnvald_Blix) – historisk kontekst og gjengitte tegninger.
+- [LACMA: Caricature of Henrik Ibsen, 1922](https://collections.lacma.org/object/74273) – katalogopplysning.
+- [Library of Congress: Gillray, 1805](https://www.loc.gov/item/2001695072/) – tilgjengelig katalogutdrag; fullside blokkert.
+- [Library of Congress: Herblock, 1954](https://www.loc.gov/item/00652203/) – tilgjengelig katalogutdrag; fullside blokkert.
+- [NB: Finn Graff – Den er litt grov](https://www.nb.no/historier-fra-samlingen/finn-graff-den-er-litt-grov/) – beskrivelse og kontekst.
+- [Avistegnernes hus: Ny Stabelutstilling](https://mia.no/avistegnerne/ny-stabelutstilling) og [salgsutstilling](https://mia.no/avistegnerne/fredrik-stabel-salgsutstilling) – tilgjengelige institusjonsutdrag; originalstudier gjenstår.
