@@ -21,6 +21,7 @@ Etter grunnkurset skal studenten kunne skille illustrasjon fra kommentar, analys
 9. [Tegningens visuelle grammatikk](09-visuell-grammatikk.md)
 10. [Redaksjonelt laboratorium](10-redaksjonelt-laboratorium.md)
 11. [Bildekritikk – fra pen illustrasjon til visuell ytring](11-bildekritikk.md)
-12. [Kilder og videre studier](KILDER.md)
+12. [Verksted – fem eksisterende forsideillustrasjoner i Paradisavisa](12-bildekritikk-paradisavisa.md)
+13. [Kilder og videre studier](KILDER.md)
 
 Dette er en første undervisningsmodul, ikke en fullstendig kunsthistorie. Senere moduler skal fordype seg i enkeltkunstnere, dokumenterte verk, strek, materialer, dramaturgi og sjangerhistorie. Praktiske oppgaver og vurderingsmodeller er akademiets egne.
