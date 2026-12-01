@@ -24,6 +24,7 @@ Studenten skal kunne avgrense et historisk emne, undersøke og vurdere kilder, s
 16. Praktisk historieskriving: History Go
 
 ## Ressurser
+- [Researchprotokoll og redigeringseksempler](researchprotokoll.md)
 - [Undervisningskapitler med øvelser](undervisning.md)
 - [Håndbok](handbok.md)
 - [History Go: redaksjonell standard og sjangermaler](history-go.md)
