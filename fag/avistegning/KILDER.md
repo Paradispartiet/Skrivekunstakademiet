@@ -24,3 +24,15 @@ Velg konkrete verk med sikker proveniens. Registrer dato, tittel, avis, kunstner
 - [Library of Congress: Herblock, 1954](https://www.loc.gov/item/00652203/) – tilgjengelig katalogutdrag; fullside blokkert.
 - [NB: Finn Graff – Den er litt grov](https://www.nb.no/historier-fra-samlingen/finn-graff-den-er-litt-grov/) – beskrivelse og kontekst.
 - [Avistegnernes hus: Ny Stabelutstilling](https://mia.no/avistegnerne/ny-stabelutstilling) og [salgsutstilling](https://mia.no/avistegnerne/fredrik-stabel-salgsutstilling) – tilgjengelige institusjonsutdrag; originalstudier gjenstår.
+
+## Tillegg: materialer og uttrykk (1. desember 2026)
+
+- K9. [The Met: How Is a Drawing Made?](https://www.metmuseum.org/es/about-the-met/collection-areas/drawings-and-prints/materials-and-techniques/drawing) — oversikt over materialer og redskaper.
+- K10. [The Met: Ink](https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-ink) — tusjmaterialer og teknikker.
+- K11. [The Met: Graphite](https://www.metmuseum.org/ko/perspectives/materials-and-techniques-drawing-graphite) — grafitt som tegnemedium.
+- K12. [The Met: Charcoal](https://www.metmuseum.org/fr/perspectives/materials-and-techniques-drawing-charcoal) — strek, brede toner og utjevning.
+- K13. [The Met: Woodcut](https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-woodcut) — høytrykksprinsipp og treblokk.
+- K14. [The Met: Cyril E. Power, The Eight](https://www.metmuseum.org/art/collection/search/834172) — linoleumstrykk og formmuligheter.
+- K15. [Library of Congress: Caricature](https://www.loc.gov/exhibits/cartoonamerica/cartoon-caricature.html) — karikatur og formmanipulasjon.
+
+Kildetillegg kontrollert mot tilgjengelige nettutdrag. Ingen komplette visuelle verkanalyser eller rettighetsklareringer er gjennomført i denne revisjonen. Stilvalg og øvingsmodeller er akademiets egne.
