@@ -1,6 +1,6 @@
 # Avistegning og visuell retorikk
 
-**Grunnkurs 1.8 — fra sak til selvstendig visuell ytring**
+**Grunnkurs 1.9 — fra sak til selvstendig visuell ytring**
 
 En avistegning er en tanke uttrykt med streken. Den kan argumentere, stille spørsmål, avsløre en motsetning eller åpne et perspektiv som teksten ikke får fram på samme måte.
 
@@ -24,6 +24,9 @@ Etter grunnkurset skal studenten kunne skille illustrasjon fra kommentar, analys
 12. [Streken og kunstnerens materialer](12-strek-og-materialer.md)
 13. [Kunstneriske uttrykk og sjangre](13-kunstneriske-uttrykk.md)
 14. [Illustrert stilverksted: åtte uttrykk for samme budskap](14-stilverksted.md)
-15. [Kilder og videre studier](KILDER.md)
+15. [Originalitet og visuell intelligens](15-originalitet.md)
+16. [Underfundighet og visuell undertekst](16-underfundighet.md)
+17. [Idélaboratorium: fra klisjé til billedtanke](17-idelaboratorium.md)
+18. [Kilder og videre studier](KILDER.md)
 
 Dette er en første undervisningsmodul, ikke en fullstendig kunsthistorie. Senere moduler skal fordype seg i enkeltkunstnere, dokumenterte verk, strek, materialer, dramaturgi og sjangerhistorie. Praktiske oppgaver og vurderingsmodeller er akademiets egne.
