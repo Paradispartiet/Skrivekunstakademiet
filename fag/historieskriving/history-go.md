@@ -4,6 +4,8 @@
 PlaceCard skal være selvstendig historisk prosa med konkret innledning, tydelig stedstilknytning, dokumenterbare fakta og sammenhengende komposisjon. Kilder og researchlogg holdes separat fra hovedteksten; vesentlig faglig usikkerhet beholdes i teksten. Unngå generiske avslutninger, overforklaring og politisk argumentasjon. Malene er fleksible, ikke synlige avsnittsoverskrifter.
 
 ## Kategoriveiledere
+
+19 canonical kategorier etter [History Go category_contract.json](https://github.com/Paradispartiet/History-Go/blob/main/data/categories/category_contract.json), kontrollert 2026-12-01. Populærkultur er tverrgående tagg, ikke egen hovedkategori.
 | ID | Komposisjon | Særlig kontroll |
 |---|---|---|
 | historie | Bakgrunn, hendelser, utvikling, følger | Kronologi og årsaker |
@@ -16,8 +18,14 @@ PlaceCard skal være selvstendig historisk prosa med konkret innledning, tydelig
 | by | Bebyggelse, arkitektur, funksjon, utvikling | Adresse, arkitekt og byggeår |
 | politikk | Bakgrunn, aktører, beslutninger, følger | Aktørperspektiver og dokumentasjon |
 | naeringsliv | Grunnleggelse, produksjon, arbeidsliv, utvikling | Virksomhetsnavn og eierskifter |
-| populaerkultur | Fenomen, miljø, utbredelse, utvikling | Skille dokumentert popularitet fra antakelser |
+| media | Redaksjon, medium, utgivelser, distribusjon, utvikling | Skill publisering, redaksjon og eier; populærkultur er tverrgående tagg |
 | subkultur | Opprinnelse, aktører, uttrykk, utvikling | Unngå stereotypier og generalisering |
+| psykologi | Forskningsmiljø, teorier, studier, praksis | Skill historiske teorier fra dagens evidens |
+| helse | Institusjon, behandling, omsorg, medisinske endringer | Skill historisk praksis fra dagens medisinske kunnskap |
+| utdanning | Institusjon, undervisning, elever, pedagogisk utvikling | Kontroller skoleformer, læreplaner og perioder |
+| religion | Trossamfunn, bygg, ritualer, tradisjoner, utvikling | Skill trosutsagn fra historiske fakta |
+| scenekunst | Scene, utøvere, forestillinger, scenisk uttrykk, utvikling | Kontroller produksjon, premiere og spillested |
+| filosofi | Tenker, tekster, begreper, debatter, historisk kontekst | Skill originalargument fra senere fortolkning |
 | film_tv | Produksjon, filmskapere, verk, kontekst | Skille innspillingssted fra fiktivt sted |
 
 ## Sjangermaler på tvers av kategorier
