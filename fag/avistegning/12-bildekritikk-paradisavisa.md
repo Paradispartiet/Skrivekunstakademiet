@@ -54,6 +54,12 @@ Observasjon: balansert vekt med voksne og barn, bøker, blyanter, fotball, steto
 
 Tre delmotiver per stripe bare dersom de gir ny innsikt; plassering ved relevante avsnitt. Varier teknikk og palett. Alle eksisterende artikkelbilder beholdes.
 
+## Godkjent komposisjonsmal – 1. desember 2026
+
+Redaksjonen godkjente den visuelle plasseringen i den siste 3 × 3-kandidaten. I hver enkelt rute ligger den større overskriften øverst til venstre, venstrestilt, og den mindre forklarende tekstboksen helt nederst til høyre. Bruk mørk skrift på lyse, naturlige kremfargede flater; ingen svarte tittelfelt. Ikke midtstill overskriftene og ikke plasser ingressen rett under tittelen. La motivet dominere mellom de to tekstfeltene. Dette er én mal blant flere, ikke en tvungen stil for alle bilder.
+
+Den godkjente komposisjonsreferansen er delt i tre separate PNG-striper uten oppskalering (2170 × 236, 2170 × 227 og 2170 × 247 px). Filene er foreløpig lokale kandidater, ikke publisert. Formatet er svært bredt, og lesbarhet på mobil må vurderes. Visuell godkjenning er ikke det samme som godkjenning av alle redaksjonelle påstander: generert tekst som «bedremakt» må korrigeres, og generelle temaer som pensjon og ledermakt må ikke presenteres som artikkelens konkrete tiltak uten tekstgrunnlag. Behold originalen som stilreferanse. Prioriter de tre artikkelspesifikke temaene skole, helse og familie/arbeid før publisering.
+
 ## Sperrer og begrensninger
 
 De fem originalfilene er visuelt inspisert; sammenligning gjelder teksten slik den ligger i repositoriet, ikke ny uavhengig faktasjekk av alle historiske nyhetsopplysninger. Ekstern rettighets-/opphavsverifisering, leserprøve og faktisk mobil-/iPad-utsnitt er ikke gjennomført. Ingen ny publiseringsgodkjenning. Ikke generer eller publiser erstatningsbilder på grunnlag av poeng alene.
