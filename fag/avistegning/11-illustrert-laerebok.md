@@ -67,6 +67,33 @@ Tegn den samme tesen med tre ulike grep. Fjern først én aktør og la fraværet
 
 **Skille:** R02 bruker relativ størrelse for å prioritere to elementer; K04 forstørrer et fenomen komisk. R05 etablerer et mønster; R06 bryter det. R04 åpner en fysisk grense; R03 flytter betrakterens posisjon. De kan kombineres, men er ikke identiske.
 
+## Plansje 4 — tid, dramaturgi, ord og bilde (T01–T04, O01–O02)
+
+**Status:** Undervisningsutkast. Original KI-assistert plansje, 1536 × 1024 px. Scener og replikk er konstruerte undervisningseksempler.
+
+![Seks tegnede eksempler: boligkulisse før og etter avsløring, tre stadier av tekstbearbeidelse, kino og gate samtidig, malt fasade som trekkes til side, en kjøpers spørsmål og et hus på en ordløs papirtrapp.](bilder/T01-T04-O01-O02-tid-og-ord.webp)
+
+[Se hele plansjen](bilder/T01-T04-O01-O02-tid-og-ord.webp)
+
+| ID | Virkemiddel | Lesning og faglig vurdering |
+| --- | --- | --- |
+| T01 | Før og etter | Samme hus vises først med landskapskulisse og deretter med synlig scenekonstruksjon. Det som endres er omgivelsenes presentasjon, ikke boligen. Dette er en konstruert sammenligning. |
+| T02 | Sekvens | Et blankt ark, en maskinskrevet tekst og en tekst med røde redigeringsmerker skaper en leseretning. Viser bearbeidelse som prosess, ikke dokumenterte kognitive effekter av KI. |
+| T03 | Samtidighet | En rolig gate og en biljakt på kinolerretet deler billedrom. Kontrasten lar leseren se avstanden mellom forestilling og hverdag, uten å rekonstruere en faktisk ulykke. |
+| T04 | Vendepunkt | En person trekker hjørnet av en tilsynelatende solid fasade til side, slik at treverket bak blir synlig. En lokal detalj forandrer forståelsen av hele motivet. |
+| O01 | Replikk som vending | Den fiktive kjøperen spør: «Er det huset eller forestillingen jeg kjøper?» Replikken gjør teaterscenen til et spørsmål om hva boligsalget egentlig tilbyr. Ikke et autentisk sitat. |
+| O02 | Taushet | Et lite hus står på en høy spiral av blanke papirer. Ingen replikk eller forklarende etikett inne i motivet. Uten kontekst kan papirene like gjerne bety dokumentbyrde som prisoppgang; det bør prøves med lesere før motivet regnes som entydig. |
+
+### Dramaturgi- og replikkverksted
+
+Tegn T01 som ett bilde med en diskret detalj i stedet for to tilstander. Undersøk om det nå fungerer som T04. Gjør O01 ordløs og se hva som blir stående av budskapet. La tre lesere beskrive O02 uten tittel og uten å kjenne artikkelen; sammenlign tolkningene.
+
+**Skille:** Før og etter viser en endring mellom to tilstander. Sekvens viser en prosess. Samtidighet setter ulike perspektiver i samme øyeblikk. Vendepunkt endrer leserens tolkning. En replikk kan tilføre et nytt argument; taushet lar billedhandlingen gjøre arbeidet.
+
+### Samlet faglig kontroll
+
+Alle 24 registrerte virkemidler har nå visuelle kandidater. Det betyr full illustrasjonsdekning, ikke at alle eksempler er endelig faglig godkjent. M06 trenger en klarere kulturell referanse; K03 og K05 kan spisses; R01 kan rendyrke tomrommet; O02 trenger en leserprøve. Neste revisjon bør også variere emnene mer, ettersom bolig- og kraftmotiver dominerer førsteutgaven. De fire originalplansjene beholdes som dokumentasjon av læringsprosessen.
+
 ## Produksjonsoversikt
 
 | Serie | Antall grep | Illustrasjoner |
@@ -74,7 +101,7 @@ Tegn den samme tesen med tre ulike grep. Fjern først én aktør og la fraværet
 | M: Metafor og symbolikk | 6 | 6 kandidater, M06 til revisjon |
 | K: Motsetninger og komikk | 6 | 6 kandidater, K03 og K05 til faglig skjerping |
 | R: Rom og komposisjon | 6 | 6 kandidater, R01 kan skjerpes |
-| T: Tid og dramaturgi | 4 | Ikke produsert |
-| O: Ord og bilde | 2 | Ikke produsert |
+| T: Tid og dramaturgi | 4 | 4 kandidater |
+| O: Ord og bilde | 2 | 2 kandidater, O02 til leserprøve |
 
 Plansjene er egne didaktiske eksempler. En faglig leserprøve og redaksjonell godkjenning gjenstår; vurderingene over er foreløpige.
