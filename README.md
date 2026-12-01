@@ -9,6 +9,8 @@ Et faglig verksted for å utvikle budskap gjennom språk, fortelling, argumentas
 - Journalistikk, essay og kommentar (planlagt)
 - [Avistegning og visuell retorikk](fag/avistegning/README.md) — første fagmodul
 
+- [Historieskriving](fag/historieskriving/README.md) — fagmodul og håndbok
+
 ## Arbeidsprinsipp
 
 Forstå stoffet før uttrykket velges. Skille fakta, tolkning og påstand. Utvikle selvstendige kunstneriske idéer og prøv dem mot leserens forståelse. Paradisavisa brukes som praktisk redaksjonelt verksted, men akademiets metoder skal være allmenne.
