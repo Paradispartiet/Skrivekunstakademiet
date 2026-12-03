@@ -6,7 +6,7 @@ Et faglig verksted for å utvikle budskap gjennom språk, fortelling, argumentas
 
 - [Skrivekunst og litterære virkemidler](fag/skrivekunst/README.md) — grunnmodul med undervisning og øvelser
 - [Retorikk og argumentasjon](fag/retorikk/README.md) — grunnmodul, håndbok og analyseverksted
-- Journalistikk, essay og kommentar (planlagt)
+- [Journalistikk, essay og kommentar](fag/journalistikk/README.md) — grunnmodul, redaksjonell håndbok og presseetikk
 - [Avistegning og visuell retorikk](fag/avistegning/README.md) — første fagmodul
 
 - [Historieskriving](fag/historieskriving/README.md) — fagmodul og håndbok
