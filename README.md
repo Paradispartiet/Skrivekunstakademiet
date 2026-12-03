@@ -4,7 +4,7 @@ Et faglig verksted for å utvikle budskap gjennom språk, fortelling, argumentas
 
 ## Fagområder
 
-- Skrivekunst og litterære virkemidler (planlagt)
+- [Skrivekunst og litterære virkemidler](fag/skrivekunst/README.md) — grunnmodul med undervisning og øvelser
 - Retorikk og argumentasjon (planlagt)
 - Journalistikk, essay og kommentar (planlagt)
 - [Avistegning og visuell retorikk](fag/avistegning/README.md) — første fagmodul
