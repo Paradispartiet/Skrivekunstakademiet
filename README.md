@@ -11,6 +11,10 @@ Et faglig verksted for å utvikle budskap gjennom språk, fortelling, argumentas
 
 - [Historieskriving](fag/historieskriving/README.md) — fagmodul og håndbok
 
+## Faglig fordypning
+
+- [Nærlesningsverksted og metodebank](fordypning/README.md) — dokumenterte, avgrensede studier på tvers av fagområdene.
+
 ## Arbeidsprinsipp
 
 Forstå stoffet før uttrykket velges. Skille fakta, tolkning og påstand. Utvikle selvstendige kunstneriske idéer og prøv dem mot leserens forståelse. Paradisavisa brukes som praktisk redaksjonelt verksted, men akademiets metoder skal være allmenne.
