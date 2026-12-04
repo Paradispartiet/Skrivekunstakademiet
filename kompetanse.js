@@ -13,7 +13,7 @@ function chapterDraw(t,previous=[]){
  }
  const prev=new Set(Array.isArray(previous)?previous:[]);
  if(selected.length===prev.size&&selected.every(q=>prev.has(q.id))){
-  const swaps=selected.flatMap((q,i)=>t.questions.filter(a=>!selected.some(x=>x.id===a.id)&&selected.some((x,j)=>j!==i&&x.kind==="anvendelse")||!selected.some(x=>x.id===a.id)&&a.kind==="anvendelse").map(a=>({i,a})));
+  const swaps=selected.flatMap((q,i)=>t.questions.filter(a=>!selected.some(x=>x.id===a.id)&&(a.kind==="anvendelse"||selected.some((x,j)=>j!==i&&x.kind==="anvendelse"))).map(a=>({i,a})));
   if(swaps.length){const {i,a}=shuffle(swaps)[0];selected[i]=a;}
  }
  return shuffle(selected);
@@ -32,7 +32,7 @@ function chapterEvidence(id,n){
  const latest=new Map();for(const o of observations)latest.set(o.id,o);
  const values=[...latest.values()],correct=values.filter(x=>x.correct).length;
  const last=observations.at(-1);
- return {status:!values.length?"untested":values.some(v=>!v.correct)?"review":values.length<2?"limited":"secure",count:values.length,correct,last,passed:passed(t)};
+ return {status:!values.length?"untested":values.some(v=>!v.correct)?"review":values.length<2?"limited":"secure",count:values.length,correct,last,passed:passed(t),missed:values.filter(v=>!v.correct).map(v=>v.id)};
 }
 const evidenceLabels={untested:"Ingen registrerte svar",review:"Bør repeteres",limited:"Foreløpig forståelse",secure:"Godt resultat i øvingsspørsmål"};
 function chapterQuizEntry(c,n){
@@ -60,5 +60,5 @@ async function competencyView(filter="alle"){
  const stats=el("div",undefined,"stats");for(const [k,label] of Object.entries(evidenceLabels))stats.append(add(el("div",undefined,"stat"),el("strong",String(counts[k])),el("span",label)));root.append(stats);
  const review=records.filter(r=>r.v.status==="review");const next=review[0]||records.find(r=>r.v.status==="limited")||records.find(r=>r.v.status==="untested");if(next)root.append(add(el("section",undefined,"panel"),el("h2",review.length?"Anbefalt repetisjon":"Neste faglige øvelse"),el("p",next.c.title+" – "+next.x.title),link("Les kapittelet","#fag/"+next.c.id+"/"+next.x.n,"button secondary"),link(" Ta kapittelprøven","#kapittelprove/"+next.c.id+"/"+next.x.n)));
  for(const c of selected){const panel=el("section",undefined,"panel study-stage");panel.append(el("h2",c.title));for(const {x,v} of records.filter(r=>r.c.id===c.id)){const item=el("div",undefined,"competency-row");item.append(add(el("div"),link(x.n+". "+x.title,"#fag/"+c.id+"/"+x.n),el("div",evidenceLabels[v.status]+(v.count?" · "+v.correct+"/"+v.count+" siste svar":""),"meta")),link("Øv","#kapittelprove/"+c.id+"/"+x.n,"button secondary"));panel.append(item);}root.append(panel);}
- root.append(el("p","Tidligere prøver med bare totalscore gir ikke kapitteldata. Nye svar lagres lokalt; et godt resultat er et begrenset signal fra en liten spørsmålsbank.","meta"));return root;
+ root.append(el("p","Tidligere prøver med bare totalscore gir ikke kapitteldata. Kartet bygger på de inntil 20 siste forsøkene per prøve i gjeldende versjon. Et godt resultat er et begrenset signal fra en liten spørsmålsbank.","meta"));return root;
 }
