@@ -20,6 +20,8 @@ Bibliotekets plan for registrering gjelder besøk, ikke nødvendigvis antall for
 
 Utvalget skal etter prøveperioden få en rapport om bruken og kostnadene. En eventuell permanent utvidelse krever en ny beslutning. Vedtaket som nå foreligger, gir ikke biblioteket en varig ny åpningstid. For brukerne betyr det at dagens åpningstider gjelder inntil biblioteket kunngjør startdato og klokkeslett for forsøket.
 
+Det er heller ikke oppgitt noen sammenligning med tidligere forsøk ved andre biblioteker. Dersom kommunen ønsker å bruke erfaringer fra andre steder i evalueringen, må åpningstider, lokalt brukergrunnlag og registreringsmetode tas med i vurderingen. Besøkstall fra forskjellige bibliotek er ikke uten videre sammenlignbare.
+
 Kommunen har ikke lagt fram en ferdig evaluering av tiltakets virkning. Det sentrale spørsmålet etter prøveperioden blir derfor ikke bare hvor mange som kom på de ekstra kveldene, men også hva registreringene faktisk kan si om tilgjengelighet. En rapport som skiller kostnad, besøk og brukerbehov, vil gi utvalget et tydeligere grunnlag for den neste beslutningen.
 
 ## Kortnotis
