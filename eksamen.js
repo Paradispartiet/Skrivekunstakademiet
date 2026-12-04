@@ -19,10 +19,10 @@ function examResult(qs,answers){
  const score=Object.values(byCourse).reduce((a,b)=>a+b,0);
  return {score,byCourse,qualified:score>=academyExam.passScore&&Object.values(byCourse).every(n=>n>=academyExam.minPerCourse)};
 }
-function recordExam(qs,result){
+function recordExam(qs,result,answers){
  const old=state.tests[academyExam.id],same=old?.version===academyExam.version&&old.size===academyExam.attemptSize;
  const keep= same&&old.qualified===true;
- recordAttempt(academyExam,result.score,qs);
+ recordAttempt(academyExam,result.score,qs,answers);
  const rec=state.tests[academyExam.id];
  rec.lastByCourse=result.byCourse;rec.lastQualified=result.qualified;
  rec.recent[rec.recent.length-1].byCourse=result.byCourse;rec.recent[rec.recent.length-1].qualified=result.qualified;
@@ -48,7 +48,7 @@ function examView(){
  const qs=examDraw(previous),answers=new Map(),form=el("form"),feedback=el("section",undefined,"panel"),fields=[];feedback.hidden=true;
  qs.forEach((q,k)=>{const f=el("fieldset",undefined,"quiz-question");const c=courses.find(c=>c.id===q.fag);f.append(el("legend",(k+1)+". "+c.title+" – "+q.prompt));shuffle([q.correct,...q.distractors]).forEach((option,j)=>{const input=el("input");input.type="radio";input.name=q.id;input.id="exam-"+k+"-"+j;input.required=true;input.value=option;input.addEventListener("change",()=>answers.set(q.id,option));const label=el("label");label.htmlFor=input.id;label.append(input,document.createTextNode(" "+option));f.append(label);});fields.push(f);form.append(f);});
  const submit=el("button","Lever eksamen");submit.type="submit";form.append(submit);let submitted=false;
- form.addEventListener("submit",e=>{e.preventDefault();if(submitted||answers.size!==qs.length||!examEligible())return;submitted=true;const result=examResult(qs,answers);recordExam(qs,result);save();fields.forEach(f=>f.disabled=true);submit.disabled=true;feedback.hidden=false;feedback.tabIndex=-1;
+ form.addEventListener("submit",e=>{e.preventDefault();if(submitted||answers.size!==qs.length||!examEligible())return;submitted=true;const result=examResult(qs,answers);recordExam(qs,result,answers);save();fields.forEach(f=>f.disabled=true);submit.disabled=true;feedback.hidden=false;feedback.tabIndex=-1;
  feedback.append(el("h2",(result.qualified?"Bestått":"Ikke bestått")+" – "+result.score+"/15"));
  for(const c of courses)feedback.append(el("p",c.title+": "+result.byCourse[c.id]+"/3"+(result.byCourse[c.id]>=2?" – fagkrav oppfylt":" – fagkrav ikke oppfylt")));
  if(examQualified())feedback.append(el("p","Samlet internt kompetansebevis er opptjent."));
