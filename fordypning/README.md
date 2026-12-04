@@ -162,6 +162,10 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 [Les studiene, øvelsene og metodene M65–M69](pulje-13.md).
 
+## Løsningsverksted
+
+[15 eksempelbesvarelser til studiene A55–A69](losningsverksted-11-13.md). Hver besvarelse inneholder konstruert eksempelgrunnlag, førsteutkast, faglig innvending, revidert løsning og forklaring. På plattformen vises eksempelgrunnlaget først; modellbesvarelsen kan åpnes etter eget førsteutkast.
+
 ## Forskningsstandard
 
 Hver studie angir kilde, avgrenset materiale, observasjon, analyse, overførbar metode og begrensning. Statusen «utdrag undersøkt» gjelder bare den angitte passasjen, ikke hele verket. Kataloganalyse er ikke det samme som selvstendig bildeanalyse. Oppgi utgave og delnummer, side eller avsnitt når tilgjengelig. Skill kildens argument fra akademiets tolkning.
