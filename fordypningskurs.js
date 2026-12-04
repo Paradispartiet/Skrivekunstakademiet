@@ -1,4 +1,4 @@
-// Fordypningsstudier: egne oppgaver og prøver basert på akademiets avgrensede studier.
+// Fordypningsstudier og praktiske spesialistkurs.
 const deepTracks = [
   {
     "id": "fortellerkunst",
@@ -173,6 +173,30 @@ const deepTracks = [
       "A69"
     ],
     "goal": "Kontroller opphav, faktasjekk, statistikk, forskningsdesign og redaksjonelle rettelser."
+  },
+  {
+    "id": "spesialist-stedshistorie",
+    "title": "Spesialistkurs i historisk stedsskriving",
+    "goal": "Skriv en dokumentert, konkret stedshistorie med korrekt bygningsidentitet, kronologi og kunnskapsgrunnlag.",
+    "kind": "spesialist",
+    "studies": [
+      "A70",
+      "A71",
+      "A72",
+      "A73"
+    ]
+  },
+  {
+    "id": "spesialist-gastronomi",
+    "title": "Spesialistkurs i gastronomisk sakprosa",
+    "goal": "Skriv presise rettsartikler og menypresentasjoner med dokumenterte ingredienser, regionale variasjoner og kildegrunnlag.",
+    "kind": "spesialist",
+    "studies": [
+      "A74",
+      "A75",
+      "A76",
+      "A77"
+    ]
   }
 ];
 const deepStudies = {
@@ -4576,5 +4600,561 @@ const deepStudies = {
       ]
     },
     "model": "fordypning/losningsverksted-11-13.md"
+  },
+  "A70": {
+    "id": "A70",
+    "method": "Identitet før fortelling",
+    "exercise": "Lag en identitetslogg og en ingress på 60–90 ord.",
+    "criteria": [
+      "Skill institusjon og fysisk bygning",
+      "knytt hver datering til riktig fase",
+      "fjern feilaktig stedstilknytning"
+    ],
+    "source": "spesialist/spesialist-stedshistorie.md",
+    "model": "spesialist/spesialist-stedshistorie-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A70",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A70-1",
+          "prompt": "Et museum ble grunnlagt i 1870, men dagens bygning åpnet i 1920. Hvilken ingress er korrekt?",
+          "correct": "Museet ble grunnlagt i 1870 og åpnet i dagens bygning i 1920.",
+          "distractors": [
+            "Dagens museumsbygning ble grunnlagt i 1870.",
+            "Museet har holdt til i dagens bygning siden 1870.",
+            "Bygningen ble åpnet da museet ble grunnlagt."
+          ],
+          "explanation": "Institusjon og bygning har egne historiske forløp."
+        },
+        {
+          "id": "fordypning-A70-2",
+          "prompt": "En eldre adressebok og et nyere kart har ulike husnumre. Hva bør undersøkes?",
+          "correct": "Om nummerering, gateforløp eller eiendomsgrenser har endret seg.",
+          "distractors": [
+            "Om det nyeste nummeret kan brukes om hele historien.",
+            "Om begge kildene kan gjelde samme år uten kontroll.",
+            "Om navnet er mer kjent enn adressen."
+          ],
+          "explanation": "Adresseidentitet må kontrolleres tidslig."
+        },
+        {
+          "id": "fordypning-A70-3",
+          "prompt": "En byggesøknad gjelder en planlagt fløy. Hva kan dokumentet alene støtte?",
+          "correct": "At en søknad om fløyen forelå på den oppgitte datoen.",
+          "distractors": [
+            "At fløyen ble ferdigstilt samme dag.",
+            "At alle detaljer i planen ble realisert.",
+            "At bygningen aldri tidligere hadde en fløy."
+          ],
+          "explanation": "Plan og realisert byggverk må skilles."
+        },
+        {
+          "id": "fordypning-A70-4",
+          "prompt": "Et bilde viser byggets tidligere inngang. Hva trengs før en sikker datering?",
+          "correct": "Dokumentasjon av bildets dato og identitet, eventuelt sammenhold med andre kilder.",
+          "distractors": [
+            "Bare at bygget fremdeles finnes.",
+            "At fotografiet har svart-hvitt-format.",
+            "At fasaden ligner dagens fasade."
+          ],
+          "explanation": "Visuell identitet alene daterer ikke bildet."
+        }
+      ]
+    }
+  },
+  "A71": {
+    "id": "A71",
+    "method": "Historisk utvikling uten svada",
+    "exercise": "Skriv en stedstekst på 180–250 ord fra en kontrollert hendelseslogg.",
+    "criteria": [
+      "Begynn med dokumentert hendelse",
+      "organiser endringer i funksjon",
+      "ikke konstruer årsaker"
+    ],
+    "source": "spesialist/spesialist-stedshistorie.md",
+    "model": "spesialist/spesialist-stedshistorie-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A71",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A71-1",
+          "prompt": "Hva er den mest informative første setningen for en bygning med dokumentert åpning som trykkeri i 1912?",
+          "correct": "Trykkeriet åpnet i 1912.",
+          "distractors": [
+            "Her finner vi spor av en rik historie.",
+            "Bygget har på mange måter formet området.",
+            "Det er grunn til å tro at det har vært virksomhet her."
+          ],
+          "explanation": "En konkret opplysning gir leseren umiddelbar orientering."
+        },
+        {
+          "id": "fordypning-A71-2",
+          "prompt": "Kafeen åpnet etter et verksteds nedleggelse. Hvilken overgang er holdbar uten årsaksbelegg?",
+          "correct": "Verkstedet stengte i 1998. Kafeen åpnet i lokalene i 2002.",
+          "distractors": [
+            "Nedleggelsen førte til at kafeen åpnet.",
+            "Verkstedet stengte for å gi plass til kafeen.",
+            "Kafeen reddet bygningen fra forfall."
+          ],
+          "explanation": "Tidsrekkefølge er ikke alene årsak."
+        },
+        {
+          "id": "fordypning-A71-3",
+          "prompt": "Et årstall gjelder et irrelevant nabobygg. Hva bør redaktøren gjøre?",
+          "correct": "Utelate det dersom det ikke belyser stedets historie.",
+          "distractors": [
+            "Beholde det fordi flere årstall gir historisk tyngde.",
+            "Flytte det inn i ingressen.",
+            "Gjøre nabobygget til en årsak uten belegg."
+          ],
+          "explanation": "Relevans styrer utvalg."
+        },
+        {
+          "id": "fordypning-A71-4",
+          "prompt": "En ombygging og en bruksendring har forskjellige datoer. Hva er presist?",
+          "correct": "Oppgi begge med korrekt hendelsesbegrep.",
+          "distractors": [
+            "Velg den nyeste som felles byggeår.",
+            "Bruk et omtrentlig gjennomsnitt.",
+            "Slå dem sammen som samme hendelse."
+          ],
+          "explanation": "Bygningsfaser må holdes atskilt."
+        }
+      ]
+    }
+  },
+  "A72": {
+    "id": "A72",
+    "method": "Fra stedstekst til kunnskapskort",
+    "exercise": "Lag seks kunnskapspåstander, fire flervalgsspørsmål og en revisjonslogg.",
+    "criteria": [
+      "Lag avgrensede kunnskapspåstander",
+      "skriv entydige spørsmål med plausible alternativer",
+      "bevar sporbarhet ved revisjon"
+    ],
+    "source": "spesialist/spesialist-stedshistorie.md",
+    "model": "spesialist/spesialist-stedshistorie-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A72",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A72-1",
+          "prompt": "Et spørsmål spør når et sted fikk sin nåværende betydning. Hva er hovedproblemet?",
+          "correct": "Betydning er ikke definert som en etterprøvbar hendelse.",
+          "distractors": [
+            "Spørsmålet inneholder ingen bilder.",
+            "Fasiten bør alltid være et årstall.",
+            "Det er for få alternativer med samme århundre."
+          ],
+          "explanation": "En entydig fasit krever et presist spørsmål."
+        },
+        {
+          "id": "fordypning-A72-2",
+          "prompt": "Stedsteksten korrigerer åpning 1902 til 1904. Hva må vurderes?",
+          "correct": "Kunnskapspåstand, fasit, forklaring og alle avledede visninger.",
+          "distractors": [
+            "Bare stedstekstens ingress.",
+            "Bare bildebeskrivelsen.",
+            "Bare en ny quiz uten å rette gammel kunnskap."
+          ],
+          "explanation": "Avledede opplysninger må følge korrigert belegg."
+        },
+        {
+          "id": "fordypning-A72-3",
+          "prompt": "To svaralternativer er historisk riktige under spørsmålets ordlyd. Hva gjør redaktøren?",
+          "correct": "Avgrens spørsmålet slik at bare ett svar er korrekt, eller endre vurderingsformen.",
+          "distractors": [
+            "Velg det lengste som fasit.",
+            "Merk det ene som galt uten forklaring.",
+            "Behold begge og håp studenten velger rett."
+          ],
+          "explanation": "Entydighet er en del av prøvevaliditeten."
+        },
+        {
+          "id": "fordypning-A72-4",
+          "prompt": "Et eksisterende spørsmåls ID beholdes ved språkrevisjon. Hva må fortsatt kontrolleres?",
+          "correct": "At den samme kunnskapspåstanden og riktige fasiten faktisk bevares.",
+          "distractors": [
+            "At alle formuleringer er ordrett identiske.",
+            "At alle svaralternativer skifter betydning.",
+            "At ID-en kan erstatte kildebelegget."
+          ],
+          "explanation": "Identitetsbevaring er ikke en erstatning for faglig kontroll."
+        }
+      ]
+    }
+  },
+  "A73": {
+    "id": "A73",
+    "method": "Avsluttende stedshistorisk arbeid",
+    "exercise": "Lever en stedshistorie på 500–800 ord, minst åtte kildebelagte påstander, seks flervalgsspørsmål og før/etter-revisjon. Bruk faktiske kontrollerte kilder eller merk hele arbeidet som øvingscase.",
+    "criteria": [
+      "Kontroller objekt og hendelsesidentitet",
+      "lever sammenhengende dokumentert prosa",
+      "kontroller alle quizfasiter og endringslogg"
+    ],
+    "source": "spesialist/spesialist-stedshistorie.md",
+    "model": "spesialist/spesialist-stedshistorie-verksted.md",
+    "capstone": true,
+    "test": {
+      "id": "fordypning-A73",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A73-1",
+          "prompt": "En kildelogg viser et tilbygg, men teksten omtaler total ombygging. Hva må rettes?",
+          "correct": "Beskriv tiltaket som tilbygg med mindre videre belegg støtter total ombygging.",
+          "distractors": [
+            "Behold total ombygging som mer leservennlig.",
+            "Fjern alle bygningsfaser.",
+            "Flytt tilbyggsdato til institusjonens åpning."
+          ],
+          "explanation": "Kildens rekkevidde bestemmer formuleringen."
+        },
+        {
+          "id": "fordypning-A73-2",
+          "prompt": "Et kilderegister dokumenterer alle datoer, men ingen årsaker. Hva er beste komposisjon?",
+          "correct": "Bruk dokumentert kronologi og relevant funksjonell sammenheng.",
+          "distractors": [
+            "Skap årsaker for å gjøre teksten litterær.",
+            "Fjern alle overgangssetninger.",
+            "Gjør alle sikre hendelser hypotetiske."
+          ],
+          "explanation": "Sammenheng krever ikke konstruert kausalitet."
+        },
+        {
+          "id": "fordypning-A73-3",
+          "prompt": "En quiz bygger på en hypotese fra researchloggen. Hva bør gjøres?",
+          "correct": "Erstatt den med en dokumentert kunnskapspåstand eller gjør oppgaven eksplisitt metodisk.",
+          "distractors": [
+            "Gjør hypotesen til sikker fasit.",
+            "Behold den hvis alternativene er vanskeligere.",
+            "Fjern forklaringen for å skjule usikkerheten."
+          ],
+          "explanation": "Kunnskapstest må ha etterprøvbar fasit."
+        },
+        {
+          "id": "fordypning-A73-4",
+          "prompt": "Et bilde viser et nabobygg, selv om artikkelen er korrekt. Hva må kontrolleres?",
+          "correct": "Bygningsidentiteten i bilde, bildetekst og stedskort før publisering.",
+          "distractors": [
+            "Bare bildefilens oppløsning.",
+            "Bare om motivet er fra samme by.",
+            "Om bildet estetisk passer teksten."
+          ],
+          "explanation": "Visuell dokumentasjon må vise riktig objekt."
+        },
+        {
+          "id": "fordypning-A73-5",
+          "prompt": "En kilde bekrefter at et kulturhus åpnet, men ikke at alle rom var i bruk. Hva kan hevdes?",
+          "correct": "Åpningen, ikke fullstendig bruk av alle rom.",
+          "distractors": [
+            "At samtlige rom åpnet samtidig.",
+            "At bygget ble oppført ved kulturhusåpningen.",
+            "At ingen deler av huset var brukt tidligere."
+          ],
+          "explanation": "Åpningsbegrepet må avgrenses."
+        },
+        {
+          "id": "fordypning-A73-6",
+          "prompt": "Et ferdig stedskort er språklig elegant, men inneholder et ubekreftet superlativ. Hva gjør redaktøren?",
+          "correct": "Kontroller sammenligningsgrunnlaget, eller fjern superlativet.",
+          "distractors": [
+            "Behold det som litterært virkemiddel.",
+            "Gi superlativet et årstall.",
+            "Erstatt det med et annet ubekreftet superlativ."
+          ],
+          "explanation": "Faglig integritet går foran retorisk effekt."
+        }
+      ]
+    }
+  },
+  "A74": {
+    "id": "A74",
+    "method": "Rettens identitet og variasjon",
+    "exercise": "Skriv en definisjon, en ingrediensbeskrivelse og en variasjonsdel for en valgt rett.",
+    "criteria": [
+      "Identifiser rettens felles kjennetegn",
+      "avgrens ingredienspåstander",
+      "dokumenter variasjon med relevante kilder"
+    ],
+    "source": "spesialist/spesialist-gastronomi.md",
+    "model": "spesialist/spesialist-gastronomi-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A74",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A74-1",
+          "prompt": "Én oppskrift på en rett bruker koriander. Hva kan sikkert sies?",
+          "correct": "At denne oppskriften bruker koriander.",
+          "distractors": [
+            "At alle varianter krever koriander.",
+            "At retten oppstod der koriander dyrkes.",
+            "At oppskriften uten koriander er feil."
+          ],
+          "explanation": "Én oppskrift dokumenterer én versjon."
+        },
+        {
+          "id": "fordypning-A74-2",
+          "prompt": "To kilder beskriver ulike regionale varianter. Hva bør artikkelen gjøre?",
+          "correct": "Beskrive de dokumenterte variantene med tydelig geografisk avgrensning.",
+          "distractors": [
+            "Slå sammen alle ingredienser til én universell oppskrift.",
+            "Velge den mest detaljerte som eneste autentiske variant.",
+            "Fjerne geografien for å unngå uenighet."
+          ],
+          "explanation": "Variasjon kan være en del av rettens identitet."
+        },
+        {
+          "id": "fordypning-A74-3",
+          "prompt": "En restaurant bruker et tradisjonelt rettsnavn på en egen versjon. Hva må skilles?",
+          "correct": "Restaurantens konkrete versjon og den bredere rettstypen.",
+          "distractors": [
+            "Restaurantens menypris og rettens opphav som samme opplysning.",
+            "Alle retter med like bilder.",
+            "Kokkens markedsføring og uavhengig mathistorie som samme belegg."
+          ],
+          "explanation": "Menyidentitet og generell rettsbeskrivelse har ulik rekkevidde."
+        },
+        {
+          "id": "fordypning-A74-4",
+          "prompt": "En rett omtales som autentisk uten definisjon. Hva er best?",
+          "correct": "Beskriv dokumenterte kjennetegn og oppgi hvilken tradisjon eller kilde vurderingen gjelder.",
+          "distractors": [
+            "Gjenta autentisk i overskriften.",
+            "Bruk popularitet som mål på autentisitet.",
+            "Definer alle andre varianter som falske."
+          ],
+          "explanation": "Vurderingsbegreper trenger avgrenset grunnlag."
+        }
+      ]
+    }
+  },
+  "A75": {
+    "id": "A75",
+    "method": "Ingrediens, tilberedning og sansebeskrivelse",
+    "exercise": "Skriv 150–250 ord om en rett, med presis metode og nøktern sansebeskrivelse.",
+    "criteria": [
+      "Skill ingrediens og metode",
+      "avgrens sanselige vurderinger",
+      "unngå udokumenterte helse- og allergenpåstander"
+    ],
+    "source": "spesialist/spesialist-gastronomi.md",
+    "model": "spesialist/spesialist-gastronomi-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A75",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A75-1",
+          "prompt": "En meny oppgir nøtter i sausen, men sier ikke noe om kjøkkenets rutiner. Hva kan artikkelen fastslå?",
+          "correct": "At menyen oppgir nøtter; andre allergenforhold må avklares særskilt.",
+          "distractors": [
+            "At alle andre retter er nøttefrie.",
+            "At retten er trygg for enhver allergiker.",
+            "At steking fjerner allergenene."
+          ],
+          "explanation": "Ingrediensliste er ikke garanti om krysskontakt."
+        },
+        {
+          "id": "fordypning-A75-2",
+          "prompt": "En oppskrift inneholder en syrlig ingrediens. Hva er redelig uten smakstest?",
+          "correct": "Beskriv ingrediensen og dens tilsiktede rolle, uten å hevde egen smaksopplevelse.",
+          "distractors": [
+            "Påstå at retten alltid smaker sterkt syrlig.",
+            "Gi retten en smakskarakter som om den var prøvd.",
+            "Erstatt ingrediensen med et positivt adjektiv."
+          ],
+          "explanation": "Forventet sensorisk funksjon og egen observasjon må skilles."
+        },
+        {
+          "id": "fordypning-A75-3",
+          "prompt": "To retter har samme ingredienser, men forskjellig tilberedning. Hva bør teksten vektlegge?",
+          "correct": "Metoden og hvordan den skiller de dokumenterte variantene.",
+          "distractors": [
+            "Bare ingredienslisten.",
+            "At de er identiske i alle sammenhenger.",
+            "En oppdiktet historisk opprinnelse."
+          ],
+          "explanation": "Tilberedning kan være et sentralt kjennetegn."
+        },
+        {
+          "id": "fordypning-A75-4",
+          "prompt": "En kokk sier at en rett har medisinsk effekt. Hva trengs før en faktapåstand?",
+          "correct": "Relevant faglig dokumentasjon for den konkrete virkningen.",
+          "distractors": [
+            "Bare at kokken kjenner oppskriften.",
+            "At retten inneholder grønnsaker.",
+            "En positiv anmeldelse."
+          ],
+          "explanation": "Medisinske påstander krever annet belegg enn matbeskrivelse."
+        }
+      ]
+    }
+  },
+  "A76": {
+    "id": "A76",
+    "method": "Meny, pris og restaurantidentitet",
+    "exercise": "Lag fire menyoppføringer med normalisert rettsnavn og originaltekst, pris, kilde og status.",
+    "criteria": [
+      "Knytt pris til avdeling og meny",
+      "bevar enhet og originaltekst",
+      "skill gjeldende og historisk oppføring"
+    ],
+    "source": "spesialist/spesialist-gastronomi.md",
+    "model": "spesialist/spesialist-gastronomi-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A76",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A76-1",
+          "prompt": "Samme kjede har to avdelinger med ulike priser. Hva er riktig datamodell?",
+          "correct": "Bevar avdelingsidentitet og kilde for hver pris.",
+          "distractors": [
+            "Bruk den laveste prisen for begge.",
+            "Bruk gjennomsnittet som menypris.",
+            "Knytt bare prisen til kjedenavnet."
+          ],
+          "explanation": "Pris må knyttes til riktig tilbud."
+        },
+        {
+          "id": "fordypning-A76-2",
+          "prompt": "En meny oppgir 499 kr per person for tre retter. Hva kan registreres?",
+          "correct": "499 kr per person for den samlede menyen.",
+          "distractors": [
+            "499 kr for hver enkelt rett.",
+            "166,33 kr som bekreftet pris per rett.",
+            "499 kr for alle gjestene samlet."
+          ],
+          "explanation": "Menyens enhet og omfang må bevares."
+        },
+        {
+          "id": "fordypning-A76-3",
+          "prompt": "En tredjepartsmeny er nyere enn en offisiell meny uten dato. Hva bør gjøres?",
+          "correct": "Undersøk om menyene gjelder samme avdeling og tilbud, og avklar aktualitet og kildekvalitet.",
+          "distractors": [
+            "Anta at tredjepartsmenyen alltid er gjeldende.",
+            "Anta at den offisielle alltid er nyest.",
+            "Slå sammen alle priser som aktuelle."
+          ],
+          "explanation": "Kildeprioritet krever faktisk kontroll av identitet og aktualitet."
+        },
+        {
+          "id": "fordypning-A76-4",
+          "prompt": "En menyrett ligner en leksikonrett, men har vesentlig annen tilberedning. Hva er redelig?",
+          "correct": "Bevar originalnavn og vurder koblingen som egen klassifiseringsoppgave.",
+          "distractors": [
+            "Erstatt menyretten med leksikonnavnet uten logg.",
+            "Gjør begge oppskriftene identiske.",
+            "Fjern originalmenyen fra kilderegisteret."
+          ],
+          "explanation": "Normalisering må ikke fordreie kildens innhold."
+        }
+      ]
+    }
+  },
+  "A77": {
+    "id": "A77",
+    "method": "Avsluttende gastronomisk artikkelarbeid",
+    "exercise": "Lever 500–700 ord, tre kontrollerte kilder, seks flervalgsspørsmål og fire menyoppføringer (eller tydelig merket fiktiv øvingspakke).",
+    "criteria": [
+      "Dokumenter rettsidentitet og variasjon",
+      "skriv presis ikke-reklamerende prosa",
+      "kontroller menydata og alle fasiter"
+    ],
+    "source": "spesialist/spesialist-gastronomi.md",
+    "model": "spesialist/spesialist-gastronomi-verksted.md",
+    "capstone": true,
+    "test": {
+      "id": "fordypning-A77",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A77-1",
+          "prompt": "En artikkel har tre oppskrifter, men ingen historisk kilde. Hva kan den ikke fastslå?",
+          "correct": "Rettens første oppfinnelsessted og år.",
+          "distractors": [
+            "Ingredienser i de undersøkte oppskriftene.",
+            "Forskjeller i tilberedning mellom oppskriftene.",
+            "At en bestemt oppskrift bruker en bestemt ingrediens."
+          ],
+          "explanation": "Oppskrifter er ikke nødvendigvis opphavsdokumentasjon."
+        },
+        {
+          "id": "fordypning-A77-2",
+          "prompt": "En pris er registrert uten valuta. Hva må skje før den vises?",
+          "correct": "Avklar valuta og menyenhet fra kilden.",
+          "distractors": [
+            "Anta norske kroner uansett sted.",
+            "Vis prisen som et rent tall.",
+            "Regn den om uten valutagrunnlag."
+          ],
+          "explanation": "Pris uten valuta er ufullstendig."
+        },
+        {
+          "id": "fordypning-A77-3",
+          "prompt": "En illustrasjon er naturtro, men ikke et fotografi av den aktuelle retten. Hvordan merkes den?",
+          "correct": "Som illustrasjon, uten å påstå at den viser restaurantens faktiske servering.",
+          "distractors": [
+            "Som restaurantens offisielle rettsfoto.",
+            "Som dokumentert porsjonsstørrelse.",
+            "Som egen smakstest."
+          ],
+          "explanation": "Illustrasjon og dokumentarisk foto må skilles."
+        },
+        {
+          "id": "fordypning-A77-4",
+          "prompt": "Et spørsmål sier hvilken ingrediens alle varianter må ha, men kildene viser unntak. Hva bør endres?",
+          "correct": "Avgrens spørsmålet til den dokumenterte varianten eller velg et felles kjennetegn.",
+          "distractors": [
+            "Fjern unntakene fra artikkelen.",
+            "Behold fasit og endre distraktorene.",
+            "Gjør spørsmålet vanskeligere med flere ingredienser."
+          ],
+          "explanation": "Fasit må følge dokumentert variasjon."
+        },
+        {
+          "id": "fordypning-A77-5",
+          "prompt": "En restaurant endrer menyen. Hvordan behandles eldre prisdata?",
+          "correct": "Bevar datert kildehistorikk og skill den fra den gjeldende oppføringen.",
+          "distractors": [
+            "Vis begge som samtidig gjeldende uten merking.",
+            "Slett all historikk uten kontroll.",
+            "Gjør gammel pris til gjennomsnittspris."
+          ],
+          "explanation": "Historikk og aktuell pris har ulike funksjoner."
+        },
+        {
+          "id": "fordypning-A77-6",
+          "prompt": "En artikkel bruker markedsføringsordet premium som objektiv kvalitetsklasse. Hva er riktig?",
+          "correct": "Attribuer vurderingen eller erstatt den med dokumenterte egenskaper.",
+          "distractors": [
+            "Gjør premium til vitenskapelig klassifisering.",
+            "Bruk prisen alene som kvalitetsbevis.",
+            "Gjenta ordet i alle avsnitt."
+          ],
+          "explanation": "Kvalitetsvurdering krever definerte kriterier."
+        }
+      ]
+    }
   }
 };
