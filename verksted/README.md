@@ -16,3 +16,13 @@ Akademiets fagmetoder prøves her på konkrete tekster før de eventuelt innfør
 ## Status
 
 Alle eksemplene er konstruert for undervisningen. De er ikke hentet fra eller publisert i prosjektproduksjon. Før- og ettertekstene viser faglige valg; ingen brukerundersøkelse eller ekstern fagfellevurdering er gjennomført. Prosjektspesifikke krav og faktiske data må kontrolleres før overføring. Bruk K0 for akademiets dokumentasjon; klassifiser en senere produksjonsendring ut fra dens reelle omfang. Eksisterende obligatoriske kvalitetsporter beholdes.
+
+## Praktisk revisjonsverksted – 20 eksisterende stedstekster
+
+- [Pulje 02: tekstdiagnoser, kino og skole](history-go-revisjon-02-kino-skole.md)
+- [Pulje 02: fem helhetsutkast](history-go-revisjon-02-artikkelutkast.md)
+- [Pulje 03: fem historiske sjangre](history-go-revisjon-03-historiske-sjangre.md)
+- [Pulje 04: institusjoner og arkitektur](history-go-revisjon-04-institusjoner-og-arkitektur.md)
+- [Pulje 05: byhistorie og institusjoner](history-go-revisjon-05-byhistorie-og-institusjoner.md)
+
+Disse 20 case er basert på eksisterende prosjekttekster, i motsetning til de konstruerte øvelsene i første pulje. Helhetsutkast og kildelogger foreligger, men fullstendige påstandsregistre, quizkontroll, avklaring av kildeavvik og produksjonsintegrering gjenstår. Ingen endringer i Civication.
