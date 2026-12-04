@@ -4,7 +4,7 @@ function deepWorkReady(r){return ["draft","revision","reflection"].every(k=>type
 function deepEarned(track,i){return track.studies.slice(0,i+1).every(id=>deepWorkReady(state.deep[id])&&state.deep[id].done===true&&passed(deepStudies[id].test));}
 function deepComplete(track){return deepEarned(track,track.studies.length-1);}
 function deepIndex(){
- const root=el("section");heading(root,"Fordypning","Fordypningskurs","Fem selvstendige fordypningsløp fra akademiets 19 avgrensede nærlesninger. Hver studie har praktisk arbeid og obligatorisk flervalgstest.");
+ const root=el("section");heading(root,"Fordypning","Fordypningskurs",deepTracks.length+" selvstendige fordypningsløp fra akademiets "+Object.keys(deepStudies).length+" avgrensede studier. Hver studie har praktisk arbeid og obligatorisk flervalgstest.");
  const grid=el("div",undefined,"grid");for(const t of deepTracks){const n=t.studies.filter((_,i)=>deepEarned(t,i)).length;grid.append(add(el("article",undefined,"course"),el("div",t.studies.length+" studietrinn","eyebrow"),el("h2",t.title),el("p",t.goal),el("p",n+"/"+t.studies.length+" studiemerker · "+(deepComplete(t)?"Fordypningsbevis opptjent":"Bevis gjenstår"),"meta"),link("Åpne fordypning","#fordypning/"+t.id,"button secondary")));}
  root.append(grid,el("p","Kursene bygger på avgrensede studier, ikke fullstendig verklesning. Kompetansebevis er interne selvstudiebevis.","meta"));return root;
 }
