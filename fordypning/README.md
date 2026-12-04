@@ -102,6 +102,18 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 [Les studiene, øvelsene og metodene M40–M44](pulje-08.md).
 
+## Pulje 9 – moderne historiografi og historisk narratologi
+
+| Studie | Faggrunnlag | Omfang |
+|---|---|---|
+| A45 | Carr, What Is History? | Kapittel 1, avgrenset primærtekststudie |
+| A46 | Ginzburg, indisiær metode | Intervjusammendrag og sekundærfaglig artikkel |
+| A47 | Davis, The Return of Martin Guerre | Sekundærstudie om belegg og rekonstruksjon |
+| A48 | White, The Historical Text as Literary Artifact | Sekundærstudie om emplotment |
+| A49 | Ricoeur, Time and Narrative | Fagintroduksjon til tredelt mimesis |
+
+[Les studiene, øvelsene og metodene M45–M49](pulje-09.md).
+
 ## Forskningsstandard
 
 Hver studie angir kilde, avgrenset materiale, observasjon, analyse, overførbar metode og begrensning. Statusen «utdrag undersøkt» gjelder bare den angitte passasjen, ikke hele verket. Kataloganalyse er ikke det samme som selvstendig bildeanalyse. Oppgi utgave og delnummer, side eller avsnitt når tilgjengelig. Skill kildens argument fra akademiets tolkning.
