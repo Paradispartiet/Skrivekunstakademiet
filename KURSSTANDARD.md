@@ -60,3 +60,7 @@ Når en ny praktisk vurderingsrubrikk innføres for et eksisterende læringsløp
 ### Spesialisering og avsluttende fagarbeid
 
 Praktiske spesialistløp skal ha tydelige sjangerspesifikke læringsmål, faglige trinnprøver, eget sluttarbeid og avsluttende prøve. Sluttarbeidet skal ha eksplisitte leveranser og revisjonskriterier. I pilotmodellen kreves 3/3 i trinnprøvene og minst 4/5 i sluttprøven, med større banker enn forsøket. Leveranser registreres som tekst eller filreferanser; dette er egenrapportering, ikke kontroll av filinnhold, faktisk lengde, originalitet eller faglig kvalitet. Tidligere løpskrav og eksisterende bevis endres ikke ved innføring av nye, separate spesialistkurs.
+
+### Modelloppgaver og bevisoversikt
+
+Fullengde modellbesvarelser skal kontrolleres mot oppgavens faktiske leveranse- og lengdekrav. Skill modeller med konstruerte kilder fra virkelig dokumenterte arbeider. Kunstfaglige oppgaver skal skille faktiske bilder, skriftlige idéutkast og faktisk gjennomført leserprøve. Utvid prøvebanker med faglig likeverdige oppgaver uten å endre tidligere ID-er og prøveversjoner når beståttkravet er uendret. En samlet bevisoversikt skal tydelig angi at lokal egenrapportert fremdrift ikke er ekstern sertifisering.
