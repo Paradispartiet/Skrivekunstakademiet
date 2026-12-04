@@ -1,9 +1,9 @@
-// Versjon 2: fem faglige emnepar per trinn, med grunnlag og situasjonsbasert anvendelse. Konstruerte case. Faglig gjennomgang gjenstår.
+// Versjon 3: 20 spørsmål per trinn. Dekker alle kapitler. Konstruerte case; faglig godkjenning gjenstår.
 const courseTests = {
   "skrivekunst": [
     {
       "id": "skrivekunst-1",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "skrivekunst-1-1",
@@ -144,6 +144,136 @@ const courseTests = {
             "Legg inn flere symboler uten forbindelse til konflikten."
           ],
           "explanation": "Et bilde kan utvikle mening gjennom situasjoner fremfor gjentatt forklaring."
+        },
+        {
+          "id": "skrivekunst-1-11",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "En tekst skal få leseren til å forstå hvordan et verksted fungerer. Hvilken åpning er mest formålstjenlig?",
+          "correct": "Følg en bestilling fra mottak til ferdig arbeid.",
+          "distractors": [
+            "Innled med verkstedets fulle slektshistorie.",
+            "Start med en generell definisjon av arbeidsliv.",
+            "Beskriv alle maskiner i alfabetisk orden."
+          ],
+          "explanation": "En konkret prosess organiserer informasjonen etter leserens behov."
+        },
+        {
+          "id": "skrivekunst-1-12",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "En novelle skal utforske et vanskelig valg. Hva bør innledningen først etablere?",
+          "correct": "En situasjon der valget får betydning.",
+          "distractors": [
+            "En uttømmende forklaring av novellens moral.",
+            "En oversikt over alle mulige sjangre.",
+            "En oppsummering av sluttens løsning."
+          ],
+          "explanation": "Situasjonen gir leseren et spørsmål å følge."
+        },
+        {
+          "id": "skrivekunst-1-13",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "«Kommunen foretok en forbedring av tilgjengeligheten.» Hvilken formulering er mer konkret dersom fakta er at en rampe ble bygget?",
+          "correct": "Kommunen bygde en rampe ved inngangen.",
+          "distractors": [
+            "Tilgjengeligheten ble betydelig optimalisert.",
+            "Det oppsto en bedre tilgjengelighet.",
+            "Kommunen gjennomførte et viktig løft."
+          ],
+          "explanation": "Aktør, handling og objekt blir tydelige."
+        },
+        {
+          "id": "skrivekunst-1-14",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "Hvilket ordvalg gir størst presisjon når personen går raskt og ujevnt?",
+          "correct": "Hun hastet ned trappen, to trinn om gangen.",
+          "distractors": [
+            "Hun beveget seg på en interessant måte.",
+            "Hun gikk svært spesielt.",
+            "Hun hadde en dynamisk fremdrift."
+          ],
+          "explanation": "Konkrete verb og handlinger erstatter vurderingsord."
+        },
+        {
+          "id": "skrivekunst-1-15",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "Et avsnitt begynner med togets ankomst og slutter med en ny persons barndom. Hva bør undersøkes?",
+          "correct": "Om temaskiftet krever et nytt avsnitt eller en overgang.",
+          "distractors": [
+            "Om hvert avsnitt har samme antall ord.",
+            "Om alle setninger kan få lik lengde.",
+            "Om alle verb bør stå sist."
+          ],
+          "explanation": "Avsnitt organiserer sammenheng og informasjonsflyt."
+        },
+        {
+          "id": "skrivekunst-1-16",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "Tre setninger begynner med «Han gikk». Hva avgjør om gjentakelsen bør beholdes?",
+          "correct": "Om den gir tilsiktet rytme eller bare skaper monotoni.",
+          "distractors": [
+            "Om gjentakelser finnes i andre bøker.",
+            "Om ordet står først i alfabetet.",
+            "Om hver setning inneholder et adjektiv."
+          ],
+          "explanation": "Gjentakelse kan være funksjonell eller overflødig."
+        },
+        {
+          "id": "skrivekunst-1-17",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "En tekst omtaler et komplisert regelverk som en labyrint. Hva gjør metaforen treffende?",
+          "correct": "Den uttrykker at veien gjennom reglene er vanskelig å orientere seg i.",
+          "distractors": [
+            "Den viser at alle regler har samme formål.",
+            "Den dokumenterer antallet bestemmelser.",
+            "Den beviser at regelverket er ulovlig."
+          ],
+          "explanation": "Metaforen belyser en relevant likhet, ikke et faktabevis."
+        },
+        {
+          "id": "skrivekunst-1-18",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "Et symbol forklares straks etter hver forekomst. Hva kan en revisjon prøve?",
+          "correct": "La situasjonene og kontrastene utvikle betydningen.",
+          "distractors": [
+            "Erstatt symbolet med en lengre forklaring.",
+            "Fjern alle hendelser rundt symbolet.",
+            "Gi symbolet en ny definisjon hver gang."
+          ],
+          "explanation": "Leseren kan utlede mening fra bruken av symbolet."
+        },
+        {
+          "id": "skrivekunst-1-19",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "En sakprosatekst kaller en bygning «fantastisk». Hvilken revisjon gir kunnskap?",
+          "correct": "Beskriv den høye glasshallen og de synlige stålsøylene.",
+          "distractors": [
+            "Bruk «eksepsjonelt fantastisk».",
+            "Gjenta vurderingen i ingressen.",
+            "Bytt til «unik» uten begrunnelse."
+          ],
+          "explanation": "Egenskaper gir leseren et selvstendig grunnlag for vurdering."
+        },
+        {
+          "id": "skrivekunst-1-20",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En instruksjon inneholder fire handlinger i én lang setning. Hva kan gjøre den lettere å følge?",
+          "correct": "Del opp etter handlingsrekkefølge og behold nødvendige forbindelser.",
+          "distractors": [
+            "Fjern alle tidsmarkører.",
+            "Sett handlingene i tilfeldig rekkefølge.",
+            "Slå sammen instruksjonen med bakgrunnshistorien."
+          ],
+          "explanation": "Setningsstruktur kan støtte oppgavens praktiske hensikt."
         }
       ],
       "attemptSize": 5,
@@ -151,7 +281,7 @@ const courseTests = {
     },
     {
       "id": "skrivekunst-2",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "skrivekunst-2-1",
@@ -292,6 +422,136 @@ const courseTests = {
             "Barnet så at brevet var brettet to ganger."
           ],
           "explanation": "Tilgang til morens private tanker bryter med barnets etablerte kunnskapsramme."
+        },
+        {
+          "id": "skrivekunst-2-11",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "En jeg-forteller hører en dør smelle i naborommet. Hvilken opplysning kan fortelleren gi uten perspektivskifte?",
+          "correct": "Jeg hørte døren smelle.",
+          "distractors": [
+            "Naboen smalt døren for å hevne seg.",
+            "Naboen husket et tidligere krangel.",
+            "Naboen bestemte seg i hemmelighet for å flytte."
+          ],
+          "explanation": "Fortelleren kan gjengi det vedkommende sanser."
+        },
+        {
+          "id": "skrivekunst-2-12",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "Hva er forskjellen på forteller og forfatter i en fiktiv roman?",
+          "correct": "Fortelleren er tekstens formidlende instans, ikke nødvendigvis forfatteren.",
+          "distractors": [
+            "De har alltid samme erfaringer.",
+            "Fortelleren er alltid hovedpersonen.",
+            "Forfatteren er en figur i hver scene."
+          ],
+          "explanation": "Fortellerens stemme er et litterært valg."
+        },
+        {
+          "id": "skrivekunst-2-13",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "Et møte varer én time, men bare en replikk endrer forholdet mellom to personer. Hva bør dramatiseres?",
+          "correct": "Replikken og den relevante reaksjonen.",
+          "distractors": [
+            "Hvert minutt av møtet like utførlig.",
+            "Bare klokkeslettet da møtet sluttet.",
+            "En liste over alle uvedkommende deltakere."
+          ],
+          "explanation": "Sceneformen fremhever betydningsfulle hendelser."
+        },
+        {
+          "id": "skrivekunst-2-14",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "En fortelling går fra 1990 til 2000 på én setning. Hvilket grep er dette primært?",
+          "correct": "Tidskomprimering gjennom referat eller utelatelse.",
+          "distractors": [
+            "Et skifte til allvitende forteller.",
+            "En dialogpause.",
+            "En metafor for et tiår."
+          ],
+          "explanation": "Fortalt tid kan omfatte mer enn tekstens omfang."
+        },
+        {
+          "id": "skrivekunst-2-15",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En karakter har lovet å hjelpe, men velger å bli hjemme. Hva kan utvikle karakteren?",
+          "correct": "Vis valget og hva det får å si for forholdet.",
+          "distractors": [
+            "Oppgi bare karakterens høyde.",
+            "Forklar at karakterer alltid er uforutsigbare.",
+            "Gi karakteren flere navn."
+          ],
+          "explanation": "Valg og konsekvenser konkretiserer karakteren."
+        },
+        {
+          "id": "skrivekunst-2-16",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En person sier at hun aldri lyver, men skjuler et brev. Hva oppstår?",
+          "correct": "En spenning mellom selvbilde og handling.",
+          "distractors": [
+            "En feil i tegnsettingen.",
+            "Et nødvendig skifte av forteller.",
+            "En objektiv beskrivelse av alle mennesker."
+          ],
+          "explanation": "Motsetningen kan gjøre karakteren sammensatt."
+        },
+        {
+          "id": "skrivekunst-2-17",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "To karakterer snakker om været etter en konflikt. Hva kan gi samtalen undertekst?",
+          "correct": "En replikk som knytter været til en uteblitt avtale.",
+          "distractors": [
+            "En nøyaktig meteorologisk rapport uten relevans.",
+            "En forklaring av alle følelser mellom hver replikk.",
+            "En ny scene uten forbindelse til konflikten."
+          ],
+          "explanation": "Hverdagsreplikken kan bære relasjonell betydning."
+        },
+        {
+          "id": "skrivekunst-2-18",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "En dialog gjentar nøyaktig det fortelleren nettopp har forklart. Hva er en nyttig revisjon?",
+          "correct": "Gi replikkene en ny funksjon, eller fjern gjentakelsen.",
+          "distractors": [
+            "Legg inn flere identiske replikker.",
+            "Gjør alle replikkene lengre.",
+            "Bytt ut alle navn med pronomen."
+          ],
+          "explanation": "Dialog bør tilføre handling, informasjon eller spenning."
+        },
+        {
+          "id": "skrivekunst-2-19",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "En forteller omtaler to personers tanker i samme avsnitt. Når kan det være konsistent?",
+          "correct": "Når fortellingen har etablert tilgang til begge perspektivene.",
+          "distractors": [
+            "Når avsnittet er kort nok.",
+            "Når begge personer har samme navn.",
+            "Når handlingen foregår utendørs."
+          ],
+          "explanation": "Perspektivreglene må etableres og følges."
+        },
+        {
+          "id": "skrivekunst-2-20",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En karakterisering sier bare «han var modig». Hvilken scene konkretiserer egenskapen?",
+          "correct": "Han tar ordet for en kollega selv om det kan koste ham noe.",
+          "distractors": [
+            "Han har en blå jakke.",
+            "Han omtales som modig tre ganger.",
+            "Han leser en definisjon av mot."
+          ],
+          "explanation": "Handling under motstand viser egenskapen."
         }
       ],
       "attemptSize": 5,
@@ -299,7 +559,7 @@ const courseTests = {
     },
     {
       "id": "skrivekunst-3",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "skrivekunst-3-1",
@@ -440,6 +700,136 @@ const courseTests = {
             "Øk ordantallet for å forklare hvert avsnitt mer."
           ],
           "explanation": "Strukturelle og funksjonelle problemer bør løses før finpuss."
+        },
+        {
+          "id": "skrivekunst-3-11",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "En fortelling introduserer en låst skuff i åpningen. Hva skaper god forventningsstyring?",
+          "correct": "La skuffen få en betydning i den senere konflikten.",
+          "distractors": [
+            "Glem skuffen uten at fraværet har funksjon.",
+            "Gjenta bare at skuffen er låst i alle avsnitt.",
+            "Bytt tema før den etablerte konflikten utvikles."
+          ],
+          "explanation": "Et etablert element kan skape forventning som fortellingen bearbeider."
+        },
+        {
+          "id": "skrivekunst-3-12",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "En tekst har tre scener med samme konflikt og samme utfall. Hva bør revideres?",
+          "correct": "La hver scene endre situasjonen eller leserens forståelse.",
+          "distractors": [
+            "Legg til en fjerde identisk scene.",
+            "Fjern alle overgangene mellom scenene.",
+            "Gi hver scene like mange ord."
+          ],
+          "explanation": "Komposisjon trenger utvikling, ikke bare gjentakelse."
+        },
+        {
+          "id": "skrivekunst-3-13",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "En scene foregår på en ferge i tåke. Hvilken detalj får funksjon når personene leter etter en annen passasjer?",
+          "correct": "De mister hverandre av syne ved rekken.",
+          "distractors": [
+            "Fergens malingskode oppgis uten relevans.",
+            "Fortelleren lister alle seter.",
+            "Det oppgis en tilfeldig havn i et annet land."
+          ],
+          "explanation": "Miljøet påvirker handlingens muligheter."
+        },
+        {
+          "id": "skrivekunst-3-14",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "En miljøbeskrivelse består av mange farger og lukter. Hva er en god revisjonsprøve?",
+          "correct": "Behold sanseinntrykk som er relevante for perspektiv og situasjon.",
+          "distractors": [
+            "Fjern alle sanseinntrykk uansett funksjon.",
+            "Øk antallet sanseinntrykk i hver setning.",
+            "Bruk bare adjektiver med samme lengde."
+          ],
+          "explanation": "Detaljer bør velges, ikke bare akkumuleres."
+        },
+        {
+          "id": "skrivekunst-3-15",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "En person roser en «effektiv» prosess mens scenen viser at alle venter. Hva skaper ironien?",
+          "correct": "Motsetningen mellom utsagnet og situasjonen.",
+          "distractors": [
+            "At ordet effektiv er kort.",
+            "At scenen har en bestemt dato.",
+            "At alle personene sier det samme uten kontrast."
+          ],
+          "explanation": "Ironi kan oppstå i avstanden mellom uttrykk og kontekst."
+        },
+        {
+          "id": "skrivekunst-3-16",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "To lesere tolker en avslutning forskjellig. Når kan begge tolkningene være holdbare?",
+          "correct": "Når begge har støtte i konkrete trekk ved teksten.",
+          "distractors": [
+            "Når de bygger på hendelser som ikke finnes i teksten.",
+            "Når begge ignorerer fortellingens etablerte ramme.",
+            "Når tolkningene er tilfeldig valgt."
+          ],
+          "explanation": "Flertydighet trenger tekstlige holdepunkter."
+        },
+        {
+          "id": "skrivekunst-3-17",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "En revisjon gjør alle setninger kortere, men ødelegger en bevisst langsom scene. Hva bør gjøres?",
+          "correct": "Vurder rytmen mot scenens funksjon før endringen beholdes.",
+          "distractors": [
+            "Behold endringen fordi korte setninger alltid er best.",
+            "Fjern scenen fordi den er langsom.",
+            "Bytt sjanger uten å vurdere hensikten."
+          ],
+          "explanation": "Revisjon skal forbedre funksjonen, ikke følge mekaniske regler."
+        },
+        {
+          "id": "skrivekunst-3-18",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "En fiktiv scene skal omskrives til dokumentarisk sakprosa. Hva endres i kvalitetskravet?",
+          "correct": "Konkrete hendelser og sitater må dokumenteres.",
+          "distractors": [
+            "Alle fortellergrep blir forbudt.",
+            "Alle setninger må være i passiv.",
+            "Kildene kan erstattes av realistiske detaljer."
+          ],
+          "explanation": "Sjangeren endrer dokumentasjonskravet."
+        },
+        {
+          "id": "skrivekunst-3-19",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "En novelle inneholder et tilbakevendende tog. Hva er forskjellen på motiv og tema?",
+          "correct": "Toget kan være motiv; avskjed kan være et tema.",
+          "distractors": [
+            "Toget er alltid temaet; avskjed er alltid motivet.",
+            "Motiv og tema betyr bare tittel.",
+            "Tema må være en gjenstand."
+          ],
+          "explanation": "Motiv er et tekstlig element, tema et mer overordnet meningsspørsmål."
+        },
+        {
+          "id": "skrivekunst-3-20",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "En tekst har et tydelig budskap, men overforklarer alle slutninger. Hva er en målrettet revisjon?",
+          "correct": "Fjern forklaringer som allerede fremgår av handling eller belegg.",
+          "distractors": [
+            "Fjern alle fakta og behold budskapet.",
+            "Legg til en oppsummering etter hvert avsnitt.",
+            "Erstatt alle konkrete situasjoner med abstrakte begreper."
+          ],
+          "explanation": "Leseren trenger sammenheng, ikke nødvendigvis dobbeltforklaring."
         }
       ],
       "attemptSize": 5,
@@ -449,7 +839,7 @@ const courseTests = {
   "retorikk": [
     {
       "id": "retorikk-1",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "retorikk-1-1",
@@ -590,6 +980,136 @@ const courseTests = {
             "Talen har ingen retorisk virkning når tallene er feil."
           ],
           "explanation": "Virkning og sannhet er to forskjellige vurderinger."
+        },
+        {
+          "id": "retorikk-1-11",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "Et argument vurderes som overbevisende, men premisset er ubekreftet. Hvilken konklusjon er riktig?",
+          "correct": "Virkningen kan være god selv om sannhetsgrunnlaget er svakt.",
+          "distractors": [
+            "Virkningen gjør premisset sant.",
+            "Et ubekreftet premiss betyr at ingen ble overbevist.",
+            "Premisset er bevist hvis avsenderen er populær."
+          ],
+          "explanation": "Retorisk virkning og argumentativ holdbarhet er separate."
+        },
+        {
+          "id": "retorikk-1-12",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "En kampanje får bred tilslutning. Hva må fortsatt undersøkes?",
+          "correct": "Om påstandene er sanne og slutningene holdbare.",
+          "distractors": [
+            "Bare antall tilhengere.",
+            "Bare hvor lenge kampanjen varer.",
+            "Om kampanjen har et slagord."
+          ],
+          "explanation": "Tilslutning kan ikke erstatte belegg."
+        },
+        {
+          "id": "retorikk-1-13",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "Et innlegg skal besvare et forslag i en høring. Hva er det retoriske problemet?",
+          "correct": "Å svare på et konkret forslag innenfor høringens rammer.",
+          "distractors": [
+            "Å skrive lengst mulig.",
+            "Å endre forslagets ordlyd uten å si fra.",
+            "Å velge en tilfeldig mottaker."
+          ],
+          "explanation": "Den retoriske situasjonen gir ytringen formål og vilkår."
+        },
+        {
+          "id": "retorikk-1-14",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "En teknisk rapport omskrives for innbyggere. Hva bør beholdes?",
+          "correct": "De faktiske påstandene og vesentlige forbeholdene.",
+          "distractors": [
+            "Alle fagord uansett leserens behov.",
+            "Den opprinnelige setningslengden.",
+            "Bare rapportens positive funn."
+          ],
+          "explanation": "Tilpasning av språk skal ikke fordreie innholdet."
+        },
+        {
+          "id": "retorikk-1-15",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En tale viser hvordan et stengt tilbud rammer en konkret familie. Hvilken appellform står særlig sentralt?",
+          "correct": "Pathos, dersom eksempelet belyser menneskelige konsekvenser.",
+          "distractors": [
+            "Logos alene, fordi familien har navn.",
+            "Ethos alene, fordi talen er muntlig.",
+            "Kairos, fordi familien har en adresse."
+          ],
+          "explanation": "Følelsesappell kan være relevant, men trenger redelig belegg."
+        },
+        {
+          "id": "retorikk-1-16",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En taler viser til et kontrollert regnskap for å begrunne en kostnad. Hva er den primære appellformen?",
+          "correct": "Logos.",
+          "distractors": [
+            "Pathos.",
+            "Kairos.",
+            "Aptum."
+          ],
+          "explanation": "Regnskapet fungerer som belegg i argumentasjonen."
+        },
+        {
+          "id": "retorikk-1-17",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "«Lokalet rommer 30, og 40 er påmeldt. Vi bør flytte kurset.» Hva er et underforstått premiss?",
+          "correct": "Lokalet må ha plass til deltakerne.",
+          "distractors": [
+            "Alle 40 ønsker å avlyse.",
+            "Det nye lokalet må være dyrere.",
+            "Kapasitet er irrelevant for kurs."
+          ],
+          "explanation": "Det normative kriteriet knytter fakta til handlingsforslaget."
+        },
+        {
+          "id": "retorikk-1-18",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "«Biblioteket har 500 besøk daglig. Det bør utvides.» Hva er en relevant kontroll?",
+          "correct": "Om kapasiteten faktisk er utilstrekkelig og utvidelse er en egnet løsning.",
+          "distractors": [
+            "Om tallet kan rundes opp til 1000.",
+            "Om biblioteket har et fint navn.",
+            "Om alle besøkende er enige i forslaget."
+          ],
+          "explanation": "Et handlingsforslag trenger både belegg og relevante kriterier."
+        },
+        {
+          "id": "retorikk-1-19",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En avsender bruker egen erfaring som belegg for en nasjonal påstand. Hva er problemet?",
+          "correct": "Erfaringen kan styrke ethos, men dokumenterer ikke hele befolkningen.",
+          "distractors": [
+            "Personlig erfaring kan aldri omtales.",
+            "Ethos innebærer alltid statistikk.",
+            "Nasjonale påstander trenger bare en tydelig forteller."
+          ],
+          "explanation": "Troverdighet og representativitet er forskjellige."
+        },
+        {
+          "id": "retorikk-1-20",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "To innledninger bruker samme dokumentasjon, men én er tilpasset et fagseminar og én en avis. Hvilket prinsipp vises?",
+          "correct": "Aptum – form tilpasset situasjon og mottaker.",
+          "distractors": [
+            "Deduksjon – slutning fra premisser.",
+            "Stråmann – fordreining av motparten.",
+            "Induksjon – generalisering fra utvalg."
+          ],
+          "explanation": "Tilpasning kan skje uten å endre fakta."
         }
       ],
       "attemptSize": 5,
@@ -597,7 +1117,7 @@ const courseTests = {
     },
     {
       "id": "retorikk-2",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "retorikk-2-1",
@@ -738,14 +1258,144 @@ const courseTests = {
             "De fleste som ikke svarte, er mot tiltaket."
           ],
           "explanation": "Prosenten gjelder respondentene, ikke automatisk alle medlemmer."
+        },
+        {
+          "id": "retorikk-2-11",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "En påstand har belegg, men leseren forstår ikke hvorfor belegget støtter den. Hva bør eksplisiteres?",
+          "correct": "Hjemmelen i argumentet.",
+          "distractors": [
+            "Talerens alder.",
+            "Alle alternative skrifttyper.",
+            "En ny konklusjon uten forbindelse."
+          ],
+          "explanation": "Hjemmelen forklarer forbindelsen mellom belegg og påstand."
+        },
+        {
+          "id": "retorikk-2-12",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "Alle lokaler over kapasiteten må stenges. Dette lokalet er over kapasiteten. Hva følger hvis premissene holder?",
+          "correct": "Lokalet må stenges.",
+          "distractors": [
+            "Alle lokaler må stenges.",
+            "Lokalet har alltid vært stengt.",
+            "Kapasiteten er ukjent."
+          ],
+          "explanation": "Dette er en deduktiv slutning fra de gitte premissene."
+        },
+        {
+          "id": "retorikk-2-13",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "En maskin stopper, og flere årsaker er mulige. Å velge den best underbygde foreløpige forklaringen er hva?",
+          "correct": "Abduksjon.",
+          "distractors": [
+            "Deduksjon med sikker konklusjon.",
+            "En definisjon.",
+            "Et personangrep."
+          ],
+          "explanation": "Abduksjon søker en forklaring som passer observasjonene."
+        },
+        {
+          "id": "retorikk-2-14",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "Tre artikler bygger på én pressemelding. Hvor mange uavhengige bekreftelser gir de i seg selv?",
+          "correct": "Ingen utover den felles opphavskilden.",
+          "distractors": [
+            "Tre uavhengige bekreftelser.",
+            "Fire uavhengige bekreftelser.",
+            "Et representativt utvalg av alle medier."
+          ],
+          "explanation": "Gjengivelse av samme kilde skaper ikke uavhengig belegg."
+        },
+        {
+          "id": "retorikk-2-15",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "En skole endrer timeplan og fraværet faller samtidig. Hva styrker en årsaksvurdering?",
+          "correct": "Undersøk andre endringer og sammenlign relevante perioder eller grupper.",
+          "distractors": [
+            "Anta at timeplanen er årsaken fordi den kom først.",
+            "Spør bare den som foreslo timeplanen.",
+            "Ignorer fraværsdata før endringen."
+          ],
+          "explanation": "Alternative forklaringer og sammenligninger styrker vurderingen."
+        },
+        {
+          "id": "retorikk-2-16",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "«Enten bygger vi en ny hall, eller så bryr vi oss ikke om idretten.» Hvilken feil er sentral?",
+          "correct": "Falskt dilemma: andre løsninger utelates.",
+          "distractors": [
+            "En deduktivt gyldig slutning.",
+            "En presis analogi.",
+            "Et representativt utvalg."
+          ],
+          "explanation": "Argumentet fremstiller to alternativer som uttømmende uten belegg."
+        },
+        {
+          "id": "retorikk-2-17",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "En motstander ønsker en gradvis reform. Du hevder at vedkommende ønsker å avskaffe hele ordningen. Hva er feilen?",
+          "correct": "Stråmann: standpunktet er fordreid.",
+          "distractors": [
+            "Induksjon: et utvalg generaliseres.",
+            "Abduksjon: en forklaring velges.",
+            "Kairos: tidspunktet er feil."
+          ],
+          "explanation": "Redelig argumentasjon må møte det faktiske standpunktet."
+        },
+        {
+          "id": "retorikk-2-18",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "En innvending viser at forslaget er for dyrt i nåværende form. Hva er et faglig godt svar?",
+          "correct": "Avgrens forslaget eller vis relevant dokumentasjon på kostnadene.",
+          "distractors": [
+            "Gjenta hovedpåstanden høyere.",
+            "Avvis innvendingen fordi den kommer fra en motstander.",
+            "Bytt til et annet tema."
+          ],
+          "explanation": "En god gjendrivelse behandler innvendingens substans."
+        },
+        {
+          "id": "retorikk-2-19",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En ekspert uttaler seg om et felt utenfor sin kompetanse. Hva må vurderes?",
+          "correct": "Om uttalelsen har relevant faglig grunnlag for akkurat denne påstanden.",
+          "distractors": [
+            "Om eksperten har mange følgere.",
+            "Om tittelen kan brukes som erstatning for belegg.",
+            "Om uttalelsen passer konklusjonen."
+          ],
+          "explanation": "Ekspertargumenter krever relevant kompetanse."
+        },
+        {
+          "id": "retorikk-2-20",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "To byer sammenlignes for å begrunne et tiltak, men har helt ulike transportbehov. Hva bør undersøkes?",
+          "correct": "Om likhetene er relevante for den konkrete slutningen.",
+          "distractors": [
+            "Om begge bynavn har samme lengde.",
+            "Om eksemplene kan gjentas flere ganger.",
+            "Om forskjellene kan utelates for å forenkle argumentet."
+          ],
+          "explanation": "En analogi må hvile på relevante likheter."
         }
       ],
-      "attemptSize": 5,
-      "minApplied": 3
+      "attemptSize": 6,
+      "minApplied": 4
     },
     {
       "id": "retorikk-3",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "retorikk-3-1",
@@ -886,6 +1536,136 @@ const courseTests = {
             "Utelat ulempene når de kan svekke oppslutningen."
           ],
           "explanation": "Tilpasning gjelder fremstilling, ikke fordreining."
+        },
+        {
+          "id": "retorikk-3-11",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "Et manus har funnet gode kilder, men mangler rekkefølge. Hvilken del av arbeidsprosessen trenger særlig oppmerksomhet?",
+          "correct": "Dispositio.",
+          "distractors": [
+            "Inventio alene.",
+            "Actio alene.",
+            "Memorering alene."
+          ],
+          "explanation": "Dispositio organiserer det innsamlede stoffet."
+        },
+        {
+          "id": "retorikk-3-12",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "Du øver på stemmebruk, pauser og kroppsspråk før en tale. Hvilket arbeid er dette?",
+          "correct": "Actio, fremføring.",
+          "distractors": [
+            "Inventio, stoffinnsamling.",
+            "Dispositio, argumentrekkefølge.",
+            "Kildekritikk alene."
+          ],
+          "explanation": "Actio gjelder den muntlige fremføringen."
+        },
+        {
+          "id": "retorikk-3-13",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "«Vi trenger tid til å lese, tid til å tenke, tid til å skrive.» Hva bør gjentakelsen gjøre?",
+          "correct": "Skape rytme og understreke tre beslektede behov.",
+          "distractors": [
+            "Bevise at alle trenger like mye tid.",
+            "Erstatte alle argumenter for tiltaket.",
+            "Skjule at teksten mangler innhold."
+          ],
+          "explanation": "Retoriske figurer har stilistisk funksjon, ikke selvstendig beviskraft."
+        },
+        {
+          "id": "retorikk-3-14",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "En metafor om «en mur av regler» forsterker en kritikk. Hva må kontrolleres?",
+          "correct": "At den ikke gir et misvisende bilde av det dokumenterte problemet.",
+          "distractors": [
+            "At alle lesere liker metaforen.",
+            "At ordet mur står i alle avsnitt.",
+            "At den erstatter faktadelen."
+          ],
+          "explanation": "Stil skal tjene en redelig fremstilling."
+        },
+        {
+          "id": "retorikk-3-15",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "En debattant gjengir ditt argument feil. Hva er en saklig respons?",
+          "correct": "Korriger fremstillingen og svar på den relevante innvendingen.",
+          "distractors": [
+            "Tillegg debattanten et skjult motiv.",
+            "Gjenta bare et slagord.",
+            "Svar med en ubeslektet anekdote."
+          ],
+          "explanation": "Responsen bør klargjøre hva uenigheten faktisk gjelder."
+        },
+        {
+          "id": "retorikk-3-16",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "Et muntlig innlegg er vanskelig å følge fordi det inneholder mange nye tall. Hva kan forbedres?",
+          "correct": "Prioriter hovedtall, forklar sammenligningen og bruk tydelige pauser.",
+          "distractors": [
+            "Les opp alle tall enda raskere.",
+            "Fjern alle tall, også nødvendige belegg.",
+            "Gjenta alle tall i tilfeldig rekkefølge."
+          ],
+          "explanation": "Fremføring må støtte forståelsen av belegget."
+        },
+        {
+          "id": "retorikk-3-17",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "En forfatter oppdager en kilde som svekker eget standpunkt. Hva krever redelig revisjon?",
+          "correct": "Vurder den relevante kilden og endre eller avgrens argumentet ved behov.",
+          "distractors": [
+            "Utelat kilden fordi den er upraktisk.",
+            "Endre kildens sitat.",
+            "Bruk en sterkere følelsesappell i stedet."
+          ],
+          "explanation": "Redelighet gjelder også uønsket dokumentasjon."
+        },
+        {
+          "id": "retorikk-3-18",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "To grupper får ulike eksempler i samme tale. Når er dette uproblematisk?",
+          "correct": "Når eksemplene er relevante og de vesentlige fakta ikke fordreies.",
+          "distractors": [
+            "Når begge gruppene får forskjellige tall for samme forhold.",
+            "Når svakhetene skjules for den ene gruppen.",
+            "Når alle innvendinger fremstilles som ugyldige."
+          ],
+          "explanation": "Publikumstilpasning må være faktuelt redelig."
+        },
+        {
+          "id": "retorikk-3-19",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "En argumenterende tekst slutter med tre helt nye hovedpåstander. Hva bør vurderes?",
+          "correct": "Om konklusjonen heller bør samle de begrunnede argumentene.",
+          "distractors": [
+            "Om de nye påstandene kan erstatte alle premisser.",
+            "Om alle avsnitt kan ende med nye påstander.",
+            "Om konklusjonen bør flyttes tilfeldig."
+          ],
+          "explanation": "En konklusjon bør følge av det som er utviklet."
+        },
+        {
+          "id": "retorikk-3-20",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "En taler bruker en kontrast mellom mål og resultater. Hva gir kontrasten faglig verdi?",
+          "correct": "At mål og resultater faktisk kan sammenlignes og dokumenteres.",
+          "distractors": [
+            "At ordlyden er dramatisk.",
+            "At sammenligningen skjuler måleenhetene.",
+            "At taleren slipper å forklare resultatet."
+          ],
+          "explanation": "Stilistisk kraft bør bygge på relevant sammenligning."
         }
       ],
       "attemptSize": 5,
@@ -895,7 +1675,7 @@ const courseTests = {
   "journalistikk": [
     {
       "id": "journalistikk-1",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "journalistikk-1-1",
@@ -1036,14 +1816,144 @@ const courseTests = {
             "Regjeringen har avsluttet avgiftsdebatten"
           ],
           "explanation": "Høring er ikke det samme som vedtak eller ikrafttredelse."
+        },
+        {
+          "id": "journalistikk-1-11",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "En offentlig etat sender et positivt budskap om egen innsats. Hva er journalistens selvstendige oppgave?",
+          "correct": "Undersøke hva påstandene betyr og kontrollere dem mot relevant dokumentasjon.",
+          "distractors": [
+            "Publisere meldingen uendret som en uavhengig vurdering.",
+            "Avvise alle etatens opplysninger uten kontroll.",
+            "Skrive en kommentar før saken er undersøkt."
+          ],
+          "explanation": "Journalistikk har en undersøkende og uavhengig funksjon."
+        },
+        {
+          "id": "journalistikk-1-12",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "En kilde tilbyr en ferdig artikkel mot at kritiske opplysninger utelates. Hva bør redaksjonen gjøre?",
+          "correct": "Bevare redaksjonell uavhengighet og undersøke saken på egne premisser.",
+          "distractors": [
+            "Godta vilkåret hvis artikkelen er godt skrevet.",
+            "Utelate kildeavtalen og publisere som egen research.",
+            "La kilden bestemme vinklingen permanent."
+          ],
+          "explanation": "Bindinger må ikke overstyre den redaksjonelle undersøkelsen."
+        },
+        {
+          "id": "journalistikk-1-13",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "En lokal vannstenging rammer mange beboere. Hva gjør saken relevant?",
+          "correct": "Konsekvensen for dem som trenger vann og den lokale aktualiteten.",
+          "distractors": [
+            "At hendelsen kan omtales med mange adjektiver.",
+            "At redaksjonen kan bruke et gammelt bilde.",
+            "At hendelsen har en komplisert teknisk betegnelse."
+          ],
+          "explanation": "Vesentlighet, nærhet og aktualitet er relevante nyhetskriterier."
+        },
+        {
+          "id": "journalistikk-1-14",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En journalist finner et vedtak i en protokoll. Hva bør kildeloggen registrere?",
+          "correct": "Påstanden, dokumentets dato og relevant avsnitt eller side.",
+          "distractors": [
+            "Bare dokumentets filstørrelse.",
+            "Bare journalistens mening om vedtaket.",
+            "Et anslag på antall lesere."
+          ],
+          "explanation": "Sporbarhet gjør påstanden kontrollerbar."
+        },
+        {
+          "id": "journalistikk-1-15",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "En rapport omtaler 30 tilfeller, mens en artikkel sier 300. Hva gjør du?",
+          "correct": "Kontroller originalrapportens tall, enhet og sammenheng.",
+          "distractors": [
+            "Velg 300 fordi flere nettsteder bruker tallet.",
+            "Bruk gjennomsnittet 165.",
+            "Utelat kontrollen fordi tallene er omtrentlige."
+          ],
+          "explanation": "Faktasjekk krever kontroll av original og kontekst."
+        },
+        {
+          "id": "journalistikk-1-16",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "En sak har to kilder med direkte kunnskap og én med bare en antakelse. Hva betyr kildebredde?",
+          "correct": "Bruk relevante perspektiver og avgrens hva hver kilde faktisk vet.",
+          "distractors": [
+            "Gi alle utsagn samme dokumentasjonsverdi.",
+            "Bruk bare den mest selvsikre kilden.",
+            "Tell alle tre som like uavhengige observasjoner."
+          ],
+          "explanation": "Kildebredde er ikke mekanisk lik vekt."
+        },
+        {
+          "id": "journalistikk-1-17",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "En nyhet har seks avsnitt før leseren får vite hva som skjedde. Hva bør flyttes frem?",
+          "correct": "Hovedhendelsen og dens vesentlige konsekvens.",
+          "distractors": [
+            "Alle tidligere bakgrunnsdetaljer.",
+            "Journalistens arbeidslogg.",
+            "Et avsluttende retorisk spørsmål."
+          ],
+          "explanation": "Nyhetskomposisjon prioriterer det vesentlige først."
+        },
+        {
+          "id": "journalistikk-1-18",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "Et anbud har maksimalramme på 10 millioner, men ingen utbetalinger er dokumentert. Hva er en presis tittel?",
+          "correct": "Anbud har maksimalramme på 10 millioner kroner.",
+          "distractors": [
+            "Kommunen har brukt 10 millioner kroner.",
+            "Leverandøren fikk utbetalt 10 millioner kroner.",
+            "Prosjektet kostet nøyaktig 10 millioner kroner."
+          ],
+          "explanation": "Maksimalramme er ikke faktisk pengebruk."
+        },
+        {
+          "id": "journalistikk-1-19",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En tidligere ansatt omtaler rykter om en beslutning. Hva bør skje?",
+          "correct": "Skill vedkommendes førstehåndskunnskap fra andres referater og kontroller vedtaket.",
+          "distractors": [
+            "Presenter alle ryktene som egne observasjoner.",
+            "Sløyf attribusjon for å gjøre teksten enklere.",
+            "Behandle ryktene som et offisielt vedtak."
+          ],
+          "explanation": "Kildens tilgang til opplysningene avgjør beleggets rekkevidde."
+        },
+        {
+          "id": "journalistikk-1-20",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "En notis har plass til to setninger. Hvilket valg er mest hensiktsmessig?",
+          "correct": "Hovedopplysning, relevant tidspunkt og nødvendig attribusjon.",
+          "distractors": [
+            "Generell innledning og en dramatisk konklusjon uten fakta.",
+            "Alle bakgrunnsdetaljer uten hovedopplysningen.",
+            "To påstander uten kilde eller status."
+          ],
+          "explanation": "Notisen konsentrerer nyheten uten å miste presisjon."
         }
       ],
-      "attemptSize": 5,
-      "minApplied": 3
+      "attemptSize": 6,
+      "minApplied": 4
     },
     {
       "id": "journalistikk-2",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "journalistikk-2-1",
@@ -1184,14 +2094,144 @@ const courseTests = {
             "Erstatt kildene med en generell formulering om eksperter."
           ],
           "explanation": "Flere gjengivelser av samme utsagn er ikke uavhengige kilder."
+        },
+        {
+          "id": "journalistikk-2-11",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En kilde sier at et sitat er gjengitt med feil betydning. Hva bør journalisten undersøke?",
+          "correct": "Opptaket eller notatene og sitatets sammenheng.",
+          "distractors": [
+            "Om sitatet har fått mange reaksjoner.",
+            "Om kilden liker hele artikkelen.",
+            "Om formuleringen kan gjøres mer dramatisk."
+          ],
+          "explanation": "Sitatkontroll gjelder korrekt gjengivelse og kontekst."
+        },
+        {
+          "id": "journalistikk-2-12",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "En reportasje beskriver en ventende person. Hvilken detalj kan journalisten bruke etter egen observasjon?",
+          "correct": "Personen ser flere ganger mot døren.",
+          "distractors": [
+            "Personen frykter et bestemt utfall uten å ha sagt det.",
+            "Personen hadde en hemmelig plan i går.",
+            "Personen føler seg sviktet, uten samtale eller belegg."
+          ],
+          "explanation": "Observasjon og fortolkning må skilles."
+        },
+        {
+          "id": "journalistikk-2-13",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "Et portrett inneholder en privat detalj uten forbindelse til personens offentlige virke. Hva bør vurderes?",
+          "correct": "Om detaljen har en legitim redaksjonell funksjon.",
+          "distractors": [
+            "Om detaljen kan skape mest mulig oppmerksomhet.",
+            "Om alle private detaljer må publiseres.",
+            "Om en lengre detalj automatisk gir bedre portrett."
+          ],
+          "explanation": "Personlige detaljer trenger relevans og redaksjonell begrunnelse."
+        },
+        {
+          "id": "journalistikk-2-14",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "En feature bruker tre scener med samme informasjon. Hva bør revideres?",
+          "correct": "La hver scene tilføre ny dokumentert innsikt.",
+          "distractors": [
+            "Legg inn flere like scener.",
+            "Erstatt alle scener med oppdiktede replikker.",
+            "Behold gjentakelsen fordi feature alltid er lang."
+          ],
+          "explanation": "Fordypning trenger funksjonell komposisjon."
+        },
+        {
+          "id": "journalistikk-2-15",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "Et vedtak gjelder bare nye søknader, ikke eksisterende tillatelser. Hva bør forklaringen gjøre?",
+          "correct": "Forklare virkeområdet og forskjellen mellom gruppene.",
+          "distractors": [
+            "Omtale vedtaket som et totalt forbud.",
+            "Utelate unntaket for å gjøre saken kortere.",
+            "Påstå at alle eksisterende tillatelser blir trukket tilbake."
+          ],
+          "explanation": "Virkeområdet er avgjørende for forståelsen."
+        },
+        {
+          "id": "journalistikk-2-16",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "En journalist finner en alvorlig påstand i et regneark. Hva er neste faglige steg?",
+          "correct": "Kontroller datagrunnlaget og relevante originaldokumenter.",
+          "distractors": [
+            "Publiser straks uten å kontrollere enheter.",
+            "Fjern alle avvikende rader uten grunn.",
+            "Gi regnearket status som endelig bevis."
+          ],
+          "explanation": "Undersøkende journalistikk krever etterprøvbar kontroll."
+        },
+        {
+          "id": "journalistikk-2-17",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "En prosentandel øker fra 20 til 25 prosent. Hvor stor er endringen i prosentpoeng?",
+          "correct": "5 prosentpoeng.",
+          "distractors": [
+            "25 prosentpoeng.",
+            "20 prosentpoeng.",
+            "125 prosentpoeng."
+          ],
+          "explanation": "Forskjellen mellom to prosentandeler måles i prosentpoeng."
+        },
+        {
+          "id": "journalistikk-2-18",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "Et selskap oppgir egne skademeldinger. Hva kan tallene ikke uten videre beskrive?",
+          "correct": "Alle skader i hele befolkningen.",
+          "distractors": [
+            "Selskapets registrerte meldinger.",
+            "Endring i selskapets egne tall.",
+            "Den oppgitte perioden."
+          ],
+          "explanation": "Datagrunnlagets avgrensning må bevares."
+        },
+        {
+          "id": "journalistikk-2-19",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "En scene rekonstrueres fra et intervju. Hvordan bør den formidles?",
+          "correct": "Gjør rekonstruksjonens kilde og status tydelig.",
+          "distractors": [
+            "Presenter den som journalistens egen observasjon.",
+            "Legg inn sanseinntrykk som ingen har beskrevet.",
+            "Bruk sitater uten å vite om de ble sagt."
+          ],
+          "explanation": "En rekonstruert scene må kunne spores til dokumentasjon."
+        },
+        {
+          "id": "journalistikk-2-20",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "En forklaring bruker MW og MWh som om de var samme enhet. Hva må rettes?",
+          "correct": "Skill effekt fra energi over tid.",
+          "distractors": [
+            "Fjern alle enheter og behold tallene.",
+            "Gjør begge enhetene om til prosent.",
+            "Bruk den korteste forkortelsen i hele saken."
+          ],
+          "explanation": "Presis begrepsbruk forhindrer misvisende sammenligninger."
         }
       ],
-      "attemptSize": 5,
-      "minApplied": 3
+      "attemptSize": 6,
+      "minApplied": 4
     },
     {
       "id": "journalistikk-3",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "journalistikk-3-1",
@@ -1332,6 +2372,136 @@ const courseTests = {
             "Uten merking dersom bildet stemmer med redaksjonens antakelse."
           ],
           "explanation": "Visuell realisme er ikke dokumentarisk belegg."
+        },
+        {
+          "id": "journalistikk-3-11",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "Et essay åpner med en personlig observasjon. Hvordan kan den utvikles faglig?",
+          "correct": "Prøv observasjonen mot andre erfaringer og relevant kunnskap.",
+          "distractors": [
+            "Gjør observasjonen til en universell regel uten belegg.",
+            "Avslutt alle avsnitt med samme konklusjon.",
+            "Fjern alle motstridende eksempler."
+          ],
+          "explanation": "Essayet utvikler tanken gjennom undersøkelse."
+        },
+        {
+          "id": "journalistikk-3-12",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "Et essay bruker en metafor som om den beviste en vitenskapelig årsak. Hva bør revideres?",
+          "correct": "Skill den litterære analogien fra det empiriske belegget.",
+          "distractors": [
+            "Legg til flere metaforer som bevis.",
+            "Fjern alle kilder fordi teksten er et essay.",
+            "Gjør årsakspåstanden mer kategorisk."
+          ],
+          "explanation": "Litterære grep er ikke empirisk dokumentasjon."
+        },
+        {
+          "id": "journalistikk-3-13",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "En analyse undersøker mulige konsekvenser av et vedtak. Hvordan bør den skille seg fra en kommentar?",
+          "correct": "Synliggjør analysegrunnlaget og skill mulige følger fra normative anbefalinger.",
+          "distractors": [
+            "Presenter alle vurderinger som allerede inntrufne hendelser.",
+            "Merk ingen av tekstene med sjanger.",
+            "Gi alle mulige følger samme sannsynlighet uten grunn."
+          ],
+          "explanation": "Sjanger og status må være forståelige."
+        },
+        {
+          "id": "journalistikk-3-14",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "En kommentar har en sterk påstand om et offentlig tilbud. Hva styrker argumentasjonen?",
+          "correct": "Kontroller dagens tilbud og møt relevante innvendinger.",
+          "distractors": [
+            "Gjenta påstanden oftere.",
+            "Fjern opplysninger som svekker kritikken.",
+            "Bytt alle faktapåstander med spørsmålstegn."
+          ],
+          "explanation": "En kommentar trenger holdbare faktapremisser."
+        },
+        {
+          "id": "journalistikk-3-15",
+          "kind": "anvendelse",
+          "chapter": 15,
+          "prompt": "En artikkel identifiserer en person i en uavklart sak. Hva bør vurderes særskilt?",
+          "correct": "Identifiseringsbehov, belastning og korrekt rettslig status.",
+          "distractors": [
+            "Om navnet gir flere klikk.",
+            "Om identifisering er vanlig i andre aviser.",
+            "Om personen har et lett gjenkjennelig bilde."
+          ],
+          "explanation": "Presseetisk vurdering krever konkret begrunnelse."
+        },
+        {
+          "id": "journalistikk-3-16",
+          "kind": "anvendelse",
+          "chapter": 15,
+          "prompt": "En redaksjon mottar et svar på en sterk faktapåstand før publisering. Hva bør den gjøre?",
+          "correct": "Behandle svaret redelig og ta med relevante opplysninger.",
+          "distractors": [
+            "Fjerne svaret fordi det motsier vinklingen.",
+            "Gjengi bare en løsrevet setning som fordreier meningen.",
+            "Utsette all kildekontroll til etter publisering."
+          ],
+          "explanation": "Imøtegåelse skal ha reell betydning i fremstillingen."
+        },
+        {
+          "id": "journalistikk-3-17",
+          "kind": "anvendelse",
+          "chapter": 16,
+          "prompt": "En artikkel oppdateres fordi et forslag er blitt vedtatt. Hva må dokumenteres?",
+          "correct": "Den nye statusen og tidspunktet for oppdateringen.",
+          "distractors": [
+            "Bare at teksten er blitt lengre.",
+            "En ny publiseringsdato som skjuler den gamle hendelsen.",
+            "At alle tidligere forslag var vedtak."
+          ],
+          "explanation": "Oppdatering må bevare korrekt tids- og statushistorikk."
+        },
+        {
+          "id": "journalistikk-3-18",
+          "kind": "anvendelse",
+          "chapter": 16,
+          "prompt": "En artikkel har tre gjentatte forbehold om samme avgrensning. Hva kan redigering gjøre?",
+          "correct": "Samle avgrensningen der den er relevant uten å fjerne vesentlig usikkerhet.",
+          "distractors": [
+            "Fjern avgrensningen helt.",
+            "Gjenta den også i tittelen.",
+            "Erstatt kildehenvisningen med et slagord."
+          ],
+          "explanation": "Presisjon og lesbarhet kan forenes uten gjentakelse."
+        },
+        {
+          "id": "journalistikk-3-19",
+          "kind": "anvendelse",
+          "chapter": 15,
+          "prompt": "Et foto av en annen hendelse brukes til å illustrere en nyhet. Hva må være tydelig?",
+          "correct": "At det er et illustrerende arkivfoto, ikke et bilde fra den aktuelle hendelsen.",
+          "distractors": [
+            "At bildet er realistisk nok til å stå uten merking.",
+            "At alle arkivfoto er fra dagens hendelse.",
+            "At bildets dato bør endres til dagens dato."
+          ],
+          "explanation": "Bildebruk må ikke skape falsk dokumentasjon."
+        },
+        {
+          "id": "journalistikk-3-20",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "En lederartikkel foreslår et tiltak. Hva skal leseren kunne skille?",
+          "correct": "Redaksjonens anbefaling fra de dokumenterte opplysningene som støtter den.",
+          "distractors": [
+            "Anbefalingen fra tittelen alene.",
+            "Alle meninger fra alle kilder uten kontekst.",
+            "En påstand fra sitt avsendernavn, men ikke belegget."
+          ],
+          "explanation": "Normative og empiriske ledd må være tydelige."
         }
       ],
       "attemptSize": 5,
@@ -1341,7 +2511,7 @@ const courseTests = {
   "historieskriving": [
     {
       "id": "historieskriving-1",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "historieskriving-1-1",
@@ -1482,14 +2652,144 @@ const courseTests = {
             "Den tidligere rominndelingen uavhengig av kildene."
           ],
           "explanation": "Funksjonen vedvarte selv om bygningen endret seg."
+        },
+        {
+          "id": "historieskriving-1-11",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "To historiebøker legger ulik vekt på økonomi og politiske institusjoner. Hva undersøkes historiografisk?",
+          "correct": "Hvordan spørsmål, metode og kildevalg former fremstillingene.",
+          "distractors": [
+            "Hvilken bok som har flest sider alene.",
+            "Om begge har samme omslagsfarge.",
+            "Om én bok kan erstatte all videre undersøkelse."
+          ],
+          "explanation": "Historiografi sammenligner historiske fremstillinger og deres grunnlag."
+        },
+        {
+          "id": "historieskriving-1-12",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "En byggetegning viser en planlagt fløy. Hva dokumenterer den direkte?",
+          "correct": "At fløyen var tegnet eller planlagt i dokumentet.",
+          "distractors": [
+            "At fløyen sikkert ble bygget akkurat slik.",
+            "At eieren var fornøyd med byggingen.",
+            "At ingen endringer senere fant sted."
+          ],
+          "explanation": "Plan og faktisk utførelse må skilles."
+        },
+        {
+          "id": "historieskriving-1-13",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En lokal mølle var viktig for én bydel. Hvilket spørsmål avgjør dens plass i en lokalhistorie?",
+          "correct": "Hvordan virksomheten påvirket bydelens arbeid, bosetting eller bruk av området.",
+          "distractors": [
+            "Om møllen var størst i hele verden.",
+            "Om alle innbyggere kjenner navnet.",
+            "Om møllen har flest fotografier."
+          ],
+          "explanation": "Historisk betydning avhenger av spørsmål og skala."
+        },
+        {
+          "id": "historieskriving-1-14",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En tekst om en gate inneholder mange nasjonale politiske hendelser uten stedstilknytning. Hva bør vurderes?",
+          "correct": "Om hendelsene faktisk forklarer gatens historie.",
+          "distractors": [
+            "Om alle nasjonale hendelser bør beholdes automatisk.",
+            "Om teksten kan dobles i lengde.",
+            "Om stedets navn bør fjernes."
+          ],
+          "explanation": "Tematisk avgrensning prioriterer relevant kontekst."
+        },
+        {
+          "id": "historieskriving-1-15",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "En fabrikk går fra vannkraft til elektrisk drift. Hva kan gi grunnlag for periodisering?",
+          "correct": "Den dokumenterte endringen i teknologi og drift.",
+          "distractors": [
+            "Et tilfeldig rundt årstall uten sammenheng.",
+            "Antall avsnitt i artikkelen.",
+            "At et årstall ser dramatisk ut."
+          ],
+          "explanation": "Perioder bør knyttes til dokumenterte endringer."
+        },
+        {
+          "id": "historieskriving-1-16",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "En kilde sier at en eier oppga høye kostnader som årsak til nedleggelse. Hva kan skrives?",
+          "correct": "Eieren oppga høye kostnader som begrunnelse.",
+          "distractors": [
+            "Kostnadene var sikkert den eneste årsaken.",
+            "Alle ansatte ønsket nedleggelse.",
+            "Regnskapet beviser årsaken selv om det mangler."
+          ],
+          "explanation": "Uttalt motiv må skilles fra en kontrollert årsaksforklaring."
+        },
+        {
+          "id": "historieskriving-1-17",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "En bygning får nytt interiør, men fortsetter som teater. Hvilken fremstilling viser kontinuitet og endring?",
+          "correct": "Teaterfunksjonen vedvarer, mens interiøret endres.",
+          "distractors": [
+            "Alt er uendret fordi funksjonen er den samme.",
+            "Alt er nytt fordi interiøret endres.",
+            "Bygningens alder kan ikke omtales."
+          ],
+          "explanation": "Forskjellige trekk kan endres eller vedvare samtidig."
+        },
+        {
+          "id": "historieskriving-1-18",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "To bøker gjengir samme arkivdokument. Hva betyr dette for kildeuavhengighet?",
+          "correct": "De kan være avhengige av samme opprinnelige belegg.",
+          "distractors": [
+            "De gir alltid to uavhengige primærkilder.",
+            "Begge er automatisk feil.",
+            "Kildeuavhengighet avhenger bare av publiseringsåret."
+          ],
+          "explanation": "Kildekjeden må undersøkes."
+        },
+        {
+          "id": "historieskriving-1-19",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "Et hus dateres i kilden til omkring 1750. Hva er en presis formulering?",
+          "correct": "Huset ble reist omkring 1750.",
+          "distractors": [
+            "Huset ble reist nøyaktig 1. januar 1750.",
+            "Huset ble sikkert reist i 1749.",
+            "Huset kan ikke omtales fordi dateringen er omtrentlig."
+          ],
+          "explanation": "En omtrentlig kildeopplysning må ikke gjøres eksakt."
+        },
+        {
+          "id": "historieskriving-1-20",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "En artikkel forklarer nedleggelse utelukkende med én teknologisk endring. Hva bør undersøkes?",
+          "correct": "Om økonomi, eierskap og andre dokumenterte forhold også spilte inn.",
+          "distractors": [
+            "Om den ene forklaringen kan gjentas i ingressen.",
+            "Om ordet teknologi kan erstattes av utvikling.",
+            "Om historien kan skrives uten kilder."
+          ],
+          "explanation": "Historiske årsaker kan være sammensatte."
         }
       ],
-      "attemptSize": 5,
-      "minApplied": 3
+      "attemptSize": 6,
+      "minApplied": 4
     },
     {
       "id": "historieskriving-2",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "historieskriving-2-1",
@@ -1630,14 +2930,144 @@ const courseTests = {
             "Som en sikker kopi av alle tidligere detaljer."
           ],
           "explanation": "Rekonstruksjonens grunnlag og status må fremgå."
+        },
+        {
+          "id": "historieskriving-2-11",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En arbeiderfamilies brev brukes til å undersøke levekår. Hva gjør fremstillingen faglig holdbar?",
+          "correct": "Avgrens hva brevene viser, og sammenhold dem med annen dokumentasjon.",
+          "distractors": [
+            "Anta at alle arbeiderfamilier hadde identiske erfaringer.",
+            "Gjør alle brevenes følelser til statistikk.",
+            "Utelat familiens konkrete kontekst."
+          ],
+          "explanation": "Mikrohistorie forbinder enkeltmateriale med større spørsmål på en begrunnet måte."
+        },
+        {
+          "id": "historieskriving-2-12",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "En historisk fortelling åpner med nedleggelsen og går så tilbake til etableringen. Hva kreves?",
+          "correct": "At tidsforskyvningen er tydelig og hendelsene dokumentert.",
+          "distractors": [
+            "At kronologien fremstilles som om den skjedde i motsatt rekkefølge.",
+            "At alle årstall utelates.",
+            "At et vendepunkt oppdiktes for dramatikk."
+          ],
+          "explanation": "Narrativ rekkefølge kan avvike fra hendelsesrekkefølge hvis den er tydelig."
+        },
+        {
+          "id": "historieskriving-2-13",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "En tekst om en fabrikk har flere temaer. Hva gir en historisk fortelling sammenheng?",
+          "correct": "En tydelig komposisjon knyttet til dokumenterte endringer og hendelser.",
+          "distractors": [
+            "En forteller som oppdikter tanker hos alle aktører.",
+            "En tilfeldig rekke årstall.",
+            "En generell moral uten forbindelse til fabrikken."
+          ],
+          "explanation": "Historisk narratologi organiserer dokumentert stoff."
+        },
+        {
+          "id": "historieskriving-2-14",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "En biografi på et stedskort omtaler en kjent person uten forbindelse til stedet. Hva bør undersøkes?",
+          "correct": "Personens dokumenterte tilknytning til stedet.",
+          "distractors": [
+            "Om personen har flest mulig biografiske detaljer.",
+            "Om stedet kan få en oppdiktet rolle.",
+            "Om personens berømmelse alene er tilstrekkelig."
+          ],
+          "explanation": "Stedstilknyttet biografi trenger en faktisk forbindelse."
+        },
+        {
+          "id": "historieskriving-2-15",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "En gate har skiftet navn flere ganger. Hvordan kan lokalhistorien gjøre endringene lesbare?",
+          "correct": "Knytt navnene til riktig periode og dokumenterte endringer i gateløpet.",
+          "distractors": [
+            "Bruk dagens navn som om det alltid har vært det samme.",
+            "Gjør alle navneendringer til årsak til utbygging.",
+            "Utelat stedets geografiske sammenheng."
+          ],
+          "explanation": "Stedshistorie krever både tidsmessig og geografisk presisjon."
+        },
+        {
+          "id": "historieskriving-2-16",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "En bygning har en eldre hoveddel og et nyere tilbygg. Hva bør arkitekturhistorien skille?",
+          "correct": "Bygningsdelene, dateringene og de dokumenterte ombyggingene.",
+          "distractors": [
+            "Hele bygningen som én alder uansett kilder.",
+            "Alle bygningens funksjoner som én byggeperiode.",
+            "Dagens fasade som sikker originaltilstand."
+          ],
+          "explanation": "Bygningens synlige form kan være sammensatt av flere faser."
+        },
+        {
+          "id": "historieskriving-2-17",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "Et museum viser en modell av en forsvunnet bygning. Hva bør formidles?",
+          "correct": "Hva modellen bygger på, og at den er en rekonstruksjon.",
+          "distractors": [
+            "At modellen er den originale bygningen.",
+            "At modellen beviser alle ukjente detaljer.",
+            "At modellens alder er identisk med bygningens."
+          ],
+          "explanation": "Offentlig historie må skille original og rekonstruksjon."
+        },
+        {
+          "id": "historieskriving-2-18",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En liten hendelse i en landsby brukes til å belyse en nasjonal lovendring. Hva må vises?",
+          "correct": "Den dokumenterte forbindelsen mellom den lokale hendelsen og lovendringen.",
+          "distractors": [
+            "At alle landsbyer reagerte likt.",
+            "At loven ble vedtatt på grunn av hendelsen uten belegg.",
+            "At lokalhistorie ikke trenger nasjonal kontekst."
+          ],
+          "explanation": "Skalanivåer kan forbindes når forbindelsen er dokumentert."
+        },
+        {
+          "id": "historieskriving-2-19",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "En dramatisk historisk scene mangler dokumenterte replikker. Hvordan kan den likevel formidles levende?",
+          "correct": "Bruk dokumenterte handlinger, sted og hendelsesrekkefølge.",
+          "distractors": [
+            "Oppdikt samtalen og sett den i anførselstegn.",
+            "Tilskriv aktørene følelser de aldri beskrev.",
+            "Erstatt hendelsen med en moderne metafor som fakta."
+          ],
+          "explanation": "Fortellerkraft kan bygge på dokumenterte detaljer."
+        },
+        {
+          "id": "historieskriving-2-20",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "En biografi har mange årstall, men uklart hovedemne. Hva kan redigering gjøre?",
+          "correct": "Velg relevante livshendelser som belyser personens dokumenterte virke.",
+          "distractors": [
+            "Behold alle datoer som like viktige.",
+            "Fjern alle hendelser og behold karakteristikker.",
+            "Oppdikt et motiv som samler livet."
+          ],
+          "explanation": "Biografisk komposisjon krever avgrensning."
         }
       ],
-      "attemptSize": 5,
-      "minApplied": 3
+      "attemptSize": 6,
+      "minApplied": 4
     },
     {
       "id": "historieskriving-3",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "historieskriving-3-1",
@@ -1778,6 +3208,136 @@ const courseTests = {
             "Erstatt fasiten med et nytt ubekreftet årstall."
           ],
           "explanation": "Artikkel og quiz må bygge på samme faglig holdbare dokumentasjon."
+        },
+        {
+          "id": "historieskriving-3-11",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "En sakprosaforfatter bruker sceneform om en dokumentert hendelse. Hva er et legitimt grep?",
+          "correct": "Ordne dokumenterte detaljer slik at hendelsen blir forståelig.",
+          "distractors": [
+            "Legg inn sannsynlige replikker uten å merke dem.",
+            "Bytt faktiske hendelser med mer spennende alternativer.",
+            "Gjør oppdiktede tanker til kildebelagt informasjon."
+          ],
+          "explanation": "Litterære virkemidler kan brukes uten å oppgi faktakravet."
+        },
+        {
+          "id": "historieskriving-3-12",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "En artikkel bruker metaforen «byen våknet». Hva bør vurderes?",
+          "correct": "Om metaforen har en funksjon uten å erstatte den konkrete historien.",
+          "distractors": [
+            "Om byen faktisk er et menneske.",
+            "Om metaforen kan fungere som kilde.",
+            "Om alle historiske artikler må begynne slik."
+          ],
+          "explanation": "Stil skal støtte konkret innhold."
+        },
+        {
+          "id": "historieskriving-3-13",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "En historisk kilde motsier en foretrukket forklaring. Hva bør forfatteren gjøre?",
+          "correct": "Undersøk kilden og revider eller avgrens forklaringen dersom den svekkes.",
+          "distractors": [
+            "Utelat kilden fordi den passer dårlig.",
+            "Endre sitatet for å bevare fortellingen.",
+            "Gi kilden lavere verdi uten faglig begrunnelse."
+          ],
+          "explanation": "Historiefaglig integritet krever åpenhet for motbelegg."
+        },
+        {
+          "id": "historieskriving-3-14",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "En kilde beskriver en historisk konflikt fra én parts ståsted. Hva bør fremstillingen gjøre?",
+          "correct": "Attribuere partens utsagn og sammenholde dem med relevant dokumentasjon.",
+          "distractors": [
+            "Gjøre alle partens vurderinger til nøytrale fakta.",
+            "Avvise hele kilden uten å undersøke den.",
+            "Erstatte partens perspektiv med et oppdiktet sitat."
+          ],
+          "explanation": "Kildens formål og perspektiv må vurderes."
+        },
+        {
+          "id": "historieskriving-3-15",
+          "kind": "anvendelse",
+          "chapter": 15,
+          "prompt": "«Stedet har spilt en viktig rolle i en omfattende utvikling.» Hvilken revisjon gir mest informasjon?",
+          "correct": "Oppgi hvilken virksomhet som foregikk der og hvilke dokumenterte endringer som fulgte.",
+          "distractors": [
+            "Legg til at rollen var helt sentral.",
+            "Gjenta utviklingsbegrepet i neste avsnitt.",
+            "Erstatt stedet med et generelt samfunnsbegrep."
+          ],
+          "explanation": "Konkret historisk prosa navngir hendelser og funksjoner."
+        },
+        {
+          "id": "historieskriving-3-16",
+          "kind": "anvendelse",
+          "chapter": 15,
+          "prompt": "En artikkel inneholder «kilden viser spor etter ...» flere ganger. Hva er en god redaksjonell løsning?",
+          "correct": "Fortell de dokumenterte hendelsene i teksten og behold kildekontrollen separat.",
+          "distractors": [
+            "Fjern både hendelser og dokumentasjon.",
+            "Gjør researchloggen til artikkelens hovedtema.",
+            "Erstatt alle forbehold med sikkerhet uansett belegg."
+          ],
+          "explanation": "Leserprosa og kontrollgrunnlag har ulike oppgaver."
+        },
+        {
+          "id": "historieskriving-3-17",
+          "kind": "anvendelse",
+          "chapter": 16,
+          "prompt": "En ny stedstekst erstatter tidligere opplysninger om et byggeår. Hva må følge produksjonsendringen?",
+          "correct": "Kontroll av kilder, påstandsregister og tilknyttede spørsmål.",
+          "distractors": [
+            "Bare oppdatering av toppbildet.",
+            "Et nytt quizspørsmål uten dokumentasjon.",
+            "Sletting av alle gamle ID-er uavhengig av behov."
+          ],
+          "explanation": "Integrering krever samsvar mellom tekst og kunnskapsgrunnlag."
+        },
+        {
+          "id": "historieskriving-3-18",
+          "kind": "anvendelse",
+          "chapter": 16,
+          "prompt": "Et stedskort viser et gammelt fotografi. Hva må bevares ved oppdatering?",
+          "correct": "Korrekt bildestatus og datering der den er kjent.",
+          "distractors": [
+            "En påstand om at fotoet er tatt i dag.",
+            "En ny historisk datering basert på filnavnet alene.",
+            "At bildet får en annen stedstilknytning uten kontroll."
+          ],
+          "explanation": "Visuell dokumentasjon må være korrekt identifisert."
+        },
+        {
+          "id": "historieskriving-3-19",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "En artikkel har en usikker eksakt datering, men sikker periode. Hva bør skje?",
+          "correct": "Bruk den sikre perioden når den er tilstrekkelig og loggfør avviket.",
+          "distractors": [
+            "Velg eksakt årstall uten belegg.",
+            "Ta bort all kronologi.",
+            "Oppgi begge årstall som to separate hendelser uten belegg."
+          ],
+          "explanation": "Avgrensning av påstanden bevarer presisjon."
+        },
+        {
+          "id": "historieskriving-3-20",
+          "kind": "anvendelse",
+          "chapter": 15,
+          "prompt": "To avsnitt gjentar samme byggeår og funksjon. Hva gjør revisjonen?",
+          "correct": "Slå sammen gjentakelsen og bruk plassen til relevant dokumentert kontekst.",
+          "distractors": [
+            "Gjenta opplysningen også i avslutningen.",
+            "Fjern alle årstall fra artikkelen.",
+            "Erstatt den konkrete opplysningen med abstrakt prosa."
+          ],
+          "explanation": "Revisjon skal øke informasjonsverdi og sammenheng."
         }
       ],
       "attemptSize": 5,
@@ -1787,7 +3347,7 @@ const courseTests = {
   "avistegning": [
     {
       "id": "avistegning-1",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "avistegning-1-1",
@@ -1928,14 +3488,144 @@ const courseTests = {
             "Skjul ventesalen bak dekorative elementer."
           ],
           "explanation": "Motsetningen bør kunne sees i selve motivet."
+        },
+        {
+          "id": "avistegning-1-11",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "En historisk karikatur skal vises i undervisningen. Hva bør følger med?",
+          "correct": "Opphav, publiseringskontekst og tydelig skille mellom motiv og dokumenterte hendelser.",
+          "distractors": [
+            "En moderne tolkning fremstilt som kunstnerens sikre motiv.",
+            "En ny oppdiktet publiseringsdato.",
+            "En påstand om at satire er et fotografisk referat."
+          ],
+          "explanation": "Kontekst er nødvendig for redelig verkforståelse."
+        },
+        {
+          "id": "avistegning-1-12",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "To figurer står på hver side av en låst dør. Hvordan kan kontrasten bære et argument om adgang?",
+          "correct": "Vis at én har nøkkel og én ikke har det.",
+          "distractors": [
+            "Gjør begge figurene identiske i handling og tilgang.",
+            "Legg tilfeldige etiketter på døren.",
+            "Fjern døren uten å erstatte motsetningen."
+          ],
+          "explanation": "Synlige forskjeller kan formidle en idé."
+        },
+        {
+          "id": "avistegning-1-13",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En tegner har valgt et motiv før sakens hovedspørsmål er avklart. Hva bør gjøres først?",
+          "correct": "Formuler en presis visuell tese og prøv motivet mot den.",
+          "distractors": [
+            "Gjør illustrasjonen ferdig før saken leses.",
+            "Velg en tilfeldig fargepalett som løsning.",
+            "Gi alle elementer en forklarende tekst."
+          ],
+          "explanation": "Arbeidsmetoden starter med forståelse og tese."
+        },
+        {
+          "id": "avistegning-1-14",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "En kommentar kritiserer insentiver i boligsalg. Hvilket motiv unngår en udokumentert beskyldning mot en identifiserbar megler?",
+          "correct": "En fiktiv boligkulisse der sceneutstyret viser forskjellen mellom presentasjon og tilstand.",
+          "distractors": [
+            "Et portrett av en virkelig megler med oppdiktet bevismateriale.",
+            "Et falskt dokument med en navngitt persons underskrift.",
+            "En påstand om at alle meglere bryter loven."
+          ],
+          "explanation": "Verkstedet lar en abstrakt mekanisme bære kritikken."
+        },
+        {
+          "id": "avistegning-1-15",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "En artikkel foreslår en ny offentlig bytteløsning. Hvordan kan tegningen fremstille forslaget redelig?",
+          "correct": "Som en tenkt alternativ organisering, ikke en allerede dokumentert løsning.",
+          "distractors": [
+            "Som en løsning som garantert har fjernet alle problemer.",
+            "Som en faktisk fotografert offentlig tjeneste.",
+            "Som et bevis på at dagens brukere er skyldige i lovbrudd."
+          ],
+          "explanation": "Et forslag og en dokumentert virkning har ulik status."
+        },
+        {
+          "id": "avistegning-1-16",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "Et historisk verk inneholder mange symboler. Hva bør en analyse skille?",
+          "correct": "Synlige trekk, dokumentert kontekst og tolkning.",
+          "distractors": [
+            "Kunstnerens antatte tanker som sikre fakta.",
+            "Dagens politiske preferanse som verkets opprinnelige mening.",
+            "Et katalogreferat som automatisk egen bildeobservasjon."
+          ],
+          "explanation": "Verkstudier trenger kildekritisk presisjon."
+        },
+        {
+          "id": "avistegning-1-17",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "Et dokument folder seg ut til en endeløs korridor. Hva er hovedgrepet?",
+          "correct": "En fysisk handling gjør en abstrakt prosess synlig.",
+          "distractors": [
+            "En statistisk måling av korridorens lengde.",
+            "En dokumentarisk plantegning.",
+            "Et argument som bare ligger i en etikett."
+          ],
+          "explanation": "Visuell grammatikk lar handlingen bære argumentet."
+        },
+        {
+          "id": "avistegning-1-18",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "Et skilt sier «rask behandling», mens figuren sitter i et voksende venteværelse. Hvilken komisk mekanisme er sentral?",
+          "correct": "Selvmotsigelse mellom løftet og den synlige situasjonen.",
+          "distractors": [
+            "Ren realistisk dokumentasjon.",
+            "Metonymi uten kontrast.",
+            "Et nøyaktig statistisk diagram."
+          ],
+          "explanation": "Motsetningen mellom ord og bilde skaper den komiske vendingen."
+        },
+        {
+          "id": "avistegning-1-19",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "En katalog beskriver et verk, men studenten har ikke sett bildet. Hvordan bør analysen merkes?",
+          "correct": "Som katalogbasert analyse med direkte bildeundersøkelse gjenstående.",
+          "distractors": [
+            "Som fullstendig egen nærlesning av bildet.",
+            "Som en kontrollert beskrivelse av alle synlige detaljer.",
+            "Som kunstnerens eget vitnesbyrd uansett forfatter."
+          ],
+          "explanation": "Katalogkunnskap og egen observasjon må skilles."
+        },
+        {
+          "id": "avistegning-1-20",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En tegning er lett å forstå når tittelen står under, men ikke alene. Hva er en relevant leserprøve?",
+          "correct": "Undersøk hvilke synlige elementer som kan bære poenget uten tittelen.",
+          "distractors": [
+            "Gjør tittelen større og avslutt kontrollen.",
+            "Legg til en tekstforklaring for hvert objekt.",
+            "Fjern all visuell handling."
+          ],
+          "explanation": "Leserprøven undersøker motivets selvstendighet."
         }
       ],
-      "attemptSize": 5,
-      "minApplied": 3
+      "attemptSize": 6,
+      "minApplied": 4
     },
     {
       "id": "avistegning-2",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "avistegning-2-1",
@@ -2076,14 +3766,144 @@ const courseTests = {
             "Bare hvilken stil som vanligvis får flest likerklikk."
           ],
           "explanation": "Stilverkstedet vurderer virkning, ikke en mekanisk rangering."
+        },
+        {
+          "id": "avistegning-2-11",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "Et hus bæres opp en trapp av budlapper, men forandrer ikke form. Hvilken idé illustrerer det?",
+          "correct": "Prisøkning og fysisk bruksverdi er ikke nødvendigvis samme endring.",
+          "distractors": [
+            "Huset har dokumentert blitt større for hvert bud.",
+            "Alle bud er ulovlige.",
+            "Prisene er nøyaktig målt i tegningen."
+          ],
+          "explanation": "Metaforen skiller pris fra fysisk endring uten oppdiktet statistikk."
+        },
+        {
+          "id": "avistegning-2-12",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En boligkulisse viser en fiktiv fuktflekk bak scenen. Hvilken presisering er viktig?",
+          "correct": "Motivet uttrykker mulig informasjonsskjevhet, ikke dokumenterer tilstanden til en virkelig bolig.",
+          "distractors": [
+            "Fuktflekken beviser feil i alle boliger.",
+            "Motivet viser en bestemt meglers faktiske handling.",
+            "Illustrasjonen er et takstfoto."
+          ],
+          "explanation": "Skissekonseptet skal ikke skape falsk konkret dokumentasjon."
+        },
+        {
+          "id": "avistegning-2-13",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "En figur får et uforholdsmessig stort ansvar symbolisert av en enorm koffert. Hvilket fortellergrep er særlig synlig?",
+          "correct": "Overdrivelse gjennom størrelsesforhold.",
+          "distractors": [
+            "En nøyaktig måling av koffertens vekt.",
+            "En fotografisk gjengivelse uten stilgrep.",
+            "En historisk datering."
+          ],
+          "explanation": "Uproporsjonalitet kan gjøre en abstrakt belastning synlig."
+        },
+        {
+          "id": "avistegning-2-14",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "To kontraststerke elementer trekker oppmerksomheten bort fra hovedmotivet. Hva bør prøves?",
+          "correct": "Reduser deres visuelle vekt eller organiser dem som støtte for hovedmotivet.",
+          "distractors": [
+            "Gjør alle elementene enda større.",
+            "Legg til en tredje like sterk kontrast.",
+            "Fjern den tilsiktede hovedhandlingen."
+          ],
+          "explanation": "Blikkbane krever hierarki."
+        },
+        {
+          "id": "avistegning-2-15",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "En tegner har tre skisser: scene, metafor og paradoks. Hva bør arbeidskortet dokumentere?",
+          "correct": "Valgt tese, grep, komposisjon og risiko for misvisning.",
+          "distractors": [
+            "Bare filnavnene og tegnerens favorittfarge.",
+            "En garanti for at alle lesere tolker dem likt.",
+            "En ny faktapåstand uten kilde."
+          ],
+          "explanation": "Arbeidskortet forbinder billedvalg og redaksjonell redelighet."
+        },
+        {
+          "id": "avistegning-2-16",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "Et motiv kan brukes på tre helt ulike artikler ved å skifte tittel. Hva indikerer dette?",
+          "correct": "At motivet kan mangle saksspesifisitet.",
+          "distractors": [
+            "At motivet nødvendigvis er et godt dokumentarbilde.",
+            "At alle tre artikler har samme faktagrunnlag.",
+            "At tegningen ikke trenger videre kritikk."
+          ],
+          "explanation": "Laboratoriets avvisningstest undersøker forholdet mellom motiv og sak."
+        },
+        {
+          "id": "avistegning-2-17",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "En plansje om knapp nettkapasitet viser en ledig stikkontakt. Hva bør bildeanalysen merke seg?",
+          "correct": "At den ledige kontakten svekker den tilsiktede metaforen om knapphet.",
+          "distractors": [
+            "At den ledige kontakten dokumenterer nasjonal nettkapasitet.",
+            "At alle ledige kontakter alltid må fjernes i tegninger.",
+            "At illustrasjonens tittel beviser knappheten."
+          ],
+          "explanation": "Konkrete synlige detaljer kan støtte eller svekke en visuell tese."
+        },
+        {
+          "id": "avistegning-2-18",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "En plansje bruker ventende industribygg som situasjonsmetafor. Hva trengs for en tydelig allusjon til et bestemt verk?",
+          "correct": "Gjenkjennelige referanser som gir relevant forbindelse til verket.",
+          "distractors": [
+            "En vilkårlig etikett med verkets navn uten forbindelse.",
+            "En oppdiktet uttalelse fra kunstneren.",
+            "En realistisk tegning av hvert industribygg."
+          ],
+          "explanation": "Allusjon må være lesbar gjennom relevante holdepunkter."
+        },
+        {
+          "id": "avistegning-2-19",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "En blyanttegning bruker få streker for å vise en tom stol. Hva skiller materialet fra formspråket?",
+          "correct": "Blyant er materialet; strekøkonomi er formspråket.",
+          "distractors": [
+            "Strekøkonomi er materialet; blyant er sjangeren.",
+            "Begge er nødvendigvis det samme som satire.",
+            "Materiale og formspråk kan bare bestemmes av filformatet."
+          ],
+          "explanation": "Kunstnerisk materiale, form og redaksjonell sjanger er ulike akser."
+        },
+        {
+          "id": "avistegning-2-20",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "En tegning er geometrisk stilisert og fremsetter en politisk vurdering. Hva beskriver sjangeren?",
+          "correct": "Kommentartegning; geometrisk grafikk beskriver formspråket.",
+          "distractors": [
+            "Geometrisk grafikk som eneste mulige sjanger.",
+            "Blyant som redaksjonell sjanger.",
+            "Fotografisk dokumentasjon fordi formen er tydelig."
+          ],
+          "explanation": "Formspråk avgjør ikke alene hva slags redaksjonell ytring bildet er."
         }
       ],
-      "attemptSize": 5,
-      "minApplied": 3
+      "attemptSize": 8,
+      "minApplied": 5
     },
     {
       "id": "avistegning-3",
-      "version": 2,
+      "version": 3,
       "questions": [
         {
           "id": "avistegning-3-1",
@@ -2224,6 +4044,136 @@ const courseTests = {
             "Bruk overdrivelsen som bevis på målt gjennomsnittstid."
           ],
           "explanation": "Satirisk overdrivelse og dokumentert størrelse har forskjellig status."
+        },
+        {
+          "id": "avistegning-3-11",
+          "kind": "anvendelse",
+          "chapter": 15,
+          "prompt": "En tegner bruker et velkjent symbol, men tilfører en ny situasjon som endrer betydningen. Hva bør originalitetsvurderingen undersøke?",
+          "correct": "Om den nye sammenstillingen faktisk utvikler ideen.",
+          "distractors": [
+            "Om symbolet aldri er brukt før i verdenshistorien.",
+            "Om filen har et nytt navn.",
+            "Om tegningen har flest detaljer."
+          ],
+          "explanation": "Originalitet kan ligge i et selvstendig meningsbærende grep."
+        },
+        {
+          "id": "avistegning-3-12",
+          "kind": "anvendelse",
+          "chapter": 16,
+          "prompt": "En figur legger en kølapp i en ramme på veggen. Hva kan underteksten uttrykke?",
+          "correct": "At ventingen er blitt en langvarig del av situasjonen, hvis konteksten støtter det.",
+          "distractors": [
+            "En eksakt dokumentert ventetid uten tall.",
+            "At figuren alltid er en navngitt person.",
+            "At ingen andre tolkninger er mulige."
+          ],
+          "explanation": "Undertekst lar betrakteren trekke en begrunnet slutning."
+        },
+        {
+          "id": "avistegning-3-13",
+          "kind": "anvendelse",
+          "chapter": 17,
+          "prompt": "Første skisse viser bare en pengesekk ved et hus. Hva kan idélaboratoriet prøve?",
+          "correct": "En konkret handling som viser sammenhengen mellom salgsprosessen og huset.",
+          "distractors": [
+            "En større pengesekk uten ny sammenheng.",
+            "En ny farge på pengesekken alene.",
+            "En lengre tittel som forklarer alt."
+          ],
+          "explanation": "Et selvstendig billedgrep går utover generiske symboler."
+        },
+        {
+          "id": "avistegning-3-14",
+          "kind": "anvendelse",
+          "chapter": 18,
+          "prompt": "Et bilde er vakkert, men motivet kan ikke knyttes til artikkelens poeng. Hva bør kritikken prioritere?",
+          "correct": "Sammenhengen mellom tese, hovedhandling og komposisjon.",
+          "distractors": [
+            "Oppløsning alene.",
+            "Antall farger alene.",
+            "Hvor lenge arbeidet tok."
+          ],
+          "explanation": "Redaksjonell bildekritikk undersøker uttrykkets funksjon."
+        },
+        {
+          "id": "avistegning-3-15",
+          "kind": "anvendelse",
+          "chapter": 19,
+          "prompt": "Et forsidebilde er vurdert i originalformat, men ikke i faktisk mobilutsnitt. Hva kan konkluderes?",
+          "correct": "Originalformatet er vurdert; mobilutsnittet gjenstår.",
+          "distractors": [
+            "Bildet er dermed godkjent på alle skjermstørrelser.",
+            "Mobilutsnittet er automatisk bedre enn originalen.",
+            "Alle beskjæringer har identisk lesbarhet."
+          ],
+          "explanation": "Kontrollstatus må avgrenses til det som faktisk er undersøkt."
+        },
+        {
+          "id": "avistegning-3-16",
+          "kind": "anvendelse",
+          "chapter": 19,
+          "prompt": "En nyhetsillustrasjon får lav score for satirisk undertekst. Må den derfor erstattes?",
+          "correct": "Nei, vurder kriteriet mot bildets redaksjonelle oppgave.",
+          "distractors": [
+            "Ja, alle nyhetsbilder skal være satiriske.",
+            "Ja, totalscore er alltid en automatisk publiseringsregel.",
+            "Nei, fordi nyhetsillustrasjoner ikke trenger noen kvalitetskontroll."
+          ],
+          "explanation": "En rubrikk må brukes sjangerbevisst, ikke mekanisk."
+        },
+        {
+          "id": "avistegning-3-17",
+          "kind": "anvendelse",
+          "chapter": 18,
+          "prompt": "En bildeanalyse er gjort av én redaktør. Hva betyr en høy poengsum?",
+          "correct": "En begrunnet faglig vurdering, ikke dokumentert enighet blant alle lesere.",
+          "distractors": [
+            "En representativ leserundersøkelse.",
+            "En garanti for at alle tolkninger er riktige.",
+            "En ekstern akkreditering av tegningen."
+          ],
+          "explanation": "Faglig skjønn og målte leserdata har ulik status."
+        },
+        {
+          "id": "avistegning-3-18",
+          "kind": "anvendelse",
+          "chapter": 17,
+          "prompt": "En tegning er avhengig av mange etiketter. Hva er en konkret revisjonsoppgave?",
+          "correct": "Prøv å gi objektene en handling som viser forholdet mellom dem.",
+          "distractors": [
+            "Legg på en ny etikett for hvert objekt.",
+            "Fjern all motstand mellom objektene.",
+            "Erstatt hele bildet med en overskrift uten ny idé."
+          ],
+          "explanation": "Idéarbeid søker et motiv som selv formidler mening."
+        },
+        {
+          "id": "avistegning-3-19",
+          "kind": "anvendelse",
+          "chapter": 15,
+          "prompt": "To forslag er visuelt forskjellige, men begge gjentar samme klisjé. Hva bør neste idéfase gjøre?",
+          "correct": "Undersøke sakens konkrete mekanisme og utvikle en ny billedsituasjon.",
+          "distractors": [
+            "Bytte farge på begge forslagene.",
+            "Velge det med flest linjer.",
+            "Kopiere et tredje kjent motiv uten egen bearbeiding."
+          ],
+          "explanation": "Originalitet krever mer enn kosmetisk variasjon."
+        },
+        {
+          "id": "avistegning-3-20",
+          "kind": "anvendelse",
+          "chapter": 16,
+          "prompt": "En underfundig tegning blir forklart fullstendig i bildeteksten. Hva bør prøves?",
+          "correct": "Fjern forklaringen som allerede bæres av bildet, men behold nødvendig faktamerking.",
+          "distractors": [
+            "Fjern også all nødvendig illustrasjonsmerking.",
+            "Legg til en lengre forklaring av alle symboler.",
+            "Gjør alle elementer helt tvetydige."
+          ],
+          "explanation": "Visuell selvstendighet og redaksjonell redelighet må begge bevares."
         }
       ],
       "attemptSize": 5,
