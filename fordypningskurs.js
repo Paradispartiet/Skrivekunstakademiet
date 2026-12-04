@@ -113,6 +113,18 @@ const deepTracks = [
       "A44"
     ],
     "goal": "Prøv historiske opplysninger mot kilder og samfunnsvilkår, begrunn periodisering, bygg dokumentert sammenheng og arbeid på ulike tidsskalaer."
+  },
+  {
+    "id": "moderne-historiografi",
+    "title": "Moderne historiografi og historisk narratologi",
+    "studies": [
+      "A45",
+      "A46",
+      "A47",
+      "A48",
+      "A49"
+    ],
+    "goal": "Prøv historiske utvalg, indisier, rekonstruksjoner og narrative rammer mot dokumentasjon."
   }
 ];
 const deepStudies = {
@@ -2136,6 +2148,236 @@ const deepStudies = {
             "For å gjøre alle historiske endringer til samme prosess."
           ],
           "explanation": "Skala og detaljvalg må tjene problemstillingen."
+        }
+      ]
+    }
+  },
+  "A45": {
+    "id": "A45",
+    "method": "Utvalgsprøven",
+    "exercise": "En fiktiv skolehistorie skal først handle om økende elevtall. Et nytt dokument viser at en ombygging hovedsakelig gjaldt ventilasjon. Lag to disposisjoner og forklar hvordan den nye opplysningen endrer den første.",
+    "source": "fordypning/pulje-09.md",
+    "test": {
+      "id": "fordypning-A45",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A45-1",
+          "prompt": "En ny kilde svekker den opprinnelige forklaringen på en ombygging. Hva følger av utvalgsprøven?",
+          "correct": "Revider fortolkningen og undersøk hvilke andre relevante opplysninger som må inn i fremstillingen.",
+          "distractors": [
+            "Behold fortolkningen fordi den bestemte det første kildeutvalget.",
+            "Utelat dokumentet dersom det ikke er den eldste kilden.",
+            "Legg inn dokumentet som fotnote uten å vurdere virkningen på konklusjonen."
+          ],
+          "explanation": "Utvalg og fortolkning må kunne endres i møte med relevant dokumentasjon."
+        },
+        {
+          "id": "fordypning-A45-2",
+          "prompt": "Hva skiller et begrunnet kildeutvalg fra selektiv bekreftelse?",
+          "correct": "Relevans for spørsmålet og vilje til å undersøke motbelegg.",
+          "distractors": [
+            "At bare kilder som støtter hovedlinjen velges.",
+            "At alle tilgjengelige dokumenter må gjengis i fulltekst.",
+            "At den første problemstillingen aldri endres."
+          ],
+          "explanation": "Et faglig utvalg er begrunnet og reviderbart."
+        },
+        {
+          "id": "fordypning-A45-3",
+          "prompt": "Hva kan en historiker konkludere om to ulike fremstillinger av samme dokumenterte hendelse?",
+          "correct": "De kan ha ulike spørsmål og utvalg; begge må prøves mot belegg.",
+          "distractors": [
+            "Begge er automatisk like godt dokumentert.",
+            "Den nyeste fremstillingen er alltid riktig.",
+            "Hendelsen må ha skjedd to ganger."
+          ],
+          "explanation": "Fortolkningens variasjon betyr ikke at faktakravet bortfaller."
+        }
+      ]
+    }
+  },
+  "A46": {
+    "id": "A46",
+    "method": "Indisieprøven",
+    "exercise": "Et fotografi viser et butikkskilt som avviker fra en lokalhistorisk fremstilling. Undersøk i en fiktiv kontrollplan fotoets datering, adressen, virksomhetens navn og alternative forklaringer. Skriv deretter kun det belegget tillater.",
+    "source": "fordypning/pulje-09.md",
+    "test": {
+      "id": "fordypning-A46",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A46-1",
+          "prompt": "Et gammelt fotografi viser en annen virksomhet enn lokalhistorien oppgir. Hva er første faglige slutning?",
+          "correct": "Avviket gir et konkret spørsmål som må undersøkes gjennom datering, identitet og annet belegg.",
+          "distractors": [
+            "Lokalhistorien er dermed feil på alle punkter.",
+            "Fotografiet fastslår hele virksomhetens levetid.",
+            "Skiltet beviser eierskap uten andre kilder."
+          ],
+          "explanation": "Indisiet gir en undersøkbar hypotese, ikke automatisk full dokumentasjon."
+        },
+        {
+          "id": "fordypning-A46-2",
+          "prompt": "Hva er forskjellen mellom abduktiv slutning og etablert faktum?",
+          "correct": "En abduktiv slutning foreslår en forklaring som må prøves mot belegg og alternativer.",
+          "distractors": [
+            "Abduksjon gir nødvendigvis en sikker konklusjon.",
+            "Et faktum er enhver plausibel forklaring.",
+            "En abduktiv slutning må alltid utelukkes i forskning."
+          ],
+          "explanation": "Hypotesedannelse er et ledd i undersøkelsen."
+        },
+        {
+          "id": "fordypning-A46-3",
+          "prompt": "Hvordan bør resultatet brukes på et History Go-stedskort?",
+          "correct": "Formidle det dokumenterte forholdet direkte og behold kontrollgrunnlaget separat.",
+          "distractors": [
+            "Gjenta hele forskningsprosessen i ingressen.",
+            "Gjør den foreløpige hypotesen til en sikker byggeårspåstand.",
+            "Erstatt dokumentasjonen med en fortellende rekonstruksjon."
+          ],
+          "explanation": "Presis prosa og etterprøvbart arbeidsgrunnlag har ulike funksjoner."
+        }
+      ]
+    }
+  },
+  "A47": {
+    "id": "A47",
+    "method": "Rekonstruksjonsprøven",
+    "exercise": "Et konstruert rettsdokument viser at en kvinne overtok en eiendom, men angir ikke hennes motiv. Lag en kontekstoversikt og to mulige forklaringer; skriv en kort biografisk tekst uten udokumenterte tanker.",
+    "source": "fordypning/pulje-09.md",
+    "test": {
+      "id": "fordypning-A47",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A47-1",
+          "prompt": "Et rettsdokument bekrefter en eiendomsoverføring, men ikke motivet. Hva kan stå som sikkert?",
+          "correct": "At overføringen fant sted med de dokumenterte vilkårene.",
+          "distractors": [
+            "At motivet var økonomisk ambisjon.",
+            "At samtidens vanligste motiv må ha vært personens motiv.",
+            "At alle mulige motiver er like sannsynlige."
+          ],
+          "explanation": "Kontekst kan avgrense muligheter, men erstatter ikke direkte belegg."
+        },
+        {
+          "id": "fordypning-A47-2",
+          "prompt": "Hvorfor er en liten historisk sak faglig interessant?",
+          "correct": "Den kan belyse institusjoner og handlingsvilkår dersom forbindelsen dokumenteres.",
+          "distractors": [
+            "Den er alltid representativ for hele samfunnet.",
+            "Den gir sikker tilgang til alle involvertes tanker.",
+            "Den trenger mindre kildekritikk enn større undersøkelser."
+          ],
+          "explanation": "Mikrohistorisk skala fjerner ikke dokumentasjonskrav."
+        },
+        {
+          "id": "fordypning-A47-3",
+          "prompt": "Hva er statusen til A47?",
+          "correct": "En sekundærkildebasert introduksjon til Davis' arbeidsmåte.",
+          "distractors": [
+            "En fullstendig arkivstudie av Martin Guerre-saken.",
+            "En nærlesning av alle kapitler i boken.",
+            "En kontrollert rekonstruksjon av alle aktørenes tanker."
+          ],
+          "explanation": "Studiets kildeomfang må angis nøyaktig."
+        }
+      ]
+    }
+  },
+  "A48": {
+    "id": "A48",
+    "method": "Fortellingsrammeprøven",
+    "exercise": "Disponer en fiktiv fabrikkhistorie først som nedleggelse, deretter som bruksendring. Behold samme faktagrunnlag og vis hvordan tittel, avsnittsvalg og slutt påvirker forståelsen. Skriv til slutt en presis stedstekst.",
+    "source": "fordypning/pulje-09.md",
+    "test": {
+      "id": "fordypning-A48",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A48-1",
+          "prompt": "To artikler beskriver samme fabrikknedleggelse som henholdsvis sammenbrudd og omstilling. Hva bør sammenlignes?",
+          "correct": "Hvilke hendelser, verdiladede formuleringer og forbindelser hver ramme fremhever.",
+          "distractors": [
+            "Bare hvilken tittel som er kortest.",
+            "Om begge kan få identisk antall avsnitt.",
+            "Om den dramatiske versjonen kan få nye oppdiktede hendelser."
+          ],
+          "explanation": "Fortellingsrammen påvirker forståelsen, men må prøves mot fakta."
+        },
+        {
+          "id": "fordypning-A48-2",
+          "prompt": "En komposisjon antyder at nedleggelsen var uunngåelig, uten belegg. Hva er riktig revisjon?",
+          "correct": "Fjern nødvendighetsantydningen og behold den dokumenterte utviklingen.",
+          "distractors": [
+            "Behold antydningen fordi historisk fortelling trenger et entydig utfall.",
+            "Gjør antydningen til en sterkere påstand i ingressen.",
+            "Fjern alle historiske hendelser for å unngå fortolkning."
+          ],
+          "explanation": "Narrativ sammenheng gir ikke i seg selv historisk nødvendighet."
+        },
+        {
+          "id": "fordypning-A48-3",
+          "prompt": "Hva er akademiets anvendelse av emplotment?",
+          "correct": "En kritisk prøve av organisering og implisitte forbindelser, ikke tillatelse til å endre fakta.",
+          "distractors": [
+            "En regel om at alle historiske tekster er fri fiksjon.",
+            "En erstatning for kildekritikk.",
+            "En metode for å velge den mest dramatiske kilden."
+          ],
+          "explanation": "Litterær form og dokumentasjonskrav må holdes sammen."
+        }
+      ]
+    }
+  },
+  "A49": {
+    "id": "A49",
+    "method": "Treleddskartet",
+    "exercise": "Skriv to korte versjoner av en fiktiv museumsbygning: én kronologisk og én som åpner med dagens bruk og går tilbake i tid. Kontroller orientering og hvilke kausale slutninger teksten inviterer til.",
+    "source": "fordypning/pulje-09.md",
+    "test": {
+      "id": "fordypning-A49",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A49-1",
+          "prompt": "Hva svarer de tre leddene i treleddskartet til?",
+          "correct": "Handlingsverden, narrativ organisering og leserens forståelse.",
+          "distractors": [
+            "Tre identiske kronologiske perioder.",
+            "Kildeopphav, oversettelse og filformat alene.",
+            "Tre nivåer av sikkerhet som alltid må være like."
+          ],
+          "explanation": "Ricoeurs tredeling brukes her som kompositorisk arbeidsverktøy."
+        },
+        {
+          "id": "fordypning-A49-2",
+          "prompt": "En stedstekst begynner med dagens museum og går tilbake til byggeperioden. Hva må kontrolleres?",
+          "correct": "At leseren forstår tidsskiftet og at dokumenterte hendelser ikke får falsk rekkefølge.",
+          "distractors": [
+            "At alle avsnitt har samme lengde.",
+            "At byggeperioden fremstilles som om den kommer etter dagens bruk.",
+            "At tilbakeblikket gir sikker tilgang til byggherrens tanker."
+          ],
+          "explanation": "Fremstillingsrekkefølge kan avvike fra hendelsesrekkefølge uten å fordreie den."
+        },
+        {
+          "id": "fordypning-A49-3",
+          "prompt": "En narrativ overgang gjør det lett å tro at én hendelse forårsaket en annen. Hva kreves?",
+          "correct": "Kontroller om årsaksforbindelsen faktisk er belagt, og revider overgangen ved behov.",
+          "distractors": [
+            "Behold forbindelsen fordi den gjør fortellingen sammenhengende.",
+            "Gjør overgangen mer dramatisk.",
+            "Utelat alle datoer for å unngå spørsmålet."
+          ],
+          "explanation": "Narrativ forståelighet erstatter ikke årsaksbelegg."
         }
       ]
     }
