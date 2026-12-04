@@ -42,3 +42,7 @@ Hvert trinn skal ha varierte prøveutvalg med balansert dekning av de faglige em
 ## Tillegg – kapitteldekning og samlet eksamen
 
 Et kurs skal ha dokumentert dekning av obligatoriske kapitler og læringsmål. Når fagomfanget tilsier det, skal alle fagets trinn dekkes av en avsluttende eksamen i tillegg til de gradvise prøvene. Ved tverrfaglig kompetansebevis må en høy totalscore ikke alene kompensere for utilstrekkelig forståelse i ett obligatorisk fag. Skrivekunstakademiets v3-pilot har 300 spørsmål og 77 dekkede kapitler. Hver trinnprøve dekker alle sine kapitler, mens samlet eksamen består av 15 anvendelsesspørsmål fra de fem fagene og krever minst 12/15 samlet samt minst 2/3 i hvert fag. Andre kurs må tilpasse prøveomfang og fagkrav til egne læringsmål. Interne egenrapporterte bevis er ikke formelt akkreditert.
+
+## Tillegg – selvstendig eksamensbank
+
+Der et samlet kompetansebevis krever en avsluttende eksamen, bør eksamen bruke en selvstendig spørsmålsbank med nye anvendelsessituasjoner, ikke bare gjenta øvingsprøvene. Sammensatte oppgaver skal knyttes til relevante læringsmål og gi målrettede repetisjonsforslag uten å tolke ett feil svar som feil i alle berørte kompetanser. Akademiets pilot bruker 45 eksamenscase i tillegg til 300 øvingsspørsmål. En statisk klientbank er tilgjengelig i kildekoden; formell lukket eksamen krever separat sikker vurderingsinfrastruktur. Bevar tidligere prøveversjoner og resultater når nye eksamenskrav innføres.
