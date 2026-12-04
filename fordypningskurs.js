@@ -89,6 +89,18 @@ const deepTracks = [
       "A34"
     ],
     "goal": "Utvikle avsløring, undertekst, motivforbindelse, terskelscene og bevisst informasjonsrekkefølge."
+  },
+  {
+    "id": "litteraer-sakprosa",
+    "title": "Litterær sakprosa og avansert essaykunst",
+    "studies": [
+      "A35",
+      "A36",
+      "A37",
+      "A38",
+      "A39"
+    ],
+    "goal": "Utvikle presis observasjon, undersøkende skriving, skalabevegelse, etisk refleksjon og begrunnet forklaringsrom."
   }
 ];
 const deepStudies = {
@@ -1652,6 +1664,236 @@ const deepStudies = {
             "En empirisk studie av alle leseres tidsforståelse."
           ],
           "explanation": "Undersøkelsens rekkevidde må angis presist."
+        }
+      ]
+    }
+  },
+  "A35": {
+    "id": "A35",
+    "method": "Arbeidsformprøven",
+    "exercise": "Velg én fagtekst og to supplerende kilder. Lag et orienteringsnotat, nærles en sentral passasje, formuler en innvending og skriv et essayavsnitt på 200–300 ord. Forklar hvilken arbeidsform som endret konklusjonen.",
+    "source": "fordypning/pulje-07.md",
+    "test": {
+      "id": "fordypning-A35",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A35-1",
+          "prompt": "Du har ti kilder, men bare én bærer hovedpåstanden. Hva følger best av arbeidsformprøven?",
+          "correct": "Orienter deg i materialet og nærles den avgjørende kilden med særlig vekt på belegget.",
+          "distractors": [
+            "Nærles samtlige kilder like grundig uavhengig av relevans.",
+            "Bruk sammendraget av hovedkilden som tilstrekkelig dokumentasjon.",
+            "Velg den korteste kilden som eneste belegg."
+          ],
+          "explanation": "Arbeidsdybden tilpasses kildens funksjon og påstandens betydning."
+        },
+        {
+          "id": "fordypning-A35-2",
+          "prompt": "Hva tilfører et skriftlig utkast etter lesning og diskusjon?",
+          "correct": "Det gjør påstandene og resonnementets sammenheng tilgjengelige for revisjon.",
+          "distractors": [
+            "Det gjør diskusjonens flertall til dokumentasjon.",
+            "Det erstatter kontroll av sitater og kilder.",
+            "Det garanterer at konklusjonen er riktig."
+          ],
+          "explanation": "Skriftlig formulering synliggjør hva som faktisk hevdes."
+        },
+        {
+          "id": "fordypning-A35-3",
+          "prompt": "Hva er statusen til Bacons fremstilling av læring?",
+          "correct": "En historisk essayistisk argumentasjon som kan inspirere en arbeidsmetode.",
+          "distractors": [
+            "En kontrollert studie av effekten av moderne undervisningsformer.",
+            "Et empirisk bevis på at samme lesedybde passer alle.",
+            "En faglig evaluering av akademiets digitale kurs."
+          ],
+          "explanation": "Normative råd og empirisk dokumentasjon må skilles."
+        }
+      ]
+    }
+  },
+  "A36": {
+    "id": "A36",
+    "method": "Skalabevegelsen",
+    "exercise": "Observer en avgrenset hverdagshendelse uten å konstruere detaljer. Skriv 400 ord som beveger seg fra nær observasjon til et større spørsmål og tilbake. Marker hvilke setninger som er observasjon, og hvilke som er fortolkning.",
+    "source": "fordypning/pulje-07.md",
+    "test": {
+      "id": "fordypning-A36",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A36-1",
+          "prompt": "Hva er den sentrale skalabevegelsen i åpningen?",
+          "correct": "Den avgrensede observasjonen ved vinduet settes i forbindelse med aktivitet i omgivelsene.",
+          "distractors": [
+            "Et biologisk forsøk erstatter all personlig refleksjon.",
+            "Fortelleren forlater observasjonen til fordel for en løsrevet avhandling.",
+            "En allvitende forteller avslører alle skapningers tanker."
+          ],
+          "explanation": "Nærbilde og større ramme gjør refleksjonen konkret."
+        },
+        {
+          "id": "fordypning-A36-2",
+          "prompt": "Et essay om en stengt butikk går over i en generell påstand om alle bysentra. Hva bør revideres?",
+          "correct": "Skill den lokale observasjonen fra den bredere refleksjonen og innhent belegg for generelle faktapåstander.",
+          "distractors": [
+            "Gjør den lokale observasjonen representativ uten videre undersøkelser.",
+            "Fjern de konkrete detaljene og behold konklusjonen.",
+            "Gjør fortellerens opplevelse til statistisk dokumentasjon."
+          ],
+          "explanation": "Skifte av skala gir ikke automatisk utvidet faktabelegg."
+        },
+        {
+          "id": "fordypning-A36-3",
+          "prompt": "Hvordan kan en avsluttende tilbakevending til detaljen virke?",
+          "correct": "Den kan vise hvordan den foregående refleksjonen har endret forståelsen av observasjonen.",
+          "distractors": [
+            "Den må gjenta innledningen ordrett.",
+            "Den gjør alle alternative tolkninger ugyldige.",
+            "Den fjerner behovet for en forbindelse mellom tanke og observasjon."
+          ],
+          "explanation": "Tilbakevending kan fullføre en erkjennelsesbevegelse."
+        }
+      ]
+    }
+  },
+  "A37": {
+    "id": "A37",
+    "method": "Detalj–erkjennelsesprøven",
+    "exercise": "Skriv en litterær sakprosaskisse om en ordinær handling som endret din forståelse av en situasjon. Behold observasjon, egen reaksjon og vurdering som forskjellige ledd. Revider to overforklarende avsnitt.",
+    "source": "fordypning/pulje-07.md",
+    "test": {
+      "id": "fordypning-A37",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A37-1",
+          "prompt": "Hvorfor er vanndammen viktig i den undersøkte passasjen?",
+          "correct": "En ordinær handling gir konkret grunnlag for fortellerens endrede forståelse.",
+          "distractors": [
+            "Detaljen dokumenterer alle personenes holdninger.",
+            "Den fungerer som et statistisk bevis for en generell påstand.",
+            "Den gir en uttømmende forklaring av institusjonens historie."
+          ],
+          "explanation": "En konkret observasjon kan få etisk betydning gjennom fortellerens refleksjon."
+        },
+        {
+          "id": "fordypning-A37-2",
+          "prompt": "Et essay inneholder en observert gest og en antakelse om en annens motiv. Hva bør forfatteren gjøre?",
+          "correct": "Skille den observerte gesten fra fortellerens tolkning av den.",
+          "distractors": [
+            "Skrive antakelsen som sikker indre monolog.",
+            "Behandle den egne reaksjonen som dokumentasjon på motivet.",
+            "Fjerne all observasjon og beholde motivforklaringen."
+          ],
+          "explanation": "Observasjon og tolkning har forskjellig dokumentasjonsstatus."
+        },
+        {
+          "id": "fordypning-A37-3",
+          "prompt": "Hva kan sluttens kontrast tilføre et reflekterende essay?",
+          "correct": "Den kan gjøre spenningen mellom erkjennelse og praksis tydelig uten å gjenta en ferdig moral.",
+          "distractors": [
+            "Den skal alltid bevise at alle deltakerne har samme oppfatning.",
+            "Den opphever de tidligere observasjonene.",
+            "Den bør alltid innføre en ny og uavhengig hovedpåstand."
+          ],
+          "explanation": "Kontrasten viderefører essayets spørsmål."
+        }
+      ]
+    }
+  },
+  "A38": {
+    "id": "A38",
+    "method": "Forklaringsgrenseprøven",
+    "exercise": "Skriv to versjoner av en fiktiv hendelse: én med overforklart motiv, én der handlingsforløpet bærer to plausible lesninger. Lag deretter en sakprosaversjon med klart skille mellom observasjon og attribuert forklaring.",
+    "source": "fordypning/pulje-07.md",
+    "test": {
+      "id": "fordypning-A38",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A38-1",
+          "prompt": "Hva skiller forklaringsgrenseprøven fra et generelt forbud mot forklaring?",
+          "correct": "Den fjerner påtvungne tolkninger, men beholder nødvendig kontekst og dokumenterte forbindelser.",
+          "distractors": [
+            "Den fjerner all årsaksanalyse også der belegget er sikkert.",
+            "Den gjør alle mulige motiver like godt dokumentert.",
+            "Den behandler uklarhet som et mål i seg selv."
+          ],
+          "explanation": "Tolkningens åpenhet må ikke gå på bekostning av forståelse."
+        },
+        {
+          "id": "fordypning-A38-2",
+          "prompt": "To plausible motiver kan forklare en historisk handling, men kildene avgjør ikke mellom dem. Hva er best?",
+          "correct": "Beskriv handlingen presist og avgrens eventuelle motivtolkninger.",
+          "distractors": [
+            "Velg det mest dramatiske motivet som faktum.",
+            "Slå sammen motivene til én sikker forklaring.",
+            "Fjern den dokumenterte handlingen fra teksten."
+          ],
+          "explanation": "Det dokumenterte forløpet kan stå uten sikker motivforklaring."
+        },
+        {
+          "id": "fordypning-A38-3",
+          "prompt": "Hvilken status har Benjamins skille mellom fortelling og informasjon?",
+          "correct": "En teoretisk og kulturhistorisk argumentasjon som kan prøves i redaksjonell praksis.",
+          "distractors": [
+            "En målt universell effekt av alle informasjonsformater.",
+            "Et bevis for at nyheter aldri bør forklare hendelser.",
+            "En kvantitativ studie av lesernes hukommelse."
+          ],
+          "explanation": "Teoretiske begreper må skilles fra empiriske resultater."
+        }
+      ]
+    }
+  },
+  "A39": {
+    "id": "A39",
+    "method": "Observasjonsdagboken",
+    "exercise": "Velg fem faktiske detaljer fra en kjent situasjon. Skriv et essay på 400–600 ord der én detalj utvikler et spørsmål du ikke hadde formulert på forhånd. Marker og revider overgangen fra erfaring til bredere påstand.",
+    "source": "fordypning/pulje-07.md",
+    "test": {
+      "id": "fordypning-A39",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A39-1",
+          "prompt": "Hva er funksjonen til de konkrete inntrykkene i den undersøkte passasjen?",
+          "correct": "De viser hvordan oppmerksomhet kan gi utgangspunkt for undersøkende skriving.",
+          "distractors": [
+            "De beviser at abstrakt tenkning alltid er unyttig.",
+            "De gir statistisk dekning for alle studenters opplevelser.",
+            "De utgjør en ferdig universell skriveteknikk."
+          ],
+          "explanation": "Selvbeskrivelsen kan inspirere en metode uten å bli en universell regel."
+        },
+        {
+          "id": "fordypning-A39-2",
+          "prompt": "En detalj i observasjonsdagboken fremkaller en mulig samfunnskritisk tolkning. Hva bør gjøres?",
+          "correct": "Formuler tolkningen som et spørsmål og undersøk hvilket belegg en bredere påstand trenger.",
+          "distractors": [
+            "Gjør assosiasjonen til et etablert faktum.",
+            "Slett detaljen fordi den ikke var del av den første tesen.",
+            "Gi den egne opplevelsen status som representativ undersøkelse."
+          ],
+          "explanation": "Et utforskende utkast kan utvikle et spørsmål, men belegg avgjør faktapåstandens rekkevidde."
+        },
+        {
+          "id": "fordypning-A39-3",
+          "prompt": "Hva skiller undersøkende essayarbeid fra bare å illustrere en ferdig tese?",
+          "correct": "Utkastet kan endre eller avgrense den første tanken når observasjoner og motbelegg undersøkes.",
+          "distractors": [
+            "Alle detaljer velges for å bekrefte den opprinnelige konklusjonen.",
+            "Forfatteren trenger ikke revidere egne påstander.",
+            "Enhver usikker slutning må gjøres kategorisk."
+          ],
+          "explanation": "Skriving kan fungere som tankearbeid og revisjon."
         }
       ]
     }
