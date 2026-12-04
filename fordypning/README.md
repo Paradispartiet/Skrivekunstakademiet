@@ -15,10 +15,24 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 [Les studiene, øvelsene og anvendelsene](pulje-01.md).
 
+## Pulje 2 – kontrast, undersøkelse og forklaring
+
+| Studie | Materiale | Omfang |
+|---|---|---|
+| A07 | Kielland, Gift | Kapittel I–II, utdrag |
+| A08 | Skram, Karens jul | Åpning, samtale og avslutning |
+| A09 | Montaigne, Om erfaring | Bok III, kapittel XIII, åpning |
+| A10 | Cicero, Pro Archia | §§ 1–3 |
+| A11 | Thukydid | I.20–23 |
+| A12 | PFU 26-158 | Utvalgets vurdering 25.11.2026 |
+| A13 | PFU 26-204 | Utvalgets vurdering 25.11.2026 |
+
+[Les studiene, øvelsene og metodene M07–M13](pulje-02.md).
+
 ## Forskningsstandard
 
 Hver studie angir kilde, avgrenset materiale, observasjon, analyse, overførbar metode og begrensning. Statusen «utdrag undersøkt» gjelder bare den angitte passasjen, ikke hele verket. Kataloganalyse er ikke det samme som selvstendig bildeanalyse. Oppgi utgave og delnummer, side eller avsnitt når tilgjengelig. Skill kildens argument fra akademiets tolkning.
 
 En metode kan prøves i en undervisningsøvelse uten å bli en bindende redaksjonell regel. Dokumentarisk tekst skal ikke endre fakta for å passe en litterær modell.
 
-Neste pulje: utvalgte tekster av Kielland og Skram, essayistisk komposisjon, klassisk retorikk og dokumentert presseetisk praksis. Kandidatene er foreløpige.
+Neste pulje: selvstendig bildeanalyse, novellekomposisjon, moderne historiefaglig metode og kontrasterende PFU-fellelser. Kandidatene er foreløpige.
