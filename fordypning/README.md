@@ -42,6 +42,18 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 [Les studiene, øvelsene og metodene M14–M19](pulje-03.md).
 
+## Pulje 4 – perspektiv, virkning og kildeidentitet
+
+| Studie | Materiale | Omfang |
+|---|---|---|
+| A20 | Jane Austen, Emma | Box Hill-episodens avslutning, utdrag |
+| A21 | Poe, The Philosophy of Composition | Refreng og tonekontrast, utdrag |
+| A22 | Magna Carta | Klausul 39 og historisk kommentar til klausul 40 |
+| A23 | Daumier, Rue Transnonain | Museumskataloger; direkte bildeanalyse gjenstår |
+| A24 | Norsk Presseforbund, VVP 3.2 | Bestemmelse og veiledning |
+
+[Les studiene, øvelsene og metodene M20–M24](pulje-04.md).
+
 ## Forskningsstandard
 
 Hver studie angir kilde, avgrenset materiale, observasjon, analyse, overførbar metode og begrensning. Statusen «utdrag undersøkt» gjelder bare den angitte passasjen, ikke hele verket. Kataloganalyse er ikke det samme som selvstendig bildeanalyse. Oppgi utgave og delnummer, side eller avsnitt når tilgjengelig. Skill kildens argument fra akademiets tolkning.
