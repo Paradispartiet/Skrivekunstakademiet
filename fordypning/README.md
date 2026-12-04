@@ -126,10 +126,46 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 [Les studiene, øvelsene og metodene M50–M54](pulje-10.md).
 
+## Pulje 11 – argumentasjonskritikk og intellektuell redelighet
+
+| Studie | Faggrunnlag | Omfang |
+|---|---|---|
+| A55 | Mill, On Liberty | Kapittel II, avgrenset primærtekst |
+| A56 | Popper, Science as Falsification | Primærtekstutdrag og faglig supplement |
+| A57 | Habermas, diskursteori | Faglig introduksjon |
+| A58 | Walton, argumentasjonsskjemaer | Fagintroduksjon og gjengitt skjema |
+| A59 | Van Eemeren og Grootendorst, pragma-dialektikk | Faglige introduksjoner |
+
+[Les studiene, øvelsene og metodene M55–M59](pulje-11.md).
+
+## Pulje 12 – vitenskapelig metode og kunnskapskontroll
+
+| Studie | Faggrunnlag | Omfang |
+|---|---|---|
+| A60 | Peirce, The Fixation of Belief | Avsnitt IV–V |
+| A61 | Dewey, How We Think | Kapittel VI, refleksjonens fem ledd |
+| A62 | Hempel, vitenskapelig forklaring | Faglig introduksjon |
+| A63 | Kuhn, vitenskapelige rammer og endring | Faglig introduksjon |
+| A64 | Merton, The Normative Structure of Science | Primærtekstutdrag og faglig supplement |
+
+[Les studiene, øvelsene og metodene M60–M64](pulje-12.md).
+
+## Pulje 13 – redaksjonell dokumentasjon og etterprøvbarhet
+
+| Studie | Faggrunnlag | Omfang |
+|---|---|---|
+| A65 | Reuters, Standards and Values | Attribusjon og uavhengighet |
+| A66 | IFCN, Code of Principles | Kilde- og metodetransparens |
+| A67 | Office for Statistics Regulation | Kontekst, statistikk og åpenhet |
+| A68 | The Journalist’s Resource | Studiedesign og årsaksspråk |
+| A69 | Society of Professional Journalists | Rettelser og ansvar |
+
+[Les studiene, øvelsene og metodene M65–M69](pulje-13.md).
+
 ## Forskningsstandard
 
 Hver studie angir kilde, avgrenset materiale, observasjon, analyse, overførbar metode og begrensning. Statusen «utdrag undersøkt» gjelder bare den angitte passasjen, ikke hele verket. Kataloganalyse er ikke det samme som selvstendig bildeanalyse. Oppgi utgave og delnummer, side eller avsnitt når tilgjengelig. Skill kildens argument fra akademiets tolkning.
 
 En metode kan prøves i en undervisningsøvelse uten å bli en bindende redaksjonell regel. Dokumentarisk tekst skal ikke endre fakta for å passe en litterær modell.
 
-Neste pulje: praktisk anvendelse av metodebanken på originale øvelsestekster og prosjektspesifikke sjangermaler, deretter videre nærlesning. Kandidatene er foreløpige.
+Videre arbeid: utvide metodestudiene med selvstendig nærlesning der sekundærkilder er brukt, forbedre distraktorer og praktisk vurdering, og anvende metodene i dokumenterte prosjektverksteder.
