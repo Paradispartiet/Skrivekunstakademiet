@@ -69,3 +69,7 @@ Eksamen har en separat bank på 45 sammensatte anvendelsescase (ni per fag, tre 
 ## Fordypning – pulje 4
 
 Fem kildebaserte studier A20–A24 med metoder M20–M24, fem praktiske arbeider og 15 nye spørsmål inngår i et separat sjette fordypningskurs, Avansert verk- og kildeanalyse. Originalkildene er lenket fra pulje-04.md. A23 er katalogbasert, ikke selvstendig bildeanalyse. De fem tidligere kursenes krav og ID-er er uendret. Totalt 24 fordypningsstudier, 72 fordypningsspørsmål og 417 spørsmål i alle banker. Interne fordypningsbevis følger samme prøve- og arbeidskrav som før. Faglig sluttkontroll og nettlesertest gjenstår.
+
+## Fordypning – pulje 5
+
+Fem nye avgrensede nærlesninger A25–A29 og metoder M25–M29 inngår i det separate sjuende fordypningskurset Psykologisk fortellerkunst og historisk forankring. Primærtekstpassasjer er undersøkt i engelsk oversettelse for Dostojevskij, tysk tekst for Kafka, fransk tekst for Flaubert og tekstkritiske norske utgaver for Hamsun og Undset. Fem praktiske arbeider og 15 flervalgsspørsmål følger de eksisterende kravene: utkast, revisjon, begrunnelse og egenrapportert gjennomføring samt 3/3 riktige per trinn. Tidligere seks fordypningskurs og prøveversjoner er uendret. Totalt 29 fordypningsstudier, 87 fordypningsspørsmål og 432 spørsmål i alle banker. Undsets roman er ikke selvstendig historisk belegg; ingen fullstendig verklesning eller faglig ekstern godkjenning hevdes. Nettlesertest og publisering gjenstår.
