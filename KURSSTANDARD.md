@@ -38,3 +38,7 @@ Skrivekunstakademiet: fem studieløp, 15 trinnprøver, 75 spørsmål, 15 mulige 
 ## Tillegg – prøvebank v2
 
 Hvert trinn skal ha varierte prøveutvalg med balansert dekning av de faglige emnene. I Skrivekunstakademiets pilot er det 150 spørsmål fordelt på 15 banker, fem emnepar per bank, fem spørsmål per forsøk og minst tre situasjonsbaserte anvendelsesoppgaver. Dette er en implementert pilotmodell, ikke et krav om identisk antall spørsmål i alle andre kurs. Nye forsøk skal ikke bare endre rekkefølge; sørg for nye spørsmålsutvalg. Resultatversjonering skal bevare tidligere resultater og skille dem fra kravene i nye prøveversjoner. Gi målrettet repetisjon via kapittelreferanser. Ved mer omfattende kurs må antall spørsmål, læringsmåldekning og vurderingskrav tilpasses fagets omfang og risiko.
+
+## Tillegg – kapitteldekning og samlet eksamen
+
+Et kurs skal ha dokumentert dekning av obligatoriske kapitler og læringsmål. Når fagomfanget tilsier det, skal alle fagets trinn dekkes av en avsluttende eksamen i tillegg til de gradvise prøvene. Ved tverrfaglig kompetansebevis må en høy totalscore ikke alene kompensere for utilstrekkelig forståelse i ett obligatorisk fag. Skrivekunstakademiets v3-pilot har 300 spørsmål og 77 dekkede kapitler. Hver trinnprøve dekker alle sine kapitler, mens samlet eksamen består av 15 anvendelsesspørsmål fra de fem fagene og krever minst 12/15 samlet samt minst 2/3 i hvert fag. Andre kurs må tilpasse prøveomfang og fagkrav til egne læringsmål. Interne egenrapporterte bevis er ikke formelt akkreditert.
