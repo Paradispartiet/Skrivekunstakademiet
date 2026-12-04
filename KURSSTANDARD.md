@@ -1,0 +1,36 @@
+# Felles kursstandard – obligatorisk læring, prøver og gradvis sertifisering
+
+Beslutning 4. desember 2026: Alle våre kurs og læringsplattformer skal inneholde flervalgstester og gradvis sertifisering. Standarden er felles for nåværende og fremtidige kurs, uavhengig av fag og prosjekt. Dette dokumentet er første versjon av standarden; overføring til andre repositorier må gjøres eksplisitt. Ingen eksisterende kurskrav eller faglige kvalitetsporter oppheves.
+
+## Læringsstruktur
+
+1. Definer læringsmål, forventede forkunnskaper og vurderbare kompetanser.
+2. Del kurset i sammenhengende nivåer/trinn med undervisning, eksempler og praktisk anvendelse.
+3. Avslutt hvert obligatorisk trinn med en flervalgstest. Ingen automatisk godkjenning bare fordi et kapittel er åpnet.
+4. Tildel kompetansemerke når trinnets læringsaktiviteter og prøvekrav, samt tidligere obligatoriske trinn, er gjennomført.
+5. Krev samtlige obligatoriske merker og eventuell avsluttende oppgave før internt kursbevis. Praktiske ferdigheter skal vurderes gjennom praktisk arbeid i tillegg til flervalg.
+6. Angi tydelig om kursbeviset er selvrapportert, automatisk vurdert, faglig vurdert eller eksternt akkreditert. Ikke antyd akkreditering uten grunnlag.
+
+## Prøvedesign
+
+- Hvert spørsmål knyttes til et læringsmål og kan besvares ut fra gjennomgått undervisning.
+- Bruk fire alternativer med ett entydig riktig svar som hovedregel; lag plausible distraktorer som avspeiler reelle faglige misforståelser.
+- Test forståelse og anvendelse, ikke unødvendig memorering av årstall eller ordlyd.
+- Standard beståttgrense i første versjon er 80 %. Et fag kan ha strengere begrunnede krav, særlig ved kritiske kompetanser. Eksisterende krav, eksempelvis feilfri quiz for History Go-kort, beholdes.
+- Vis begrunnelse etter levert prøve. Tillat nye forsøk. Stokk spørsmål og alternativer, og bygg parallelle spørsmålsbanker etter hvert slik at bestått ikke bare betyr gjenkjenning.
+- Versjoner spørsmål og prøver, med stabile ID-er, læringsmål, fasit, forklaring og faglig kildegrunnlag. Registrer resultat, forsøk og prøveversjon.
+- Merk pilotbanker som utkast frem til faglig kontroll. Ikke bruk en liten fast øvingsbank som belegg for høyinnsatssertifisering.
+
+## Progresjon og kompetansebevis
+
+Vis studenten hvilke krav som er oppfylt, hva som gjenstår, resultatet på trinnprøven og opptjente merker. Tilgang til fagstoff skal ikke unødig låses; sertifisering krever dokumentert progresjon. Integritetsnivå og eventuell vurdering av praktiske arbeider må svare til formålet.
+
+Lokal lagring og egenrapportering er tilstrekkelig for en første selvstudieplattform, men kan ikke gi uavhengig verifiserbare sertifikater. Ved formell kompetansevurdering kreves egnet identitets-, vurderings- og resultatforvaltning.
+
+## Produksjonsport
+
+Før et kurs anses ferdig: kontroller dekning av læringsmål, prøve per trinn, faglig fasit, progresjonsregler, tilbakemelding, tilgjengelighet, håndtering av nye forsøk og kursbevisets faktiske status. Kontroller at studieprogresjon og eksisterende data bevares ved revisjon. Bruk prosjektets risikobaserte kontrollstandard og unngå dupliserte fulltester.
+
+## Første anvendelse
+
+Skrivekunstakademiet: fem studieløp, 15 trinnprøver, 75 spørsmål, 15 mulige kompetansemerker og fem avsluttende arbeider. Første versjon har intern lokal egenrapportert kursfullføring, ikke formell sertifisering. Spørsmålsbanken skal utvides og faglig gjennomgås.
