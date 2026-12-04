@@ -13,7 +13,7 @@ function studyIndex(){
  const root=el("section");heading(root,"Fra grunnkurs til selvstendig arbeid","Studieløp","Tre trinn per fag. Les, øv og bestå flervalgstesten. Avslutt med et selvstendig arbeid.");
  const grid=el("div",undefined,"grid");
  for(const plan of studyPlans){const c=courses.find(x=>x.id===plan.fag);const n=plan.stages.filter((_,i)=>earned(c,plan,i)).length;grid.append(add(el("article",undefined,"course"),el("div","3 trinn · "+c.count+" kapitler","eyebrow"),el("h2",c.title),el("p",plan.project.title+" som avsluttende arbeid."),el("p",n+" av 3 kompetansemerker · "+(courseComplete(c,plan)?"Internt kursbevis opptjent":"Kursbevis gjenstår"),"meta"),link("Åpne studieløpet","#studier/"+c.id,"button secondary")));}
- root.append(grid,link("Åpne skriveporteføljen","#portefolje"));return root;
+ root.append(grid,examSummary(),link("Åpne skriveporteføljen","#portefolje"));return root;
 }
 async function studyView(id){
  const c=courses.find(x=>x.id===id),plan=studyPlans.find(x=>x.fag===id);if(!c||!plan)throw Error("Studieløpet finnes ikke.");
@@ -27,22 +27,33 @@ async function studyView(id){
  const p=state.projects[id];root.append(add(el("section",undefined,"panel study-stage"),el("div","Avsluttende arbeid","eyebrow"),el("h2",plan.project.title),el("p",plan.project.brief),link("Arbeid med prosjektet","#prosjekt/"+id,"button"),el("p",courseComplete(c,plan)?"Internt kursbevis opptjent":"Kursbevis krever tre kompetansemerker og gjennomført avsluttende arbeid.","meta")));return root;
 }
 function shuffle(xs){const a=xs.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
-// Choose one item per topic. At least three applied items; consecutive submitted
-// attempts cannot use the identical set. All alternatives are shuffled separately.
+// Stratified chapter coverage, at least minApplied applied questions.
 function selectAttempt(test,previous=[]){
- const topics=shuffle([...new Set(test.questions.map(q=>q.topic))]);
- const selected=topics.map((topic,i)=>{
-  const group=test.questions.filter(q=>q.topic===topic);
-  const pool=i<test.minApplied?group.filter(q=>q.kind==="anvendelse"):group;
-  return shuffle(pool)[0];
- });
+ const chapters=shuffle([...new Set(test.questions.map(q=>q.chapter))]);
+ const selected=chapters.map(ch=>shuffle(test.questions.filter(q=>q.chapter===ch&&q.kind==="anvendelse"))[0]);
+ if(selected.some(q=>!q))throw Error("Manglende anvendelsesspørsmål");
+ const has=q=>selected.some(x=>x.id===q.id);
+ while(selected.length<test.attemptSize){
+  const q=shuffle(test.questions.filter(q=>!has(q)&&q.kind==="anvendelse"))[0];
+  if(!q)throw Error("For liten prøvebank");
+  selected.push(q);
+ }
+ // Allow a varying number of foundation questions without weakening the minimum.
+ const targets=shuffle(selected.map((_,i)=>i));
+ const maxFoundation=test.attemptSize-test.minApplied;
+ const foundationCount=Math.floor(Math.random()*(maxFoundation+1));
+ let changed=0;
+ for(const i of targets){
+  if(changed>=foundationCount)break;
+  const alt=shuffle(test.questions.filter(q=>q.chapter===selected[i].chapter&&q.kind==="grunnlag"&&!has(q)))[0];
+  if(alt){selected[i]=alt;changed++;}
+ }
  const prev=new Set(Array.isArray(previous)?previous:[]);
  if(selected.length===prev.size&&selected.every(q=>prev.has(q.id))){
   const applied=selected.filter(q=>q.kind==="anvendelse").length;
-  const eligible=selected.map((q,i)=>({q,i})).filter(({q})=>q.kind!=="anvendelse"||applied>test.minApplied);
-  const swap=shuffle(eligible)[0];
-  if(!swap)throw Error("Prøvebanken mangler en alternativ kombinasjon.");
-  selected[swap.i]=test.questions.find(q=>q.topic===swap.q.topic&&q.id!==swap.q.id);
+  const swaps=selected.flatMap((old,i)=>test.questions.filter(q=>q.chapter===old.chapter&&!has(q)&&applied-(old.kind==="anvendelse"?1:0)+(q.kind==="anvendelse"?1:0)>=test.minApplied).map(q=>({i,q})));
+  if(!swaps.length)throw Error("Prøvebanken mangler alternativt utvalg.");
+  const swap=shuffle(swaps)[0];selected[swap.i]=swap.q;
  }
  return shuffle(selected);
 }
@@ -57,7 +68,7 @@ function recordAttempt(test,score,qs){
 }
 function testView(id,n){
  const c=courses.find(x=>x.id===id),plan=studyPlans.find(x=>x.fag===id),i=n-1,test=courseTests[id]?.[i];if(!c||!plan||!test)throw Error("Trinnprøven finnes ikke.");
- const status=stageStatus(c,plan.stages[i]),root=el("section",undefined,"reading");root.append(link("Tilbake til studieløpet","#studier/"+id));heading(root,"Trinnprøve "+n,plan.stages[i].title,test.attemptSize+" spørsmål fra "+test.questions.length+" i banken · Minst "+test.minApplied+" anvendelsesoppgaver · Bestått ved "+PASS_PERCENT+" % riktige.");
+ const status=stageStatus(c,plan.stages[i]),root=el("section",undefined,"reading");root.append(link("Tilbake til studieløpet","#studier/"+id));heading(root,"Trinnprøve "+n,plan.stages[i].title,test.attemptSize+" spørsmål fra "+test.questions.length+" i banken · Alle kapitler dekket · Minst "+test.minApplied+" anvendelsesoppgaver · Bestått ved "+Math.ceil(test.attemptSize*PASS_PERCENT/100)+"/"+test.attemptSize+" riktige.");
  if(status.done!==status.total||(i>0&&!earned(c,plan,i-1))){root.append(el("p","Fullfør læringsaktivitetene og eventuelle foregående trinn først."));return root;}
  const previous=state.tests[test.id]?.version===test.version?state.tests[test.id].lastIds:[];const qs=selectAttempt(test,previous),answers=new Map(),form=el("form"),feedback=el("section",undefined,"panel"),fields=[];feedback.hidden=true;
  qs.forEach((q,k)=>{const f=el("fieldset",undefined,"quiz-question");f.append(el("legend",(k+1)+". "+q.prompt));shuffle([q.correct,...q.distractors]).forEach((option,j)=>{const input=el("input");input.type="radio";input.name=q.id;input.id="q-"+k+"-"+j;input.value=option;input.required=true;input.addEventListener("change",()=>answers.set(q.id,option));const label=el("label");label.htmlFor=input.id;label.append(input,document.createTextNode(" "+option));f.append(label);});fields.push(f);form.append(f);});
@@ -85,5 +96,5 @@ function projectView(id){
 function portfolioView(){
  const root=el("section");heading(root,"Mine arbeider","Skriveportefølje","Avsluttende arbeider, kompetansemerker og interne kursbevis. Opplysningene er lokale og ikke uavhengig verifisert.");
  for(const plan of studyPlans){const c=courses.find(x=>x.id===plan.fag),p=state.projects[c.id],n=plan.stages.filter((_,i)=>earned(c,plan,i)).length;const panel=el("section",undefined,"panel study-stage");panel.append(el("h2",c.title),el("p",n+"/3 kompetansemerker · "+(courseComplete(c,plan)?"Internt kursbevis opptjent":"Kursbevis gjenstår")),el("p",p?.title||plan.project.title),link("Åpne avsluttende arbeid","#prosjekt/"+c.id,"button secondary"));if(courseComplete(c,plan))panel.append(el("p","Gjennomføringsbevis for selvstudium. Ikke formell akkreditering eller dokumentasjon av ekstern vurdering.","meta"));root.append(panel);}
- root.append(link("Min side – eksporter alle arbeider","#min-side"));return root;
+ root.append(examSummary(),link("Min side – eksporter alle arbeider","#min-side"));return root;
 }
