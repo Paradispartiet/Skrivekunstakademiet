@@ -218,9 +218,27 @@ const deepStudies = {
             "Gjør kronologien fiktiv uten merking."
           ],
           "explanation": "Dokumentarisk prosa kan ikke ofre sannhet for kompositorisk enhet."
+        },
+        {
+          "id": "fordypning-A01-4",
+          "prompt": "En ny, sikker opplysning viser at lagerdrift fortsatte etter verkstedets åpning. Hva bør revideres?",
+          "correct": "Fremstill overlappende bruk dersom den er relevant, heller enn å tvinge hendelsene inn i adskilte faser.",
+          "distractors": [
+            "Behold de adskilte fasene og nevn overlappen bare i kildelisten.",
+            "Flytt verkstedets åpning til lagerdriftens sluttdato.",
+            "Utelat begge funksjonene for å unngå kompleksitet."
+          ],
+          "explanation": "Kompositorisk enhet må tåle relevante dokumenterte moteksempler."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Begrunn utvalg av hendelser",
+      "plasser tidsrekkefølgen presist",
+      "skill årsak fra kronologi"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A02": {
     "id": "A02",
@@ -264,9 +282,27 @@ const deepStudies = {
             "Endre tidspunktet for en hendelse for å øke spenningen."
           ],
           "explanation": "Fortellergrepet må respektere dokumentasjonen."
+        },
+        {
+          "id": "fordypning-A02-4",
+          "prompt": "I en scene fjerner en ny opplysning hindringen, men karakterene fortsetter å krangle. Hvordan får dette en kompositorisk funksjon?",
+          "correct": "La krangelen synliggjøre en motsetning som hindringen tidligere skjulte.",
+          "distractors": [
+            "La karakterene repetere den nå løste hindringen uten ny betydning.",
+            "Legg inn en ny tilfeldig hindring før de rekker å reagere.",
+            "Oppsummer konflikten med en generell moralsk kommentar."
+          ],
+          "explanation": "Konsekvensvendingen må endre forståelsen, ikke bare forlenge scenen."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Etabler den ytre konflikten",
+      "la en ny opplysning avdekke en annen motsetning",
+      "fjern overforklarende dialog"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A03": {
     "id": "A03",
@@ -310,9 +346,27 @@ const deepStudies = {
             "En oversettelse avgjør automatisk hva som skjedde."
           ],
           "explanation": "Studien overfører et redaksjonelt prinsipp, ikke antikk metode som full moderne standard."
+        },
+        {
+          "id": "fordypning-A03-4",
+          "prompt": "Begge lokalbøkene viser seg å bygge på samme udaterte notat. Hva endres?",
+          "correct": "Kildenes uavhengighet svekkes, og notatets opphav og betydning må undersøkes.",
+          "distractors": [
+            "Det eldste boktrykket blir automatisk fasit.",
+            "De to datoene kan nå slås sammen til et sikkert intervall.",
+            "Ombyggingsprotokollen fastslår oppføringsåret indirekte."
+          ],
+          "explanation": "Kildekonflikt og kildeavhengighet krever hver sin kontroll."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Registrer begge kildeutsagn",
+      "avgrens protokollens belegg",
+      "unngå konstruert datering"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A04": {
     "id": "A04",
@@ -356,9 +410,27 @@ const deepStudies = {
             "Behold uttrykket, men fjern alle presise enheter."
           ],
           "explanation": "Språkrevisjon skal bevare nødvendige faglige forskjeller."
+        },
+        {
+          "id": "fordypning-A04-4",
+          "prompt": "En tekst sier at en trapp har fått universell utforming etter en mindre ombygging. Hva bør kontrolleres?",
+          "correct": "Om tiltaket faktisk oppfyller det faglige begrepet, eller om teksten bør beskrive den konkrete endringen.",
+          "distractors": [
+            "Om universell utforming kan erstattes med et positivt adjektiv.",
+            "Om setningen kan forkortes uten å undersøke begrepet.",
+            "Om uttrykket er vanlig i andre kommunale tekster."
+          ],
+          "explanation": "Konkretisering innebærer også korrekt bruk av fagbegreper."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Bevar alle oppgitte fakta",
+      "navngi aktør og handling der kjent",
+      "behold relevante måleenheter"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A05": {
     "id": "A05",
@@ -402,9 +474,27 @@ const deepStudies = {
             "Gi alle gjenstander vilkårlige etiketter."
           ],
           "explanation": "Metoden overfører et prinsipp, ikke et ferdig bilde."
+        },
+        {
+          "id": "fordypning-A05-4",
+          "prompt": "En illustrasjon av et komplisert system har ti symboler, men leseren ser ingen forbindelse. Hva er beste revisjon?",
+          "correct": "Organiser to eller tre detaljer rundt én synlig handling eller motsetning.",
+          "distractors": [
+            "Behold alle symbolene og gi hvert en større etikett.",
+            "Velg mer dramatisk fargepalett uten å endre motivet.",
+            "Gjør hver detalj like fremtredende."
+          ],
+          "explanation": "Visuell argumentasjon trenger hierarki og sammenheng."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Utform en lesbar visuell motsetning",
+      "bruk relevante gjenstander",
+      "unngå udokumenterte personbeskyldninger"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A06": {
     "id": "A06",
@@ -448,9 +538,27 @@ const deepStudies = {
             "Alle fortrolige kontaktopplysninger i offentlig kode."
           ],
           "explanation": "Kartet gjør de presseetiske kontrollbehovene konkrete."
+        },
+        {
+          "id": "fordypning-A06-4",
+          "prompt": "En kommentar bruker et spørsmålstegn etter en sterk faktisk beskyldning. Hva følger?",
+          "correct": "Vurder innholdet og virkningen i kontekst; spørsmålstegn opphever ikke kontrollbehovet.",
+          "distractors": [
+            "Spørsmålstegnet gjør utsagnet til en ren mening.",
+            "Det er nok å merke teksten som kommentar.",
+            "Imøtegåelse kan alltid utsettes til etter publisering."
+          ],
+          "explanation": "Formell tegnsetting avgjør ikke påstandens faktiske innhold."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Klassifiser ordlyden i kontekst",
+      "angi dokumentasjonsbehov",
+      "planlegg konkret imøtegåelse"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A07": {
     "id": "A07",
@@ -494,9 +602,27 @@ const deepStudies = {
             "At en roman kan undersøkes kompositorisk."
           ],
           "explanation": "Litterær fremstilling er ikke automatisk representativ historisk statistikk."
+        },
+        {
+          "id": "fordypning-A07-4",
+          "prompt": "En skole belønner rask innlevering, men testen måler også forståelse. Hva kreves før teksten kritiserer systemet som ensidig?",
+          "correct": "Undersøk begge målene og deres faktiske betydning for belønningen.",
+          "distractors": [
+            "Utelat forståelsestesten fordi den svekker ironien.",
+            "Bruk en fiktiv elevscene som dokumentasjon.",
+            "Anta at fart og forståelse alltid står i motsetning."
+          ],
+          "explanation": "Ironisk kontrast i dokumentarisk tekst må være faktuelt dekkende."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Gjør målestokken synlig",
+      "vis en relevant kontrast gjennom handling",
+      "marker dokumentasjonskrav ved sakprosabruk"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A08": {
     "id": "A08",
@@ -540,9 +666,27 @@ const deepStudies = {
             "Tilskriv historiske personer følelser uten kilder."
           ],
           "explanation": "Dokumentarisk miljø må være belagt."
+        },
+        {
+          "id": "fordypning-A08-4",
+          "prompt": "En dør beskrives inngående, men påvirker verken orientering, handling eller motiv. Hva bør vurderes?",
+          "correct": "Om detaljmengden tjener en annen tydelig litterær funksjon, eller bør reduseres.",
+          "distractors": [
+            "Om alle dører i fiksjon bør være symboler.",
+            "Om dørens farge kan gis en historisk årsaksrolle.",
+            "Om beskrivelsen bør beholdes fordi den er presis."
+          ],
+          "explanation": "Funksjonelt miljø handler om relevans, ikke et krav om at alle detaljer har samme funksjon."
         }
       ]
-    }
+    },
+    "criteria": [
+      "La miljøet påvirke valget",
+      "gjenta en detalj med ny funksjon",
+      "fjern irrelevant stemningsforklaring"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A09": {
     "id": "A09",
@@ -586,9 +730,27 @@ const deepStudies = {
             "Ingen ting; analogien beviser begge forhold."
           ],
           "explanation": "Illustrasjon er ikke i seg selv empirisk bevis."
+        },
+        {
+          "id": "fordypning-A09-4",
+          "prompt": "Tre eksempler støtter tesen, men alle er valgt fra samme situasjonstype. Hva er mest faglig nyttig?",
+          "correct": "Prøv et relevant tilfelle der regelen har en annen funksjon, og vurder om tesen må avgrenses.",
+          "distractors": [
+            "Legg til flere eksempler fra nøyaktig samme situasjonstype.",
+            "Gjør tesen mer kategorisk fordi antallet eksempler øker.",
+            "Utelat mulige moteksempler til avslutningen."
+          ],
+          "explanation": "Et prøvende essay kan vinne presisjon ved å møte relevant motstand."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Formuler et gjennomgående spørsmål",
+      "la et moteksempel utfordre tesen",
+      "skill illustrasjon fra faktabevis"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A10": {
     "id": "A10",
@@ -632,9 +794,27 @@ const deepStudies = {
             "Mottakerens interesser."
           ],
           "explanation": "Situert formtilpasning skal ikke fordreie fakta."
+        },
+        {
+          "id": "fordypning-A10-4",
+          "prompt": "Taleren har personlig erfaring med tiltaket, men ingen data om samlet effekt. Hvilken åpning er mest redelig?",
+          "correct": "Bruk erfaringen som avgrenset eksempel og oppgi hvilken effekt som fortsatt må undersøkes.",
+          "distractors": [
+            "Bruk erfaringen som anslag for alle brukere.",
+            "Fjern all omtale av tiltakets formål.",
+            "Gi fagutvalget en effektpåstand og brukerne bare erfaringen."
+          ],
+          "explanation": "Situert ethos kan etablere relevans uten å erstatte dokumentasjon."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Bevar felles faktagrunnlag",
+      "identifiser mottakerens behov",
+      "skill erfaring fra belegg"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A11": {
     "id": "A11",
@@ -678,9 +858,27 @@ const deepStudies = {
             "Gi alle antikke taler samme status som lydopptak."
           ],
           "explanation": "Den antikke praksisen overføres ikke ukritisk til moderne sakprosa."
+        },
+        {
+          "id": "fordypning-A11-4",
+          "prompt": "Et notat viser at omregulering ble diskutert før nedleggelsen. Hva dokumenterer det?",
+          "correct": "At en diskusjon fant sted; eventuell betydning for nedleggelsen krever mer belegg.",
+          "distractors": [
+            "At diskusjonen alene forårsaket nedleggelsen.",
+            "At eierens begrunnelse var usann.",
+            "At kommunen allerede hadde vedtatt omreguleringen."
+          ],
+          "explanation": "En ny opplysning kan endre hypotesen uten å avgjøre kausalitet."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Skill daterte hendelser og aktørbegrunnelse",
+      "prøv alternative mekanismer",
+      "skriv kun belagt årsak"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A12": {
     "id": "A12",
@@ -724,9 +922,27 @@ const deepStudies = {
             "At ny informasjon aldri kan kreve kontakt."
           ],
           "explanation": "Svarmuligheten må vurderes mot det som faktisk publiseres."
+        },
+        {
+          "id": "fordypning-A12-4",
+          "prompt": "Et svar forklarer en tallforskjell gjennom ulik periodisering. Hva bør gjøres?",
+          "correct": "Kontroller forklaringen mot dokumentene og revider den planlagte påstanden dersom den holder.",
+          "distractors": [
+            "Gjengi svaret uten å endre en påstand som nå kan være feil.",
+            "Avvis forklaringen fordi svarfristen er nær.",
+            "Gjør svarmuligheten til dokumentasjon på skyld."
+          ],
+          "explanation": "Imøtegåelse skal kunne påvirke fremstillingen, ikke bare være en formalitet."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Angi den konkrete påstanden",
+      "planlegg reell svarmulighet",
+      "loggfør hvordan svaret påvirker teksten"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A13": {
     "id": "A13",
@@ -770,9 +986,27 @@ const deepStudies = {
             "At etikk kan kreve undersøkelse av flere forhold."
           ],
           "explanation": "Et begrenset saksutvalg er ikke representativt for all praksis."
+        },
+        {
+          "id": "fordypning-A13-4",
+          "prompt": "Brødteksten omtaler kostnader ved tomgang, men tittelen sier «Leder påførte kommunen tap». Hva er riktig?",
+          "correct": "Vurder og korriger tittelen dersom den tilskriver en person en handling som teksten ikke underbygger.",
+          "distractors": [
+            "Behold tittelen fordi den bygger på ordet tap.",
+            "Gi bare referatet en mer presis kildehenvisning.",
+            "Vurder bare om lederens navn er riktig stavet."
+          ],
+          "explanation": "Tittelen kan endre påstandens faktiske innhold."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Analyser utsagn og tittel sammen",
+      "identifiser berørt part og handling",
+      "avklar ulikt kontrollbehov"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A14": {
     "id": "A14",
@@ -816,9 +1050,27 @@ const deepStudies = {
             "Forklar hele fremtiden for karakterene."
           ],
           "explanation": "Erkjennelsesbevegelsen kan prøves uten å lukke alle ytre konflikter."
+        },
+        {
+          "id": "fordypning-A14-4",
+          "prompt": "Slutten lar konflikten uløst og innfører plutselig et nytt motiv uten forberedelse. Hva bør prøves?",
+          "correct": "Om det nye motivet kan forankres i tidligere handling slik at avslutningen fullfører en erkjennelsesbevegelse.",
+          "distractors": [
+            "Om alle åpne slutter bør erstattes med lykkelig løsning.",
+            "Om motivet kan forklares i en løsrevet epilog.",
+            "Om den ytre konflikten bør gjøres irrelevant fra første avsnitt."
+          ],
+          "explanation": "En åpen slutt trenger kompositorisk forbindelse."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Etabler et praktisk problem",
+      "forbered en endret forståelse",
+      "la slutten bevare relevant åpenhet"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A15": {
     "id": "A15",
@@ -862,9 +1114,27 @@ const deepStudies = {
             "Erstatt intervju med fri fiksjon uten merking."
           ],
           "explanation": "Dokumentariske tanker og følelser krever belegg."
+        },
+        {
+          "id": "fordypning-A15-4",
+          "prompt": "Et indre tilbakeblikk tar over hele bussreisen og gjør tidspunktet uklart. Hva bør revideres?",
+          "correct": "Gi leseren en konkret overgang inn i minnet og et holdepunkt tilbake i reisen.",
+          "distractors": [
+            "Fjern alle indre tanker som bryter kronologien.",
+            "Sett alle setninger i kursiv uansett funksjon.",
+            "Forklar karakterens personlighet i en egen innledning."
+          ],
+          "explanation": "Perspektiv og tidsorientering kan forenes."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Forankre sanseinntrykk i scenen",
+      "gjør assosiasjonen gjenkjennelig",
+      "orienter leseren ved tidsskifte"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A16": {
     "id": "A16",
@@ -908,9 +1178,27 @@ const deepStudies = {
             "Om det nyeste nettstedet automatisk er sant."
           ],
           "explanation": "Sammenhold handler om kildeforbindelser, ikke antall lenker."
+        },
+        {
+          "id": "fordypning-A16-4",
+          "prompt": "En senere bok daterer åpningen til 1903, men viser ikke kilder. Hva bør undersøkes?",
+          "correct": "Om den omtaler samme åpning og om samtidige dokumenter kan avklare avviket.",
+          "distractors": [
+            "Velg boka fordi den er nyere enn avisen.",
+            "Velg 1903 fordi det ligger mellom de andre datoene.",
+            "Gjør tillatelsesdatoen til åpning for å unngå avvik."
+          ],
+          "explanation": "Sammenhold krever identiske hendelsesbegreper og kildekritikk."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Kontroller kildeopphav og kontekst",
+      "skill bygningsfaser",
+      "avgrens hva hver kilde dokumenterer"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A17": {
     "id": "A17",
@@ -954,9 +1242,27 @@ const deepStudies = {
             "Om kunstneren har brukt dyrest mulig materiale."
           ],
           "explanation": "Leserprøven undersøker visuell selvstendighet og lesbarhet."
+        },
+        {
+          "id": "fordypning-A17-4",
+          "prompt": "Et skisseforsøk viser at alle lesere ser hovedfiguren, men ingen forstår handlingen. Hva er neste grep?",
+          "correct": "Revider forholdet mellom hovedfigur og gjenstander før tittel eller detaljmengde økes.",
+          "distractors": [
+            "Gjør hovedfiguren enda større uten å endre forholdet.",
+            "Konkluder med at motivet er ferdig fordi figuren er synlig.",
+            "Gi hver gjenstand en forklarende plakat."
+          ],
+          "explanation": "Visuell oppmerksomhet er ikke det samme som forståelse av tesen."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Lag tre selvstendige komposisjoner",
+      "begrunn blikkbanen",
+      "prøv lesbarhet uten tittel"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A18": {
     "id": "A18",
@@ -1000,9 +1306,27 @@ const deepStudies = {
             "Alle senere versjoner vurderes alltid identisk."
           ],
           "explanation": "Publiseringer har egen status; presseetikk er ikke skyldavgjørelse."
+        },
+        {
+          "id": "fordypning-A18-4",
+          "prompt": "En notis har korrekt brødtekst, men delingsbildet omtaler den siktede som skyldig. Hva bør gjøres?",
+          "correct": "Korriger delingsbildet og kontroller alle visninger som gjengir rettslig status.",
+          "distractors": [
+            "Behold bildet fordi det ikke er del av brødteksten.",
+            "Fjern bare ordet siktet fra ingressen.",
+            "Vent med å korrigere til saken er avgjort."
+          ],
+          "explanation": "Riktig status må opprettholdes på alle publiseringsflater."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Angi dokumentert rettslig status",
+      "vurder samlet gjenkjennelighet",
+      "kontroller tittel og svarbehov"
+    ],
+    "model": "fordypning/losningsverksted-01-18.md",
+    "legacyRubric": true
   },
   "A19": {
     "id": "A19",
