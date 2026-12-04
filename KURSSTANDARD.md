@@ -56,3 +56,7 @@ Praktiske læringsløp kan suppleres med gjennomarbeidede eksempelbesvarelser. V
 ### Overgang ved utvidede krav
 
 Når en ny praktisk vurderingsrubrikk innføres for et eksisterende læringsløp, skal tidligere dokumentert oppfyllelse av den tidligere standarden ikke feilaktig merkes som vurdert etter den nye. Bevar gamle prøve-ID-er og versjoner når bare likeverdige nye oppgaver tilføyes og krav og mål er uendret. Gi eksplisitt overgangsstatus til gyldige tidligere fullføringer; nye forsøk og revidert praktisk arbeid følger den nye standarden. Skrivekunstakademiets oppgraderte pilot har 69 fordypningsstudier med tre individuelle egenvurderingskriterier og fire spørsmål per bank, hvor tre trekkes per forsøk. Korte modellutdrag skal ikke presenteres som fullstendige besvarelser av lengre oppgaver.
+
+### Spesialisering og avsluttende fagarbeid
+
+Praktiske spesialistløp skal ha tydelige sjangerspesifikke læringsmål, faglige trinnprøver, eget sluttarbeid og avsluttende prøve. Sluttarbeidet skal ha eksplisitte leveranser og revisjonskriterier. I pilotmodellen kreves 3/3 i trinnprøvene og minst 4/5 i sluttprøven, med større banker enn forsøket. Leveranser registreres som tekst eller filreferanser; dette er egenrapportering, ikke kontroll av filinnhold, faktisk lengde, originalitet eller faglig kvalitet. Tidligere løpskrav og eksisterende bevis endres ikke ved innføring av nye, separate spesialistkurs.
