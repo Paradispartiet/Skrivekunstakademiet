@@ -78,6 +78,18 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 [Les studiene, øvelsene og metodene M30–M34](pulje-06.md).
 
+## Pulje 7 – litterær sakprosa og essaykunst
+
+| Studie | Materiale | Omfang |
+|---|---|---|
+| A35 | Bacon, Of Studies | Lesemåter, samtale og skrift |
+| A36 | Woolf, The Death of the Moth | Åpning og skalabevegelse |
+| A37 | Orwell, A Hanging | Konkret detalj, etisk refleksjon og sluttkontrast |
+| A38 | Benjamin, The Storyteller | Del VI–VIII, engelsk oversettelse |
+| A39 | Didion, Why I Write | Konkrete inntrykk og undersøkende skriving |
+
+[Les studiene, øvelsene og metodene M35–M39](pulje-07.md).
+
 ## Forskningsstandard
 
 Hver studie angir kilde, avgrenset materiale, observasjon, analyse, overførbar metode og begrensning. Statusen «utdrag undersøkt» gjelder bare den angitte passasjen, ikke hele verket. Kataloganalyse er ikke det samme som selvstendig bildeanalyse. Oppgi utgave og delnummer, side eller avsnitt når tilgjengelig. Skill kildens argument fra akademiets tolkning.
