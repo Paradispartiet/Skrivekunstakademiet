@@ -197,6 +197,42 @@ const deepTracks = [
       "A76",
       "A77"
     ]
+  },
+  {
+    "id": "spesialist-nyhetsjournalistikk",
+    "title": "Spesialistkurs i nyhetsjournalistikk",
+    "goal": "Utvikle nyhetsvinkling, research, presis notis og redaksjonelt ansvar.",
+    "kind": "spesialist",
+    "studies": [
+      "A78",
+      "A79",
+      "A80",
+      "A81"
+    ]
+  },
+  {
+    "id": "spesialist-litteraturkritikk",
+    "title": "Spesialistkurs i litteraturkritikk",
+    "goal": "Skriv tekstnær litteraturkritikk med presise observasjoner, begrunnede tolkninger og redelig vurdering.",
+    "kind": "spesialist",
+    "studies": [
+      "A82",
+      "A83",
+      "A84",
+      "A85"
+    ]
+  },
+  {
+    "id": "spesialist-avistegning",
+    "title": "Spesialistkurs i avistegning og visuell kommentar",
+    "goal": "Utvikle original visuell kommentar med selvstendig billedidé, lesbar komposisjon og redaksjonell integritet.",
+    "kind": "spesialist",
+    "studies": [
+      "A86",
+      "A87",
+      "A88",
+      "A89"
+    ]
   }
 ];
 const deepStudies = {
@@ -5153,6 +5189,840 @@ const deepStudies = {
             "Gjenta ordet i alle avsnitt."
           ],
           "explanation": "Kvalitetsvurdering krever definerte kriterier."
+        }
+      ]
+    }
+  },
+  "A78": {
+    "id": "A78",
+    "method": "Nyhetens kjerne og status",
+    "exercise": "Skriv tre titler og ingresser for samme sak i tre beslutningsfaser.",
+    "criteria": [
+      "Angi korrekt beslutningsfase",
+      "skriv presis og dekkende ingress",
+      "velg relevant betydning fremfor superlativer"
+    ],
+    "source": "spesialist/spesialist-nyhetsjournalistikk.md",
+    "model": "spesialist/spesialist-nyhetsjournalistikk-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A78",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A78-1",
+          "prompt": "Et forslag om nedleggelse er sendt på høring. Hvilken tittel holder?",
+          "correct": "Kommunen sender forslag om nedleggelse på høring.",
+          "distractors": [
+            "Kommunen legger ned tilbudet.",
+            "Tilbudet er stengt.",
+            "Nedleggelsen er gjennomført."
+          ],
+          "explanation": "Forslag er ikke vedtak eller gjennomføring."
+        },
+        {
+          "id": "fordypning-A78-2",
+          "prompt": "Et vedtak fastsetter en startdato i fremtiden. Hva kan oppgis?",
+          "correct": "Den vedtatte planlagte startdatoen med riktig status.",
+          "distractors": [
+            "At tiltaket allerede er gjennomført.",
+            "At den forventede effekten er dokumentert.",
+            "At alle berørte er enige."
+          ],
+          "explanation": "Vedtak dokumenterer beslutning, ikke resultat."
+        },
+        {
+          "id": "fordypning-A78-3",
+          "prompt": "En tittel lover en stor samfunnseffekt, men saken dokumenterer bare et mindre forsøk. Hva bør gjøres?",
+          "correct": "Avgrens tittelen til forsøket og dets dokumenterte omfang.",
+          "distractors": [
+            "Behold tittelen fordi den vekker interesse.",
+            "Fjern omfanget fra ingressen.",
+            "Presenter forventningen som gjennomført effekt."
+          ],
+          "explanation": "Tittelen må ha dekning i saken."
+        },
+        {
+          "id": "fordypning-A78-4",
+          "prompt": "To samtidige hendelser er omtalt i en pressemelding. Hvordan velges vinkling?",
+          "correct": "Velg den konkrete, dokumenterte endringen med størst relevans for leseren.",
+          "distractors": [
+            "Velg automatisk den første setningen i pressemeldingen.",
+            "Velg hendelsen med lengst sitat.",
+            "Gjør begge hendelsene til én årsakskjede."
+          ],
+          "explanation": "Redaksjonell relevans og belegg styrer vinklingen."
+        }
+      ]
+    }
+  },
+  "A79": {
+    "id": "A79",
+    "method": "Research, kilder og svarmulighet",
+    "exercise": "Bygg en researchplan og et beskyldningskart med spørsmål til berørte parter.",
+    "criteria": [
+      "Kartlegg kildeavhengighet",
+      "velg dokumentasjon for hver påstand",
+      "planlegg konkret og reell svarmulighet"
+    ],
+    "source": "spesialist/spesialist-nyhetsjournalistikk.md",
+    "model": "spesialist/spesialist-nyhetsjournalistikk-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A79",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A79-1",
+          "prompt": "To ansatte viser samme skjermbilde. Hva er korrekt?",
+          "correct": "De kan være to intervjuobjekter, men skjermbildet er ett felles dokumentgrunnlag.",
+          "distractors": [
+            "De utgjør automatisk to uavhengige dokumenter.",
+            "Skjermbildet dokumenterer motivet bak tallene.",
+            "To utsagn er tilstrekkelig uansett påstand."
+          ],
+          "explanation": "Kildeantall og kildeuavhengighet må skilles."
+        },
+        {
+          "id": "fordypning-A79-2",
+          "prompt": "En sterk beskyldning tilføyes etter at den berørte har svart. Hva bør vurderes?",
+          "correct": "Om den nye konkrete beskyldningen krever ny foreleggelse og kontroll.",
+          "distractors": [
+            "Om det første svaret automatisk dekker alt.",
+            "Om den berørte kan fjernes fra kildelisten.",
+            "Om beskyldningen kan gjøres til et spørsmålstegn."
+          ],
+          "explanation": "Svarmulighet må gjelde det som faktisk skal publiseres."
+        },
+        {
+          "id": "fordypning-A79-3",
+          "prompt": "En person ønsker å snakke fortrolig om en sak. Hva må redaksjonen avklare?",
+          "correct": "Premissene for samtalen og eventuell bruk av opplysningene.",
+          "distractors": [
+            "At alle utsagn automatisk kan siteres.",
+            "At opplysningene aldri kan kontrolleres.",
+            "At fortrolighet er det samme som verifisert sannhet."
+          ],
+          "explanation": "Intervjupremisser og dokumentasjonsstatus er ulike spørsmål."
+        },
+        {
+          "id": "fordypning-A79-4",
+          "prompt": "Et dokument inneholder en parts påstand. Hva kan det alene dokumentere?",
+          "correct": "At påstanden ble fremsatt i dokumentet, ikke nødvendigvis at den er sann.",
+          "distractors": [
+            "At alle utsagn er uavhengig verifisert.",
+            "At den omtalte har erkjent skyld.",
+            "At andre kilder er overflødige."
+          ],
+          "explanation": "Dokumentets innhold og påstandens sannhet må skilles."
+        }
+      ]
+    }
+  },
+  "A80": {
+    "id": "A80",
+    "method": "Notis, tall og oppdatering",
+    "exercise": "Skriv en notis på 60–110 ord og en oppdatert versjon etter nye tall.",
+    "criteria": [
+      "Kontroller periode og måleenhet",
+      "skriv konsentrert uten vurderingsspråk",
+      "rett alle berørte visninger"
+    ],
+    "source": "spesialist/spesialist-nyhetsjournalistikk.md",
+    "model": "spesialist/spesialist-nyhetsjournalistikk-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A80",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A80-1",
+          "prompt": "200 besøk mot 250 året før. Hva er nedgangen?",
+          "correct": "20 prosent.",
+          "distractors": [
+            "25 prosent.",
+            "50 prosent.",
+            "10 prosent."
+          ],
+          "explanation": "Differansen 50 deles på utgangspunktet 250."
+        },
+        {
+          "id": "fordypning-A80-2",
+          "prompt": "Tallet korrigeres til 225. Hvilken nedgang gjelder nå?",
+          "correct": "10 prosent.",
+          "distractors": [
+            "20 prosent.",
+            "12,5 prosent.",
+            "25 prosent."
+          ],
+          "explanation": "Differansen 25 deles på 250."
+        },
+        {
+          "id": "fordypning-A80-3",
+          "prompt": "En notis gjelder en registrering fra mars, men publiseres i april. Hva bør fremgå?",
+          "correct": "Når hendelsen eller målingen gjelder, uavhengig av publiseringsdatoen.",
+          "distractors": [
+            "At hendelsen skjedde i april.",
+            "Bare når artikkelen ble skrevet.",
+            "At tallene nødvendigvis gjelder hele året."
+          ],
+          "explanation": "Hendelsestid og publiseringstid er ulike."
+        },
+        {
+          "id": "fordypning-A80-4",
+          "prompt": "En korrigert notis ligger fortsatt med feil tittel i notisbåndet. Hva bør skje?",
+          "correct": "Oppdater også notisbåndet og andre avledede visninger.",
+          "distractors": [
+            "La tittelen stå fordi notisen er rettet.",
+            "Fjern bare kildelenken.",
+            "Legg inn et nytt tall uten sammenheng."
+          ],
+          "explanation": "Rettelser må følge opplysningen gjennom publiseringsflatene."
+        }
+      ]
+    }
+  },
+  "A81": {
+    "id": "A81",
+    "method": "Avsluttende redaksjonell artikkelmappe",
+    "exercise": "Lever 500–800 ord nyhetsartikkel, notis på 60–110 ord, påstands- og kildelogg, kontaktplan, tittel/ingress og én begrunnet oppdatering. Bruk faktiske kontrollerte kilder eller merk alt som fiktivt.",
+    "criteria": [
+      "Lever de avtalte sjangrene",
+      "dokumenter påstander og svarmulighet",
+      "vis sporbar rettelse og korrekt tittel"
+    ],
+    "source": "spesialist/spesialist-nyhetsjournalistikk.md",
+    "model": "spesialist/spesialist-nyhetsjournalistikk-verksted.md",
+    "capstone": true,
+    "test": {
+      "id": "fordypning-A81",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A81-1",
+          "prompt": "En artikkel sier at et planlagt forsøk har gitt positive resultater. Hva må rettes?",
+          "correct": "Skill vedtak og forventning fra målte resultater.",
+          "distractors": [
+            "Gjør overskriften mindre kategorisk uten å rette brødteksten.",
+            "Gi forventningen status som resultat.",
+            "Utelat forsøkets dato."
+          ],
+          "explanation": "Resultater må være målt før de omtales som faktiske."
+        },
+        {
+          "id": "fordypning-A81-2",
+          "prompt": "Et sitat forkortes slik at en viktig betingelse forsvinner. Hva er riktig?",
+          "correct": "Gjeninnfør betingelsen eller velg en korrekt avgrenset gjengivelse.",
+          "distractors": [
+            "Behold sitatet fordi ordene er autentiske.",
+            "Forkort også svaret til motparten.",
+            "Merk sitatet som et sammendrag uten å rette meningen."
+          ],
+          "explanation": "Ordrett utdrag kan likevel fordreie meningen."
+        },
+        {
+          "id": "fordypning-A81-3",
+          "prompt": "En pressemelding oppgir et budsjett, et vedtak viser en annen sum. Hva bør gjøres?",
+          "correct": "Undersøk hvilke poster og perioder tallene gjelder før de sammenlignes.",
+          "distractors": [
+            "Velg automatisk høyeste sum.",
+            "Regn gjennomsnittet som korrekt budsjett.",
+            "Bruk begge uten forklaring."
+          ],
+          "explanation": "Tallkonflikt kan skyldes ulike definisjoner."
+        },
+        {
+          "id": "fordypning-A81-4",
+          "prompt": "En sterk beskyldning er ikke tilstrekkelig dokumentert ved fristen. Hva er best?",
+          "correct": "Utsett eller avgrens publiseringen slik at ubekreftet skyld ikke fremmes som faktum.",
+          "distractors": [
+            "Publiser sikkert fordi den berørte fikk svare.",
+            "Bruk et spørsmålstegn som eneste vern.",
+            "Publiser anonymt uten ytterligere kontroll."
+          ],
+          "explanation": "Svarmulighet erstatter ikke dokumentasjon."
+        },
+        {
+          "id": "fordypning-A81-5",
+          "prompt": "En sak har korrekt brødtekst, men delingsbildet overdriver konklusjonen. Hva skal vurderes?",
+          "correct": "Sammenhengen mellom tittel, bilde, delingsvisning og dokumentert innhold.",
+          "distractors": [
+            "Bare bildets tekniske oppløsning.",
+            "Bare antallet klikk.",
+            "Om den riktige brødteksten gjør alt annet irrelevant."
+          ],
+          "explanation": "Publiseringsflater har selvstendig informasjonsvirkning."
+        },
+        {
+          "id": "fordypning-A81-6",
+          "prompt": "En oppdatering endrer hovedkonklusjonen. Hva kreves?",
+          "correct": "Synlig korrigering av konklusjon og berørte tekstledd, med forklaring.",
+          "distractors": [
+            "Bare stille endring av dato.",
+            "Behold gammel konklusjon og legg nytt tall nederst.",
+            "Slett rettelsesloggen."
+          ],
+          "explanation": "Vesentlige rettelser skal være forståelige."
+        }
+      ]
+    }
+  },
+  "A82": {
+    "id": "A82",
+    "method": "Nærlesning og tekstbelegg",
+    "exercise": "Skriv en nærlesning på 200–300 ord av et kort utdrag.",
+    "criteria": [
+      "Siter eller beskriv presise teksttrekk",
+      "begrunn tolkningen",
+      "avgrens hva utdraget ikke avgjør"
+    ],
+    "source": "spesialist/spesialist-litteraturkritikk.md",
+    "model": "spesialist/spesialist-litteraturkritikk-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A82",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A82-1",
+          "prompt": "Hvilket utsagn er en direkte tekstobservasjon?",
+          "correct": "En av de to koppene blir satt tilbake i skapet.",
+          "distractors": [
+            "Hun er redd for å bli forlatt.",
+            "Forfatteren ønsket å kritisere ekteskapet.",
+            "Alle lesere vil oppleve sorg."
+          ],
+          "explanation": "Observasjonen kan kontrolleres direkte mot utdraget."
+        },
+        {
+          "id": "fordypning-A82-2",
+          "prompt": "To plausible tolkninger støttes ulikt av teksten. Hva bør kritikken gjøre?",
+          "correct": "Sammenligne tekstbelegget og begrunne hvilken lesning som står sterkest.",
+          "distractors": [
+            "Gi dem lik vekt fordi begge er tenkelige.",
+            "Velg den mest oppsiktsvekkende.",
+            "Tilskriv forfatteren begge som sikre intensjoner."
+          ],
+          "explanation": "Tolkninger kan vurderes etter konkret belegg."
+        },
+        {
+          "id": "fordypning-A82-3",
+          "prompt": "En kritiker har lest en oversettelse. Hva skal angis ved språkanalyse?",
+          "correct": "Hvilken utgave og oversettelse som er undersøkt.",
+          "distractors": [
+            "At oversettelsens ordvalg alltid er originalens.",
+            "At originalspråket er irrelevant i alle analyser.",
+            "At forfatteren selv har valgt oversettelsens ord."
+          ],
+          "explanation": "Tekstgrunnlaget avgrenser språklige slutninger."
+        },
+        {
+          "id": "fordypning-A82-4",
+          "prompt": "En vurdering bygger bare på romanens åpningsside. Hva er redelig?",
+          "correct": "Avgrens vurderingen til åpningen og ikke hevde full verkanalyse.",
+          "distractors": [
+            "Gi hele romanen en sikker komposisjonsdom.",
+            "Anta at slutten gjentar åpningen.",
+            "Bruk en filmatisering som belegg for romanens ordlyd."
+          ],
+          "explanation": "Leseomfanget må fremgå."
+        }
+      ]
+    }
+  },
+  "A83": {
+    "id": "A83",
+    "method": "Komposisjon, perspektiv og sjanger",
+    "exercise": "Lag et perspektiv- og tidskart, og skriv en begrunnet komposisjonsanalyse.",
+    "criteria": [
+      "Kartlegg hendelses- og fremstillingsrekkefølge",
+      "analyser perspektivgrensen",
+      "knytt vurderingen til kompositorisk funksjon"
+    ],
+    "source": "spesialist/spesialist-litteraturkritikk.md",
+    "model": "spesialist/spesialist-litteraturkritikk-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A83",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A83-1",
+          "prompt": "En novelle begynner ved slutten av hendelsesforløpet. Hva må kritikken undersøke?",
+          "correct": "Hvordan rekkefølgen påvirker leserens kunnskap og forståelse.",
+          "distractors": [
+            "Om all kronologisk avvik er feil.",
+            "Om slutten derfor er oppdiktet.",
+            "Om forfatteren kjenner historiske årstall."
+          ],
+          "explanation": "Fremstillingsrekkefølge er et litterært virkemiddel."
+        },
+        {
+          "id": "fordypning-A83-2",
+          "prompt": "En jeg-forteller tilskriver en annen person et motiv. Hva er tekstnært?",
+          "correct": "Undersøk om motivet er fortellerens slutning eller bekreftet av andre tekstlige forhold.",
+          "distractors": [
+            "Behandle det som automatisk allvitende informasjon.",
+            "Tilskriv motivet direkte til forfatteren.",
+            "Avvis hele fortellingen som falsk."
+          ],
+          "explanation": "Fortellerens kunnskap kan være begrenset."
+        },
+        {
+          "id": "fordypning-A83-3",
+          "prompt": "En detalj gjentas i slutten med ny funksjon. Hva gir den betydning?",
+          "correct": "Forbindelsen til tidligere situasjon og det leseren nå vet.",
+          "distractors": [
+            "At ordet står like mange ganger i hvert kapittel.",
+            "At alle gjentakelser nødvendigvis er symboler.",
+            "At slutten inneholder en generell moral."
+          ],
+          "explanation": "Motivfunksjon avhenger av komposisjon."
+        },
+        {
+          "id": "fordypning-A83-4",
+          "prompt": "En roman bruker langsomme beskrivelser. Hva bør vurderes?",
+          "correct": "Om tempoet har en funksjon for miljø, perspektiv eller spenning i verket.",
+          "distractors": [
+            "Om alle beskrivelser kan fjernes som sjangerfeil.",
+            "Om romanen bør måles mot en kortnotis.",
+            "Om langsomt tempo alltid betyr dårlig prosa."
+          ],
+          "explanation": "Estetisk vurdering krever sjanger- og funksjonsbevissthet."
+        }
+      ]
+    }
+  },
+  "A84": {
+    "id": "A84",
+    "method": "Vurdering, sammenligning og kritikerstemme",
+    "exercise": "Skriv en kort anmeldelse med tydelig vurderingskriterium og ett relevant motargument.",
+    "criteria": [
+      "Formuler vurdering med tekstbelegg",
+      "prøv relevant motargument",
+      "skill preferanse fra påstand om verket"
+    ],
+    "source": "spesialist/spesialist-litteraturkritikk.md",
+    "model": "spesialist/spesialist-litteraturkritikk-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A84",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A84-1",
+          "prompt": "En anmeldelse sier bare at boken er kjedelig. Hva styrker vurderingen?",
+          "correct": "Vis hvilke tekstlige valg som gir reaksjonen, og vurder deres mulige funksjon.",
+          "distractors": [
+            "Legg inn flere synonymer for kjedelig.",
+            "Oppgi forfatterens privatliv som årsak.",
+            "Gjør egen reaksjon til alle leseres reaksjon."
+          ],
+          "explanation": "Kritisk vurdering trenger begrunnelse."
+        },
+        {
+          "id": "fordypning-A84-2",
+          "prompt": "En kritiker sammenligner en novelle og en roman. Hva er relevant?",
+          "correct": "Et avgrenset sammenligningspunkt som perspektiv, motiv eller komposisjon.",
+          "distractors": [
+            "Bare sidetallet som kvalitetsmål.",
+            "At forfatterne har samme alder.",
+            "At begge må bruke identisk fortellerform."
+          ],
+          "explanation": "Sammenligning krever et begrunnet kriterium."
+        },
+        {
+          "id": "fordypning-A84-3",
+          "prompt": "En kritiker misliker en sjanger. Hva er redelig?",
+          "correct": "Gjør kriteriene tydelige og undersøk om verket lykkes på egne premisser.",
+          "distractors": [
+            "Erklær alle verk i sjangeren mislykket.",
+            "Utelat alle styrker.",
+            "Tilskriv lesere av sjangeren dårlig dømmekraft."
+          ],
+          "explanation": "Preferanse er ikke alene en faglig vurdering."
+        },
+        {
+          "id": "fordypning-A84-4",
+          "prompt": "En positiv vurdering møter et godt begrunnet motargument. Hva bør kritikken gjøre?",
+          "correct": "Undersøk om motargumentet avgrenser eller endrer vurderingen.",
+          "distractors": [
+            "Utelat motargumentet fordi konklusjonen er positiv.",
+            "Gjør det til et angrep på kritikeren.",
+            "Bytt vurderingskriterium uten forklaring."
+          ],
+          "explanation": "Kritisk redelighet innebærer reviderbare begrunnelser."
+        }
+      ]
+    }
+  },
+  "A85": {
+    "id": "A85",
+    "method": "Avsluttende litteraturkritisk essay",
+    "exercise": "Lever 800–1200 ord om et selvvalgt verk eller tydelig avgrenset utdrag. Inkluder tese, minst fire tekstbelegg, alternativ tolkning, begrunnet vurdering, revisjon og seks fagspørsmål.",
+    "criteria": [
+      "Dokumenter utgave og leseomfang",
+      "argumenter med konkrete tekstbelegg og alternative lesninger",
+      "begrunn estetisk vurdering og revisjon"
+    ],
+    "source": "spesialist/spesialist-litteraturkritikk.md",
+    "model": "spesialist/spesialist-litteraturkritikk-verksted.md",
+    "capstone": true,
+    "test": {
+      "id": "fordypning-A85",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A85-1",
+          "prompt": "En kritiker finner ett tilbakevendende ord i et utdrag. Hva er mest redelig?",
+          "correct": "Undersøk dets plassering og funksjon før det gjøres til hele verkets hovedmotiv.",
+          "distractors": [
+            "Fastslå umiddelbart forfatterens intensjon.",
+            "Gjør ordet til en universell symbolfasit.",
+            "Utelat all sammenheng."
+          ],
+          "explanation": "Motivtolkning krever tekstlig funksjon."
+        },
+        {
+          "id": "fordypning-A85-2",
+          "prompt": "En annen lesning passer bedre til to sentrale passasjer. Hva bør skje?",
+          "correct": "Revider eller avgrens den første tolkningen med begrunnelse.",
+          "distractors": [
+            "Utelat passasjene.",
+            "Behold begge som sikre fakta om forfatteren.",
+            "Endre sitatene."
+          ],
+          "explanation": "Tolkningen skal tåle relevant motbelegg."
+        },
+        {
+          "id": "fordypning-A85-3",
+          "prompt": "En tekstkritikk gjelder bare et engelsk utdrag fra en fransk roman. Hva kan den ikke hevde?",
+          "correct": "At hele den franske originalens ordvalg er selvstendig undersøkt.",
+          "distractors": [
+            "At utdraget har en konkret komposisjon.",
+            "At oversettelsen kan analyseres som tekst.",
+            "At tolkningen kan avgrenses til utdraget."
+          ],
+          "explanation": "Kildeomfang og språk må bevares."
+        },
+        {
+          "id": "fordypning-A85-4",
+          "prompt": "En anmeldelse beskriver en karakter som om vedkommende var en faktisk person. Hva bør skilles?",
+          "correct": "Fiktiv fremstilling, kritikerens tolkning og eventuelle dokumenterte biografiske forhold.",
+          "distractors": [
+            "Bare bokas tittel og omslag.",
+            "Karakter og forfatter som samme identitet.",
+            "Fiksjon og fakta som samme dokumentasjonsstatus."
+          ],
+          "explanation": "Fiktiv karakter er ikke automatisk historisk dokumentasjon."
+        },
+        {
+          "id": "fordypning-A85-5",
+          "prompt": "En kritiker bruker et langt sitat som erstatning for analyse. Hva bør revideres?",
+          "correct": "Velg nødvendige korte tekstbelegg og forklar hvordan de underbygger vurderingen.",
+          "distractors": [
+            "Gjør sitatet lengre.",
+            "Fjern alle kildeangivelser.",
+            "Bruk sitatet som eneste konklusjon."
+          ],
+          "explanation": "Nærlesning er begrunnet analyse, ikke reproduksjon."
+        },
+        {
+          "id": "fordypning-A85-6",
+          "prompt": "En vurdering av slutten motsies av et tidligere motiv som kritikeren overså. Hva er faglig riktig?",
+          "correct": "Innarbeid motivet og vurder om komposisjonsanalysen må endres.",
+          "distractors": [
+            "Behold vurderingen uendret fordi teksten er ferdig.",
+            "Skjul motivet i en fotnote uten analyse.",
+            "Gi motivet en annen ordlyd."
+          ],
+          "explanation": "Kritikk er reviderbar i møte med tekstbelegg."
+        }
+      ]
+    }
+  },
+  "A86": {
+    "id": "A86",
+    "method": "Visuell tese før motiv",
+    "exercise": "Lag tre originale motivskisser med samme tese og velg én etter en leserprøve.",
+    "criteria": [
+      "Avgrens én visuell tese",
+      "lag tre selvstendige ideer",
+      "prøv lesbarhet uten tittel"
+    ],
+    "source": "spesialist/spesialist-avistegning.md",
+    "model": "spesialist/spesialist-avistegning-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A86",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A86-1",
+          "prompt": "Hva skiller emne fra visuell tese?",
+          "correct": "Emnet er det bildet handler om; tesen er den bestemte sammenhengen eller motsetningen bildet fremstiller.",
+          "distractors": [
+            "Emnet er alltid en person og tesen alltid et sted.",
+            "Tesen er bare tegningens tittel.",
+            "Emnet må være identisk med illustrasjonens farger."
+          ],
+          "explanation": "Tesen gir retning til motivvalget."
+        },
+        {
+          "id": "fordypning-A86-2",
+          "prompt": "En tegning forstås bare når tittelen leses. Hva bør prøves først?",
+          "correct": "Om handling og gjenstander kan gjøre hovedsituasjonen mer selvstendig lesbar.",
+          "distractors": [
+            "Om tittelen kan bli dobbelt så lang.",
+            "Om alle detaljer kan få etiketter.",
+            "Om tegningen kan gis flere temaer."
+          ],
+          "explanation": "Bildet bør bidra med selvstendig visuell mening."
+        },
+        {
+          "id": "fordypning-A86-3",
+          "prompt": "To ideer har samme tese. Hva er et egnet valgkriterium?",
+          "correct": "Hvor presist og lesbart motivet uttrykker den konkrete motsetningen.",
+          "distractors": [
+            "Hvilken idé har flest gjenstander.",
+            "Hvilken idé er mest lik en kjent tegning.",
+            "Hvilken idé har lengst forklaring."
+          ],
+          "explanation": "Komposisjon skal tjene tesen."
+        },
+        {
+          "id": "fordypning-A86-4",
+          "prompt": "En skisse bygger på en annen kunstners verk. Hva bør gjøres?",
+          "correct": "Utvikle et selvstendig motiv og avklar eventuelt bruksgrunnlag for faktisk gjenbruk.",
+          "distractors": [
+            "Kopier motivet og bytt bare signatur.",
+            "Behandle all offentlig kunst som fri for alle bruksbegrensninger.",
+            "Skjul inspirasjonen med et nytt navn."
+          ],
+          "explanation": "Originalitet og rettighetsgrunnlag må vurderes."
+        }
+      ]
+    }
+  },
+  "A87": {
+    "id": "A87",
+    "method": "Komposisjon, kontrast og billedøkonomi",
+    "exercise": "Lag tre komposisjonsvarianter, prøv dem i miniatyr og begrunn revisjonen.",
+    "criteria": [
+      "Etabler tydelig blikkhierarki",
+      "bruk kontrast med funksjon",
+      "dokumenter revisjon etter leserprøve"
+    ],
+    "source": "spesialist/spesialist-avistegning.md",
+    "model": "spesialist/spesialist-avistegning-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A87",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A87-1",
+          "prompt": "En hovedfigur er tydelig, men handlingen er uforståelig. Hva bør revideres?",
+          "correct": "Forbindelsen mellom figuren og de gjenstandene som bærer situasjonen.",
+          "distractors": [
+            "Bare figurens størrelse.",
+            "Bare tegningens ramme.",
+            "Alle farger samtidig uten å undersøke handlingen."
+          ],
+          "explanation": "Synlighet er ikke det samme som forståelse."
+        },
+        {
+          "id": "fordypning-A87-2",
+          "prompt": "Et symbol trekker mer oppmerksomhet enn tegningens tese. Hva bør vurderes?",
+          "correct": "Reduser eller omplasser symbolet dersom det ikke har en nødvendig funksjon.",
+          "distractors": [
+            "Gjør symbolet større fordi det blir lagt merke til.",
+            "Gi alle andre symboler samme størrelse.",
+            "Flytt tesen til en lang bildetekst."
+          ],
+          "explanation": "Visuell økonomi krever prioritering."
+        },
+        {
+          "id": "fordypning-A87-3",
+          "prompt": "Hvorfor teste en avistegning i miniatyr?",
+          "correct": "For å undersøke om hovedmotiv og kontrast overlever liten visningsflate.",
+          "distractors": [
+            "For å bevise at alle detaljer er historisk riktige.",
+            "For å avgjøre kunstnerens intensjon.",
+            "For å erstatte all faglig vurdering."
+          ],
+          "explanation": "Størrelsestest undersøker en konkret presentasjonsbetingelse."
+        },
+        {
+          "id": "fordypning-A87-4",
+          "prompt": "En leserprøve gir ulike tolkninger. Hva er mest nyttig?",
+          "correct": "Undersøk hvilke visuelle holdepunkter som leder til tolkningene, og om hovedsituasjonen er tydelig.",
+          "distractors": [
+            "Krev at alle lesere har identisk politisk standpunkt.",
+            "Avvis alle lesere som ikke forstår tittelen.",
+            "Konkluder med at enhver tvetydighet er feil."
+          ],
+          "explanation": "Lesbarhet og tolkningsrom er ulike kvaliteter."
+        }
+      ]
+    }
+  },
+  "A88": {
+    "id": "A88",
+    "method": "Satire, bildestatus og redaksjonelt ansvar",
+    "exercise": "Utvikle én situasjonssatire og én nøytral illustrasjonsbeskrivelse. Vurder identifikasjon, påstandsinnhold og bildebruk.",
+    "criteria": [
+      "Skill satire fra dokumentasjon",
+      "vurder personidentifikasjon og belastning",
+      "merk illustrasjon og avklar faktisk bruksgrunnlag"
+    ],
+    "source": "spesialist/spesialist-avistegning.md",
+    "model": "spesialist/spesialist-avistegning-verksted.md",
+    "capstone": false,
+    "test": {
+      "id": "fordypning-A88",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A88-1",
+          "prompt": "En tegning viser en navngitt person som stjeler penger, mens saken bare dokumenterer et budsjettavvik. Hva er problemet?",
+          "correct": "Bildet tilfører en sterk faktisk beskyldning som ikke er belagt.",
+          "distractors": [
+            "Det er uproblematisk fordi det er en tegning.",
+            "Budsjettavvik beviser alltid tyveri.",
+            "En humoristisk tittel opphever påstandens innhold."
+          ],
+          "explanation": "Visuell kommentar kan også fremsette konkrete beskyldninger."
+        },
+        {
+          "id": "fordypning-A88-2",
+          "prompt": "En naturtro tegning viser et historisk bygg. Hva bør merkes hvis den kan forveksles med et foto?",
+          "correct": "At det er en illustrasjon, med relevant avgrensning av rekonstruksjonen.",
+          "distractors": [
+            "At den er et autentisk arkivfoto.",
+            "At alle detaljer er dokumentert uansett grunnlag.",
+            "At bygget må ha sett nøyaktig slik ut."
+          ],
+          "explanation": "Bildestatus skal være redelig."
+        },
+        {
+          "id": "fordypning-A88-3",
+          "prompt": "En satirisk person er ikke navngitt, men lett gjenkjennelig lokalt. Hva må vurderes?",
+          "correct": "Den samlede identifiseringsrisikoen og hva motivet faktisk tilskriver personen.",
+          "distractors": [
+            "Bare om fullt navn står i bildet.",
+            "Om tegningen har signatur.",
+            "Om tittelens skrifttype er nøytral."
+          ],
+          "explanation": "Identifisering kan skje uten navn."
+        },
+        {
+          "id": "fordypning-A88-4",
+          "prompt": "Et museum publiserer et verkbilde. Hva følger ikke automatisk?",
+          "correct": "At enhver redaksjon kan gjenbruke bildet uten å undersøke bruksgrunnlaget.",
+          "distractors": [
+            "At museet kan være en kilde til objektidentitet.",
+            "At katalogopplysninger kan undersøkes.",
+            "At verket har et dokumentert medium."
+          ],
+          "explanation": "Tilgang og bruksrett er forskjellige forhold."
+        }
+      ]
+    }
+  },
+  "A89": {
+    "id": "A89",
+    "method": "Avsluttende avistegningsmappe",
+    "exercise": "Lag tre ferdige avistegninger, minst tre idéutkast per motiv, miniatyrtest, kort faglig begrunnelse og seks flervalgsspørsmål. Før opp kilder til konkrete faktapåstander, identifikasjonsrisiko og eventuelle rettigheter.",
+    "criteria": [
+      "Lever tre originale ferdige motiv",
+      "dokumenter blikkbane og revisjon",
+      "kontroller faktapåstander, identifikasjon og bildestatus"
+    ],
+    "source": "spesialist/spesialist-avistegning.md",
+    "model": "spesialist/spesialist-avistegning-verksted.md",
+    "capstone": true,
+    "test": {
+      "id": "fordypning-A89",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A89-1",
+          "prompt": "En ferdig tegning har en utydelig tese. Hva bør gjøres før publisering?",
+          "correct": "Revider motivets konkrete handling og test lesbarhet, ikke bare overskriften.",
+          "distractors": [
+            "Legg til tre nye temaer.",
+            "Gi alle detaljer større kontrast.",
+            "Behold tegningen fordi den er teknisk pen."
+          ],
+          "explanation": "Visuell kvalitet omfatter kommunikativ funksjon."
+        },
+        {
+          "id": "fordypning-A89-2",
+          "prompt": "En tegning overdriver antall papirer for å uttrykke dokumentert ventetid. Hva må vurderes?",
+          "correct": "Om overdrivelsen er lesbar som kommentar og ikke gir en misvisende konkret faktapåstand.",
+          "distractors": [
+            "Om all overdrivelse automatisk er fotografisk dokumentasjon.",
+            "Om satire gjør kildekontroll irrelevant.",
+            "Om papirmengden skal presenteres som målt statistikk."
+          ],
+          "explanation": "Satirisk form må ikke forveksles med faktadokumentasjon."
+        },
+        {
+          "id": "fordypning-A89-3",
+          "prompt": "En gjenkjennelig person tilskrives et udokumentert motiv i en bildetekst. Hva bør skje?",
+          "correct": "Fjern eller dokumenter tilskrivningen og vurder samlet bilde og tekst.",
+          "distractors": [
+            "Behold teksten fordi selve tegningen er anonym.",
+            "Gjør motivet enda mer dramatisk.",
+            "Publiser bare på delingsflaten."
+          ],
+          "explanation": "Bildetekst er også en redaksjonell påstand."
+        },
+        {
+          "id": "fordypning-A89-4",
+          "prompt": "En leser ser et motiv i miniatyr, men misforstår relasjonen mellom to figurer. Hva er neste steg?",
+          "correct": "Prøv en tydeligere plassering, retning eller handling mellom figurene.",
+          "distractors": [
+            "Legg inn en lengre forklaring før bildet.",
+            "Gjør begge figurene mindre uten annen endring.",
+            "Konkluder med at testen beviser full lesbarhet."
+          ],
+          "explanation": "Leserprøven gir konkret revisjonsinformasjon."
+        },
+        {
+          "id": "fordypning-A89-5",
+          "prompt": "En tegning kopierer en kjent komposisjon og bytter bare én gjenstand. Hva bør studenten vurdere?",
+          "correct": "Om egen billedidé er tilstrekkelig selvstendig, og om gjenbruk krever rettighetsavklaring.",
+          "distractors": [
+            "At én endret gjenstand automatisk gjør alt fritt.",
+            "At originalitet bare gjelder tittel.",
+            "At kilden bør skjules."
+          ],
+          "explanation": "Originalitet og bruksgrunnlag krever selvstendig vurdering."
+        },
+        {
+          "id": "fordypning-A89-6",
+          "prompt": "En serie har tre visuelt sterke tegninger, men alle bygger på en ubekreftet opplysning. Hva er riktig?",
+          "correct": "Kontroller eller endre faktagrunnlaget før serien anses publiserbar.",
+          "distractors": [
+            "Behold dem fordi tegningene er gode.",
+            "Gi alle tre samme humoristiske tittel.",
+            "Skjul kildeloggen."
+          ],
+          "explanation": "Estetisk styrke opphever ikke dokumentasjonskrav."
         }
       ]
     }
