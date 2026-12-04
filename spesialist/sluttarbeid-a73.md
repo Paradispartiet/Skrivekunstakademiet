@@ -20,6 +20,8 @@ Bruksendringene kan dermed følges gjennom de dokumenterte romfunksjonene: førs
 
 For den som besøker stedet, gir hovedportens plassering og forholdet mellom den eldre hallen og tilbygget konkrete holdepunkter for å forstå anleggets tidligere bruk. Hvor mye av dagens fasade som skriver seg fra 1888, kan derimot ikke fastslås bare ut fra plantegningene. Det krever en separat undersøkelse av fasaden, senere byggesaker og daterte fotografier.
 
+I den konstruerte romlisten fra 1990 er arrangementsrommet og billettkontoret oppført hver for seg. Romlisten forteller hvilke funksjoner de hadde ved åpningen, men dokumenterer ikke senere endringer. En oppdatert besøksbeskrivelse må derfor kontrolleres mot nyere materiale.
+
 Stedets historie er i denne modellen en historie om flere virksomheter i samme bygningsanlegg. Lageret, verkstedet og kulturhuset har forskjellige starttidspunkter. Ved å skille institusjon, bygning og rombruk blir det mulig å beskrive utviklingen uten å tillegge aktørene motiver som ikke er dokumentert.
 
 **Stedsidentitet:** Elvegata 12, fiktiv kommune; hovedbygning 1888, tilbygg 1906; tre ulike virksomheter.
