@@ -15,6 +15,10 @@ Et faglig verksted for å utvikle budskap gjennom språk, fortelling, argumentas
 
 - [Nærlesningsverksted og metodebank](fordypning/README.md) — dokumenterte, avgrensede studier på tvers av fagområdene.
 
+## Anvendt skrivekunst
+
+- [Prosjektverksteder og kvalitetsport](verksted/README.md) — History Go, Civication, Paradisavisa og Fysen; originale undervisningseksempler og prosjektspesifikke arbeidsmaler.
+
 ## Arbeidsprinsipp
 
 Forstå stoffet før uttrykket velges. Skille fakta, tolkning og påstand. Utvikle selvstendige kunstneriske idéer og prøv dem mot leserens forståelse. Paradisavisa brukes som praktisk redaksjonelt verksted, men akademiets metoder skal være allmenne.
