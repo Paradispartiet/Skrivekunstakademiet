@@ -45,3 +45,7 @@ En fiktiv tegning viser et stort, opplyst bibliotekvindu og en liten klokke ved 
 Registrer hovedopplysning, sjanger, dato for hendelse og publisering, faktakilder, berørte parter, eventuell imøtegåelse, tittel/ingress og visuell kontekst. Skill redaksjonell mening fra nyhetsfremstilling. Bruk M06/M12/M13/M18/M19 ved belastende påstander og kildekontroll. Oppbevar fortrolige opplysninger i egnet beskyttet system, ikke åpent GitHub.
 
 **Stopp:** alvorlig ubekreftet faktapåstand, misvisende tittel, uavklart nødvendig imøtegåelse, vesentlig identifiseringsrisiko eller illustrasjon som fremstår som dokumentasjon. Ansvarlig redaksjon må avgjøre konkrete presseetiske spørsmål. Denne standarden fastslår ikke at Paradisavisa allerede har innført arbeidsflyten.
+
+## Praktisk revisjon av eksisterende tekster
+
+[Revisjonsverksted 02 – ti tekstcase fra Paradisavisas arkiv](paradisavisa-revisjon-02-ti-tekstcase.md). Fem artikkelutkast og fem notiser. Redaksjonelle kandidater, ikke produksjonsgodkjente tekster.
