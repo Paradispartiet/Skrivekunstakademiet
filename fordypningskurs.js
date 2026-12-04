@@ -77,6 +77,18 @@ const deepTracks = [
       "A29"
     ],
     "goal": "Analyser selvfremstilling, kontrast, sanseminne, reaksjonskjeder og sosialt handlingsrom."
+  },
+  {
+    "id": "novellekunst",
+    "title": "Avansert novellekunst og fortellerøkonomi",
+    "studies": [
+      "A30",
+      "A31",
+      "A32",
+      "A33",
+      "A34"
+    ],
+    "goal": "Utvikle avsløring, undertekst, motivforbindelse, terskelscene og bevisst informasjonsrekkefølge."
   }
 ];
 const deepStudies = {
@@ -1410,6 +1422,236 @@ const deepStudies = {
             "At romanen har fått litterære priser."
           ],
           "explanation": "Historisk fiksjon er ikke i seg selv dokumentasjon på praksis."
+        }
+      ]
+    }
+  },
+  "A30": {
+    "id": "A30",
+    "method": "Omlesningsprøven",
+    "exercise": "Skriv en novelle på 400–600 ord om en mistet gjenstand. Bygg inn to detaljer som kan forstås annerledes etter en avsluttende opplysning. Marker forskjellen mellom leserens antakelse og tekstens faktiske opplysninger.",
+    "source": "fordypning/pulje-06.md",
+    "test": {
+      "id": "fordypning-A30",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A30-1",
+          "prompt": "Hva endrer sluttsamtalen i La Parure?",
+          "correct": "Leserens forståelse av de tidligere ofrene og valgene.",
+          "distractors": [
+            "De tidligere hendelsenes faktiske rekkefølge.",
+            "Fortelleren fra tredjeperson til jeg-form.",
+            "Det opprinnelige smykkets faktiske verdi i fortellingens verden."
+          ],
+          "explanation": "En senere opplysning kan endre forståelsen uten å endre hendelsesforløpet."
+        },
+        {
+          "id": "fordypning-A30-2",
+          "prompt": "En avsløring fungerer bare fordi fortelleren tidligere har gitt en uttrykkelig falsk opplysning, uten etablert upålitelighet. Hva bør prøves?",
+          "correct": "Bygg overraskelsen på en rimelig antakelse fremfor en vilkårlig feilopplysning.",
+          "distractors": [
+            "Legg inn ytterligere falske opplysninger uten sammenheng.",
+            "Fjern alle detaljer fra innledningen.",
+            "La avsløringen forklare hvorfor alle personer tenker likt."
+          ],
+          "explanation": "Omlesningsprøven undersøker om tidligere informasjon fortsatt er meningsfull etter avsløringen."
+        },
+        {
+          "id": "fordypning-A30-3",
+          "prompt": "Hvordan overføres grepet til historisk sakprosa?",
+          "correct": "La en dokumentert senere hendelse belyse tidligere forhold uten å skjule vesentlig kunnskapsstatus.",
+          "distractors": [
+            "Konstruer et overraskende arkivfunn.",
+            "Utsett alltid vesentlige fakta til siste setning.",
+            "Endre usikre dateringer for å gjøre slutten dramatisk."
+          ],
+          "explanation": "Komposisjon må respektere dokumentasjon og leserens informasjonsbehov."
+        }
+      ]
+    }
+  },
+  "A31": {
+    "id": "A31",
+    "method": "Replikkfunksjonsprøven",
+    "exercise": "Skriv en fiktiv dialog på 12–16 replikker om et vanskelig valg mellom to personer. La leseren forstå uenigheten uten at replikkene gir en fullstendig redegjørelse. Revider to replikker og én gest, og forklar endringen.",
+    "source": "fordypning/pulje-06.md",
+    "test": {
+      "id": "fordypning-A31",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A31-1",
+          "prompt": "Hva gir gjentakelser og avvisninger en funksjon i den undersøkte dialogen?",
+          "correct": "De gjør spenning og ulike ønsker lesbare uten full eksplisitt forklaring.",
+          "distractors": [
+            "De gir sikker kunnskap om alle fremtidige valg.",
+            "De erstatter enhver nødvendig situasjonsbeskrivelse.",
+            "De viser at replikkene alltid er uten mening."
+          ],
+          "explanation": "Replikkens relasjonelle funksjon kan gå utover den bokstavelige ordlyden."
+        },
+        {
+          "id": "fordypning-A31-2",
+          "prompt": "En person svarer på et praktisk spørsmål med et gjentatt ønske om å avslutte samtalen. Hva undersøker metoden?",
+          "correct": "Om svaret virker som avvisning av samtalen, ikke bare som informasjonsutveksling.",
+          "distractors": [
+            "Om svaret er lengre enn den foregående replikken.",
+            "Om fortelleren har gitt en klinisk diagnose.",
+            "Om alle replikkene bruker samme verb."
+          ],
+          "explanation": "Dialog kan være handling og endre relasjonen."
+        },
+        {
+          "id": "fordypning-A31-3",
+          "prompt": "Hva er grensen ved å anvende undertekst i journalistisk dialog?",
+          "correct": "Ikke tilskriv kilden udokumenterte motiver eller endre sitatets mening ved utelatelse.",
+          "distractors": [
+            "Utelat enhver opplysning som svekker vinklingen.",
+            "Lag en ny replikk som tydeliggjør et antatt motiv.",
+            "Presenter en litterær tolkning som sikker dokumentasjon."
+          ],
+          "explanation": "Kildetrohet og relevant kontekst går foran litterær effekt."
+        }
+      ]
+    }
+  },
+  "A32": {
+    "id": "A32",
+    "method": "Motivforbindelsesprøven",
+    "exercise": "Skriv en scene der en karakter etter en vanskelig samtale begynner å ordne gjenstander på et skrivebord. La den nye handlingen få betydning gjennom det foregående. Begrunn to mulige lesninger uten å fastslå en diagnose.",
+    "source": "fordypning/pulje-06.md",
+    "test": {
+      "id": "fordypning-A32",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A32-1",
+          "prompt": "Hva skaper forbindelsen mellom kontorsjefens tidligere tanke og scenens konkrete motiv?",
+          "correct": "Fortellingens plassering av motivet etter aktualiseringen av tapet og den avsluttende glemselen.",
+          "distractors": [
+            "At motivet har en uttrykkelig definert universell betydning.",
+            "At alle karakterene forklarer symbolet i dialog.",
+            "At motivet er historisk dokumentasjon på en bestemt virkelig person."
+          ],
+          "explanation": "Komposisjonen gir grunnlag for en tolkning uten å gjøre den til sikker psykologisk årsak."
+        },
+        {
+          "id": "fordypning-A32-2",
+          "prompt": "Hvordan vurderes to mulige lesninger av et symbol?",
+          "correct": "Prøv begge mot konkrete trekk, gjentakelser og komposisjon.",
+          "distractors": [
+            "Velg alltid den mest dramatiske.",
+            "Gi alle lesninger samme verdi uavhengig av teksten.",
+            "Tilskriv forfatteren den ene tolkningen som sikker intensjon."
+          ],
+          "explanation": "Flertydighet krever tekstlige holdepunkter."
+        },
+        {
+          "id": "fordypning-A32-3",
+          "prompt": "En person begynner å ordne papirer etter en konflikt. Hva kan sakprosa fastslå hvis bare handlingen er observert?",
+          "correct": "At personen ordnet papirene etter konflikten; motivet trenger eget belegg.",
+          "distractors": [
+            "At handlingen beviser en bestemt forsvarsmekanisme.",
+            "At personen forsøkte å fortrenge konflikten med sikkerhet.",
+            "At alle tilsvarende handlinger har samme psykologiske betydning."
+          ],
+          "explanation": "Observasjon og fortolkning må holdes fra hverandre."
+        }
+      ]
+    }
+  },
+  "A33": {
+    "id": "A33",
+    "method": "Terskelprøven",
+    "exercise": "Skriv en fiktiv scene ved en dør, stasjon eller avgang der en planlagt handling møter en tidligere forpliktelse. La ett minne og én fysisk detalj påvirke situasjonen. Begrunn perspektivvalget.",
+    "source": "fordypning/pulje-06.md",
+    "test": {
+      "id": "fordypning-A33",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A33-1",
+          "prompt": "Hva er funksjonen til overgangen fra minner til stasjonen?",
+          "correct": "Tidligere erfaringer møter et konkret forestående valg.",
+          "distractors": [
+            "Fortellingen begynner på nytt uten forbindelse til minnene.",
+            "Leseren får en sikker statistisk forklaring på utvandring.",
+            "Den ytre situasjonen mister all betydning."
+          ],
+          "explanation": "Terskelscenen konkretiserer en konflikt som allerede er etablert."
+        },
+        {
+          "id": "fordypning-A33-2",
+          "prompt": "Hva bør en terskelscene inneholde for å fungere?",
+          "correct": "Et konkret valg, relevante motstridende hensyn og en situasjon der valget får følger.",
+          "distractors": [
+            "En tilfeldig overraskelse uten forberedelse.",
+            "En generell moralsk konklusjon før handlingen.",
+            "En biografi om alle uvedkommende personer."
+          ],
+          "explanation": "Scenen samler handlingsrom og tidligere erfaringer."
+        },
+        {
+          "id": "fordypning-A33-3",
+          "prompt": "Hvordan kan en historisk biografi behandle en tilsvarende avreise?",
+          "correct": "Beskriv dokumenterte valg og vilkår; oppgi tanker og motiver bare der de er belagt.",
+          "distractors": [
+            "Konstruer personens private bønn.",
+            "Bruk romanens reaksjoner som fakta om personen.",
+            "Gjør ethvert avreisested til sikker forklaring på motivet."
+          ],
+          "explanation": "En litterær modell kan organisere dokumenterte hendelser uten å oppfinne indre liv."
+        }
+      ]
+    }
+  },
+  "A34": {
+    "id": "A34",
+    "method": "Ramme- og tidskartet",
+    "exercise": "Skriv en original kortfortelling med en dagboknotis og et senere brev som belyser samme fiktive hendelse forskjellig. Lag deretter et tidskart og en kildestatusoversikt. Oppgi tydelig at materialet er oppdiktet.",
+    "source": "fordypning/pulje-06.md",
+    "test": {
+      "id": "fordypning-A34",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A34-1",
+          "prompt": "Hva er den foreslåtte metodens to parallelle kart?",
+          "correct": "Hendelsesrekkefølge og rekkefølgen leseren får opplysninger.",
+          "distractors": [
+            "Forfatterens privatliv og bokas salgstall.",
+            "Antall setninger og antall metaforer.",
+            "En liste over alle historiske steder og deres moderne navn."
+          ],
+          "explanation": "Fortalt tid og fremstillingsrekkefølge kan organiseres forskjellig."
+        },
+        {
+          "id": "fordypning-A34-2",
+          "prompt": "To fiktive dokumenter beskriver samme hendelse ulikt. Hva kan denne konstruksjonen gjøre?",
+          "correct": "Gi leseren ulike kunnskapsposisjoner og behov for å undersøke forbindelsene.",
+          "distractors": [
+            "Gjøre begge dokumentene til autentiske historiske kilder.",
+            "Bevise at alle virkelige dokumenter er upålitelige.",
+            "Fjerne behovet for kompositorisk sammenheng."
+          ],
+          "explanation": "Dokumentrammer i fiksjon kan organisere informasjon og leserens slutninger."
+        },
+        {
+          "id": "fordypning-A34-3",
+          "prompt": "Hvilken undersøkelsesstatus har A34?",
+          "correct": "Sekundærkildebasert introduksjon; selvstendig primærtekststudium gjenstår.",
+          "distractors": [
+            "Fullført nærlesning av hele den spanske originalteksten.",
+            "Undersøkelse av forfatterens manuskripter.",
+            "En empirisk studie av alle leseres tidsforståelse."
+          ],
+          "explanation": "Undersøkelsens rekkevidde må angis presist."
         }
       ]
     }
