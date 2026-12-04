@@ -1,6 +1,6 @@
 # Klisjéfangeriet – språkets skjulte tankemønstre
 
-En tverrfaglig modul i skrivekunst, retorikk, nærlesning og kritisk tenkning. [AHA / EchoNet](https://github.com/Paradispartiet/EchoNet) forvalter det felles Klisjébiblioteket. Akademiet skal bruke det kanoniske registeret (knowledge/klisjebibliotek/nb.json), ikke vedlikeholde en kopi. Registeret er under utvikling.
+En tverrfaglig modul i skrivekunst, retorikk, nærlesning og kritisk tenkning. [AHA / EchoNet](https://github.com/EchoNetAHA/AHA-EchoNet) forvalter det felles Klisjébiblioteket. Akademiet skal bruke det kanoniske registeret (knowledge/klisjebibliotek/nb.json), ikke vedlikeholde en kopi. Registeret er under utvikling.
 
 ## Læringsmål
 
