@@ -40,3 +40,7 @@ Konstruert oppskriftspost: 4 porsjoner, 500 g poteter, 1 løk, 800 ml kraft, 400
 **Restaurantkort:** korrekt identitet og avdeling → verifisert adresse → relevant restaurantbeskrivelse → aktuell, kildebelagt meny → bilde og korrekt bildemerking. Behold faktiske originalbilder og rettighetsgrunnlag etter prosjektets krav. Illustrasjoner må ikke utgis for fotografier.
 
 **Stopp:** feil restaurantavdeling, ikke-verifisert aktiv pris, feil valuta, misvisende råvare eller oversettelse som endrer oppskriften. Ingen produksjonsdata er endret.
+
+## Praktisk revisjon av matleksikonet
+
+[Revisjonsverksted 02 – ti gastronomiske tekstcase](fysen-revisjon-02-ti-matleksikonartikler.md). Selvstendige feltutkast, kildelogger og oppskriftsnotater; ingen produksjonsendringer.
