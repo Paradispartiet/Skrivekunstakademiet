@@ -77,3 +77,7 @@ Fem nye avgrensede nærlesninger A25–A29 og metoder M25–M29 inngår i det se
 ## Fordypning – pulje 6
 
 Det åttende fordypningskurset, Avansert novellekunst og fortellerøkonomi, består av studiene A30–A34 med fem arbeidsmetoder, fem praktiske oppgaver og 15 nye flervalgsspørsmål. Fire studier bygger på avgrensede primærtekstpassasjer (Maupassant, Hemingway, Mansfield og Joyce); Borges-studien er eksplisitt sekundærkildebasert. Kravene er som før: praktisk arbeid med revisjon og begrunnelse, samt 3/3 riktige per trinn. Tidligere sju fordypningskurs og prøveversjoner er uendret. Totalt 34 fordypningsstudier, 102 fordypningsspørsmål og 447 spørsmål i alle banker. Nettlesertest og publisering gjenstår.
+
+## Fordypning – pulje 7
+
+Det niende fordypningskurset, Litterær sakprosa og avansert essaykunst, består av studiene A35–A39 med fem arbeidsmetoder, fem praktiske oppgaver og 15 nye flervalgsspørsmål. Studiene bygger på avgrensede primærtekstpassasjer hos Bacon, Woolf, Orwell, Benjamin (engelsk oversettelse) og Didion. Teoretiske og essayistiske utsagn behandles ikke som empiriske læringsstudier. Kravene er praktisk arbeid med revisjon og begrunnelse samt 3/3 riktige per trinn. Tidligere åtte fordypningskurs og prøveversjoner er uendret. Totalt 39 fordypningsstudier, 117 fordypningsspørsmål og 462 spørsmål i alle banker. Nettlesertest, ekstern faglig godkjenning og publisering gjenstår.
