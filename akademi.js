@@ -13,7 +13,8 @@ try{const raw=localStorage.getItem(storageKey);if(raw){const obj=JSON.parse(raw)
 state.practice=state.practice||{};
 try{const stored=JSON.parse(localStorage.getItem(storageKey)||"{}");if(stored.practice&&typeof stored.practice==="object"&&!Array.isArray(stored.practice))state.practice=stored.practice;}catch{}
 state.projects={};state.tests={};state.deep={};
-try{const stored=JSON.parse(localStorage.getItem(storageKey)||"{}");for(const k of ["projects","tests","deep"])if(stored[k]&&typeof stored[k]==="object"&&!Array.isArray(stored[k]))state[k]=stored[k];}catch{}
+try{const stored=JSON.parse(localStorage.getItem(storageKey)||"{}");for(const k of ["projects","tests","deep"])if(stored[k]&&typeof stored[k]==="object"&&!Array.isArray(stored[k]))state[k]=stored[k];if(Number.isInteger(stored.deepRubricVersion))state.deepRubricVersion=stored.deepRubricVersion;}catch{}
+if(migrateDeepRubrics(state))save();
 function save(){try{localStorage.setItem(storageKey,JSON.stringify(state));storageOK=true;}catch{storageOK=false;}const note=document.getElementById("storage-note");if(note)note.textContent=storageOK?"Lagret lokalt i denne nettleseren.":"Lokal lagring er utilgjengelig. Kopier teksten før du lukker siden.";}
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;}
 function add(parent,...children){parent.append(...children);return parent;}
