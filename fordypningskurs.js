@@ -161,6 +161,18 @@ const deepTracks = [
       "A64"
     ],
     "goal": "Utvikle etterprøvbare undersøkelser, prøv forklaringer og faglige rammer, og vurder institusjonelle vilkår for kunnskap."
+  },
+  {
+    "id": "redaksjonell-dokumentasjon",
+    "title": "Redaksjonell dokumentasjon og etterprøvbarhet",
+    "studies": [
+      "A65",
+      "A66",
+      "A67",
+      "A68",
+      "A69"
+    ],
+    "goal": "Kontroller opphav, faktasjekk, statistikk, forskningsdesign og redaksjonelle rettelser."
   }
 ];
 const deepStudies = {
@@ -3264,6 +3276,316 @@ const deepStudies = {
             "Normer kan ikke ha faglig betydning dersom noen bryter dem."
           ],
           "explanation": "Norm og praksis har ulik dokumentasjonsstatus."
+        }
+      ]
+    }
+  },
+  "A65": {
+    "id": "A65",
+    "method": "Opphavsprøven",
+    "exercise": "Et fiktivt serveringssted deler et bilde og hevder at det har byens høyeste besøkstall. Lag separate kontroller for bildets opphav, bruksrett, virksomhetens påstand og mulig uavhengig besøksstatistikk. Skriv en nøytral notis.",
+    "criteria": [
+      "Identifiser opprinnelig avsender",
+      "skill reklamemateriale fra redaksjonell dokumentasjon",
+      "unngå ubekreftede superlativer."
+    ],
+    "source": "fordypning/pulje-13.md",
+    "test": {
+      "id": "fordypning-A65",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A65-1",
+          "prompt": "Et restaurantbilde kommer fra virksomhetens egen nettside. Hva må en redaksjon gjøre før det brukes som dokumentasjon?",
+          "correct": "Avklar opphav, bruksgrunnlag, hva bildet faktisk viser og eventuell datering.",
+          "distractors": [
+            "Attribuer det bare til internett.",
+            "Kall det eget arkivfoto dersom det er lastet ned.",
+            "Anta at virksomhetens alle påstander dokumenteres av bildet."
+          ],
+          "explanation": "Opphav, bruksrett og dokumentasjonsverdi er forskjellige kontrollspørsmål."
+        },
+        {
+          "id": "fordypning-A65-2",
+          "prompt": "En pressemelding sier at en virksomhet er markedsleder. Ingen uavhengig statistikk foreligger. Hva er en presis formulering hvis opplysningen er relevant?",
+          "correct": "Virksomheten oppgir selv at den er markedsleder; påstanden er ikke uavhengig bekreftet.",
+          "distractors": [
+            "Virksomheten er dokumentert markedsleder.",
+            "Redaksjonen har fastslått markedsledelsen gjennom pressemeldingen.",
+            "Virksomheten er sannsynligvis størst fordi pressemeldingen er ny."
+          ],
+          "explanation": "Attribusjon avgrenser en påstands status, men erstatter ikke nødvendig kontroll."
+        },
+        {
+          "id": "fordypning-A65-3",
+          "prompt": "En sponsor ber om å få endre et korrekt kritisk avsnitt. Hva følger av den undersøkte redaksjonelle normen?",
+          "correct": "Vurder innholdet etter dokumentasjon og faglige kriterier, ikke sponsorens kommersielle ønske.",
+          "distractors": [
+            "Gi sponsoren rett til å avgjøre alle formuleringer.",
+            "Fjern avsnittet hvis det kan påvirke inntektene.",
+            "Behold automatisk avsnittet uten å undersøke eventuelle saklige innvendinger."
+          ],
+          "explanation": "Uavhengighet innebærer også at saklig begrunnet kritikk av innholdet kan undersøkes."
+        },
+        {
+          "id": "fordypning-A65-4",
+          "prompt": "To nettaviser siterer samme pressemelding. Hva kan redaksjonen bruke som uavhengig bekreftelse?",
+          "correct": "En separat kilde som selv har tilgang til relevant dokumentasjon.",
+          "distractors": [
+            "Antallet nettaviser som gjengir pressemeldingen.",
+            "Den nyeste overskriften i en av avisene.",
+            "En tredje gjengivelse av pressemeldingen."
+          ],
+          "explanation": "Samme opphav gir ikke tre uavhengige belegg."
+        }
+      ]
+    }
+  },
+  "A66": {
+    "id": "A66",
+    "method": "Replikasjonsprøven",
+    "exercise": "Et fiktivt innlegg sier at en tjeneste er dobbelt så dyr som året før. Et regneark viser ulike perioder, enheter og tjenestegrupper. Lag en faktasjekk med reproduserbare beregninger og avgrenset konklusjon.",
+    "criteria": [
+      "Kontroller identisk definisjon og periode",
+      "vis regnestykket og relevant dokumentdel",
+      "skill reell korrigering fra avvik som ikke kan avgjøres."
+    ],
+    "source": "fordypning/pulje-13.md",
+    "test": {
+      "id": "fordypning-A66",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A66-1",
+          "prompt": "En leser vil etterprøve en prosentpåstand fra et regneark. Hva gir best grunnlag?",
+          "correct": "Lenke til riktig datasett, angitt tabell og beregning med relevante enheter og perioder.",
+          "distractors": [
+            "Lenke til forsiden av organisasjonen uten datareferanse.",
+            "Bare en skjermdump av det ferdige prosenttallet.",
+            "Forfatterens forsikring om at tallene er korrekte."
+          ],
+          "explanation": "Etterprøvbarhet krever tilgang til relevant grunnlag og forståelig fremgangsmåte."
+        },
+        {
+          "id": "fordypning-A66-2",
+          "prompt": "En nødvendig kilde må beskyttes. Hva er en redelig håndtering?",
+          "correct": "Forklar begrensningen så langt forsvarlig og undersøk om annet etterprøvbart belegg kan støtte påstanden.",
+          "distractors": [
+            "Publiser kildens identitet for å oppfylle åpenhet uansett risiko.",
+            "Påstå at alle dokumenter er offentlig tilgjengelige.",
+            "Erstatt nødvendig kildekontroll med en generell formulering om sikkerhet."
+          ],
+          "explanation": "Legitimt kildevern og redelig metodebeskrivelse må forenes."
+        },
+        {
+          "id": "fordypning-A66-3",
+          "prompt": "Et faktasjekkregnestykke inneholder en vesentlig feil som endrer konklusjonen. Hva kreves?",
+          "correct": "Korriger regnestykket og konklusjonen åpent, med tydelig forklaring av endringen.",
+          "distractors": [
+            "Rett bare tallet stille slik at teksten fremstår uendret.",
+            "Legg en kommentar i en intern fil, men behold den offentlige konklusjonen.",
+            "Fjern den opprinnelige kilden fra artikkelen."
+          ],
+          "explanation": "Leseren må kunne forstå hvordan og hvorfor den faktiske konklusjonen endres."
+        },
+        {
+          "id": "fordypning-A66-4",
+          "prompt": "Et redaksjonelt prosjekt bruker IFCNs publiserte prinsipper. Hva kan prosjektet ikke uten videre hevde?",
+          "correct": "At prosjektet er godkjent IFCN-signatar.",
+          "distractors": [
+            "At prinsippene har vært brukt som faglig referanse.",
+            "At en intern metode er dokumentert.",
+            "At en konkret faktasjekk kan prøves mot prinsippene."
+          ],
+          "explanation": "Bruk av en standard er ikke det samme som ekstern godkjenning."
+        }
+      ]
+    }
+  },
+  "A67": {
+    "id": "A67",
+    "method": "Tallkontekstprøven",
+    "exercise": "Konstruerte data: 120 klager blant 2 000 brukere i år 1 og 150 blant 3 000 i år 2. Regn ut antall, rate, prosentpoeng og relativ endring i raten. Lag en tittel og ingress som forklarer hvorfor antall og rate kan bevege seg ulikt.",
+    "criteria": [
+      "Vis utregningen",
+      "skill antall fra andel",
+      "unngå årsakspåstand uten ytterligere belegg."
+    ],
+    "source": "fordypning/pulje-13.md",
+    "test": {
+      "id": "fordypning-A67",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A67-1",
+          "prompt": "Klager stiger fra 120 til 150 mens brukere øker fra 2 000 til 3 000. Hva er korrekt?",
+          "correct": "Klager øker 25 %, mens klageandelen faller fra 6 % til 5 %.",
+          "distractors": [
+            "Klager faller 25 %, og klageandelen stiger ett prosentpoeng.",
+            "Klageandelen stiger fra 6 % til 7,5 %.",
+            "Både klageantall og klageandel øker 25 %."
+          ],
+          "explanation": "Antall øker med 30 av 120; andelene er 120/2000 og 150/3000."
+        },
+        {
+          "id": "fordypning-A67-2",
+          "prompt": "Klageandelen faller fra 6 % til 5 %. Hvilken endring beskriver det?",
+          "correct": "Ett prosentpoeng, tilsvarende omtrent 16,7 % relativ nedgang.",
+          "distractors": [
+            "Ett prosent relativ nedgang, tilsvarende 16,7 prosentpoeng.",
+            "Fem prosentpoeng relativ nedgang.",
+            "25 prosentpoeng nedgang."
+          ],
+          "explanation": "Differansen er 1 prosentpoeng; den relative endringen er 1/6 av utgangspunktet."
+        },
+        {
+          "id": "fordypning-A67-3",
+          "prompt": "Registreringsreglene for klager ble endret mellom årene. Hva må gjøres før sammenligningen tolkes?",
+          "correct": "Undersøk om definisjonene er sammenlignbare og oppgi eller korriger relevant brudd i serien.",
+          "distractors": [
+            "Sammenlign direkte fordi begge tallene kalles klager.",
+            "Fjern all informasjon om definisjoner for å korte ned.",
+            "Bruk det siste årets registreringsregel som sikker beskrivelse av det første."
+          ],
+          "explanation": "Definisjonsendringer kan påvirke hva tallene måler."
+        },
+        {
+          "id": "fordypning-A67-4",
+          "prompt": "Hva kan ikke klageandelens fall alene dokumentere?",
+          "correct": "At en bestemt reform forårsaket kvalitetsforbedringen.",
+          "distractors": [
+            "At den registrerte andelen er lavere i det konstruerte datasettet.",
+            "At det er nødvendig å oppgi antall brukere for beregningen.",
+            "At den absolutte og relative utviklingen kan være forskjellig."
+          ],
+          "explanation": "En observert endring er ikke i seg selv dokumentasjon på en bestemt årsak."
+        }
+      ]
+    }
+  },
+  "A68": {
+    "id": "A68",
+    "method": "Studiedesignprøven",
+    "exercise": "En konstruert spørreundersøkelse finner at bibliotekbrukere leser flere bøker enn andre. Skriv tre mulige forklaringer, en presis notis og en plan for en undersøkelse som bedre kunne belyse bibliotekets eventuelle effekt.",
+    "criteria": [
+      "Skill sammenheng fra årsak",
+      "beskriv hvem som er undersøkt",
+      "angi relevante alternative forklaringer uten å konstruere et sikkert motiv."
+    ],
+    "source": "fordypning/pulje-13.md",
+    "test": {
+      "id": "fordypning-A68",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A68-1",
+          "prompt": "En spørreundersøkelse viser at bibliotekbrukere leser mer enn andre. Hva er den mest presise overskriften?",
+          "correct": "Undersøkelse finner sammenheng mellom bibliotekbruk og lesing.",
+          "distractors": [
+            "Bibliotekbesøk får alle til å lese mer.",
+            "Forskerne beviser bibliotekets effekt på lesevaner.",
+            "Manglende bibliotekbesøk forårsaker lav leseevne."
+          ],
+          "explanation": "En enkel observasjonell sammenheng dokumenterer ikke årsaksretningen."
+        },
+        {
+          "id": "fordypning-A68-2",
+          "prompt": "Hva er en plausibel alternativ forklaring?",
+          "correct": "Personer som allerede leser mye kan være mer tilbøyelige til å bruke biblioteket.",
+          "distractors": [
+            "Biblioteket kan ikke ha noen betydning fordi undersøkelsen er observasjonell.",
+            "Alle deltakere må ha hatt identiske lesevaner før undersøkelsen.",
+            "Den målte sammenhengen beviser at selvseleksjon er eneste årsak."
+          ],
+          "explanation": "Alternativer må undersøkes; de skal ikke erstatte én sikker årsak med en annen."
+        },
+        {
+          "id": "fordypning-A68-3",
+          "prompt": "Et randomisert forsøk viser en effekt for én avgrenset aldersgruppe. Hva må vurderes før effekten generaliseres til alle?",
+          "correct": "Overførbarhet til andre grupper og betingelser, selv om den interne sammenligningen er god.",
+          "distractors": [
+            "Bare om forskningsartikkelen er fagfellevurdert.",
+            "Om deltakerne likte forskeren.",
+            "Om overskriften kan gjøres kortere."
+          ],
+          "explanation": "Intern gyldighet og generaliserbarhet er forskjellige spørsmål."
+        },
+        {
+          "id": "fordypning-A68-4",
+          "prompt": "Et forskningsfunn er statistisk signifikant, men effekten er liten. Hva bør en nyhetsartikkel opplyse?",
+          "correct": "Effektens størrelse, sammenheng og relevante usikkerhet, ikke bare signifikans.",
+          "distractors": [
+            "At resultatet nødvendigvis har stor praktisk betydning.",
+            "At signifikans er det samme som 100 % sikkerhet.",
+            "At en liten effekt alltid er uten betydning."
+          ],
+          "explanation": "Statistisk signifikans alene avgjør ikke effektens praktiske betydning."
+        }
+      ]
+    }
+  },
+  "A69": {
+    "id": "A69",
+    "method": "Rettelsesprøven",
+    "exercise": "En konstruert artikkel hevder at en skole åpnet i 1902 og at åpningen skyldtes et nytt vedtak. En protokoll viser tillatelse i 1902 og åpning i 1904; årsaken er ikke dokumentert. Lag en rettelse, ny ingress og kontroll av tilhørende quiz.",
+    "criteria": [
+      "Rett både dato og årsaksantydning",
+      "behold sikre hendelser",
+      "oppdater quizfasit og bevar endringshistorikk."
+    ],
+    "source": "fordypning/pulje-13.md",
+    "test": {
+      "id": "fordypning-A69",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A69-1",
+          "prompt": "En artikkel brukte en byggetillatelse som dokumentasjon på åpningsdato. Hva bør rettelsen gjøre?",
+          "correct": "Skille tillatelsesdato og dokumentert åpningsdato, og forklare hvilken opplysning som ble korrigert.",
+          "distractors": [
+            "Endre bare årstallet uten å undersøke hva det refererer til.",
+            "Fjerne begge årstallene selv om de er dokumentert.",
+            "Beholde åpningen som 1902 fordi den opprinnelige teksten allerede er publisert."
+          ],
+          "explanation": "Feilen gjelder dokumentets faktiske rekkevidde, ikke bare et siffer."
+        },
+        {
+          "id": "fordypning-A69-2",
+          "prompt": "En korrigering av en hovedpåstand gjør overskriften misvisende. Hvilke ledd må vurderes?",
+          "correct": "Tittel, ingress, brødtekst og avledede visninger eller delinger som bygger på påstanden.",
+          "distractors": [
+            "Bare kildehenvisningen nederst i artikkelen.",
+            "Bare avsnittet med den opprinnelige setningen.",
+            "Bare den interne arbeidsloggen."
+          ],
+          "explanation": "Den offentlige leseropplevelsen må korrigeres sammenhengende."
+        },
+        {
+          "id": "fordypning-A69-3",
+          "prompt": "En tilknyttet quiz bruker den feilaktige åpningsdatoen som fasit. Hva bør skje?",
+          "correct": "Korriger quizens kunnskapsgrunnlag og fasit, med bevarte ID-er og dokumentert revisjon der det er forsvarlig.",
+          "distractors": [
+            "Behold fasiten slik at gamle poengresultater ikke påvirkes.",
+            "Lag en ny ubekreftet dato og skjul den gamle.",
+            "Slett hele spørsmålsbanken uten å undersøke hvilke spørsmål som er berørt."
+          ],
+          "explanation": "Avledede læringsdata må følge den korrigerte kunnskapen uten vilkårlig datatap."
+        },
+        {
+          "id": "fordypning-A69-4",
+          "prompt": "Når er en tydelig rettelsesforklaring særlig nødvendig?",
+          "correct": "Når feilen er vesentlig for hvordan leseren forstår saken, spesielt når konklusjonen påvirkes.",
+          "distractors": [
+            "Bare når en offentlig person krever rettelse.",
+            "Aldri hvis teksten er endret før neste dag.",
+            "Bare når artikkelen har blitt lest av mer enn tusen personer."
+          ],
+          "explanation": "Vesentlighet og leserens mulighet til å forstå endringen er sentrale vurderinger."
         }
       ]
     }
