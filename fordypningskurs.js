@@ -53,6 +53,18 @@ const deepTracks = [
       "A19"
     ],
     "goal": "Prøv faktapåstander, kildeuavhengighet, imøtegåelse og identifisering i konkrete saker."
+  },
+  {
+    "id": "verk-kildeanalyse",
+    "title": "Avansert verk- og kildeanalyse",
+    "studies": [
+      "A20",
+      "A21",
+      "A22",
+      "A23",
+      "A24"
+    ],
+    "goal": "Kombiner perspektiv, litterær virkning, historisk normanalyse, visuell kildeidentitet og risikobasert kildekontroll."
   }
 ];
 const deepStudies = {
@@ -926,6 +938,236 @@ const deepStudies = {
             "Tell dementiet som bekreftelse av beskyldningen."
           ],
           "explanation": "Imøtegåelse er ikke en erstatning for dokumentasjon."
+        }
+      ]
+    }
+  },
+  "A20": {
+    "id": "A20",
+    "method": "Perspektivkorreksjon",
+    "exercise": "Skriv en fiktiv scene der et tilsynelatende uskyldig utsagn får en annen betydning gjennom en annen persons perspektiv. Revider scenen slik at erkjennelsen fremgår uten å forklare alle motivene.",
+    "source": "fordypning/pulje-04.md",
+    "test": {
+      "id": "fordypning-A20",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A20-1",
+          "prompt": "Hva gjør Knightleys innvending i den analyserte scenen?",
+          "correct": "Den setter Emmas tidligere handling i et annet sosialt og moralsk perspektiv.",
+          "distractors": [
+            "Den fjerner alle følger av handlingen.",
+            "Den bekrefter at alle personer deler Emmas vurdering.",
+            "Den erstatter romanens perspektiv med en dokumentarisk forteller."
+          ],
+          "explanation": "Motperspektivet endrer forståelsen av den tidligere handlingen."
+        },
+        {
+          "id": "fordypning-A20-2",
+          "prompt": "Knightley misforstår Emmas taushet. Hvilket fortellergrep er dette et eksempel på?",
+          "correct": "Forskjell mellom karakterens tilgang til kunnskap og leserens innsikt.",
+          "distractors": [
+            "At alle karakterer kjenner hverandres tanker.",
+            "At fortelleren må være identisk med Knightley.",
+            "At taushet alltid har én bestemt betydning."
+          ],
+          "explanation": "Scenen skiller karakterens slutning fra fortellerens opplysninger."
+        },
+        {
+          "id": "fordypning-A20-3",
+          "prompt": "Hvordan kan metoden brukes i et dokumentarisk portrett?",
+          "correct": "Sammenhold dokumenterte utsagn og handlinger uten å oppfinne skjulte tanker.",
+          "distractors": [
+            "Konstruer en indre monolog for å gjøre erkjennelsen tydelig.",
+            "Tilskriv intervjuobjektet motivet som passer komposisjonen best.",
+            "Bruk romanen som bevis for portrettobjektets følelser."
+          ],
+          "explanation": "Dokumentarisk perspektiv krever faktisk belegg."
+        }
+      ]
+    }
+  },
+  "A21": {
+    "id": "A21",
+    "method": "Variasjonsprøven",
+    "exercise": "Skriv tre korte scener med samme replikk. La replikkens funksjon endres fra hverdagslig til konfliktfylt til erkjennende. Begrunn hvordan rekkefølgen skaper virkningen.",
+    "source": "fordypning/pulje-04.md",
+    "test": {
+      "id": "fordypning-A21",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A21-1",
+          "prompt": "Hvordan beskriver Poe utviklingen av refrengvirkningen?",
+          "correct": "Et gjentatt uttrykk får ny betydning gjennom skiftende anvendelser.",
+          "distractors": [
+            "Hvert refreng må ha helt nye ord.",
+            "Gjentakelsen skal alltid ha samme betydning.",
+            "Virkning avhenger bare av diktets lengde."
+          ],
+          "explanation": "Gjentakelse med variasjon kan forandre leserens forståelse."
+        },
+        {
+          "id": "fordypning-A21-2",
+          "prompt": "En replikk gjentas tre ganger. Hva undersøker variasjonsprøven?",
+          "correct": "Hva den nye situasjonen og leserens kunnskap tilfører hver gjentakelse.",
+          "distractors": [
+            "Om alle replikkene har samme tegnsetting alene.",
+            "Om replikkene kan erstattes med tilfeldige synonymer.",
+            "Om gjentakelser alltid bør slettes."
+          ],
+          "explanation": "Funksjonen avhenger av plassering og kontekst."
+        },
+        {
+          "id": "fordypning-A21-3",
+          "prompt": "Hvilken kildekritisk begrensning gjelder Poes essay?",
+          "correct": "Det er en forfatters redegjørelse for sin metode, ikke uavhengig bevis for hele skriveprosessen.",
+          "distractors": [
+            "Det er en lydinnspilling av dikterens arbeid.",
+            "Det beviser én optimal metode for alle sjangre.",
+            "Det dokumenterer hvordan alle lesere reagerer."
+          ],
+          "explanation": "Poetikk og dokumentert tilblivelseshistorie må skilles."
+        }
+      ]
+    }
+  },
+  "A22": {
+    "id": "A22",
+    "method": "Norm–praksis-prøven",
+    "exercise": "Bruk en fiktiv kommunal forskrift og en rapport om faktisk etterlevelse. Skriv først hva forskriften fastsetter, deretter hva rapporten viser, uten å gjøre vedtak til dokumentert virkning.",
+    "source": "fordypning/pulje-04.md",
+    "test": {
+      "id": "fordypning-A22",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A22-1",
+          "prompt": "Hva kan klausul 39 dokumentere direkte?",
+          "correct": "Innholdet i den historiske bestemmelsen og dens uttrykte virkeområde.",
+          "distractors": [
+            "At bestemmelsen alltid ble etterlevd.",
+            "At moderne universelle menneskerettigheter allerede var innført i dagens form.",
+            "At alle senere dommer fulgte samme ordlyd."
+          ],
+          "explanation": "Norminnhold, virkeområde og praksis har ulik dokumentasjonsstatus."
+        },
+        {
+          "id": "fordypning-A22-2",
+          "prompt": "En forskrift krever en bestemt tjeneste, men ingen gjennomføringsdata finnes. Hva kan historikeren fastslå?",
+          "correct": "At forskriften fastsatte kravet; etterlevelsen må undersøkes særskilt.",
+          "distractors": [
+            "At tjenesten alltid ble levert som foreskrevet.",
+            "At forskriften nødvendigvis var uten virkning.",
+            "At alle innbyggere fikk samme resultat."
+          ],
+          "explanation": "En normtekst er ikke automatisk dokumentasjon på praksis."
+        },
+        {
+          "id": "fordypning-A22-3",
+          "prompt": "Hvorfor bør historikeren undersøke uttrykket frie menn i sin samtid?",
+          "correct": "For å unngå å gi bestemmelsen et moderne virkeområde uten belegg.",
+          "distractors": [
+            "Fordi historiske ord alltid betyr det samme som i dag.",
+            "Fordi oversettelsen gjør kontekst irrelevant.",
+            "Fordi bestemmelsens ordlyd ikke kan brukes som kilde."
+          ],
+          "explanation": "Historiske kategorier må fortolkes i sin kontekst."
+        }
+      ]
+    }
+  },
+  "A23": {
+    "id": "A23",
+    "method": "Verkstatus og hendelse",
+    "exercise": "Velg en offentlig tilgjengelig historisk illustrasjon fra et museum. Registrer katalogopplysninger, undersøk selv bildet, og skriv en bildetekst som skiller motiv, verkets produksjon og den historiske hendelsen.",
+    "source": "fordypning/pulje-04.md",
+    "test": {
+      "id": "fordypning-A23",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A23-1",
+          "prompt": "Hva skiller datoen i tittelen fra Mets produksjonsdatering?",
+          "correct": "Tittelen refererer til en aprilhendelse; katalogen daterer trykket til juli 1834.",
+          "distractors": [
+            "Begge datoene må være identiske.",
+            "Juli er datoen for den omtalte aprilhendelsen.",
+            "Tittelen fastslår når hvert eksemplar ble trykt."
+          ],
+          "explanation": "Hendelsesreferanse og objektets produksjon har forskjellig status."
+        },
+        {
+          "id": "fordypning-A23-2",
+          "prompt": "Hva dokumenterer det undersøkte materialet om verkets medium?",
+          "correct": "Museene katalogiserer det som litografi.",
+          "distractors": [
+            "At motivet er et fotografisk opptak.",
+            "At alle detaljer er sett av kunstneren på stedet.",
+            "At kunstnerens intensjon er fullt kjent."
+          ],
+          "explanation": "Katalogen identifiserer objekt og medium, ikke automatisk alle hendelsesdetaljer."
+        },
+        {
+          "id": "fordypning-A23-3",
+          "prompt": "Hva må studenten gjøre før en selvstendig komposisjonsanalyse hevdes gjennomført?",
+          "correct": "Undersøke selve bildet og skille synlige trekk fra tolkninger.",
+          "distractors": [
+            "Gjengi katalogens metadata som egen bildeobservasjon.",
+            "Bruke tittelen til å fastslå alle komposisjonsdetaljer.",
+            "Gi en automatisk bildebeskrivelse status som full kunsthistorisk analyse."
+          ],
+          "explanation": "Verkstudien må være presis om undersøkelsesgrunnlaget."
+        }
+      ]
+    }
+  },
+  "A24": {
+    "id": "A24",
+    "method": "Påstands- og risikoprøven",
+    "exercise": "Utform to hypotetiske researchplaner: en rutineopplysning om en åpningstid og en alvorlig påstand om regnskapsfeil. Begrunn forskjellen i kontroll, kildebredde og formulering. Ikke bruk reelle fortrolige opplysninger.",
+    "source": "fordypning/pulje-04.md",
+    "test": {
+      "id": "fordypning-A24",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A24-1",
+          "prompt": "Hva avgjør særlig kontrollbehovet ifølge veiledningen til VVP 3.2?",
+          "correct": "Sakens karakter, opplysningenes status og hvor belastende påstandene er.",
+          "distractors": [
+            "Et fast likt antall kilder for enhver sak.",
+            "Antall ord i artikkelen.",
+            "Om redaksjonen støtter påstanden."
+          ],
+          "explanation": "Kontrollkravet må tilpasses den konkrete saken."
+        },
+        {
+          "id": "fordypning-A24-2",
+          "prompt": "En kilde gir en relevant, men uavklart opplysning. Hva kreves før eventuell omtale?",
+          "correct": "Undersøk utsagnet så langt nødvendig og gjør det klart hva som er påstand og hva som er fastslått.",
+          "distractors": [
+            "Presenter utsagnet som sikkert fordi kilden er navngitt.",
+            "Bruk ordet kanskje som eneste kontrolltiltak.",
+            "Vent alltid på et endelig svar uansett sakens karakter."
+          ],
+          "explanation": "Uavklart status må formidles redelig, og forbehold erstatter ikke kildearbeid."
+        },
+        {
+          "id": "fordypning-A24-3",
+          "prompt": "Hva innebærer relevant kildebredde?",
+          "correct": "Søk de kildene og opplysningene som kan belyse sakens vesentlige forhold.",
+          "distractors": [
+            "Gi alle kilder lik vekt uavhengig av kunnskapsgrunnlag.",
+            "Tell alle gjengivelser av samme utsagn som uavhengige.",
+            "Bruk alltid nøyaktig to kilder."
+          ],
+          "explanation": "Kildebredde gjelder relevans og undersøkelse, ikke mekanisk telling."
         }
       ]
     }
