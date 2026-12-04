@@ -11,6 +11,8 @@ Et faglig verksted for å utvikle budskap gjennom språk, fortelling, argumentas
 
 - [Historieskriving](fag/historieskriving/README.md) — fagmodul og håndbok
 
+- [Klisjéfangeriet](fag/klisjefangeriet/README.md) — klisjéanalyse, språkfilosofi og kritisk tenkning i samarbeid med AHA.
+
 ## Faglig fordypning
 
 - [Nærlesningsverksted og metodebank](fordypning/README.md) — dokumenterte, avgrensede studier på tvers av fagområdene.
