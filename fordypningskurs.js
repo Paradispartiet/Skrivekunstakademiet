@@ -125,6 +125,18 @@ const deepTracks = [
       "A49"
     ],
     "goal": "Prøv historiske utvalg, indisier, rekonstruksjoner og narrative rammer mot dokumentasjon."
+  },
+  {
+    "id": "avansert-retorikk",
+    "title": "Avansert retorikk og argumentasjon",
+    "studies": [
+      "A50",
+      "A51",
+      "A52",
+      "A53",
+      "A54"
+    ],
+    "goal": "Analyser slutninger, publikum, hjemler, identifikasjon og begrepsskiller med dokumentert belegg og redelig gjendrivelse."
   }
 ];
 const deepStudies = {
@@ -2378,6 +2390,236 @@ const deepStudies = {
             "Utelat alle datoer for å unngå spørsmålet."
           ],
           "explanation": "Narrativ forståelighet erstatter ikke årsaksbelegg."
+        }
+      ]
+    }
+  },
+  "A50": {
+    "id": "A50",
+    "method": "Slutningsprøven",
+    "exercise": "Et fiktivt kommunestyre får opplyst at et bibliotek har få besøk på mandager. Skriv et argument for endret åpningstid, deretter et motargument om andre ukedager og brukernes behov. Revider påstanden uten å endre tallgrunnlaget.",
+    "source": "fordypning/pulje-10.md",
+    "test": {
+      "id": "fordypning-A50",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A50-1",
+          "prompt": "En kommune har lavt besøkstall én ukedag. En debattant slutter at biblioteket bør stenges permanent. Hvilket ledd må særlig undersøkes?",
+          "correct": "Forbindelsen mellom det avgrensede besøkstallet og den generelle nedleggelsespåstanden.",
+          "distractors": [
+            "Bare om besøksstatistikken er skrevet med hele tall.",
+            "Bare om nedleggelsesforslaget er språklig tydelig.",
+            "Om konklusjonen kan gjøres sterkere ved å gjenta tallet."
+          ],
+          "explanation": "Selv korrekt belegg kan være utilstrekkelig for en vid konklusjon."
+        },
+        {
+          "id": "fordypning-A50-2",
+          "prompt": "En innvending viser at et avgjørende premiss er uriktig. Hva er mest presis respons?",
+          "correct": "Undersøk premisset og revider eller trekk konklusjonen dersom grunnlaget faller bort.",
+          "distractors": [
+            "Gjenta konklusjonen med et mer overbevisende eksempel.",
+            "Bytt til et annet tema uten å behandle innvendingen.",
+            "Gjør innvendingen til et spørsmål om motpartens personlighet."
+          ],
+          "explanation": "Gjendrivelse må rette seg mot argumentets faktiske struktur."
+        },
+        {
+          "id": "fordypning-A50-3",
+          "prompt": "Hvorfor er et allment akseptert premiss ikke nødvendigvis tilstrekkelig i moderne faktaprosa?",
+          "correct": "Aksept og faktisk dokumentasjon er forskjellige forhold.",
+          "distractors": [
+            "Premisser som mange godtar må alltid være uriktige.",
+            "Et argument trenger bare et publikum, ikke et belegg.",
+            "Premisser blir sanne når taleren er erfaren."
+          ],
+          "explanation": "Historiske retoriske metoder må kombineres med moderne dokumentasjonskrav."
+        }
+      ]
+    }
+  },
+  "A51": {
+    "id": "A51",
+    "method": "Publikumsprøven",
+    "exercise": "Skriv et forslag om utvidet åpningstid for et bibliotek til henholdsvis et økonomiutvalg og bibliotekets brukere. Behold samme dokumenterte forutsetninger, men tilpass struktur og relevante forklaringer. Vurder hva begge gruppene kan innvende.",
+    "source": "fordypning/pulje-10.md",
+    "test": {
+      "id": "fordypning-A51",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A51-1",
+          "prompt": "Hva er forskjellen mellom et partikulært og et universelt publikum i den undersøkte introduksjonen?",
+          "correct": "Det første er en konkret mottakergruppe; det andre er en idealisert krets av vurderere.",
+          "distractors": [
+            "Det første er alltid lite, mens det andre alltid omfatter alle faktisk levende mennesker.",
+            "Det første kan bare vurdere fakta, mens det andre bare vurderer følelser.",
+            "Det andre er et statistisk representativt utvalg av det første."
+          ],
+          "explanation": "Det universelle publikum er en argumentasjonsteoretisk konstruksjon, ikke en spørreundersøkelse."
+        },
+        {
+          "id": "fordypning-A51-2",
+          "prompt": "To målgrupper trenger forskjellige forklaringer av samme budsjett. Hva bør være uendret?",
+          "correct": "Dokumenterte tall og den faktiske kunnskapsstatusen.",
+          "distractors": [
+            "Alle formuleringer og disposisjonen ordrett.",
+            "Hvilke forkunnskaper taleren antar at gruppene har.",
+            "Alle eksempler uavhengig av relevans."
+          ],
+          "explanation": "Formen kan tilpasses uten at fakta endres."
+        },
+        {
+          "id": "fordypning-A51-3",
+          "prompt": "En påstand får stor tilslutning i en gruppe. Hva er fortsatt nødvendig før den presenteres som faktum?",
+          "correct": "Uavhengig kontroll av belegget og slutningens rekkevidde.",
+          "distractors": [
+            "En tilsvarende positiv reaksjon i en større gruppe.",
+            "At påstanden samsvarer med gruppens verdier.",
+            "At motargumentene er mindre populære."
+          ],
+          "explanation": "Tilslutning er ikke det samme som sannhet."
+        }
+      ]
+    }
+  },
+  "A52": {
+    "id": "A52",
+    "method": "Hjemmelsprøven",
+    "exercise": "En fiktiv avis sammenligner to skoler ved hjelp av gjennomsnittlig fravær. Kartlegg alle seks ledd. Undersøk om ulik elevsammensetning, registreringspraksis eller observasjonsperiode påvirker sammenligningen, og skriv en revidert analyse.",
+    "source": "fordypning/pulje-10.md",
+    "test": {
+      "id": "fordypning-A52",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A52-1",
+          "prompt": "En avis hevder at én skole fungerer bedre fordi den har lavere registrert fravær. Hva er en mulig hjemmel i argumentet?",
+          "correct": "At sammenlignbare fraværstall under relevante like vilkår kan si noe om skolens funksjon.",
+          "distractors": [
+            "At avisen har mottatt to regneark.",
+            "At den ene skolen har lavere registrert fravær.",
+            "At journalisten ønsker en tydelig overskrift."
+          ],
+          "explanation": "Hjemmelen er regelen som knytter belegget til konklusjonen."
+        },
+        {
+          "id": "fordypning-A52-2",
+          "prompt": "Hva ville gi ryggdekning for denne hjemmelen?",
+          "correct": "Relevant kunnskap om hva fraværsmålet faktisk måler og når det er sammenlignbart.",
+          "distractors": [
+            "Et nytt tall fra samme regneark uten forklaring av målet.",
+            "En tydeligere konklusjon om hvilken skole som er best.",
+            "En meningsmåling om hvilken overskrift leserne foretrekker."
+          ],
+          "explanation": "Ryggdekningen støtter inferensregelen, ikke bare konklusjonen."
+        },
+        {
+          "id": "fordypning-A52-3",
+          "prompt": "Skolene bruker forskjellige registreringsregler. Hvordan påvirker det argumentet?",
+          "correct": "Det gir en konkret innvending mot sammenlignbarheten som kan kreve ny dokumentasjon og en snevrere konklusjon.",
+          "distractors": [
+            "Det gir bare grunn til å legge til ordet muligens.",
+            "Det påvirker ikke argumentet så lenge tallene er korrekt avskrevet.",
+            "Det gjør automatisk den motsatte konklusjonen sann."
+          ],
+          "explanation": "En unntaksbetingelse kan undergrave forbindelsen fra data til påstand."
+        }
+      ]
+    }
+  },
+  "A53": {
+    "id": "A53",
+    "method": "Identifikasjonskartet",
+    "exercise": "Analyser to konstruerte tekster om et nytt nærmiljøtilbud. Den ene bruker et omfattende vi, den andre beskriver bestemte brukergrupper. Revider den første slik at felles interesser og dokumenterte forskjeller fremkommer.",
+    "source": "fordypning/pulje-10.md",
+    "test": {
+      "id": "fordypning-A53",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A53-1",
+          "prompt": "En tekst sier «Vi har alle samme interesse», men grupper berøres ulikt av tiltaket. Hva undersøker identifikasjonskartet?",
+          "correct": "Hvem vi omfatter, hvilke interesser som faktisk er felles, og hvilke forskjeller uttrykket dekker over.",
+          "distractors": [
+            "Om ordet vi er grammatisk korrekt.",
+            "Om fellesskapspåstanden blir sann dersom den gjentas.",
+            "Om alle gruppeforskjeller bør utelates fra teksten."
+          ],
+          "explanation": "Identifikasjon kan bygge fellesskap uten å oppheve reelle forskjeller."
+        },
+        {
+          "id": "fordypning-A53-2",
+          "prompt": "En felles erfaring brukes som begrunnelse for en bestemt løsning. Hva må vurderes separat?",
+          "correct": "Om erfaringen faktisk støtter den foreslåtte løsningen.",
+          "distractors": [
+            "Om alle som deler erfaringen har samme identitet.",
+            "Om teksten bruker samme antall adjektiver som en mottekst.",
+            "Om løsningen nevnes før erfaringen."
+          ],
+          "explanation": "Opplevd tilhørighet er ikke alene tilstrekkelig argumentbelegg."
+        },
+        {
+          "id": "fordypning-A53-3",
+          "prompt": "Hvilket formål har metoden i en redaksjonell tekst?",
+          "correct": "Å synliggjøre hvordan tilhørighet og forskjell virker i argumentasjonen.",
+          "distractors": [
+            "Å konstruere sterkest mulig gruppetilhørighet uansett fakta.",
+            "Å tilskrive lesere skjulte motiver uten undersøkelse.",
+            "Å gjøre alle kollektive uttrykk illegitime."
+          ],
+          "explanation": "Kritisk retorisk analyse prøver språkets funksjon og begrensninger."
+        }
+      ]
+    }
+  },
+  "A54": {
+    "id": "A54",
+    "method": "Begrepsskilleprøven",
+    "exercise": "En fiktiv tjeneste omtales som effektiv fordi behandlingstiden faller. En kritiker skiller mellom rask og faglig forsvarlig behandling. Utform to presise definisjoner, foreslå dokumentasjon for begge og vurder om kategoriene belyser saken eller skjuler den.",
+    "source": "fordypning/pulje-10.md",
+    "test": {
+      "id": "fordypning-A54",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A54-1",
+          "prompt": "En debattant skiller mellom formell og reell tilgjengelighet. Hva bør analyseres først?",
+          "correct": "Kriteriene som skiller kategoriene, og hvilken betydning delingen har for konklusjonen.",
+          "distractors": [
+            "Hvilket uttrykk som har flest stavelser.",
+            "Om ordet reell kan erstattes med bedre.",
+            "Om kategorien som får høyest status alltid er korrekt."
+          ],
+          "explanation": "Dissosiasjon endrer begrepets struktur og kan gi delene ulik verdi."
+        },
+        {
+          "id": "fordypning-A54-2",
+          "prompt": "En tjeneste kalles effektiv, men begrepet omdefineres hver gang et moteksempel fremkommer. Hva er den faglige risikoen?",
+          "correct": "Begrepsdelingen kan gjøre påstanden immun mot kritikk i stedet for å avklare den.",
+          "distractors": [
+            "At begrepet nødvendigvis blir mer presist for hvert moteksempel.",
+            "At alle normative kriterier blir overflødige.",
+            "At opprinnelige tall dermed automatisk er feil."
+          ],
+          "explanation": "En holdbar definisjon må ha begrunnede og etterprøvbare kriterier."
+        },
+        {
+          "id": "fordypning-A54-3",
+          "prompt": "Hvilken kildeangivelse er mest presis for denne studien?",
+          "correct": "En sekundærbasert innføring i Perelman og Olbrechts-Tytecas felles argumentasjonsteori.",
+          "distractors": [
+            "En fullstendig selvstendig analyse av originalavhandlingen.",
+            "En teori utviklet utelukkende av Perelman.",
+            "En empirisk måling av effekten av alle begrepsdelinger."
+          ],
+          "explanation": "Både medforfatterskap og studiets kildeomfang må bevares."
         }
       ]
     }
