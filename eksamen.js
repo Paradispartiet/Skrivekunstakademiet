@@ -1,10 +1,10 @@
 "use strict";
-// Samlet selvstudieeksamen. Trekker fra de samme versjonerte fagbankene.
-const academyExam={id:"akademi-eksamen",version:1,attemptSize:15,minPerCourse:2,passScore:12};
+// Samlet selvstudieeksamen v2. Bruker en egen bank, adskilt fra øvingsbankene.
+const academyExam={id:"akademi-eksamen",version:2,attemptSize:15,minPerCourse:2,passScore:12};
 function examEligible(){return studyPlans.every(p=>courseComplete(courses.find(c=>c.id===p.fag),p));}
 function examQualified(){const r=state.tests[academyExam.id];return examEligible()&&r?.version===academyExam.version&&r.size===academyExam.attemptSize&&r.qualified===true&&r.qualifiedScore>=academyExam.passScore&&r.qualifiedScore<=academyExam.attemptSize&&studyPlans.every(p=>Number.isInteger(r.qualifiedByCourse?.[p.fag])&&r.qualifiedByCourse[p.fag]>=academyExam.minPerCourse&&r.qualifiedByCourse[p.fag]<=3)&&Object.values(r.qualifiedByCourse).reduce((a,b)=>a+b,0)===r.qualifiedScore;}
 function examDraw(previous=[]){
- const groups=studyPlans.flatMap(p=>courseTests[p.fag].map(t=>({fag:p.fag,items:t.questions.filter(q=>q.kind==="anvendelse")})));
+ const groups=studyPlans.flatMap(p=>examBank[p.fag].map(items=>({fag:p.fag,items})));
  const drawn=groups.map(g=>({...shuffle(g.items)[0],fag:g.fag}));
  const prev=new Set(Array.isArray(previous)?previous:[]);
  if(prev.size===drawn.length&&drawn.every(q=>prev.has(q.id))){
@@ -33,15 +33,15 @@ function recordExam(qs,result,answers){
 function examSummary(){
  const panel=el("section",undefined,"panel study-stage");
  const completed=studyPlans.filter(p=>courseComplete(courses.find(c=>c.id===p.fag),p)).length;
- panel.append(el("div","Samlet akademiløp","eyebrow"),el("h2","Avsluttende tverrfaglig eksamen"),el("p","15 anvendelsesspørsmål – tre fra hvert fag, ett fra hvert trinn. Krav: minst 12/15 totalt og minst 2/3 i hvert fag."));
+ panel.append(el("div","Samlet akademiløp","eyebrow"),el("h2","Avsluttende tverrfaglig eksamen"),el("p","15 sammensatte anvendelsesspørsmål fra en egen bank på 45 – tre fra hvert fag, ett fra hvert trinn. Krav: minst 12/15 totalt og minst 2/3 i hvert fag."));
  panel.append(el("p",completed+"/5 fag fullført · "+(examQualified()?"Samlet kompetansebevis opptjent":examEligible()?"Eksamen tilgjengelig":"Eksamen åpnes etter alle fem fagbevis"),"meta"));
- const r=state.tests[academyExam.id];if(r?.version===academyExam.version)panel.append(el("p","Siste eksamen: "+r.last+"/15 · "+(r.lastQualified?"Bestått":"Ikke bestått"),"meta"));
+ const r=state.tests[academyExam.id];if(r?.version===academyExam.version)panel.append(el("p","Siste eksamen: "+r.last+"/15 · "+(r.lastQualified?"Bestått":"Ikke bestått"),"meta"));else if(r)panel.append(el("p","Tidligere eksamensresultat er bevart. Nytt samlet kompetansebevis krever eksamen v"+academyExam.version+".","meta"));
  if(examQualified())panel.append(el("p","Samlet internt kompetansebevis for selvstudium. Ikke eksternt verifisert eller akkreditert.","meta"));
  panel.append(link(examEligible()?"Åpne eksamen":"Se eksamenskrav","#eksamen","button secondary"));
  return panel;
 }
 function examView(){
- const root=el("section",undefined,"reading");root.append(link("Til studieløp","#studier"));heading(root,"Avsluttende eksamen","Skrivekunstakademiets felles prøve","Tre anvendelsesspørsmål fra hvert av de fem fagene. Bestått krever 12 av 15 riktige totalt og minst to av tre i hvert fag.");
+ const root=el("section",undefined,"reading");root.append(link("Til studieløp","#studier"));heading(root,"Avsluttende eksamen","Skrivekunstakademiets felles prøve","Tre nye, sammensatte anvendelsesspørsmål fra hvert av de fem fagene, adskilt fra kapittel- og trinnprøvene. Bestått krever 12 av 15 riktige totalt og minst to av tre i hvert fag.");
  if(!examEligible()){root.append(examSummary(),el("p","Fullfør alle fag, trinnprøver og avsluttende arbeider før eksamen."));return root;}
  if(examQualified())root.append(el("p","Du har allerede opptjent det interne kompetansebeviset. Et nytt forsøk opphever ikke en tidligere bestått eksamen i samme versjon.","meta"));
  const previous=state.tests[academyExam.id]?.version===academyExam.version?state.tests[academyExam.id].lastIds:[];
@@ -52,7 +52,7 @@ function examView(){
  feedback.append(el("h2",(result.qualified?"Bestått":"Ikke bestått")+" – "+result.score+"/15"));
  for(const c of courses)feedback.append(el("p",c.title+": "+result.byCourse[c.id]+"/3"+(result.byCourse[c.id]>=2?" – fagkrav oppfylt":" – fagkrav ikke oppfylt")));
  if(examQualified())feedback.append(el("p","Samlet internt kompetansebevis er opptjent."));
- for(const q of qs)feedback.append(add(el("div",undefined,"quiz-explanation"),el("h3",q.prompt),el("p","Ditt svar: "+answers.get(q.id)),el("p","Riktig svar: "+q.correct),el("p",q.explanation),link("Repeter kapittel "+q.chapter,"#fag/"+q.fag+"/"+q.chapter)));
+ for(const q of qs){const refs=el("div",undefined,"row");for(const n of q.chapters)refs.append(link("Kapittel "+n,"#fag/"+q.fag+"/"+n));feedback.append(add(el("div",undefined,"quiz-explanation"),el("h3",q.prompt),el("p","Ditt svar: "+answers.get(q.id)),el("p","Riktig svar: "+q.correct),el("p",q.explanation),el("p","Relevant fagstoff:"),refs));}
  feedback.append(button("Nytt forsøk",()=>render(),"secondary"),link(" Til porteføljen","#portefolje"));feedback.focus();
  });
  root.append(form,feedback);return root;
