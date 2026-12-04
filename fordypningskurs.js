@@ -4913,7 +4913,29 @@ const deepStudies = {
           "explanation": "Faglig integritet går foran retorisk effekt."
         }
       ]
-    }
+    },
+    "deliverables": [
+      {
+        "id": "identitet",
+        "label": "Steds- og identitetslogg",
+        "hint": "Adresse, bygning, institusjon og avgrensning"
+      },
+      {
+        "id": "kilder",
+        "label": "Kilderegister",
+        "hint": "Minst åtte kontrollerte påstander med kilde og dokumentdel"
+      },
+      {
+        "id": "quiz",
+        "label": "Kunnskapskort og seks spørsmål",
+        "hint": "Påstander, fire svaralternativer, fasit og forklaring"
+      },
+      {
+        "id": "endringer",
+        "label": "Endringslogg",
+        "hint": "Hva er korrigert, og hvilke visninger eller quizdata berøres?"
+      }
+    ]
   },
   "A74": {
     "id": "A74",
@@ -5191,7 +5213,29 @@ const deepStudies = {
           "explanation": "Kvalitetsvurdering krever definerte kriterier."
         }
       ]
-    }
+    },
+    "deliverables": [
+      {
+        "id": "kilder",
+        "label": "Kilde- og variasjonsregister",
+        "hint": "Minst tre kontrollerte kilder; skill oppskrift, historisk opphav og rettstype"
+      },
+      {
+        "id": "meny",
+        "label": "Fire menyoppføringer",
+        "hint": "Originalnavn, avdeling, pris, valuta, enhet, kildedato og status"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Entydig fasit, distraktorer og forklaring"
+      },
+      {
+        "id": "endringer",
+        "label": "Endringslogg",
+        "hint": "Avgrensede rettelser og dokumentasjonsstatus"
+      }
+    ]
   },
   "A78": {
     "id": "A78",
@@ -5469,7 +5513,29 @@ const deepStudies = {
           "explanation": "Vesentlige rettelser skal være forståelige."
         }
       ]
-    }
+    },
+    "deliverables": [
+      {
+        "id": "notis",
+        "label": "Kortnotis",
+        "hint": "60–110 ord med tittel, måleenhet, hendelsestid og status"
+      },
+      {
+        "id": "kilder",
+        "label": "Påstands- og kildelogg",
+        "hint": "Kilde, opphav, belegg og åpne kontrollspørsmål"
+      },
+      {
+        "id": "kontakt",
+        "label": "Kontakt- og svarplan",
+        "hint": "Konkrete spørsmål, premisser, svarfrist og behandling av svaret. Bruk ikke fortrolige opplysninger."
+      },
+      {
+        "id": "oppdatering",
+        "label": "Oppdatering og rettelse",
+        "hint": "Vis ny informasjon, berørte tekstledd og begrunnelse"
+      }
+    ]
   },
   "A82": {
     "id": "A82",
@@ -5747,7 +5813,29 @@ const deepStudies = {
           "explanation": "Kritikk er reviderbar i møte med tekstbelegg."
         }
       ]
-    }
+    },
+    "deliverables": [
+      {
+        "id": "tekstgrunnlag",
+        "label": "Utgave og leseomfang",
+        "hint": "Forfatter, verk, utgave, eventuelt oversettelse og faktisk lest omfang"
+      },
+      {
+        "id": "tekstbelegg",
+        "label": "Tekstbelegg og alternativ lesning",
+        "hint": "Minst fire henvisninger med forklaring, samt en konkurrerende tolkning"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Spørsmål, svaralternativer, fasit og forklaring"
+      },
+      {
+        "id": "vurdering",
+        "label": "Revisjons- og vurderingsnotat",
+        "hint": "Kriterier, motbelegg og endret vurdering"
+      }
+    ]
   },
   "A86": {
     "id": "A86",
@@ -6025,6 +6113,38 @@ const deepStudies = {
           "explanation": "Estetisk styrke opphever ikke dokumentasjonskrav."
         }
       ]
-    }
+    },
+    "deliverables": [
+      {
+        "id": "motiv1",
+        "label": "Ferdig avistegning 1",
+        "hint": "Tittel, egen filreferanse og kort motivbeskrivelse"
+      },
+      {
+        "id": "motiv2",
+        "label": "Ferdig avistegning 2",
+        "hint": "Tittel, egen filreferanse og kort motivbeskrivelse"
+      },
+      {
+        "id": "motiv3",
+        "label": "Ferdig avistegning 3",
+        "hint": "Tittel, egen filreferanse og kort motivbeskrivelse"
+      },
+      {
+        "id": "skisser",
+        "label": "Idé- og skisselogg",
+        "hint": "Minst tre idéutkast per motiv; miniatyrtest og begrunnet valg"
+      },
+      {
+        "id": "integritet",
+        "label": "Redaksjonell vurdering",
+        "hint": "Kildestatus, identifikasjonsrisiko, bildestatus og eventuelt bruksgrunnlag"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Spørsmål, alternativer, fasit og forklaring"
+      }
+    ]
   }
 };
