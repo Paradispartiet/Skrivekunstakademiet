@@ -85,3 +85,7 @@ Det niende fordypningskurset, Litterær sakprosa og avansert essaykunst, består
 ## Fordypning – pulje 8
 
 Det tiende fordypningskurset, Historieskrivingens fagtradisjoner, består av studiene A40–A44 med fem arbeidsmetoder, fem praktiske oppgaver og 15 nye flervalgsspørsmål. Studiene bygger på avgrensede primærtekstpassasjer hos Ibn Khaldun (oversettelse), Gibbon, Ranke (oversettelse), Bloch og Braudel. De historiske teoriene behandles som situerte fagtradisjoner, ikke tidløse sannheter. Kravene er praktisk arbeid med revisjon og begrunnelse samt 3/3 riktige per trinn. Tidligere ni fordypningskurs og prøveversjoner er uendret. Totalt 44 fordypningsstudier, 132 fordypningsspørsmål og 477 spørsmål i alle banker. Nettlesertest, ekstern faglig godkjenning og publisering gjenstår.
+
+## Fordypning – pulje 9
+
+Det ellevte fordypningskurset, Moderne historiografi og historisk narratologi, består av A45–A49, fem arbeidsmetoder, fem praktiske oppgaver og 15 flervalgsspørsmål. Carr-studien bygger på et primærtekstutdrag; de fire andre er eksplisitt avgrensede introduksjoner fra faglige sammendrag og sekundærkilder. Studiene skiller kildeutvalg, hypotese, rekonstruksjon, narrativ komposisjon og dokumentert årsak. Tidligere ti fordypningskurs og prøveversjoner er uendret. Samlet 49 fordypningsstudier, 147 fordypningsspørsmål og 492 spørsmål i alle banker. Hvert trinn krever praktisk arbeid og 3/3 riktige. Primærtekstfordypning for A46–A49, nettlesertest, faglig sluttkontroll og publisering gjenstår.
