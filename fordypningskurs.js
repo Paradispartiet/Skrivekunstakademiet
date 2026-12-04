@@ -1370,9 +1370,27 @@ const deepStudies = {
             "Tell dementiet som bekreftelse av beskyldningen."
           ],
           "explanation": "Imøtegåelse er ikke en erstatning for dokumentasjon."
+        },
+        {
+          "id": "fordypning-A19-4",
+          "prompt": "To førstehåndsvitner har snakket sammen før intervjuene. Hvordan vurderes uavhengigheten?",
+          "correct": "Undersøk hva hver faktisk observerte, og om senere kontakt påvirket detaljene i beretningene.",
+          "distractors": [
+            "Regn begge som fullt uavhengige fordi de var til stede.",
+            "Forkast begge fordi de har snakket sammen.",
+            "Velg den mest detaljerte beretningen uten videre kontroll."
+          ],
+          "explanation": "Førstehåndskunnskap og uavhengig gjengivelse er ulike forhold."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Kartlegg utsagnenes opphav",
+      "avgrens førstehåndskunnskap",
+      "vurder uavhengig dokumentasjon"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A20": {
     "id": "A20",
@@ -1416,9 +1434,27 @@ const deepStudies = {
             "Bruk romanen som bevis for portrettobjektets følelser."
           ],
           "explanation": "Dokumentarisk perspektiv krever faktisk belegg."
+        },
+        {
+          "id": "fordypning-A20-4",
+          "prompt": "Hovedpersonen endrer oppførsel etter en innvending, men motparten får ikke vite hvorfor. Hva bør perspektivet ivareta?",
+          "correct": "Skillet mellom det leseren kan slutte og det motparten faktisk vet.",
+          "distractors": [
+            "At alle karakterer må få samme tilgang til hovedpersonens tanke.",
+            "At innvendingen nødvendigvis avslører et bevisst bedrag.",
+            "At forfatteren må forklare endringen fra et allvitende perspektiv."
+          ],
+          "explanation": "Perspektivkorreksjon kan være synlig for leseren uten å være kjent for alle karakterer."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Etabler første fortolkning",
+      "gi motperspektivet konkret grunnlag",
+      "vis endringen i handling"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A21": {
     "id": "A21",
@@ -1462,9 +1498,27 @@ const deepStudies = {
             "Det dokumenterer hvordan alle lesere reagerer."
           ],
           "explanation": "Poetikk og dokumentert tilblivelseshistorie må skilles."
+        },
+        {
+          "id": "fordypning-A21-4",
+          "prompt": "En refrengsetning har ulik betydning fordi konteksten endres, men slutten forklarer alle tre betydningene eksplisitt. Hva bør prøves?",
+          "correct": "Om de nye kontekstene allerede gjør endringen lesbar uten den avsluttende forklaringen.",
+          "distractors": [
+            "Om setningen bør gjentas en fjerde gang med samme funksjon.",
+            "Om de tre betydningene bør erstattes med synonymer.",
+            "Om forklaringen bør flyttes til første scene."
+          ],
+          "explanation": "Variasjon kan oppstå i forholdet mellom ordlyd og situasjon."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Bevar den gjentatte formuleringen",
+      "endre situasjonens betydning",
+      "begrunn hver forekomst"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A22": {
     "id": "A22",
@@ -1508,9 +1562,27 @@ const deepStudies = {
             "Fordi bestemmelsens ordlyd ikke kan brukes som kilde."
           ],
           "explanation": "Historiske kategorier må fortolkes i sin kontekst."
+        },
+        {
+          "id": "fordypning-A22-4",
+          "prompt": "En kontrollrapport undersøker bare saker fra én avdeling. Hvilken slutning er mest presis?",
+          "correct": "Resultatet dokumenterer det undersøkte utvalget; generell etterlevelse krever et bredere grunnlag.",
+          "distractors": [
+            "Resultatet fastslår etterlevelsen i hele kommunen.",
+            "Forskriften er opphevet fordi enkelte saker overskrider fristen.",
+            "Alle andre avdelinger har nødvendigvis samme praksis."
+          ],
+          "explanation": "Virkeområdet til en norm og omfanget til en måling må kontrolleres separat."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Gjengi normens virkeområde",
+      "avgrens rapportens utvalg",
+      "skill krav fra etterlevelse"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A23": {
     "id": "A23",
@@ -1554,9 +1626,27 @@ const deepStudies = {
             "Gi en automatisk bildebeskrivelse status som full kunsthistorisk analyse."
           ],
           "explanation": "Verkstudien må være presis om undersøkelsesgrunnlaget."
+        },
+        {
+          "id": "fordypning-A23-4",
+          "prompt": "Museets katalog beskriver et motiv, men bildefilen er utilgjengelig. Hva kan studenten skrive?",
+          "correct": "En tydelig attribuert katalogbeskrivelse og en avgrensning av hva som ikke er selvstendig undersøkt.",
+          "distractors": [
+            "En selvstendig komposisjonsanalyse basert på katalogtittelen.",
+            "En bekreftelse på at kunstneren så hendelsen.",
+            "En sikker vurdering av detaljenes plassering i motivet."
+          ],
+          "explanation": "Katalogens beskrivelse må ikke fremstilles som egen bildeobservasjon."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Registrer museum og objektidentitet",
+      "skill hendelse fra produksjon",
+      "beskriv kun synlige trekk etter faktisk bildeundersøkelse"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A24": {
     "id": "A24",
@@ -1600,9 +1690,27 @@ const deepStudies = {
             "Bruk alltid nøyaktig to kilder."
           ],
           "explanation": "Kildebredde gjelder relevans og undersøkelse, ikke mekanisk telling."
+        },
+        {
+          "id": "fordypning-A24-4",
+          "prompt": "En alvorlig beskyldning kommer fra et offentlig dokument. Hva følger av risikoprøven?",
+          "correct": "Undersøk dokumentets status, påstandens belegg og eventuelt behov for imøtegåelse før publisering.",
+          "distractors": [
+            "Offentlig tilgjengelighet gjør videre kontroll unødvendig.",
+            "Et offentlig dokument kan bare inneholde verifiserte fakta.",
+            "Kildebredden er oppfylt når dokumentet kan lastes ned."
+          ],
+          "explanation": "Tilgang til et dokument er ikke det samme som dokumentasjon av alle utsagn i det."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Begrunn ulik kontrollintensitet",
+      "velg relevante kilder",
+      "avgrens publiserbar påstand"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A25": {
     "id": "A25",
@@ -1646,9 +1754,27 @@ const deepStudies = {
             "Gi en litterær karakterdiagnose status som faktisk personbeskrivelse."
           ],
           "explanation": "Dokumentasjon av motsetning gir ikke alene tilgang til motiv."
+        },
+        {
+          "id": "fordypning-A25-4",
+          "prompt": "En jeg-fortellers påstander motsies av observerbar handling. Hva kan leseren rimelig slutte?",
+          "correct": "At selvfremstillingen er under press, uten at alle andre utsagn dermed er uriktige.",
+          "distractors": [
+            "At fortelleren bevisst lyver i hvert avsnitt.",
+            "At forfatteren deler fortellerens selvoppfatning.",
+            "At alle handlinger er objektivt forklart av én egenskap."
+          ],
+          "explanation": "Upålitelighet kan være lokal og gradert."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Etabler en tydelig selvpåstand",
+      "bygg to konkrete motsetninger",
+      "skill leserslutning fra eksplisitt forklaring"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A26": {
     "id": "A26",
@@ -1692,9 +1818,27 @@ const deepStudies = {
             "Bruk fiktive premisser som bevis for faktiske årsaker."
           ],
           "explanation": "Et fiksjonsgrep kan inspirere komposisjonen, men endrer ikke sakprosaens faktakrav."
+        },
+        {
+          "id": "fordypning-A26-4",
+          "prompt": "Den uforklarlige endringen løses i første avsnitt med en lang redegjørelse. Hva kan revisjonen prøve?",
+          "correct": "Utsette forklaringen dersom de konkrete konsekvensene allerede gjør situasjonen forståelig.",
+          "distractors": [
+            "Fjerne alle dagligdagse gjenstander.",
+            "Gjøre resten av verden like uforståelig uten sammenheng.",
+            "Erstatte premisset med en virkelig nyhet uten kilde."
+          ],
+          "explanation": "Premisskontrasten kan bære en scene uten full årsaksforklaring."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Avgrens det uvanlige premisset",
+      "vis tre konkrete følger",
+      "behold gjenkjennelig sosial ramme"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A27": {
     "id": "A27",
@@ -1738,9 +1882,27 @@ const deepStudies = {
             "Gjør romanens scene til dokumentasjon på en virkelig persons liv."
           ],
           "explanation": "Litterær nærhet krever belegg i dokumentariske sjangre."
+        },
+        {
+          "id": "fordypning-A27-4",
+          "prompt": "Et tilbakeblikk er levende skrevet, men kan flyttes til enhver scene uten betydningsendring. Hva bør prøves?",
+          "correct": "Om minnet faktisk endrer opplevelsen av den aktuelle situasjonen.",
+          "distractors": [
+            "Om tilbakeblikket har tilstrekkelig mange sanseord.",
+            "Om alle tilbakeblikk bør begynne med årstall.",
+            "Om minnet bør gjøres til en generell biografi."
+          ],
+          "explanation": "Tilbakeblikkets plassering må ha en kompositorisk funksjon."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Forankre minnet i sanseinntrykket",
+      "la minnet belyse nåtiden",
+      "marker tilbakevendingen"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A28": {
     "id": "A28",
@@ -1784,9 +1946,27 @@ const deepStudies = {
             "En forklaring på hele karakteren før scenen starter."
           ],
           "explanation": "Reaksjonene får betydning gjennom forbindelsen til konkrete hendelser."
+        },
+        {
+          "id": "fordypning-A28-4",
+          "prompt": "En jeg-forteller merker at en annen ikke svarer på en hilsen. Hvilket grep ivaretar perspektivgrensen?",
+          "correct": "Vis den manglende responsen og fortellerens skiftende antakelser som antakelser.",
+          "distractors": [
+            "Slå fast den andres private motiv i samme setning.",
+            "La fortelleren kjenne alle andres tanker uten perspektivskifte.",
+            "Fjern handlingen og oppgi bare en diagnose."
+          ],
+          "explanation": "Reaksjonskjeden kan være rik selv når kunnskapen om andre er begrenset."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Marker observerbar hendelse",
+      "vis endret fortolkning og selvbilde",
+      "la reaksjonen få en handlingsfølge"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A29": {
     "id": "A29",
@@ -1830,9 +2010,27 @@ const deepStudies = {
             "At romanen har fått litterære priser."
           ],
           "explanation": "Historisk fiksjon er ikke i seg selv dokumentasjon på praksis."
+        },
+        {
+          "id": "fordypning-A29-4",
+          "prompt": "En roman skildrer en lokal rettspraksis med mange realistiske detaljer. Hva kreves før praksisen beskrives i et historisk leksikon?",
+          "correct": "Kontroller praksisens tidslige og geografiske virkeområde med uavhengige historiske kilder.",
+          "distractors": [
+            "Bruk romanens detaljrikdom som tilstrekkelig belegg.",
+            "Bruk en annen roman som uavhengig rettskilde.",
+            "Gjør regelen gjeldende for hele perioden uten avgrensning."
+          ],
+          "explanation": "Historisk fiksjon og dokumentert institusjonshistorie har ulik status."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Gjør et sosialt vilkår handlingsbærende",
+      "skill fiksjon fra faktapåstand",
+      "spesifiser hvilke historiske kilder som trengs"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A30": {
     "id": "A30",
@@ -1876,9 +2074,27 @@ const deepStudies = {
             "Endre usikre dateringer for å gjøre slutten dramatisk."
           ],
           "explanation": "Komposisjon må respektere dokumentasjon og leserens informasjonsbehov."
+        },
+        {
+          "id": "fordypning-A30-4",
+          "prompt": "En avsløring er overraskende, men ingen tidligere opplysning får ny betydning. Hva bør vurderes?",
+          "correct": "Om avsløringen kan knyttes til tidligere valg eller detaljer slik at den får retrospektiv funksjon.",
+          "distractors": [
+            "Om slutten kan få et enda mer uventet navn.",
+            "Om alle tidligere hendelser kan slettes.",
+            "Om leseren bør få en full forklaring før historien begynner."
+          ],
+          "explanation": "En overraskelse blir kompositorisk sterkere når den belyser det foregående."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Skill faktisk opplysning fra antakelse",
+      "plant minst to relevante detaljer",
+      "la avsløringen endre omlesningen"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A31": {
     "id": "A31",
@@ -1922,9 +2138,27 @@ const deepStudies = {
             "Presenter en litterær tolkning som sikker dokumentasjon."
           ],
           "explanation": "Kildetrohet og relevant kontekst går foran litterær effekt."
+        },
+        {
+          "id": "fordypning-A31-4",
+          "prompt": "En replikk er informativ, men endrer verken situasjonen eller relasjonen. Hvordan prøves den?",
+          "correct": "Undersøk om den etablerer nødvendig informasjon eller kan fjernes uten tap av dialogens funksjon.",
+          "distractors": [
+            "Fjern alle informative replikker per definisjon.",
+            "Gjør alle replikker like indirekte.",
+            "Legg inn en forklarende fortellerkommentar etter hver replikk."
+          ],
+          "explanation": "Informasjon kan ha funksjon; undertekst er ikke et forbud mot tydelige utsagn."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Gi replikkene ulike funksjoner",
+      "bruk gest eller taushet presist",
+      "bevar lesbar konflikt uten full forklaring"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A32": {
     "id": "A32",
@@ -1968,9 +2202,27 @@ const deepStudies = {
             "At alle tilsvarende handlinger har samme psykologiske betydning."
           ],
           "explanation": "Observasjon og fortolkning må holdes fra hverandre."
+        },
+        {
+          "id": "fordypning-A32-4",
+          "prompt": "Et symbol kan bety to forskjellige ting, men bare én lesning støttes av komposisjonen. Hva følger?",
+          "correct": "Lesningene kan ha ulik styrke; prøv hver mot de konkrete tekstlige holdepunktene.",
+          "distractors": [
+            "Flertydighet gjør alle mulige tolkninger like gode.",
+            "Velg alltid den mest psykologisk kompliserte lesningen.",
+            "Gjør symbolets betydning til en historisk faktapåstand."
+          ],
+          "explanation": "Tolkning krever belegg også når teksten er åpen."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Knytt motivet til foregående scene",
+      "gi detaljene funksjon i gjentakelsen",
+      "begrunn minst to tekstnære lesninger"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A33": {
     "id": "A33",
@@ -2014,9 +2266,27 @@ const deepStudies = {
             "Gjør ethvert avreisested til sikker forklaring på motivet."
           ],
           "explanation": "En litterær modell kan organisere dokumenterte hendelser uten å oppfinne indre liv."
+        },
+        {
+          "id": "fordypning-A33-4",
+          "prompt": "En terskelscene blir løst av en tilfeldig telefon som fjerner begge handlingsalternativene. Hva bør prøves?",
+          "correct": "Om avslutningen kan la den etablerte konflikten få en virkning i karakterens valg.",
+          "distractors": [
+            "Om telefonen kan ringe tidligere uten annen endring.",
+            "Om tidligere forpliktelser bør fjernes fra fortellingen.",
+            "Om scenen trenger flere uavhengige konflikter."
+          ],
+          "explanation": "Terskelen er virksom når den konkretiserer det foregående handlingsrommet."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Etabler en forestående handling",
+      "knytt et relevant minne til valget",
+      "bruk en fysisk detalj i terskelscenen"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A34": {
     "id": "A34",
@@ -2060,9 +2330,27 @@ const deepStudies = {
             "En empirisk studie av alle leseres tidsforståelse."
           ],
           "explanation": "Undersøkelsens rekkevidde må angis presist."
+        },
+        {
+          "id": "fordypning-A34-4",
+          "prompt": "Et brev datert 10. mai beskriver en hendelse 1. mai. Hva bør tidskartet vise?",
+          "correct": "Både hendelsens oppgitte dato og datoen for utsagnet om den.",
+          "distractors": [
+            "Bare 10. mai som hendelsesdato.",
+            "Bare 1. mai som brevets produksjonsdato.",
+            "At brevets opplysning er sann fordi datoen er tidlig."
+          ],
+          "explanation": "Dokumenttid og referert hendelsestid er ikke identiske."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Merk fiktive dokumenter tydelig",
+      "skill hendelses- og leserekkefølge",
+      "prøv hver fortellers kunnskap"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A35": {
     "id": "A35",
@@ -2106,9 +2394,27 @@ const deepStudies = {
             "En faglig evaluering av akademiets digitale kurs."
           ],
           "explanation": "Normative råd og empirisk dokumentasjon må skilles."
+        },
+        {
+          "id": "fordypning-A35-4",
+          "prompt": "En kort faglig definisjon avgjør om tre tabeller er sammenlignbare. Hvilken lesemåte er mest relevant?",
+          "correct": "Nærles definisjonen og kontroller hvordan tabellene faktisk bruker den.",
+          "distractors": [
+            "Les alle kildene raskt og velg tabellen med flest rader.",
+            "Bruk tabelltitlene som tilstrekkelig grunnlag.",
+            "Erstatt definisjonen med et intuitivt synonym."
+          ],
+          "explanation": "Lesedybden bør følge betydningen for hovedpåstanden."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Velg lesedybde etter kildens funksjon",
+      "prøv en relevant innvending",
+      "vis hvordan skriftlig revisjon avgrenser konklusjonen"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A36": {
     "id": "A36",
@@ -2152,9 +2458,27 @@ const deepStudies = {
             "Den fjerner behovet for en forbindelse mellom tanke og observasjon."
           ],
           "explanation": "Tilbakevending kan fullføre en erkjennelsesbevegelse."
+        },
+        {
+          "id": "fordypning-A36-4",
+          "prompt": "En essayist bruker én observasjon ved en holdeplass som bevis for alle pendleres opplevelser. Hva bør revideres?",
+          "correct": "Gjør observasjonens rekkevidde tydelig, og bruk bredere dokumentasjon dersom det fremmes en generell faktapåstand.",
+          "distractors": [
+            "Bytt holdeplass med en større terminal og behold generaliseringen.",
+            "Legg inn flere sanseinntrykk som gjør generaliseringen mer overbevisende.",
+            "Fjern alle refleksjoner som ikke kan måles direkte."
+          ],
+          "explanation": "Essayistisk refleksjon og empirisk generalisering er forskjellige."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Marker observasjon og fortolkning",
+      "knytt større spørsmål til detaljen",
+      "vend tilbake til observasjonen"
+    ],
+    "model": "fordypning/losningsverksted-19-36.md",
+    "legacyRubric": true
   },
   "A37": {
     "id": "A37",
