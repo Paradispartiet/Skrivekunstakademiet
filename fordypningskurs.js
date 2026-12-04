@@ -65,6 +65,18 @@ const deepTracks = [
       "A24"
     ],
     "goal": "Kombiner perspektiv, litterær virkning, historisk normanalyse, visuell kildeidentitet og risikobasert kildekontroll."
+  },
+  {
+    "id": "psykologisk-fortellerkunst",
+    "title": "Psykologisk fortellerkunst og historisk forankring",
+    "studies": [
+      "A25",
+      "A26",
+      "A27",
+      "A28",
+      "A29"
+    ],
+    "goal": "Analyser selvfremstilling, kontrast, sanseminne, reaksjonskjeder og sosialt handlingsrom."
   }
 ];
 const deepStudies = {
@@ -1168,6 +1180,236 @@ const deepStudies = {
             "Bruk alltid nøyaktig to kilder."
           ],
           "explanation": "Kildebredde gjelder relevans og undersøkelse, ikke mekanisk telling."
+        }
+      ]
+    }
+  },
+  "A25": {
+    "id": "A25",
+    "method": "Selvfremstillingsprøven",
+    "exercise": "Skriv en monolog på 300–500 ord der fortelleren insisterer på å være upåvirket av en konflikt. La to konkrete selvmotsigelser utfordre selvbildet. Revider uten å forklare karakteren utenfra.",
+    "source": "fordypning/pulje-05.md",
+    "test": {
+      "id": "fordypning-A25",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A25-1",
+          "prompt": "Hva gjør selvmotsigelsene i åpningskapitlet litterært virksomme?",
+          "correct": "De lar leseren prøve fortellerens selvbilde mot hans egne utsagn.",
+          "distractors": [
+            "De viser at alle opplysninger fra fortelleren er usanne.",
+            "De gir leseren sikker tilgang til forfatterens privatliv.",
+            "De etablerer en allvitende forteller."
+          ],
+          "explanation": "Selvfremstillingens spenninger er tekstlige holdepunkter, ikke automatisk bevis på løgn."
+        },
+        {
+          "id": "fordypning-A25-2",
+          "prompt": "En jeg-forteller sier at kritikk ikke betyr noe, men bruker resten av monologen på å avvise den. Hva bør analysen undersøke?",
+          "correct": "Spennet mellom erklært likegyldighet og den faktiske oppmerksomheten.",
+          "distractors": [
+            "Om kritikken objektivt er sann bare ut fra monologen.",
+            "Om fortelleren har en bestemt medisinsk diagnose.",
+            "Om forfatteren personlig deler fortellerens syn."
+          ],
+          "explanation": "Kontrasten mellom erklæring og tekstlig handling kan utvikle karakteren."
+        },
+        {
+          "id": "fordypning-A25-3",
+          "prompt": "Hvordan brukes selvfremstillingsprøven i sakprosa?",
+          "correct": "Sammenhold dokumenterte utsagn og handlinger, og avgrens motivtolkningen.",
+          "distractors": [
+            "Presenter alle motsetninger som bevis på bevisst bedrag.",
+            "Konstruer en indre monolog som forklarer kilden.",
+            "Gi en litterær karakterdiagnose status som faktisk personbeskrivelse."
+          ],
+          "explanation": "Dokumentasjon av motsetning gir ikke alene tilgang til motiv."
+        }
+      ]
+    }
+  },
+  "A26": {
+    "id": "A26",
+    "method": "Premisskontrast",
+    "exercise": "Skriv en scene der en fiktiv person våkner til én uforklarlig endring. Beskriv først tre hverdagslige konsekvenser. Revider forklaringer som ikke er nødvendige for scenen.",
+    "source": "fordypning/pulje-05.md",
+    "test": {
+      "id": "fordypning-A26",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A26-1",
+          "prompt": "Hva er den sentrale kontrasten i åpningen?",
+          "correct": "En ekstraordinær kroppslig endring fremstilles i et velkjent hverdagsrom.",
+          "distractors": [
+            "Rommet forvandles sammen med alle gjenstandene.",
+            "Fortelleren gir straks en vitenskapelig forklaring.",
+            "Historien åpner med en fullstendig biografi."
+          ],
+          "explanation": "Den hverdagslige rammen gjør det uvanlige lesbart."
+        },
+        {
+          "id": "fordypning-A26-2",
+          "prompt": "Hvorfor har vareprøvene på bordet en funksjon?",
+          "correct": "De etablerer Gregors ordinære yrkesliv midt i den uvanlige situasjonen.",
+          "distractors": [
+            "De forklarer den biologiske årsaken til forvandlingen.",
+            "De beviser at han drømmer.",
+            "De gjør alle senere handlingsvalg nødvendige."
+          ],
+          "explanation": "Detaljen forankrer premisset i en konkret sosial verden."
+        },
+        {
+          "id": "fordypning-A26-3",
+          "prompt": "En student vil anvende premisskontrast i en dokumentarisk artikkel. Hva er den nødvendige grensen?",
+          "correct": "Bruk kontrast mellom dokumenterte forhold, ikke oppdiktede hendelser presentert som fakta.",
+          "distractors": [
+            "Konstruer én usannsynlig hendelse for å få fram sannheten.",
+            "Fjern kildekontroll når stilen virker realistisk.",
+            "Bruk fiktive premisser som bevis for faktiske årsaker."
+          ],
+          "explanation": "Et fiksjonsgrep kan inspirere komposisjonen, men endrer ikke sakprosaens faktakrav."
+        }
+      ]
+    }
+  },
+  "A27": {
+    "id": "A27",
+    "method": "Sansningsutløst tilbakeblikk",
+    "exercise": "Skriv en scene på 350 ord der en lyd eller et syn utløser et kort tilbakeblikk som endrer en karakters opplevelse av et rom. Revider overgangene.",
+    "source": "fordypning/pulje-05.md",
+    "test": {
+      "id": "fordypning-A27",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A27-1",
+          "prompt": "Hva utløser Emmas minne om gården i den undersøkte passasjen?",
+          "correct": "Synet av bøndene utenfor vinduet.",
+          "distractors": [
+            "En kronologisk innledning om barndommen.",
+            "Et brev fra faren som hun leser under valsen.",
+            "En annen persons fullstendige beretning om gården."
+          ],
+          "explanation": "Et konkret sanseinntrykk forbinder nåtid og minne."
+        },
+        {
+          "id": "fordypning-A27-2",
+          "prompt": "Hva gir tilbakeblikket kompositorisk funksjon?",
+          "correct": "Det setter tidligere liv i kontrast til den aktuelle erfaringen.",
+          "distractors": [
+            "Det avbryter scenen uten tematisk forbindelse.",
+            "Det gjentar bare navnet på gården.",
+            "Det dokumenterer objektivt alle personers sosiale forhold."
+          ],
+          "explanation": "Minne og nåtid belyser hverandre."
+        },
+        {
+          "id": "fordypning-A27-3",
+          "prompt": "Hvordan kan en reportasje bruke et sansningsutløst minne redelig?",
+          "correct": "Gjengi et dokumentert minne med tydelig kilde og relevant sammenheng.",
+          "distractors": [
+            "Oppfinn det minnet som passer best til en lukt.",
+            "Presenter journalistens antakelse som personens tanke.",
+            "Gjør romanens scene til dokumentasjon på en virkelig persons liv."
+          ],
+          "explanation": "Litterær nærhet krever belegg i dokumentariske sjangre."
+        }
+      ]
+    }
+  },
+  "A28": {
+    "id": "A28",
+    "method": "Reaksjonskjeden",
+    "exercise": "Skriv en jeg-scene der en liten sosial hendelse utløser tre endringer i selvvurderingen. Understrek det som faktisk skjer og marker det fortelleren bare antar.",
+    "source": "fordypning/pulje-05.md",
+    "test": {
+      "id": "fordypning-A28",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A28-1",
+          "prompt": "Hva skaper vendingen etter pengegaven?",
+          "correct": "Fortelleren tolker mottakerens blikk som en nedvurdering.",
+          "distractors": [
+            "Mottakeren dokumenterer en plan om å bedra fortelleren.",
+            "Fortelleren får en sikker forklaring på alle mottakerens tanker.",
+            "Pantelåneren vender tilbake og krever pengene."
+          ],
+          "explanation": "Den indre reaksjonen utvikles gjennom fortellerens fortolkning."
+        },
+        {
+          "id": "fordypning-A28-2",
+          "prompt": "Hva skiller mottakerens blikk fra fortellerens påstand om hva blikket betyr?",
+          "correct": "Blikket beskrives som en hendelse, mens meningen er fortellerens slutning.",
+          "distractors": [
+            "Begge er uavhengig dokumenterte tanker.",
+            "Fortellerens tolkning er nødvendigvis falsk.",
+            "Blikket kan bare forstås gjennom forfatterens biografi."
+          ],
+          "explanation": "En førstepersonsforteller kan tolke andre uten å vite hva de tenker."
+        },
+        {
+          "id": "fordypning-A28-3",
+          "prompt": "Hva bør reaksjonskjeden inneholde?",
+          "correct": "Hendelse, fortolkning, selvvurdering og påfølgende handling.",
+          "distractors": [
+            "Bare en liste med følelsesord.",
+            "En sikker klinisk diagnose for hver reaksjon.",
+            "En forklaring på hele karakteren før scenen starter."
+          ],
+          "explanation": "Reaksjonene får betydning gjennom forbindelsen til konkrete hendelser."
+        }
+      ]
+    }
+  },
+  "A29": {
+    "id": "A29",
+    "method": "Ramme–person-prøven",
+    "exercise": "Skriv en historisk-fiktiv åpning der eiendom eller familieforpliktelser påvirker et valg. Lag deretter en separat sakprosadisposisjon som markerer hvilke opplysninger som trenger historiske kilder.",
+    "source": "fordypning/pulje-05.md",
+    "test": {
+      "id": "fordypning-A29",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A29-1",
+          "prompt": "Hva etablerer arveoppgjøret i romanens åpning?",
+          "correct": "En materiell og sosial ramme for familiens flytting.",
+          "distractors": [
+            "At alle romanens personer er historisk dokumentert.",
+            "En fullstendig juridisk redegjørelse for middelalderen.",
+            "En sikker forklaring på alle senere handlinger."
+          ],
+          "explanation": "Eiendom og slekt plasserer karakterene i en konkret situasjon."
+        },
+        {
+          "id": "fordypning-A29-2",
+          "prompt": "Hvordan kan en historisk roman la konteksten påvirke handlingen?",
+          "correct": "Gjennom eiendom, relasjoner og institusjoner som har konkrete følger for karakterenes valg.",
+          "distractors": [
+            "Ved å legge en løsrevet historisk leksikonartikkel foran hver scene.",
+            "Ved å gi alle karakterene moderne kunnskap om framtiden.",
+            "Ved å fjerne alle personlige handlinger fra fortellingen."
+          ],
+          "explanation": "Sosial forankring gjør vilkårene virksomme i fortellingen."
+        },
+        {
+          "id": "fordypning-A29-3",
+          "prompt": "Hva kreves før romanens opplysninger om arvepraksis brukes som faktapåstand i History Go?",
+          "correct": "Kontroll mot relevante selvstendige historiske kilder.",
+          "distractors": [
+            "Bare at romanen er historisk realistisk.",
+            "At samme opplysning finnes i en filmatisering.",
+            "At romanen har fått litterære priser."
+          ],
+          "explanation": "Historisk fiksjon er ikke i seg selv dokumentasjon på praksis."
         }
       ]
     }
