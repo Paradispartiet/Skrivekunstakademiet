@@ -2522,9 +2522,27 @@ const deepStudies = {
             "Den bør alltid innføre en ny og uavhengig hovedpåstand."
           ],
           "explanation": "Kontrasten viderefører essayets spørsmål."
+        },
+        {
+          "id": "fordypning-A37-4",
+          "prompt": "Et essay hevder at en dokumentert hjelpsom handling viser at personen aldri handler av egeninteresse. Hva er riktig revisjon?",
+          "correct": "Beskriv handlingen og dens betydning for fortellerens forståelse, uten å generalisere om alle personens motiver.",
+          "distractors": [
+            "Bytt egeninteresse med et mildere ord og behold generaliseringen.",
+            "Legg til en annen sannsynlig handling som støtter karakteristikken.",
+            "Fjern den observerte handlingen og behold den moralske vurderingen."
+          ],
+          "explanation": "Enkelthendelsen gir ikke sikker kunnskap om alle motiver."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Beskriv konkret observert handling",
+      "skill egen reaksjon fra andres motiv",
+      "la refleksjonen ha forbindelse til detaljen"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A38": {
     "id": "A38",
@@ -2568,9 +2586,27 @@ const deepStudies = {
             "En kvantitativ studie av lesernes hukommelse."
           ],
           "explanation": "Teoretiske begreper må skilles fra empiriske resultater."
+        },
+        {
+          "id": "fordypning-A38-4",
+          "prompt": "En redaktør fjerner også den eneste dokumenterte forklaringen på en historisk beslutning for å gjøre teksten mindre forklarende. Hva bør gjøres?",
+          "correct": "Behold den relevante dokumenterte forklaringen, og fjern bare påtvungne eller udokumenterte slutninger.",
+          "distractors": [
+            "Fjern all dokumentert sammenheng fordi leseren bør tolke alt selv.",
+            "Erstatt forklaringen med en mer åpen, men oppdiktet årsak.",
+            "Behold kun datoer i enhver historisk artikkel."
+          ],
+          "explanation": "Forklaringsgrensen gjelder unødvendig eller ubegrunnet tolkning, ikke relevant belegg."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Gjør situasjonen forståelig",
+      "prøv to tekstnære motivtolkninger",
+      "skill dokumentert handling fra hypotese"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A39": {
     "id": "A39",
@@ -2614,9 +2650,27 @@ const deepStudies = {
             "Enhver usikker slutning må gjøres kategorisk."
           ],
           "explanation": "Skriving kan fungere som tankearbeid og revisjon."
+        },
+        {
+          "id": "fordypning-A39-4",
+          "prompt": "En observasjonslogg gir opphav til et spørsmål som strider mot den første tesen. Hva bør forfatteren gjøre?",
+          "correct": "Undersøk spørsmålet og la relevante funn endre eller avgrense tesen.",
+          "distractors": [
+            "Utelat detaljen fordi den ikke støtter tesen.",
+            "Gjør spørsmålet til en sikker ny konklusjon.",
+            "Behold alle observasjoner som like viktige uavhengig av spørsmålet."
+          ],
+          "explanation": "Utforskende skriving er reviderbart tankearbeid."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Registrer fem faktiske detaljer",
+      "la én detalj utvikle et nytt spørsmål",
+      "kontroller generaliseringens belegg"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A40": {
     "id": "A40",
@@ -2660,9 +2714,27 @@ const deepStudies = {
             "Om herskeren senere fikk et godt omdømme."
           ],
           "explanation": "Kildens interesser påvirker behovet for kontroll."
+        },
+        {
+          "id": "fordypning-A40-4",
+          "prompt": "En fabrikk har begrenset gulvareal, men tre skift og flere avdelinger. Hva må mulighetsprøven ta hensyn til?",
+          "correct": "Om sysselsettingstallet omfatter alle skift og avdelinger, eller samtidige arbeidere i én bygning.",
+          "distractors": [
+            "At gulvarealet alene avgjør samlet antall ansatte.",
+            "At skiftordning automatisk bekrefter det høyeste tallet.",
+            "At avdelinger utenfor bygget må utelates fra alle historiske statistikker."
+          ],
+          "explanation": "Plausibilitetskontrollen må bruke riktig definisjon av den påståtte størrelsen."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Definer måleenheten og tidsrommet",
+      "undersøk materielle forutsetninger",
+      "skill mulig fra faktisk dokumentert"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A41": {
     "id": "A41",
@@ -2706,9 +2778,27 @@ const deepStudies = {
             "Som grunn til å utelate hendelser som viser kontinuitet."
           ],
           "explanation": "Historikerens vurderingskategorier må prøves, ikke bare arves."
+        },
+        {
+          "id": "fordypning-A41-4",
+          "prompt": "En eiendom har både produksjon og boliger i samme periode. Hvordan kan perioden framstilles?",
+          "correct": "Bruk overlappende utviklingslinjer dersom begge funksjonene er relevante for spørsmålet.",
+          "distractors": [
+            "Tving bruken inn i gjensidig utelukkende faser.",
+            "Dater den ene funksjonen til den andres sluttdato.",
+            "Gi begge funksjoner samme årsak uten dokumentasjon."
+          ],
+          "explanation": "Periodisering er analytisk struktur, ikke et krav om at historisk praksis er ensartet."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Begrunn problemstilling og vendepunkter",
+      "vis alternativ periodisering",
+      "unngå udokumenterte vurderingsord"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A42": {
     "id": "A42",
@@ -2752,9 +2842,27 @@ const deepStudies = {
             "Plassere forholdet i en fiktiv scene."
           ],
           "explanation": "Faktatrohet setter grenser for litterær frihet."
+        },
+        {
+          "id": "fordypning-A42-4",
+          "prompt": "En opplysning om naboeieren viser seg å dokumentere at verkstedet utvidet til nabotomten. Hva endres?",
+          "correct": "Opplysningen blir relevant for bygningshistorien og bør kontrolleres og innarbeides.",
+          "distractors": [
+            "Den skal utelates fordi den først ble klassifisert som sidespor.",
+            "Alle andre familieopplysninger må også inn i artikkelen.",
+            "Naboeierskapet forklarer automatisk alle senere bruksendringer."
+          ],
+          "explanation": "Et faglig kildeutvalg må kunne revideres når relevansen endres."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Før sporbar logg over relevante fakta",
+      "begrunn utelatelser",
+      "bygg sammenheng uten nye påstander"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A43": {
     "id": "A43",
@@ -2798,9 +2906,27 @@ const deepStudies = {
             "Om årsaksforklaringer kan konstrueres mellom dem."
           ],
           "explanation": "Informasjonsverdi avhenger av relevans og sammenheng."
+        },
+        {
+          "id": "fordypning-A43-4",
+          "prompt": "En ny fløy åpner samtidig som elevtallet stiger. Hvilket tilleggsbelegg vil best undersøke sammenhengen?",
+          "correct": "Plan- og kapasitetsdokumenter som viser hvordan fløyen var knyttet til elevbehovet og faktisk bruk.",
+          "distractors": [
+            "En liste over andre skoler med samme byggeår.",
+            "En arkitektonisk beskrivelse som ikke omtaler bruk.",
+            "En generell påstand om at større bygninger alltid gir flere elever."
+          ],
+          "explanation": "Kausale forbindelser krever belegg som knytter de konkrete forholdene sammen."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Skill elevtall fra kapasitet",
+      "organiser institusjonelle og fysiske endringer",
+      "kontroller eventuelle årsaksledd"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A44": {
     "id": "A44",
@@ -2844,9 +2970,27 @@ const deepStudies = {
             "For å gjøre alle historiske endringer til samme prosess."
           ],
           "explanation": "Skala og detaljvalg må tjene problemstillingen."
+        },
+        {
+          "id": "fordypning-A44-4",
+          "prompt": "En langvarig geografisk fordel består, men varetrafikken endres brått. Hva bør analyseres?",
+          "correct": "Om kortvarige hendelser eller mellomlange endringer virker under de samme geografiske vilkårene.",
+          "distractors": [
+            "At geografien nødvendigvis sluttet å eksistere.",
+            "At langsiktige strukturer alene forklarer tidspunktet.",
+            "At brå endringer aldri kan ha forbindelse til langsomme forhold."
+          ],
+          "explanation": "Tidsskalaer kan samvirke, men forbindelsene må undersøkes."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Skill tre relevante tidsskalaer",
+      "angi egnet kildegrunnlag for hver",
+      "unngå strukturell determinisme"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A45": {
     "id": "A45",
@@ -2890,9 +3034,27 @@ const deepStudies = {
             "Hendelsen må ha skjedd to ganger."
           ],
           "explanation": "Fortolkningens variasjon betyr ikke at faktakravet bortfaller."
+        },
+        {
+          "id": "fordypning-A45-4",
+          "prompt": "Et dokumentert moteksempel svekker ikke hovedpåstanden, men avgrenser hvor den gjelder. Hvordan brukes det?",
+          "correct": "Innarbeid den relevante avgrensningen og begrunn hvorfor hovedpåstanden fortsatt holder.",
+          "distractors": [
+            "Utelat moteksemplet fordi hovedpåstanden ikke faller.",
+            "Trekk hele hovedpåstanden tilbake uten nærmere kontroll.",
+            "Presenter moteksemplet som om det bekrefter påstanden fullt ut."
+          ],
+          "explanation": "Reviderbart utvalg omfatter også presise begrensninger av en ellers holdbar konklusjon."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Registrer opprinnelig problemstilling",
+      "prøv nytt belegg mot vinklingen",
+      "behold relevante fakta ved revisjon"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A46": {
     "id": "A46",
@@ -2936,9 +3098,27 @@ const deepStudies = {
             "Erstatt dokumentasjonen med en fortellende rekonstruksjon."
           ],
           "explanation": "Presis prosa og etterprøvbart arbeidsgrunnlag har ulike funksjoner."
+        },
+        {
+          "id": "fordypning-A46-4",
+          "prompt": "Fotoets adresse blir bekreftet, men datoen er ukjent. Hva er den mest presise statusen?",
+          "correct": "Stedstilknytningen er bekreftet; tidsmessig konflikt med lokalboka er fortsatt uavklart.",
+          "distractors": [
+            "Lokalboka er tilbakevist for hele 1930-årene.",
+            "Fotoet må være tatt i det første året virksomheten eksisterte.",
+            "Dateringen er ikke lenger relevant når adressen er kjent."
+          ],
+          "explanation": "Delvis verifikasjon løser bare den delen av hypotesen som er undersøkt."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Dokumenter indisiets identitet og proveniens",
+      "prøv minst to alternative forklaringer",
+      "avgrens hva som kan publiseres"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A47": {
     "id": "A47",
@@ -2982,9 +3162,27 @@ const deepStudies = {
             "En kontrollert rekonstruksjon av alle aktørenes tanker."
           ],
           "explanation": "Studiets kildeomfang må angis nøyaktig."
+        },
+        {
+          "id": "fordypning-A47-4",
+          "prompt": "En senere slektning forteller hva kvinnen angivelig ønsket. Hva må vurderes?",
+          "correct": "Kildens tidsavstand, tilgang til kunnskapen og eventuelt uavhengig belegg for motivutsagnet.",
+          "distractors": [
+            "At slektskap gjør utsagnet til sikker førstehåndskunnskap.",
+            "At en senere beretning alltid er uten verdi.",
+            "At motivet kan gjengis som hennes egne ord uten kilde."
+          ],
+          "explanation": "Erindring og motivtilskrivning må vurderes etter faktisk kunnskapsgrunnlag."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Skill direkte dokumentasjon og kontekst",
+      "formuler alternative hypoteser",
+      "unngå udokumentert indre liv"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A48": {
     "id": "A48",
@@ -3028,9 +3226,27 @@ const deepStudies = {
             "En metode for å velge den mest dramatiske kilden."
           ],
           "explanation": "Litterær form og dokumentasjonskrav må holdes sammen."
+        },
+        {
+          "id": "fordypning-A48-4",
+          "prompt": "En tittel beskriver en dokumentert nedleggelse som uunngåelig. Hvilken kontroll er nødvendig?",
+          "correct": "Om kildene underbygger nødvendighet, eller om tittelen bør begrenses til det faktiske utfallet.",
+          "distractors": [
+            "Om ordet uunngåelig gir tilstrekkelig dramatikk.",
+            "Om alle kilder omtaler fabrikken med samme navn.",
+            "Om den alternative tittelen er mer positiv."
+          ],
+          "explanation": "Fortellingsrammen må ikke antyde nødvendighet uten belegg."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Sammenlign to fortellingsrammer",
+      "identifiser verdiladede og kausale antydninger",
+      "behold identiske dokumenterte hendelser"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A49": {
     "id": "A49",
@@ -3074,9 +3290,27 @@ const deepStudies = {
             "Utelat alle datoer for å unngå spørsmålet."
           ],
           "explanation": "Narrativ forståelighet erstatter ikke årsaksbelegg."
+        },
+        {
+          "id": "fordypning-A49-4",
+          "prompt": "En historietekst åpner med en konsekvens før den beskriver tidligere hendelser. Hva er viktigst?",
+          "correct": "Gi tidsorientering og kontroller at den senere hendelsen ikke blir en ubegrunnet forklaring på den tidligere.",
+          "distractors": [
+            "Krev at alle tekster alltid begynner med eldste årstall.",
+            "Skjul dateringer for å unngå at leseren oppdager rekkefølgen.",
+            "Presenter fortellingsrekkefølgen som hendelsenes faktiske rekkefølge."
+          ],
+          "explanation": "Fremstillingsrekkefølge kan avvike fra hendelsestid, men ikke fordreie den."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Kartlegg handlingsverden og kronologi",
+      "gjør tidsskifter tydelige",
+      "prøv leserens mulige slutninger"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A50": {
     "id": "A50",
@@ -3120,9 +3354,27 @@ const deepStudies = {
             "Premisser blir sanne når taleren er erfaren."
           ],
           "explanation": "Historiske retoriske metoder må kombineres med moderne dokumentasjonskrav."
+        },
+        {
+          "id": "fordypning-A50-4",
+          "prompt": "Mandag har færre besøk enn lørdag, men holder åpent i langt færre timer. Hva må undersøkes?",
+          "correct": "Besøk per åpningstime og relevant behovskontekst før en bred konklusjon om bruken trekkes.",
+          "distractors": [
+            "Bare besøk per ukedag uavhengig av åpningstid.",
+            "Om lørdagen har et mer positivt navn.",
+            "Om det minste tallet kan utelates fra artikkelen."
+          ],
+          "explanation": "Ulik eksponering kan endre hva sammenligningen viser."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Skill premiss og konklusjon",
+      "identifiser et relevant motargument",
+      "avgrens slutningen etter belegget"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A51": {
     "id": "A51",
@@ -3166,9 +3418,27 @@ const deepStudies = {
             "At motargumentene er mindre populære."
           ],
           "explanation": "Tilslutning er ikke det samme som sannhet."
+        },
+        {
+          "id": "fordypning-A51-4",
+          "prompt": "Et budsjettutvalg krever et økonomisk belegg, mens en brukergruppe er opptatt av åpningstid. Hva kan varieres?",
+          "correct": "Rekkefølgen og forklaringen av relevante opplysninger, mens dokumenterte fakta og begrensninger beholdes.",
+          "distractors": [
+            "Kostnaden, slik at den virker rimelig for begge.",
+            "Den dokumenterte måleperioden etter hva publikum foretrekker.",
+            "Om en ukjent effekt presenteres som sikker."
+          ],
+          "explanation": "Publikumstilpasning må respektere felles faktagrunnlag."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Bevar kostnad og omfang",
+      "begrunn mottakertilpasset disposisjon",
+      "prøv relevante innvendinger"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A52": {
     "id": "A52",
@@ -3212,9 +3482,27 @@ const deepStudies = {
             "Det gjør automatisk den motsatte konklusjonen sann."
           ],
           "explanation": "En unntaksbetingelse kan undergrave forbindelsen fra data til påstand."
+        },
+        {
+          "id": "fordypning-A52-4",
+          "prompt": "En relevant hjemmel er godt begrunnet, men sammenligningsdataene er fra ulike perioder. Hvilket ledd må korrigeres?",
+          "correct": "Belegget og dets sammenlignbarhet, før hjemmelen kan anvendes på konklusjonen.",
+          "distractors": [
+            "Bare styrkemarkøren, slik at påstanden høres forsiktig ut.",
+            "Hjemmelens definisjon, slik at alle perioder automatisk blir like.",
+            "Konklusjonens ordvalg uten å undersøke tallene."
+          ],
+          "explanation": "Et sterkt inferensprinsipp kan ikke gjøre uriktige eller usammenlignbare data til godt belegg."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Kartlegg seks argumentledd",
+      "prøv hjemmel og unntak",
+      "avgrens konklusjonen til dokumentasjonen"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A53": {
     "id": "A53",
@@ -3258,9 +3546,27 @@ const deepStudies = {
             "Å gjøre alle kollektive uttrykk illegitime."
           ],
           "explanation": "Kritisk retorisk analyse prøver språkets funksjon og begrensninger."
+        },
+        {
+          "id": "fordypning-A53-4",
+          "prompt": "En brukerundersøkelse viser at 70 % av de spurte foretrekker kveld. Hva er en redelig bruk av vi?",
+          "correct": "Oppgi resultatets faktiske utvalg og skill flertallets preferanse fra enighet blant alle brukere.",
+          "distractors": [
+            "Skriv at vi alle foretrekker kveld fordi flertallet er stort.",
+            "Utelat minoritetens preferanse som irrelevant per definisjon.",
+            "Bruk vi om hele kommunen uten å angi hvem som ble spurt."
+          ],
+          "explanation": "Retorisk fellesskap må ikke utvide den empiriske påstandens rekkevidde."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Identifiser hvem pronomenet omfatter",
+      "skill felles mål fra ulike interesser",
+      "kontroller faktisk tilslutning"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A54": {
     "id": "A54",
@@ -3304,9 +3610,27 @@ const deepStudies = {
             "En empirisk måling av effekten av alle begrepsdelinger."
           ],
           "explanation": "Både medforfatterskap og studiets kildeomfang må bevares."
+        },
+        {
+          "id": "fordypning-A54-4",
+          "prompt": "En kritiker kaller all rask behandling uforsvarlig, selv når feilraten er lav og kontrollert. Hva bør prøves?",
+          "correct": "Om definisjonen av forsvarlighet er begrunnet uavhengig av hastigheten og tåler moteksemplet.",
+          "distractors": [
+            "Om begrepet uforsvarlig kan gis høyere retorisk status.",
+            "Om den lave feilraten bør utelates fordi den svekker kritikken.",
+            "Om rask behandling kan defineres bort fra all statistikk."
+          ],
+          "explanation": "Begrepsskiller må belyse virkelige forskjeller, ikke immunisere en vurdering mot belegg."
         }
       ]
-    }
+    },
+    "criteria": [
+      "Definer begge kategorier operasjonelt",
+      "begrunn kriterier og verdihierarki",
+      "prøv begrepsskillet mot moteksempler"
+    ],
+    "model": "fordypning/losningsverksted-37-54.md",
+    "legacyRubric": true
   },
   "A55": {
     "id": "A55",
