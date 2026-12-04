@@ -1,0 +1,29 @@
+# Selvstendig læringsplattform – versjon 1
+
+Første statiske nettversjon. Akademiets fagtekster er fortsatt kanoniske i fag/, fordypning/ og verksted/. Ingen kopiert pensumdatabase, ingen eksterne JavaScript-biblioteker, ingen innlogging eller tjeneste for KI-vurdering.
+
+## Funksjoner
+
+- Fem fagområder. Kapitler leses fra de fire undervisningsdokumentene og avistegningens kapittelindeks.
+- Kapittelnavigasjon, forrige/neste, gjenopptakelse av siste kapittel.
+- Fagstoff, illustrasjoner, enkle tabeller, lenker og øvelser i en egen leser.
+- Skrivefelt og avkryssing for egenrapportert gjennomføring; ingen faglig godkjenning eller karaktersetting.
+- Fagbibliotek, fordypningsstudier og prosjektverksteder.
+- Min side med progresjon og eksport av egne utkast som JSON.
+- Lokal lagring i nettleseren. Ingen konto, synkronisering, innlevering eller automatisk evaluering. Ikke legg inn fortrolige tekster; lokal lagring er ikke kryptert, og nettleserens sletting kan fjerne data. Eksportfiler må oppbevares forsvarlig. Eksport kan ikke importeres i denne versjonen.
+
+## Kjøring
+
+Fra repoets rot etter utsjekking: python -m http.server 8000
+
+Åpne http://localhost:8000/. Plattformen krever en HTTP-server som leverer de originale Markdown-filene og bildene som statiske ressurser. Åpning direkte med file: er ikke støttet. Ikke aktiver automatisk publisering av hele repoet uten å kontrollere hvilke filer som kan bli offentlig tilgjengelige.
+
+## Kontroller
+
+Utført på grenen 4. desember 2026: JavaScript kunne parses. Kapittelinndelingen matcher kildene: 12 + 14 + 16 + 16 + 19 = 77 sammenhengende kapittelnumre. Dette er kilde- og syntakskontroll, ikke nettlesertest.
+
+Før publisering: åpne hvert fag, første og siste kapittel, et illustrert kapittel, tabell, intern lenke og bibliotek; test forrige/neste, gjenopptakelse, lagring etter omlasting, eksport, manglende lagring og feil ved henting; test tastatur, mobil og iPad. Kontroller at dokumentleseren ikke utelater vesentlig Markdown-struktur. Den er avgrenset til vanlige elementer, ikke full CommonMark/GFM. Lenker til avsnitt i Markdown-dokumenter åpner foreløpig dokumentet, ikke ankeret.
+
+## Videre arbeid
+
+Interaktive før/etter-øvelser, tydelig faglig progresjon med vurderingskriterier, oppgavesamling, eget søk, tilgjengelighetskontroll og publisering. De 40 praktiske revisjonene i egne PR-er er ikke antatt merget og skal ikke markeres som publiserte i plattformen. Når de er integrert, gjør dem tilgjengelige gjennom verkstedenes dokumentindekser. Ikke endre eksisterende fagtekster eller andre prosjekter for å oppnå teknisk integrasjon.
