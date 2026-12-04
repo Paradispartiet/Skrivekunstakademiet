@@ -81,3 +81,7 @@ Det åttende fordypningskurset, Avansert novellekunst og fortellerøkonomi, best
 ## Fordypning – pulje 7
 
 Det niende fordypningskurset, Litterær sakprosa og avansert essaykunst, består av studiene A35–A39 med fem arbeidsmetoder, fem praktiske oppgaver og 15 nye flervalgsspørsmål. Studiene bygger på avgrensede primærtekstpassasjer hos Bacon, Woolf, Orwell, Benjamin (engelsk oversettelse) og Didion. Teoretiske og essayistiske utsagn behandles ikke som empiriske læringsstudier. Kravene er praktisk arbeid med revisjon og begrunnelse samt 3/3 riktige per trinn. Tidligere åtte fordypningskurs og prøveversjoner er uendret. Totalt 39 fordypningsstudier, 117 fordypningsspørsmål og 462 spørsmål i alle banker. Nettlesertest, ekstern faglig godkjenning og publisering gjenstår.
+
+## Fordypning – pulje 8
+
+Det tiende fordypningskurset, Historieskrivingens fagtradisjoner, består av studiene A40–A44 med fem arbeidsmetoder, fem praktiske oppgaver og 15 nye flervalgsspørsmål. Studiene bygger på avgrensede primærtekstpassasjer hos Ibn Khaldun (oversettelse), Gibbon, Ranke (oversettelse), Bloch og Braudel. De historiske teoriene behandles som situerte fagtradisjoner, ikke tidløse sannheter. Kravene er praktisk arbeid med revisjon og begrunnelse samt 3/3 riktige per trinn. Tidligere ni fordypningskurs og prøveversjoner er uendret. Totalt 44 fordypningsstudier, 132 fordypningsspørsmål og 477 spørsmål i alle banker. Nettlesertest, ekstern faglig godkjenning og publisering gjenstår.
