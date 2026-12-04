@@ -149,6 +149,18 @@ const deepTracks = [
       "A59"
     ],
     "goal": "Prøv motargumenter, testbarhet, gyldighetskrav, argumentasjonsskjemaer og kritisk diskusjon."
+  },
+  {
+    "id": "vitenskapelig-metode",
+    "title": "Vitenskapelig metode og kunnskapskontroll",
+    "studies": [
+      "A60",
+      "A61",
+      "A62",
+      "A63",
+      "A64"
+    ],
+    "goal": "Utvikle etterprøvbare undersøkelser, prøv forklaringer og faglige rammer, og vurder institusjonelle vilkår for kunnskap."
   }
 ];
 const deepStudies = {
@@ -2942,6 +2954,316 @@ const deepStudies = {
             "De er fire sjangre som ikke kan kombineres."
           ],
           "explanation": "Modellen vurderer funksjonen til diskusjonens ledd, ikke bare tidsrekkefølgen."
+        }
+      ]
+    }
+  },
+  "A60": {
+    "id": "A60",
+    "method": "Oppfatningsprøven",
+    "exercise": "Et fiktivt lokalhistorisk nettsted oppgir en dato som gjentas av andre nettsteder. Kartlegg kildenes slektskap, den etablerte oppfatningen og et mulig uavhengig arkivfunn. Skriv et researchnotat og en leserrettet tekst.",
+    "criteria": [
+      "Identifiser oppfatningens faktiske grunnlag",
+      "skill gjentakelse fra uavhengig belegg",
+      "beskriv hva som vil endre konklusjonen."
+    ],
+    "source": "fordypning/pulje-12.md",
+    "test": {
+      "id": "fordypning-A60",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A60-1",
+          "prompt": "Fire nettsteder gjentar samme lokalhistoriske påstand, alle med henvisning til én eldre bok. Hvilken undersøkelse gir mest ny kunnskap?",
+          "correct": "Finn bokas opprinnelige grunnlag og søk en uavhengig kilde til påstanden.",
+          "distractors": [
+            "Tell nettstedene som fire uavhengige bekreftelser.",
+            "Velg det mest besøkte nettstedet som fasit.",
+            "Bruk antallet gjentakelser som mål på påstandens sannsynlighet."
+          ],
+          "explanation": "Kildeavhengighet gjør at gjentakelser ikke nødvendigvis gir nytt belegg."
+        },
+        {
+          "id": "fordypning-A60-2",
+          "prompt": "En faglig autoritet oppgir et tall, men dokumentet kan kontrolleres direkte. Hva er den mest relevante prøven?",
+          "correct": "Sammenhold autoritetens utsagn med dokumentet og kontroller tallets definisjon.",
+          "distractors": [
+            "Godta tallet fordi fagpersonen har lang erfaring.",
+            "Avvis tallet fordi autoritet alltid er en feilslutning.",
+            "Velg en annen autoritet som virker mer overbevisende."
+          ],
+          "explanation": "Relevant ekspertise har verdi, men direkte dokumentasjon kan avklare påstanden."
+        },
+        {
+          "id": "fordypning-A60-3",
+          "prompt": "Hva skiller Peirces fastholdelsesmetode fra undersøkelse?",
+          "correct": "Fastholdelse beskytter en etablert oppfatning mot utfordringer; undersøkelse lar relevante erfaringer påvirke den.",
+          "distractors": [
+            "Fastholdelse bruker alltid statistikk, undersøkelse bruker bare intuisjon.",
+            "Undersøkelse krever at ingen foreløpig oppfatning kan formuleres.",
+            "Fastholdelse er det samme som en uavhengig gjentakelse av et forsøk."
+          ],
+          "explanation": "Måten en oppfatning etableres på påvirker om den kan korrigeres."
+        },
+        {
+          "id": "fordypning-A60-4",
+          "prompt": "En redaktør har godt belegg for åpningen av en skole, men mangler nøyaktig ferdigstillelsesdato. Hva bør artikkelen gjøre?",
+          "correct": "Fremstill åpningen direkte og la ferdigstillelsen være et eget avgrenset researchspørsmål.",
+          "distractors": [
+            "Gjør begge dateringer usikre fordi én dato mangler.",
+            "Bruk åpningsdatoen som ferdigstillelsesdato uten merking.",
+            "Utelat åpningen til alle bygningsfaser er kjent."
+          ],
+          "explanation": "Undersøkelsesbehov skal knyttes til den konkrete uavklarte påstanden."
+        }
+      ]
+    }
+  },
+  "A61": {
+    "id": "A61",
+    "method": "Undersøkelsessyklusen",
+    "exercise": "Et tenkt nettsted får færre brukere som fullfører en quiz. Lag en undersøkelsesplan som skiller teknisk avbrudd, vanskeligere spørsmål og endret brukergruppe. Definer hvilken observasjon som kan skille forklaringene.",
+    "criteria": [
+      "Avgrens problemet med et målbart utfall",
+      "angi konkurrerende forklaringer",
+      "knytt testene til forklaringenes forventede følger."
+    ],
+    "source": "fordypning/pulje-12.md",
+    "test": {
+      "id": "fordypning-A61",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A61-1",
+          "prompt": "Fullføringsgraden i et kurs faller. Hvilket første steg følger best av Deweys analyse?",
+          "correct": "Avgrens når, for hvem og på hvilket trinn fullføringen falt.",
+          "distractors": [
+            "Velg straks en redesign som gjør kurset kortere.",
+            "Konkluder med at alle spørsmål er for vanskelige.",
+            "Gjenta tidligere test uten å undersøke hva som har endret seg."
+          ],
+          "explanation": "Problemdefinisjon må komme før valg av målrettet undersøkelse."
+        },
+        {
+          "id": "fordypning-A61-2",
+          "prompt": "En hypotese sier at en feil rammer bare én nettleser. Hvilken test er mest relevant?",
+          "correct": "Sammenlign samme aktivitet under kontrollerte betingelser i den aktuelle og andre nettlesere.",
+          "distractors": [
+            "Mål antall artikler publisert denne måneden.",
+            "Spør utvikleren om vedkommende liker nettleseren.",
+            "Bytt alle spørsmål og mål samlet trafikk."
+          ],
+          "explanation": "Testen bør undersøke en forventet følge av hypotesen."
+        },
+        {
+          "id": "fordypning-A61-3",
+          "prompt": "En undersøkelse viser at to forskjellige problemer forekommer samtidig. Hva følger?",
+          "correct": "Revider den opprinnelige problemdefinisjonen og undersøk bidragene særskilt.",
+          "distractors": [
+            "Velg bare den forklaringen som ble formulert først.",
+            "Slå sammen problemene til én årsak uten videre kontroll.",
+            "Avslutt undersøkelsen fordi den ikke var lineær."
+          ],
+          "explanation": "Refleksjon kan føre tilbake til problemdefinisjonen."
+        },
+        {
+          "id": "fordypning-A61-4",
+          "prompt": "En løsning testes og virker i én avgrenset situasjon. Hvordan bør resultatet beskrives?",
+          "correct": "Oppgi testbetingelsene, det målte utfallet og hva som fortsatt må undersøkes.",
+          "distractors": [
+            "Gjør resultatet til bevis for at løsningen alltid er optimal.",
+            "Rapporter bare at løsningen var den valgte.",
+            "Presenter hypotesen som om den var uavhengig av testresultatet."
+          ],
+          "explanation": "Konklusjonen må svare til det undersøkelsen faktisk omfatter."
+        }
+      ]
+    }
+  },
+  "A62": {
+    "id": "A62",
+    "method": "Forklaringsprøven",
+    "exercise": "I et konstruert havnearkiv faller varetrafikken samtidig som en ny vei åpner. Lag en forklaringstabell som skiller observert utvikling, foreslått mekanisme, nødvendige tilleggsdata og mulige alternative forklaringer.",
+    "criteria": [
+      "Angi det konkrete utfallet",
+      "skill samtidighet fra forklaring",
+      "vis hvilke data som kan støtte mekanismen."
+    ],
+    "source": "fordypning/pulje-12.md",
+    "test": {
+      "id": "fordypning-A62",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A62-1",
+          "prompt": "Varetrafikken faller samme år som en ny vei åpner. Hva mangler i forklaringen om at veien forårsaket nedgangen?",
+          "correct": "Belegg for en relevant forbindelse, eksempelvis endrede transportruter og kontroll av andre forhold.",
+          "distractors": [
+            "Et mer dramatisk ord for nedgang.",
+            "En sikker datering av en helt annen havn.",
+            "En liste over alle veier som eksisterte i landet."
+          ],
+          "explanation": "Samtidighet dokumenterer ikke alene mekanismen."
+        },
+        {
+          "id": "fordypning-A62-2",
+          "prompt": "En generell statistikk viser at automatisering ofte endrer sysselsetting. Hva må kontrolleres før den brukes om én bestemt fabrikk?",
+          "correct": "Om automatisering faktisk ble innført der, og hvordan den er knyttet til den dokumenterte endringen.",
+          "distractors": [
+            "Om statistikken kommer fra den største fabrikken i verden.",
+            "Om fabrikkens eiere likte automatisering.",
+            "Om alle ansatte hadde samme stillingstittel."
+          ],
+          "explanation": "En generell sammenheng må være relevant for den konkrete saken."
+        },
+        {
+          "id": "fordypning-A62-3",
+          "prompt": "Hvilken setning beskriver en hendelse uten å påstå en forklaring?",
+          "correct": "Antall avganger falt fra 40 til 25 mellom de to registrerte årene.",
+          "distractors": [
+            "Avgangene falt fordi ledelsen ønsket å redusere tilbudet.",
+            "Ny teknologi tvang frem nedgangen.",
+            "Nedgangen var et uunngåelig resultat av økonomien."
+          ],
+          "explanation": "Beskrivelse og forklaring er ulike påstandstyper."
+        },
+        {
+          "id": "fordypning-A62-4",
+          "prompt": "En artikkel nevner alle korrekte bakgrunnsfakta, men ingen av dem belyser det undersøkte utfallet. Hva bør revideres?",
+          "correct": "Velg relevante vilkår og undersøk forbindelsen til utfallet.",
+          "distractors": [
+            "Legg til flere bakgrunnsfakta av samme type.",
+            "Gjør artikkelen lengre for å skape en forklarende virkning.",
+            "Bruk en generell årsakssetning uten kilde."
+          ],
+          "explanation": "Forklaringsverdi avhenger også av relevans."
+        }
+      ]
+    }
+  },
+  "A63": {
+    "id": "A63",
+    "method": "Rammeprøven",
+    "exercise": "Lag en konstruert vitenskapshistorisk notis om en ny måling som avviker fra forventet resultat. Skriv deretter en ny versjon etter hypotetiske uavhengige bekreftelser. Begrunn hvilken overskrift belegget støtter i hver fase.",
+    "criteria": [
+      "Beskriv avvikets omfang",
+      "skill måleresultat og teoriendring",
+      "unngå å kalle et enkelt resultat et paradigmeskifte."
+    ],
+    "source": "fordypning/pulje-12.md",
+    "test": {
+      "id": "fordypning-A63",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A63-1",
+          "prompt": "En ny måling avviker fra en etablert teori. Hva er en presis nyhetsformulering?",
+          "correct": "Målingen avviker fra teoriens forventning under de undersøkte betingelsene.",
+          "distractors": [
+            "Et vitenskapelig paradigmeskifte er gjennomført.",
+            "Hele fagets tidligere resultater er tilbakevist.",
+            "Den nye målingen gjør teorier overflødige."
+          ],
+          "explanation": "Et avvik kan være viktig uten å dokumentere en vitenskapelig revolusjon."
+        },
+        {
+          "id": "fordypning-A63-2",
+          "prompt": "Hva kjennetegner normalvitenskap i Kuhns modell?",
+          "correct": "Forskning arbeider med problemer innenfor en relativt etablert faglig ramme.",
+          "distractors": [
+            "Alle grunnantakelser skiftes ut ved hvert forsøk.",
+            "Ingen faglige problemer eller måleavvik forekommer.",
+            "Forskning består bare i å forsvare fagpersoners personlige interesser."
+          ],
+          "explanation": "Normalvitenskap innebærer problemløsing, ikke fravær av nye problemer."
+        },
+        {
+          "id": "fordypning-A63-3",
+          "prompt": "En alternativ teori løser ett viktig problem, men har ennå ikke bred støtte. Hva kan formidles redelig?",
+          "correct": "Den alternative teorien har en dokumentert styrke på det aktuelle problemet; dens bredere status må vurderes separat.",
+          "distractors": [
+            "Den alternative teorien har definitivt erstattet det gamle paradigmet.",
+            "Den gamle teorien har ingen forklaringsverdi lenger.",
+            "Den alternative teorien er uten faglig verdi fordi den ikke dominerer."
+          ],
+          "explanation": "Enkeltytelse og faglig omveltning må skilles."
+        },
+        {
+          "id": "fordypning-A63-4",
+          "prompt": "Hvordan brukes rammeprøven på en historisk fagdebatt?",
+          "correct": "Undersøk hvilke begreper, metoder og problemer som endres, med kilder til selve endringen.",
+          "distractors": [
+            "Gi enhver ny publikasjon status som revolusjon.",
+            "Bruk dagens faglige begreper uendret på alle tidligere forskere.",
+            "Erstatt dokumentert kronologi med Kuhns modell."
+          ],
+          "explanation": "En historiografisk modell er et verktøy, ikke et substitutt for historiske kilder."
+        }
+      ]
+    }
+  },
+  "A64": {
+    "id": "A64",
+    "method": "Institusjonsprøven",
+    "exercise": "En produsent finansierer en konstruert studie av sitt produkt. Skriv en vurdering av kildegrunnlaget som både undersøker interesseforhold, studiedesign, tilgang til data og uavhengig bekreftelse. Lag en korrekt kort omtale.",
+    "criteria": [
+      "Oppgi relevant finansiering",
+      "prøv metodens kvalitet uten personangrep",
+      "angi reelle begrensninger for etterprøving."
+    ],
+    "source": "fordypning/pulje-12.md",
+    "test": {
+      "id": "fordypning-A64",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A64-1",
+          "prompt": "En studie er finansiert av en interessent. Hva følger mest presist?",
+          "correct": "Finansieringen bør undersøkes og opplyses når relevant; metoden og resultatene må fortsatt vurderes.",
+          "distractors": [
+            "Resultatene er nødvendigvis falske.",
+            "Resultatene er nødvendigvis riktige hvis finansieringen er oppgitt.",
+            "Finansieringen er irrelevant uansett studiedesign."
+          ],
+          "explanation": "Interesseforhold er et kontrollmoment, ikke alene et bevis for sannhet eller feil."
+        },
+        {
+          "id": "fordypning-A64-2",
+          "prompt": "Hva innebærer universalistisk vurdering i Mertons beskrivelse?",
+          "correct": "Påstander vurderes etter faglige kriterier uavhengig av avsenderens personlige eller sosiale status.",
+          "distractors": [
+            "Alle fagpersoner får samme konklusjon.",
+            "Alle forskningsmetoder er like gode.",
+            "Vitenskapelige påstander bestemmes ved popularitet."
+          ],
+          "explanation": "Vurderingen skal rette seg mot faglig holdbarhet."
+        },
+        {
+          "id": "fordypning-A64-3",
+          "prompt": "Et forskerteam vil ikke dele data fordi de inneholder fortrolige personopplysninger. Hva bør etterprøvbarhetskontrollen undersøke?",
+          "correct": "Om alternative forsvarlige kontrollformer, metodebeskrivelse og tilgjengelige aggregerte data kan brukes.",
+          "distractors": [
+            "Om alle personopplysninger kan publiseres uten hensyn.",
+            "Om enhver konklusjon må avvises fordi rådata ikke er offentlige.",
+            "Om personvernhensynet kan skjules fra rapporten."
+          ],
+          "explanation": "Åpenhet må balanseres med legitime vern; etterprøvbarhet kan ha flere former."
+        },
+        {
+          "id": "fordypning-A64-4",
+          "prompt": "Hva er forskjellen mellom en vitenskapelig norm og dokumentasjon på faktisk praksis?",
+          "correct": "Normen angir forventet praksis; faktisk etterlevelse må undersøkes.",
+          "distractors": [
+            "En offentlig norm beviser at alle følger den.",
+            "Faktisk praksis er alltid identisk med idealet.",
+            "Normer kan ikke ha faglig betydning dersom noen bryter dem."
+          ],
+          "explanation": "Norm og praksis har ulik dokumentasjonsstatus."
         }
       ]
     }
