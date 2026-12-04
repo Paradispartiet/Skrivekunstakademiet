@@ -2720,7 +2720,8 @@ const deepStudies = {
           "explanation": "Revisjon kan bestå i bedre begrunnelse, ikke nødvendigvis nytt standpunkt."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A56": {
     "id": "A56",
@@ -2782,7 +2783,8 @@ const deepStudies = {
           "explanation": "Et etterfølgende mønster kan gi en ny hypotese, men er ikke samme test."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A57": {
     "id": "A57",
@@ -2844,7 +2846,8 @@ const deepStudies = {
           "explanation": "Kartet er et analyseverktøy, ikke en erstatning for dokumentasjon."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A58": {
     "id": "A58",
@@ -2906,7 +2909,8 @@ const deepStudies = {
           "explanation": "Argumenttypen gir grunnlag for målrettet prøving."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A59": {
     "id": "A59",
@@ -2968,7 +2972,8 @@ const deepStudies = {
           "explanation": "Modellen vurderer funksjonen til diskusjonens ledd, ikke bare tidsrekkefølgen."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A60": {
     "id": "A60",
@@ -3030,7 +3035,8 @@ const deepStudies = {
           "explanation": "Undersøkelsesbehov skal knyttes til den konkrete uavklarte påstanden."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A61": {
     "id": "A61",
@@ -3092,7 +3098,8 @@ const deepStudies = {
           "explanation": "Konklusjonen må svare til det undersøkelsen faktisk omfatter."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A62": {
     "id": "A62",
@@ -3154,7 +3161,8 @@ const deepStudies = {
           "explanation": "Forklaringsverdi avhenger også av relevans."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A63": {
     "id": "A63",
@@ -3216,7 +3224,8 @@ const deepStudies = {
           "explanation": "En historiografisk modell er et verktøy, ikke et substitutt for historiske kilder."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A64": {
     "id": "A64",
@@ -3278,7 +3287,8 @@ const deepStudies = {
           "explanation": "Norm og praksis har ulik dokumentasjonsstatus."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A65": {
     "id": "A65",
@@ -3340,7 +3350,8 @@ const deepStudies = {
           "explanation": "Samme opphav gir ikke tre uavhengige belegg."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A66": {
     "id": "A66",
@@ -3402,7 +3413,8 @@ const deepStudies = {
           "explanation": "Bruk av en standard er ikke det samme som ekstern godkjenning."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A67": {
     "id": "A67",
@@ -3464,7 +3476,8 @@ const deepStudies = {
           "explanation": "En observert endring er ikke i seg selv dokumentasjon på en bestemt årsak."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A68": {
     "id": "A68",
@@ -3526,7 +3539,8 @@ const deepStudies = {
           "explanation": "Statistisk signifikans alene avgjør ikke effektens praktiske betydning."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   },
   "A69": {
     "id": "A69",
@@ -3588,6 +3602,7 @@ const deepStudies = {
           "explanation": "Vesentlighet og leserens mulighet til å forstå endringen er sentrale vurderinger."
         }
       ]
-    }
+    },
+    "model": "fordypning/losningsverksted-11-13.md"
   }
 };
