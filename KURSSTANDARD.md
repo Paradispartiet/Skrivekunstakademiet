@@ -34,3 +34,7 @@ Før et kurs anses ferdig: kontroller dekning av læringsmål, prøve per trinn,
 ## Første anvendelse
 
 Skrivekunstakademiet: fem studieløp, 15 trinnprøver, 75 spørsmål, 15 mulige kompetansemerker og fem avsluttende arbeider. Første versjon har intern lokal egenrapportert kursfullføring, ikke formell sertifisering. Spørsmålsbanken skal utvides og faglig gjennomgås.
+
+## Tillegg – prøvebank v2
+
+Hvert trinn skal ha varierte prøveutvalg med balansert dekning av de faglige emnene. I Skrivekunstakademiets pilot er det 150 spørsmål fordelt på 15 banker, fem emnepar per bank, fem spørsmål per forsøk og minst tre situasjonsbaserte anvendelsesoppgaver. Dette er en implementert pilotmodell, ikke et krav om identisk antall spørsmål i alle andre kurs. Nye forsøk skal ikke bare endre rekkefølge; sørg for nye spørsmålsutvalg. Resultatversjonering skal bevare tidligere resultater og skille dem fra kravene i nye prøveversjoner. Gi målrettet repetisjon via kapittelreferanser. Ved mer omfattende kurs må antall spørsmål, læringsmåldekning og vurderingskrav tilpasses fagets omfang og risiko.
