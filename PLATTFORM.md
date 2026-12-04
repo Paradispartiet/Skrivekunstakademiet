@@ -73,3 +73,7 @@ Fem kildebaserte studier A20–A24 med metoder M20–M24, fem praktiske arbeider
 ## Fordypning – pulje 5
 
 Fem nye avgrensede nærlesninger A25–A29 og metoder M25–M29 inngår i det separate sjuende fordypningskurset Psykologisk fortellerkunst og historisk forankring. Primærtekstpassasjer er undersøkt i engelsk oversettelse for Dostojevskij, tysk tekst for Kafka, fransk tekst for Flaubert og tekstkritiske norske utgaver for Hamsun og Undset. Fem praktiske arbeider og 15 flervalgsspørsmål følger de eksisterende kravene: utkast, revisjon, begrunnelse og egenrapportert gjennomføring samt 3/3 riktige per trinn. Tidligere seks fordypningskurs og prøveversjoner er uendret. Totalt 29 fordypningsstudier, 87 fordypningsspørsmål og 432 spørsmål i alle banker. Undsets roman er ikke selvstendig historisk belegg; ingen fullstendig verklesning eller faglig ekstern godkjenning hevdes. Nettlesertest og publisering gjenstår.
+
+## Fordypning – pulje 6
+
+Det åttende fordypningskurset, Avansert novellekunst og fortellerøkonomi, består av studiene A30–A34 med fem arbeidsmetoder, fem praktiske oppgaver og 15 nye flervalgsspørsmål. Fire studier bygger på avgrensede primærtekstpassasjer (Maupassant, Hemingway, Mansfield og Joyce); Borges-studien er eksplisitt sekundærkildebasert. Kravene er som før: praktisk arbeid med revisjon og begrunnelse, samt 3/3 riktige per trinn. Tidligere sju fordypningskurs og prøveversjoner er uendret. Totalt 34 fordypningsstudier, 102 fordypningsspørsmål og 447 spørsmål i alle banker. Nettlesertest og publisering gjenstår.
