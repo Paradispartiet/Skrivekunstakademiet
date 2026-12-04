@@ -164,7 +164,12 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 ## Løsningsverksted
 
-[15 eksempelbesvarelser til studiene A55–A69](losningsverksted-11-13.md). Hver besvarelse inneholder konstruert eksempelgrunnlag, førsteutkast, faglig innvending, revidert løsning og forklaring. På plattformen vises eksempelgrunnlaget først; modellbesvarelsen kan åpnes etter eget førsteutkast.
+- [A01–A18: 18 modellutdrag](losningsverksted-01-18.md)
+- [A19–A36: 18 modellutdrag](losningsverksted-19-36.md)
+- [A37–A54: 18 modellutdrag](losningsverksted-37-54.md)
+- [A55–A69: 15 modellbesvarelser](losningsverksted-11-13.md)
+
+Alle 69 studier har nå et konstruert eksempelgrunnlag, førsteutkast som kan prøves, faglig innvending, revidert løsning og begrunnelse. A01–A54 er korte modellutdrag, ikke komplette besvarelser av lengdekravene. Oppgaver som krever egen observasjon eller faktiske kilder må gjennomføres på eget kontrollert materiale. På plattformen vises eksempelgrunnlaget først; modellen blir tilgjengelig etter eget førsteutkast. Tre individuelle egenvurderingskriterier og en prøve med tre av fire spørsmål er knyttet til hver studie. Eldre gyldige resultater er bevart.
 
 ## Forskningsstandard
 
