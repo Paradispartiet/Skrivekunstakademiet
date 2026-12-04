@@ -66,6 +66,18 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 [Les studiene, øvelsene og metodene M25–M29](pulje-05.md).
 
+## Pulje 6 – novellekunst og fortellerøkonomi
+
+| Studie | Materiale | Omfang |
+|---|---|---|
+| A30 | Maupassant, La Parure | Sluttsamtalen, fransk tekst |
+| A31 | Hemingway, Hills Like White Elephants | Dialogutdrag og sekundærkilde om revisjoner |
+| A32 | Mansfield, The Fly | Motivforskyvning og avslutning |
+| A33 | Joyce, Eveline | Overgangen til avreisescenen |
+| A34 | Borges, El jardín de senderos que se bifurcan | Sekundærkildebasert introduksjon; primærtekststudium gjenstår |
+
+[Les studiene, øvelsene og metodene M30–M34](pulje-06.md).
+
 ## Forskningsstandard
 
 Hver studie angir kilde, avgrenset materiale, observasjon, analyse, overførbar metode og begrensning. Statusen «utdrag undersøkt» gjelder bare den angitte passasjen, ikke hele verket. Kataloganalyse er ikke det samme som selvstendig bildeanalyse. Oppgi utgave og delnummer, side eller avsnitt når tilgjengelig. Skill kildens argument fra akademiets tolkning.
