@@ -26,8 +26,11 @@ function chapterEvidence(id,n){
  };
  addRecent(state.tests[t.id],"Kapittelprøve",t.version);
  addRecent(state.tests[t.bank.id],"Trinnprøve",t.bank.version);
- // Final exam v1 uses v3 bank. Explicit version gate; do not infer old item results from total scores.
- if(t.bank.version===3&&typeof academyExam!=="undefined")addRecent(state.tests[academyExam.id],"Akademieksamen",academyExam.version);
+ // v1 used v3 course questions. Preserve compatible individual observations from history.
+ if(t.bank.version===3&&typeof academyExam!=="undefined"){
+  const rec=state.tests[academyExam.id];addRecent(rec,"Akademieksamen v1",1);
+  for(const prior of (Array.isArray(rec?.history)?rec.history:[]))addRecent(prior,"Akademieksamen v1",1);
+ }
  observations.sort((a,b)=>a.at.localeCompare(b.at));
  const latest=new Map();for(const o of observations)latest.set(o.id,o);
  const values=[...latest.values()],correct=values.filter(x=>x.correct).length;
@@ -51,6 +54,16 @@ async function chapterQuizView(id,n){
  feedback.append(link("Repeter kapittelet","#fag/"+id+"/"+n,"button secondary"),button("Nytt forsøk",()=>render(),"secondary"),link("Kompetansekart","#kompetanse"));feedback.focus();});
  root.append(form,feedback);return root;
 }
+// Multi-chapter exam cases are repetition hints, not proof of a fault in every chapter.
+function examReviewHints(filter="alle"){
+ const rec=state.tests[academyExam.id];
+ if(rec?.version!==academyExam.version||!Array.isArray(rec.recent))return [];
+ const cases=new Map(Object.values(examBank).flat(2).map(q=>[q.id,q])),latest=new Map();
+ for(const attempt of rec.recent)for(const item of (Array.isArray(attempt.items)?attempt.items:[])){
+  if(cases.has(item.id)&&typeof item.correct==="boolean")latest.set(item.id,item.correct);
+ }
+ return [...latest].filter(([id,correct])=>!correct&&(filter==="alle"||cases.get(id).fag===filter)).map(([id])=>cases.get(id));
+}
 async function competencyView(filter="alle"){
  const root=el("section");heading(root,"Personlig læringsoversikt","Kompetansekart","Se hvilke kapitler du har besvart spørsmål fra, og hvilke du bør repetere. Kartet viser siste registrerte svar per spørsmål, ikke en uavhengig vurdering av ferdigheter.");
  const nav=el("nav",undefined,"task-filter");for(const [id,title] of [["alle","Alle fag"],...courses.map(c=>[c.id,c.title])]){const a=link(title,id==="alle"?"#kompetanse":"#kompetanse/"+id);if(id===filter)a.setAttribute("aria-current","page");nav.append(a);}root.append(nav);
@@ -59,6 +72,8 @@ async function competencyView(filter="alle"){
  const counts=Object.fromEntries(Object.keys(evidenceLabels).map(k=>[k,records.filter(r=>r.v.status===k).length]));
  const stats=el("div",undefined,"stats");for(const [k,label] of Object.entries(evidenceLabels))stats.append(add(el("div",undefined,"stat"),el("strong",String(counts[k])),el("span",label)));root.append(stats);
  const review=records.filter(r=>r.v.status==="review");const next=review[0]||records.find(r=>r.v.status==="limited")||records.find(r=>r.v.status==="untested");if(next)root.append(add(el("section",undefined,"panel"),el("h2",review.length?"Anbefalt repetisjon":"Neste faglige øvelse"),el("p",next.c.title+" – "+next.x.title),link("Les kapittelet","#fag/"+next.c.id+"/"+next.x.n,"button secondary"),link(" Ta kapittelprøven","#kapittelprove/"+next.c.id+"/"+next.x.n)));
+ const hints=examReviewHints(filter);
+ if(hints.length){const panel=el("section",undefined,"panel study-stage");panel.append(el("h2","Repetisjon etter eksamen"),el("p","Sammensatte oppgaver med feil i siste registrerte svar. Repetér de relevante kapitlene; ett feil svar fastslår ikke hvilken enkeltkompetanse som mangler.","meta"));for(const q of hints){const row=el("div",undefined,"quiz-explanation"),c=courses.find(c=>c.id===q.fag),refs=el("div",undefined,"row");for(const n of q.chapters)refs.append(link("Kapittel "+n,"#fag/"+q.fag+"/"+n));row.append(el("h3",c.title+" – trinn "+q.stage),el("p",q.prompt),refs);panel.append(row);}root.append(panel);}
  for(const c of selected){const panel=el("section",undefined,"panel study-stage");panel.append(el("h2",c.title));for(const {x,v} of records.filter(r=>r.c.id===c.id)){const item=el("div",undefined,"competency-row");item.append(add(el("div"),link(x.n+". "+x.title,"#fag/"+c.id+"/"+x.n),el("div",evidenceLabels[v.status]+(v.count?" · "+v.correct+"/"+v.count+" siste svar":""),"meta")),link("Øv","#kapittelprove/"+c.id+"/"+x.n,"button secondary"));panel.append(item);}root.append(panel);}
  root.append(el("p","Tidligere prøver med bare totalscore gir ikke kapitteldata. Kartet bygger på de inntil 20 siste forsøkene per prøve i gjeldende versjon. Et godt resultat er et begrenset signal fra en liten spørsmålsbank.","meta"));return root;
 }
