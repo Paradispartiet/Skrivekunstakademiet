@@ -101,6 +101,18 @@ const deepTracks = [
       "A39"
     ],
     "goal": "Utvikle presis observasjon, undersøkende skriving, skalabevegelse, etisk refleksjon og begrunnet forklaringsrom."
+  },
+  {
+    "id": "historiografi",
+    "title": "Historieskrivingens fagtradisjoner",
+    "studies": [
+      "A40",
+      "A41",
+      "A42",
+      "A43",
+      "A44"
+    ],
+    "goal": "Prøv historiske opplysninger mot kilder og samfunnsvilkår, begrunn periodisering, bygg dokumentert sammenheng og arbeid på ulike tidsskalaer."
   }
 ];
 const deepStudies = {
@@ -1894,6 +1906,236 @@ const deepStudies = {
             "Enhver usikker slutning må gjøres kategorisk."
           ],
           "explanation": "Skriving kan fungere som tankearbeid og revisjon."
+        }
+      ]
+    }
+  },
+  "A40": {
+    "id": "A40",
+    "method": "Mulighetsprøven",
+    "exercise": "Et konstruert lokalhistorisk verk hevder at et verksted sysselsatte 800 mennesker i en liten bygning. Lag en kontrollplan med befolkningsdata, bygningskapasitet, definisjon av sysselsetting og samtidige kilder. Skriv en kort faktatekst som ikke gjør det ukontrollerte tallet sikkert.",
+    "source": "fordypning/pulje-08.md",
+    "test": {
+      "id": "fordypning-A40",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A40-1",
+          "prompt": "En gammel krønike oppgir et uvanlig stort folketall. Hva krever mulighetsprøven?",
+          "correct": "Kontroller kildens opphav og sammenhold tallet med relevante samtidige vilkår og uavhengige kilder.",
+          "distractors": [
+            "Forkast tallet alene fordi det virker stort.",
+            "Godta tallet dersom flere senere bøker gjentar krøniken.",
+            "Erstatt tallet med et eget plausibelt anslag uten merking."
+          ],
+          "explanation": "Samfunnsvilkår kan avdekke kontrollbehov, men avgjør ikke alene sannheten."
+        },
+        {
+          "id": "fordypning-A40-2",
+          "prompt": "Hva er forholdet mellom plausibilitet og dokumentasjon?",
+          "correct": "Plausibilitet kan styre undersøkelsen, mens faktapåstanden trenger belegg.",
+          "distractors": [
+            "En plausibel påstand er automatisk sann.",
+            "En uvanlig hendelse kan aldri dokumenteres.",
+            "En plausibilitetsvurdering er alltid mer pålitelig enn samtidige kilder."
+          ],
+          "explanation": "Mulighet og faktisk hendelse er forskjellige spørsmål."
+        },
+        {
+          "id": "fordypning-A40-3",
+          "prompt": "En beretning roser en hersker og oppgir store resultater. Hva bør undersøkes?",
+          "correct": "Avsenderens relasjon til herskeren, formålet og uavhengig belegg for resultatene.",
+          "distractors": [
+            "Om beretningen er språklig elegant.",
+            "Om rosen kan gjøres mer nøytral ved å omskrive adjektivene.",
+            "Om herskeren senere fikk et godt omdømme."
+          ],
+          "explanation": "Kildens interesser påvirker behovet for kontroll."
+        }
+      ]
+    }
+  },
+  "A41": {
+    "id": "A41",
+    "method": "Periodeprøven",
+    "exercise": "Disponer historien til en fiktiv industrieiendom i tre perioder: produksjon, ombygging og ny bruk. Lag en alternativ periodisering basert på eierskap. Begrunn forskjellen og skriv en ingress uten vurderingsord som ikke er belagt.",
+    "source": "fordypning/pulje-08.md",
+    "test": {
+      "id": "fordypning-A41",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A41-1",
+          "prompt": "Hva er periodiseringens funksjon i Gibbons forord?",
+          "correct": "Den organiserer et omfattende historisk emne omkring valgte utviklingsfaser og vendepunkter.",
+          "distractors": [
+            "Den fastslår at alle samfunn endres samtidig.",
+            "Den gjør alle årstall til like viktige hendelser.",
+            "Den erstatter undersøkelsen av kildene."
+          ],
+          "explanation": "Periodisering skaper en begrunnet struktur for fremstillingen."
+        },
+        {
+          "id": "fordypning-A41-2",
+          "prompt": "En eiendom skifter eier i 1920 og funksjon i 1935. Hvilket vendepunkt bør velges?",
+          "correct": "Det som er relevant for den konkrete problemstillingen, med begge endringene korrekt dokumentert.",
+          "distractors": [
+            "Alltid den tidligste datoen.",
+            "Alltid den siste datoen.",
+            "Den datoen som gir den mest dramatiske fortellingen."
+          ],
+          "explanation": "Ulike historiske spørsmål kan gi ulike holdbare periodiseringer."
+        },
+        {
+          "id": "fordypning-A41-3",
+          "prompt": "Hvordan bør en moderne historiker bruke Gibbons begrep om forfall?",
+          "correct": "Som en historisk fortolkning som må vurderes mot problemstilling og nyere forskning.",
+          "distractors": [
+            "Som et verdinøytralt faktum i alle sammenhenger.",
+            "Som bevis for at samme prosess gjelder alle imperier.",
+            "Som grunn til å utelate hendelser som viser kontinuitet."
+          ],
+          "explanation": "Historikerens vurderingskategorier må prøves, ikke bare arves."
+        }
+      ]
+    }
+  },
+  "A42": {
+    "id": "A42",
+    "method": "Fakta–komposisjonsprøven",
+    "exercise": "Skriv om en konstruert stedshistorie med fem dokumenterte hendelser og tre irrelevante opplysninger. Vis først en kildelogg, deretter en sammenhengende tekst med en begrunnet avgrensning.",
+    "source": "fordypning/pulje-08.md",
+    "test": {
+      "id": "fordypning-A42",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A42-1",
+          "prompt": "Hvordan kan historikeren forbedre en usammenhengende, men faktuelt korrekt artikkel?",
+          "correct": "Ordne relevante hendelser og aktører etter problemstillingen uten å endre faktagrunnlaget.",
+          "distractors": [
+            "Dikt opp overganger som forklarer årsaker.",
+            "Fjern alle moteksempler til hovedfortellingen.",
+            "La kildelisten erstatte komposisjonen."
+          ],
+          "explanation": "Dokumentasjon og komposisjon kan forenes."
+        },
+        {
+          "id": "fordypning-A42-2",
+          "prompt": "Hvorfor introduserer Ranke aktører når de får en aktiv rolle?",
+          "correct": "Det holder fremstillingen orientert mot utviklingen som undersøkes.",
+          "distractors": [
+            "Det viser at aktørene ikke eksisterte tidligere.",
+            "Det fjerner behovet for historisk kontekst.",
+            "Det sikrer at alle aktører får identisk omtale."
+          ],
+          "explanation": "Relevans kan styre tidspunktet for introduksjon."
+        },
+        {
+          "id": "fordypning-A42-3",
+          "prompt": "Et dokumentert forhold svekker tekstens elegante hovedlinje. Hva bør forfatteren gjøre?",
+          "correct": "Beholde forholdet dersom det er relevant, og revidere komposisjonen eller forklaringen.",
+          "distractors": [
+            "Utelate forholdet fordi sammenheng går foran belegg.",
+            "Endre dokumentets ordlyd.",
+            "Plassere forholdet i en fiktiv scene."
+          ],
+          "explanation": "Faktatrohet setter grenser for litterær frihet."
+        }
+      ]
+    }
+  },
+  "A43": {
+    "id": "A43",
+    "method": "Sammenhengsprøven",
+    "exercise": "En fiktiv skolehistorie har åtte sikre hendelser. Grupper dem etter undervisning, bygning og elevkapasitet. Skriv en sammenhengende artikkel og marker særskilt hvilke mulige årsaker som ikke kan fastslås.",
+    "source": "fordypning/pulje-08.md",
+    "test": {
+      "id": "fordypning-A43",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A43-1",
+          "prompt": "Hva er forskjellen mellom en faktaliste og historisk forståelse i studien?",
+          "correct": "Forståelse krever at relevante forbindelser mellom opplysningene blir lesbare og begrunnede.",
+          "distractors": [
+            "En faktaliste er alltid uriktig.",
+            "Historisk forståelse krever en sikker årsaksforklaring til alle hendelser.",
+            "En sammenhengende tekst trenger ikke kontrollerte fakta."
+          ],
+          "explanation": "Sammenheng må bygges på belegg, ikke bare mengde informasjon."
+        },
+        {
+          "id": "fordypning-A43-2",
+          "prompt": "To dokumenterte hendelser har en klar tidsrekkefølge, men usikker årsaksforbindelse. Hva er redelig?",
+          "correct": "Beskriv rekkefølgen og relevant kontekst uten å påstå en ubekreftet årsak.",
+          "distractors": [
+            "Presenter rekkefølgen som bevis for årsak.",
+            "Utelat begge hendelsene.",
+            "Fyll hullet med en generell samfunnsteori."
+          ],
+          "explanation": "Kronologisk og kausal forbindelse har ulike dokumentasjonskrav."
+        },
+        {
+          "id": "fordypning-A43-3",
+          "prompt": "En artikkel inneholder femten riktige, men irrelevante årstall. Hva bør prøves først?",
+          "correct": "Hvilke opplysninger som bidrar til å besvare artikkelens historiske spørsmål.",
+          "distractors": [
+            "Om alle årstall kan plasseres i ingressen.",
+            "Om flere årstall kan gjøre teksten mer historiefaglig.",
+            "Om årsaksforklaringer kan konstrueres mellom dem."
+          ],
+          "explanation": "Informasjonsverdi avhenger av relevans og sammenheng."
+        }
+      ]
+    }
+  },
+  "A44": {
+    "id": "A44",
+    "method": "Tre tidsnivåer",
+    "exercise": "Analyser en konstruert havn: en ny kai åpnes, varetrafikken endres gjennom flere tiår, og geografiske forhold setter langsiktige vilkår. Lag et tidskart, velg relevant kildebelegg og skriv en kort stedstekst.",
+    "source": "fordypning/pulje-08.md",
+    "test": {
+      "id": "fordypning-A44",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A44-1",
+          "prompt": "En kai åpnes på én dag, trafikken endres gjennom flere tiår, og fjorden har varige geografiske egenskaper. Hva illustrerer dette?",
+          "correct": "Hendelse, konjunktur og langsiktig struktur som ulike tidsnivåer.",
+          "distractors": [
+            "Tre hendelser som nødvendigvis har samme varighet.",
+            "En årsakskjede som er bevist bare ved kronologien.",
+            "Tre forhold som må beskrives isolert uten sammenheng."
+          ],
+          "explanation": "Tidsnivåene hjelper historikeren å analysere forhold med ulik varighet."
+        },
+        {
+          "id": "fordypning-A44-2",
+          "prompt": "Et geografisk vilkår består i flere hundre år. Hva kan historikeren ikke uten videre slutte?",
+          "correct": "At vilkåret alene forårsaket en bestemt senere hendelse.",
+          "distractors": [
+            "At vilkåret kan undersøkes som langsiktig struktur.",
+            "At en historisk analyse kan bruke flere tidsskalaer.",
+            "At varigheten kan undersøkes med kilder."
+          ],
+          "explanation": "Lang varighet er ikke i seg selv årsaksbevis."
+        },
+        {
+          "id": "fordypning-A44-3",
+          "prompt": "Hvorfor bør en kort stedstekst velge mellom tidsnivåene?",
+          "correct": "For å gi akkurat den konteksten som forklarer stedets dokumenterte utvikling.",
+          "distractors": [
+            "For å gi alle tidsskalaer nøyaktig like mange ord.",
+            "For å erstatte konkrete hendelser med abstrakte strukturer.",
+            "For å gjøre alle historiske endringer til samme prosess."
+          ],
+          "explanation": "Skala og detaljvalg må tjene problemstillingen."
         }
       ]
     }
