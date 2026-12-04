@@ -29,10 +29,23 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 [Les studiene, øvelsene og metodene M07–M13](pulje-02.md).
 
+## Pulje 3 – perspektiv, komposisjon og dokumentasjon
+
+| Studie | Materiale | Omfang |
+|---|---|---|
+| A14 | Tsjekhov, Damen med hunden | Del IV, avslutning i oversettelse |
+| A15 | Woolf, Modern Fiction | Tilgjengelige essayutdrag |
+| A16 | Digital Inquiry Group | Offentlige metodebeskrivelser |
+| A17 | Hogarth, The Tête à Tête | Digital forhåndsvisning og detaljutsnitt |
+| A18 | PFU 26-272 | Utvalgets vurdering 25.11.2026 |
+| A19 | PFU 26-162 | Utvalgets vurdering 23.09.2026 |
+
+[Les studiene, øvelsene og metodene M14–M19](pulje-03.md).
+
 ## Forskningsstandard
 
 Hver studie angir kilde, avgrenset materiale, observasjon, analyse, overførbar metode og begrensning. Statusen «utdrag undersøkt» gjelder bare den angitte passasjen, ikke hele verket. Kataloganalyse er ikke det samme som selvstendig bildeanalyse. Oppgi utgave og delnummer, side eller avsnitt når tilgjengelig. Skill kildens argument fra akademiets tolkning.
 
 En metode kan prøves i en undervisningsøvelse uten å bli en bindende redaksjonell regel. Dokumentarisk tekst skal ikke endre fakta for å passe en litterær modell.
 
-Neste pulje: selvstendig bildeanalyse, novellekomposisjon, moderne historiefaglig metode og kontrasterende PFU-fellelser. Kandidatene er foreløpige.
+Neste pulje: praktisk anvendelse av metodebanken på originale øvelsestekster og prosjektspesifikke sjangermaler, deretter videre nærlesning. Kandidatene er foreløpige.
