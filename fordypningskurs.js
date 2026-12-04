@@ -1,0 +1,933 @@
+// Fordypningsstudier: egne oppgaver og prøver basert på akademiets avgrensede studier.
+const deepTracks = [
+  {
+    "id": "fortellerkunst",
+    "title": "Litterær komposisjon og fortellerkunst",
+    "studies": [
+      "A01",
+      "A02",
+      "A07",
+      "A08",
+      "A14",
+      "A15"
+    ],
+    "goal": "Komponer handling, scenisk vending, miljø og perspektiv med bevisst funksjon."
+  },
+  {
+    "id": "essay-retorikk",
+    "title": "Essay, språkrevisjon og retorikk",
+    "studies": [
+      "A04",
+      "A09",
+      "A10"
+    ],
+    "goal": "Utvikle presis, undersøkende og situasjonstilpasset prosa."
+  },
+  {
+    "id": "historisk-metode",
+    "title": "Historisk kildekritikk og årsaksanalyse",
+    "studies": [
+      "A03",
+      "A11",
+      "A16"
+    ],
+    "goal": "Avgrens kildebelegg, aktørutsagn og historiske forklaringer."
+  },
+  {
+    "id": "visuell-komposisjon",
+    "title": "Visuell fortelling og komposisjon",
+    "studies": [
+      "A05",
+      "A17"
+    ],
+    "goal": "Utvikle selvstendige visuelle teser og skille observasjon fra tolkning."
+  },
+  {
+    "id": "presseetikk",
+    "title": "Avansert redaksjonell integritet",
+    "studies": [
+      "A06",
+      "A12",
+      "A13",
+      "A18",
+      "A19"
+    ],
+    "goal": "Prøv faktapåstander, kildeuavhengighet, imøtegåelse og identifisering i konkrete saker."
+  }
+];
+const deepStudies = {
+  "A01": {
+    "id": "A01",
+    "method": "Funksjonsprøven",
+    "exercise": "En fiktiv bygningshistorie har seks opplysninger. Disponer dem, forklar hvert avsnitts funksjon og skill hendelsesrekkefølge fra dokumentert årsak.",
+    "source": "fordypning/pulje-01.md",
+    "test": {
+      "id": "fordypning-A01",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A01-1",
+          "prompt": "Hva skiller handlingens enhet fra enhet i hovedperson?",
+          "correct": "Delene har en nødvendig eller meningsfull forbindelse.",
+          "distractors": [
+            "Alle hendelser gjelder samme person.",
+            "Alle avsnitt har lik lengde.",
+            "Handlingen foregår på samme sted."
+          ],
+          "explanation": "Studien fremhever forbindelsen mellom handlingens deler."
+        },
+        {
+          "id": "fordypning-A01-2",
+          "prompt": "Et avsnitt om en bygning kan flyttes hvor som helst uten at forståelsen endres. Hva bør prøves?",
+          "correct": "Undersøk hvilken selvstendig funksjon avsnittet har.",
+          "distractors": [
+            "Fjern det uten å kontrollere om det inneholder nødvendig motbelegg.",
+            "Gi det et årstall for å gjøre det nødvendig.",
+            "Behold det fordi alle avsnitt nevner bygningen."
+          ],
+          "explanation": "Funksjonsprøven er en revisjonsmetode, ikke automatisk sletting."
+        },
+        {
+          "id": "fordypning-A01-3",
+          "prompt": "En historisk hendelse forstyrrer en elegant fortelling. Hva gjør du?",
+          "correct": "Behold relevante fakta og revider komposisjonen.",
+          "distractors": [
+            "Endre hendelsen slik at den passer handlingsenheten.",
+            "Fjern hendelsen fordi den er et moteksempel.",
+            "Gjør kronologien fiktiv uten merking."
+          ],
+          "explanation": "Dokumentarisk prosa kan ikke ofre sannhet for kompositorisk enhet."
+        }
+      ]
+    }
+  },
+  "A02": {
+    "id": "A02",
+    "method": "Konsekvensvending",
+    "exercise": "Skriv en dialog på tolv replikker der en ny opplysning løser en ytre konflikt, men avdekker en dypere. Revider overforklarende replikker.",
+    "source": "fordypning/pulje-01.md",
+    "test": {
+      "id": "fordypning-A02",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A02-1",
+          "prompt": "Hva endres ved det andre brevet i akademiets lesning av Et dukkehjem?",
+          "correct": "Den ytre faren avtar, men forskjellen mellom ektefellenes posisjoner blir tydeligere.",
+          "distractors": [
+            "Alle konflikter mellom ektefellene løses.",
+            "Den første scenen blir betydningsløs.",
+            "Nora får en ny fortellerstemme."
+          ],
+          "explanation": "En vending kan løse ett problem og avdekke et annet."
+        },
+        {
+          "id": "fordypning-A02-2",
+          "prompt": "Hva gjør den korte responsen «Og jeg?» virksom i den analyserte scenen?",
+          "correct": "Den setter ektefellenes ulike posisjoner i kontrast.",
+          "distractors": [
+            "Den gir et fullstendig referat av begge brevene.",
+            "Den forklarer alle senere valg eksplisitt.",
+            "Den fjerner spenningen mellom replikkene."
+          ],
+          "explanation": "Replikkens funksjon bygger på den foregående dialogen."
+        },
+        {
+          "id": "fordypning-A02-3",
+          "prompt": "Hvordan overføres konsekvensvending til en reportasje?",
+          "correct": "Ordne dokumenterte opplysninger slik at en faktisk endring blir forståelig.",
+          "distractors": [
+            "Konstruer en dialog som forbinder hendelsene.",
+            "Tilskriv kilden et sannsynlig skjult motiv.",
+            "Endre tidspunktet for en hendelse for å øke spenningen."
+          ],
+          "explanation": "Fortellergrepet må respektere dokumentasjonen."
+        }
+      ]
+    }
+  },
+  "A03": {
+    "id": "A03",
+    "method": "Avgrensning ved belegg",
+    "exercise": "To konstruerte kilder spriker om et byggeår; et tredje dokument viser en senere ombygging. Lag kildelogg og en presis stedstekst.",
+    "source": "fordypning/pulje-01.md",
+    "test": {
+      "id": "fordypning-A03",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A03-1",
+          "prompt": "Hva gjør Herodot i den analyserte åpningen når tradisjonene spriker?",
+          "correct": "Han registrerer uenighet og velger et begrunnet startpunkt for fremstillingen.",
+          "distractors": [
+            "Han beviser begge tradisjonene samtidig.",
+            "Han gjør den eldste tradisjonen automatisk sann.",
+            "Han lar alle senere hendelser være uavklarte."
+          ],
+          "explanation": "Registrering av motsetning og avgrensning er forskjellige handlinger."
+        },
+        {
+          "id": "fordypning-A03-2",
+          "prompt": "Hva kan et sikkert datert ombyggingsdokument støtte når byggeåret er omstridt?",
+          "correct": "Den dokumenterte ombyggingen, ikke nødvendigvis opprinnelig byggeår.",
+          "distractors": [
+            "Den tidligste av de omstridte datoene.",
+            "At huset aldri eksisterte før ombyggingen.",
+            "At begge opphavstradisjonene er feil."
+          ],
+          "explanation": "Beleggets rekkevidde må avgrenses."
+        },
+        {
+          "id": "fordypning-A03-3",
+          "prompt": "Hvorfor er Herodots sikkerhetsmarkering ikke tilstrekkelig moderne belegg?",
+          "correct": "Forfatterens sikkerhet må vurderes mot kildenes opphav og uavhengighet.",
+          "distractors": [
+            "Antikke kilder er alltid uten verdi.",
+            "Moderne historie kan bare bruke fotografier.",
+            "En oversettelse avgjør automatisk hva som skjedde."
+          ],
+          "explanation": "Studien overfører et redaksjonelt prinsipp, ikke antikk metode som full moderne standard."
+        }
+      ]
+    }
+  },
+  "A04": {
+    "id": "A04",
+    "method": "Konkretiseringsprøven",
+    "exercise": "Revider et avsnitt på omtrent 150 ord. Marker fakta, aktør, handling og nødvendige fagbegreper før omskriving; forklar endringene.",
+    "source": "fordypning/pulje-01.md",
+    "test": {
+      "id": "fordypning-A04",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A04-1",
+          "prompt": "Hva er den sentrale risikoen ved abstrakt, formelt språk i studien av Orwell?",
+          "correct": "Aktør, handling og betydningsinnhold kan bli uklare.",
+          "distractors": [
+            "Alle abstrakte ord er nødvendigvis feil.",
+            "Lange setninger er alltid ugrammatiske.",
+            "Fagbegreper kan aldri gi presisjon."
+          ],
+          "explanation": "Konkretisering handler om informasjonsverdi, ikke mekaniske forbud."
+        },
+        {
+          "id": "fordypning-A04-2",
+          "prompt": "«Det ble gjennomført en forbedring av adkomsten.» Hvilken revisjon passer hvis kommunen bygde en rampe?",
+          "correct": "Kommunen bygde en rampe ved inngangen.",
+          "distractors": [
+            "Det fant sted en omfattende tilgjengeliggjøring.",
+            "Adkomsten ble fantastisk forbedret.",
+            "Bygningen ble endret på mange måter."
+          ],
+          "explanation": "Navngi aktør, handling og objekt når de er kjent."
+        },
+        {
+          "id": "fordypning-A04-3",
+          "prompt": "Et faguttrykk er nødvendig for å skille to tekniske størrelser. Hva gjør redaktøren?",
+          "correct": "Behold uttrykket og forklar det ved behov.",
+          "distractors": [
+            "Erstatt det alltid med et hverdagsord uansett betydning.",
+            "Fjern skillet for å korte ned.",
+            "Behold uttrykket, men fjern alle presise enheter."
+          ],
+          "explanation": "Språkrevisjon skal bevare nødvendige faglige forskjeller."
+        }
+      ]
+    }
+  },
+  "A05": {
+    "id": "A05",
+    "method": "Konkret visuell kontrast",
+    "exercise": "Beskriv en original tegning om et system som virker ryddig, men har uoversiktlig praksis. Bruk handling og gjenstander fremfor plakater.",
+    "source": "fordypning/pulje-01.md",
+    "test": {
+      "id": "fordypning-A05",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A05-1",
+          "prompt": "Hvilken status har observasjonene i A05?",
+          "correct": "De bygger på museets katalogbeskrivelse, ikke selvstendig bildeundersøkelse.",
+          "distractors": [
+            "De bygger på undersøkelse av originalmaleriet.",
+            "De dokumenterer alle historiske symbolbetydninger.",
+            "De er en representativ leserundersøkelse."
+          ],
+          "explanation": "Studien avgrenser katalogbasert observasjon uttrykkelig."
+        },
+        {
+          "id": "fordypning-A05-2",
+          "prompt": "Hva kan regninger og kroppsstillinger gjøre i den beskrevne komposisjonen?",
+          "correct": "Gjøre en relasjon eller økonomisk uro visuelt lesbar.",
+          "distractors": [
+            "Bevise husholdningens nøyaktige gjeld.",
+            "Fastslå kunstnerens private motiv.",
+            "Erstatte all historisk kontekst."
+          ],
+          "explanation": "Gjenstander kan bære visuell mening uten å dokumentere eksakte fakta."
+        },
+        {
+          "id": "fordypning-A05-3",
+          "prompt": "Hvordan anvendes metoden i et nytt motiv?",
+          "correct": "Velg selvstendig situasjon og relevante detaljer som uttrykker en tese.",
+          "distractors": [
+            "Kopier komposisjonen og bytt bare tittel.",
+            "Bruk en virkelig person som skyldig uten dokumentasjon.",
+            "Gi alle gjenstander vilkårlige etiketter."
+          ],
+          "explanation": "Metoden overfører et prinsipp, ikke et ferdig bilde."
+        }
+      ]
+    }
+  },
+  "A06": {
+    "id": "A06",
+    "method": "Beskyldningskart",
+    "exercise": "Klassifiser en hypotetisk kritisk vurdering og en sterk konkret beskyldning. Lag verifiserings- og kontaktplan uten identifiserende opplysninger.",
+    "source": "fordypning/pulje-01.md",
+    "test": {
+      "id": "fordypning-A06",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A06-1",
+          "prompt": "Hva er det sentrale skillet i studiens behandling av VVP 4.14?",
+          "correct": "Sterke faktiske beskyldninger skilles fra meninger og karakteristikker.",
+          "distractors": [
+            "Alle meninger krever identisk foreleggelse.",
+            "Kommentarer er unntatt fra faktakontroll.",
+            "Alle kritiske ord er faktiske beskyldninger."
+          ],
+          "explanation": "Innholdet i utsagnet avgjør vurderingen, ikke bare sjangeren."
+        },
+        {
+          "id": "fordypning-A06-2",
+          "prompt": "En lederartikkel hevder at en navngitt leder forfalsket tall. Hva kreves i arbeidsprosessen?",
+          "correct": "Kontroller konkret belegg og vurder samtidig imøtegåelse før publisering.",
+          "distractors": [
+            "Behandle utsagnet som ren mening fordi det står i en leder.",
+            "Sett spørsmålstegn bak påstanden og utelat kontakt.",
+            "Bruk anonyme rykter som eneste belegg."
+          ],
+          "explanation": "En konkret sterk beskyldning krever særskilt kontroll."
+        },
+        {
+          "id": "fordypning-A06-3",
+          "prompt": "Hva skal et beskyldningskart registrere?",
+          "correct": "Påstand, berørt part, dokumentasjon og relevant svarmulighet.",
+          "distractors": [
+            "Bare tittel og publiseringsdato.",
+            "Bare om redaksjonen støtter kritikken.",
+            "Alle fortrolige kontaktopplysninger i offentlig kode."
+          ],
+          "explanation": "Kartet gjør de presseetiske kontrollbehovene konkrete."
+        }
+      ]
+    }
+  },
+  "A07": {
+    "id": "A07",
+    "method": "Målestokkskontrast",
+    "exercise": "Skriv en fiktiv scene der en institusjon belønner et mål som står i kontrast til en annen konsekvens. Marker dokumentasjonskrav i en sakprosaversjon.",
+    "source": "fordypning/pulje-02.md",
+    "test": {
+      "id": "fordypning-A07",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A07-1",
+          "prompt": "Hvor oppstår ironien i studien av Gift?",
+          "correct": "Målestokken for skolefremgang står mot fortellingens bredere bilde av læringen.",
+          "distractors": [
+            "Latinundervisningens eksakte omfang blir målt statistisk.",
+            "Fortelleren bruker bare komiske navn.",
+            "Alle karakterer er enige om hva fremgang betyr."
+          ],
+          "explanation": "Kontrasten kan bære ironien gjennom handlingen."
+        },
+        {
+          "id": "fordypning-A07-2",
+          "prompt": "En arbeidsplass belønner antall avsluttede saker, mens feil øker. Hva må en dokumentarisk tekst kontrollere?",
+          "correct": "Både målestokken, den påståtte konsekvensen og relevante alternative forklaringer.",
+          "distractors": [
+            "Bare hvilken kontrast som virker mest dramatisk.",
+            "At alle ansatte opplever samme motiv.",
+            "At belønningssystemet nødvendigvis forårsaket alle feil."
+          ],
+          "explanation": "Faktisk kontrast og årsak må dokumenteres."
+        },
+        {
+          "id": "fordypning-A07-3",
+          "prompt": "Hva kan det moderniserte romanutdraget ikke alene dokumentere?",
+          "correct": "Utbredelsen av en bestemt undervisningspraksis i samtiden.",
+          "distractors": [
+            "At utdraget inneholder en litterær kontrast.",
+            "At akademiet har valgt en avgrenset passasje.",
+            "At en roman kan undersøkes kompositorisk."
+          ],
+          "explanation": "Litterær fremstilling er ikke automatisk representativ historisk statistikk."
+        }
+      ]
+    }
+  },
+  "A08": {
+    "id": "A08",
+    "method": "Funksjonelt miljø",
+    "exercise": "Skriv en fiktiv scene der et rom, en temperatur eller åpningstid påvirker handlingen. La en detalj vende tilbake med endret betydning.",
+    "source": "fordypning/pulje-02.md",
+    "test": {
+      "id": "fordypning-A08",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A08-1",
+          "prompt": "Hvorfor er miljøet funksjonelt i studien av Karens jul?",
+          "correct": "Bygningen og kulden påvirker handlingsrommet, og detaljer vender tilbake med ny betydning.",
+          "distractors": [
+            "Miljøet er bare en liste over stedets utseende.",
+            "Alle beskrivelser er utskiftbare.",
+            "Fortellingens avslutning er uavhengig av omgivelsene."
+          ],
+          "explanation": "Miljø kan være en handlingsbetingelse."
+        },
+        {
+          "id": "fordypning-A08-2",
+          "prompt": "En person må komme inn før en dør stenges. Hvilken detalj får dramatisk funksjon?",
+          "correct": "Låsemekanismen og tidspunktet begrenser personens muligheter.",
+          "distractors": [
+            "Dørens malingskode uten forbindelse til handlingen.",
+            "Et tilfeldig årstall for byggets nabohus.",
+            "En liste over gjenstander i et annet rom."
+          ],
+          "explanation": "Detaljen virker inn på handlingens mulige utfall."
+        },
+        {
+          "id": "fordypning-A08-3",
+          "prompt": "Hvordan overføres miljøgrepet til historisk prosa?",
+          "correct": "Bruk dokumenterte bygningsforhold og endringer i bruk.",
+          "distractors": [
+            "Dikt opp en scene som virker historisk sannsynlig.",
+            "Bruk novellen som bevis for en bestemt faktisk hendelse.",
+            "Tilskriv historiske personer følelser uten kilder."
+          ],
+          "explanation": "Dokumentarisk miljø må være belagt."
+        }
+      ]
+    }
+  },
+  "A09": {
+    "id": "A09",
+    "method": "Prøvende eksempelrekke",
+    "exercise": "Skriv et essay på omtrent 400 ord om forskjellen mellom en regel og dens anvendelse. Bruk tre eksempler, der ett utfordrer første antakelse.",
+    "source": "fordypning/pulje-02.md",
+    "test": {
+      "id": "fordypning-A09",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A09-1",
+          "prompt": "Hva binder de ulike eksemplene sammen i studien av Montaigne?",
+          "correct": "Et felles problem om likhet, erfaring og skjønn.",
+          "distractors": [
+            "At alle gjenstandene har samme fysiske form.",
+            "At eksemplene utgjør et statistisk utvalg.",
+            "At alle avsnitt gjentar den samme konklusjonen."
+          ],
+          "explanation": "Essayets sammenheng kan være tankemessig."
+        },
+        {
+          "id": "fordypning-A09-2",
+          "prompt": "Hva gjør et moteksempel nyttig i et essay?",
+          "correct": "Det prøver eller avgrenser den foregående tanken.",
+          "distractors": [
+            "Det må alltid fjernes fordi det svekker flyten.",
+            "Det skal avgjøre hele spørsmålet alene.",
+            "Det trenger ingen forbindelse til emnet."
+          ],
+          "explanation": "Et prøvende essay lar eksemplene utvikle undersøkelsen."
+        },
+        {
+          "id": "fordypning-A09-3",
+          "prompt": "En analogi mellom to regelverk virker treffende. Hva må fortsatt skilles?",
+          "correct": "Illustrerende likhet og empirisk dokumentasjon.",
+          "distractors": [
+            "Alle ord i analogien og overskriften.",
+            "Forfatterens navn og utgivelsesdato alene.",
+            "Ingen ting; analogien beviser begge forhold."
+          ],
+          "explanation": "Illustrasjon er ikke i seg selv empirisk bevis."
+        }
+      ]
+    }
+  },
+  "A10": {
+    "id": "A10",
+    "method": "Situert formbegrunnelse",
+    "exercise": "Skriv to taleåpninger med samme faktagrunnlag for et fagutvalg og et allment publikum. Begrunn kompetanse, formål og form.",
+    "source": "fordypning/pulje-02.md",
+    "test": {
+      "id": "fordypning-A10",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A10-1",
+          "prompt": "Hvordan begrunner Cicero formen i den analyserte innledningen?",
+          "correct": "Han knytter avsenderrelasjon, klient, sak og publikum til valget av en litterær fremstilling.",
+          "distractors": [
+            "Han gjør personlig takknemlighet til fullstendig juridisk bevis.",
+            "Han unngår å omtale talens uvanlige form.",
+            "Han gjør publikums preferanser til rettsregel."
+          ],
+          "explanation": "Studien skiller formbegrunnelse fra premissenes holdbarhet."
+        },
+        {
+          "id": "fordypning-A10-2",
+          "prompt": "En fagperson har relevant erfaring, men svakt belegg for en konkret påstand. Hva følger?",
+          "correct": "Erfaringen kan gi ethos, men påstanden trenger selvstendig belegg.",
+          "distractors": [
+            "Erfaringen gjør påstanden sann.",
+            "Mottakertilpasning fjerner dokumentasjonskravet.",
+            "Fagpersonen bør endre fakta mellom målgrupper."
+          ],
+          "explanation": "Troverdighet og belegg vurderes hver for seg."
+        },
+        {
+          "id": "fordypning-A10-3",
+          "prompt": "Hva bør være likt i de to taleåpningene?",
+          "correct": "Det relevante faktagrunnlaget, selv om form og forklaring varierer.",
+          "distractors": [
+            "Alle ord, pauser og eksempler.",
+            "Publikums forkunnskaper.",
+            "Mottakerens interesser."
+          ],
+          "explanation": "Situert formtilpasning skal ikke fordreie fakta."
+        }
+      ]
+    }
+  },
+  "A11": {
+    "id": "A11",
+    "method": "Årsaksmatrisen",
+    "exercise": "Lag en matrise for en konstruert fabrikknedleggelse og senere omregulering. Skill hendelser, aktørbegrunnelser, mulige mekanismer og belegg.",
+    "source": "fordypning/pulje-02.md",
+    "test": {
+      "id": "fordypning-A11",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A11-1",
+          "prompt": "Hvilke opplysningstyper skiller A11?",
+          "correct": "Hendelsesrekkefølge, uttalte grunner og historikerens forklaring.",
+          "distractors": [
+            "Alle vitneutsagn som identiske fakta.",
+            "Bare datoer og setningslengde.",
+            "Årsak og konsekvens som samme opplysning."
+          ],
+          "explanation": "Årsaksnivåene har forskjellig dokumentasjonsstatus."
+        },
+        {
+          "id": "fordypning-A11-2",
+          "prompt": "En fabrikk stenger før et område omreguleres. Hva kan stå uten mer belegg?",
+          "correct": "Fabrikken stengte før omreguleringen.",
+          "distractors": [
+            "Omreguleringen forårsaket nødvendigvis nedleggelsen.",
+            "Eieren planla hele omreguleringen.",
+            "Nedleggelsen viser at kommunen ønsket fabrikken bort."
+          ],
+          "explanation": "Tidsrekkefølgen alene gir ikke årsak eller motiv."
+        },
+        {
+          "id": "fordypning-A11-3",
+          "prompt": "Hvordan skal antikke rekonstruerte taler behandles i moderne dokumentarisk arbeid?",
+          "correct": "Ikke presenter en rekonstruksjon som et autentisk sitat.",
+          "distractors": [
+            "Bruk dem som ordrett dokumentasjon uansett kilde.",
+            "Rekonstruer moderne intervjuer uten merking.",
+            "Gi alle antikke taler samme status som lydopptak."
+          ],
+          "explanation": "Den antikke praksisen overføres ikke ukritisk til moderne sakprosa."
+        }
+      ]
+    }
+  },
+  "A12": {
+    "id": "A12",
+    "method": "Kontakt- og svarlogg",
+    "exercise": "Utform en hypotetisk forespørsel om kommentar til en konkret regnskapspåstand. Noter premiss, spørsmål, svarfrist og hvordan svaret skal brukes.",
+    "source": "fordypning/pulje-02.md",
+    "test": {
+      "id": "fordypning-A12",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A12-1",
+          "prompt": "Hva er hovedpoenget i studiens lesning av PFU 26-158?",
+          "correct": "Kontaktens konkrete innhold, premisser og svarmulighet vurderes samlet.",
+          "distractors": [
+            "En generell melding om kommentar er alltid tilstrekkelig.",
+            "En ikke-brudd-avgjørelse gir tillatelse til alle korte frister.",
+            "Alle bakgrunnssamtaler kan siteres uten avklaring."
+          ],
+          "explanation": "En avgjørelse gjelder sin konkrete sammenheng."
+        },
+        {
+          "id": "fordypning-A12-2",
+          "prompt": "Hva bør en kontaktlogg inneholde?",
+          "correct": "Dato, kanal, premisser, konkrete spørsmål, svarfrist og svar.",
+          "distractors": [
+            "Bare kildens fornavn.",
+            "Bare konklusjonen før kontakt.",
+            "Fortrolige detaljer i et åpent arkiv."
+          ],
+          "explanation": "En logg dokumenterer den reelle svarmuligheten og premissene."
+        },
+        {
+          "id": "fordypning-A12-3",
+          "prompt": "Kilden svarer på ett konkret spørsmål, mens en ny sterk beskyldning tilføyes artikkelen. Hva bør redaksjonen vurdere?",
+          "correct": "Om den nye beskyldningen er dokumentert og må forelegges særskilt.",
+          "distractors": [
+            "At ethvert tidligere svar dekker alle nye påstander.",
+            "At en kontaktlogg erstatter videre kontroll.",
+            "At ny informasjon aldri kan kreve kontakt."
+          ],
+          "explanation": "Svarmuligheten må vurderes mot det som faktisk publiseres."
+        }
+      ]
+    }
+  },
+  "A13": {
+    "id": "A13",
+    "method": "Konteksttesten",
+    "exercise": "Sammenlign kritikk av et tomt lokale med en hypotetisk sterk beskyldning mot en identifiserbar person. Vurder kontekst, belegg og kontaktbehov.",
+    "source": "fordypning/pulje-02.md",
+    "test": {
+      "id": "fordypning-A13",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A13-1",
+          "prompt": "Hva innebærer konteksttesten?",
+          "correct": "Les utsagnet med tittel, avsnitt og bakgrunn før faktisk innhold og berørt part klassifiseres.",
+          "distractors": [
+            "Klassifiser alle uttrykk om tap som samme type beskyldning.",
+            "Se bare på ett løsrevet ord.",
+            "Avgjør saken ut fra om redaksjonen er enig i kritikken."
+          ],
+          "explanation": "Konteksten påvirker hvem og hva et utsagn faktisk gjelder."
+        },
+        {
+          "id": "fordypning-A13-2",
+          "prompt": "Hvorfor er et offentlig møtereferat ikke automatisk fritatt fra etisk kontroll?",
+          "correct": "Redaksjonen har ansvar for den publiserte fremstillingen.",
+          "distractors": [
+            "Alle møteutsagn er dokumentert sanne.",
+            "Møter kan aldri inneholde sterke beskyldninger.",
+            "Referatet er alltid identisk med en rettslig avgjørelse."
+          ],
+          "explanation": "Attribusjon fjerner ikke alle presseetiske krav."
+        },
+        {
+          "id": "fordypning-A13-3",
+          "prompt": "Hva kan ikke sluttes fra de to studerte ikke-brudd-avgjørelsene?",
+          "correct": "At alle lignende formuleringer alltid er uproblematiske.",
+          "distractors": [
+            "At avgjørelsene gjelder konkrete saker.",
+            "At kontekst har betydning for vurderingen.",
+            "At etikk kan kreve undersøkelse av flere forhold."
+          ],
+          "explanation": "Et begrenset saksutvalg er ikke representativt for all praksis."
+        }
+      ]
+    }
+  },
+  "A14": {
+    "id": "A14",
+    "method": "Erkjennelsesavslutning",
+    "exercise": "Skriv en kort novelle der et praktisk problem forblir uløst, men et møte endrer forståelsen. Sammenlign med en avslutning uten erkjennelsesvending.",
+    "source": "fordypning/pulje-03.md",
+    "test": {
+      "id": "fordypning-A14",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A14-1",
+          "prompt": "Hva fullføres i akademiets lesning av Tsjekhovs avslutning?",
+          "correct": "En erkjennelsesbevegelse, selv om den ytre konflikten fortsetter.",
+          "distractors": [
+            "Alle praktiske vanskeligheter løses.",
+            "Forholdet opphører nødvendigvis.",
+            "Alle fremtidige valg beskrives i detalj."
+          ],
+          "explanation": "En åpen avslutning kan ha kompositorisk fullføring."
+        },
+        {
+          "id": "fordypning-A14-2",
+          "prompt": "Hva skiller en virksom åpen slutt fra en tilfeldig stans?",
+          "correct": "Tidligere handling har forberedt endret forståelse.",
+          "distractors": [
+            "Den åpne slutten må mangle alle forbindelser til åpningen.",
+            "Den er alltid kortere enn én setning.",
+            "Den fjerner alle sentrale spørsmål."
+          ],
+          "explanation": "Åpenhet må ha en funksjon i helheten."
+        },
+        {
+          "id": "fordypning-A14-3",
+          "prompt": "Hvilken revisjonsprøve passer erkjennelsesavslutningen?",
+          "correct": "Sammenhold åpningssituasjon, endringer og sluttens nye forståelse.",
+          "distractors": [
+            "Tell bare antall ubesvarte spørsmål.",
+            "Legg til et tilfeldig overraskende utfall.",
+            "Forklar hele fremtiden for karakterene."
+          ],
+          "explanation": "Erkjennelsesbevegelsen kan prøves uten å lukke alle ytre konflikter."
+        }
+      ]
+    }
+  },
+  "A15": {
+    "id": "A15",
+    "method": "Oppmerksomhetskart",
+    "exercise": "Skriv samme fiktive reise som ytre hendelser og som en karakters skiftende oppmerksomhet. Begrunn overganger mellom nåtid, minne og forventning.",
+    "source": "fordypning/pulje-03.md",
+    "test": {
+      "id": "fordypning-A15",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A15-1",
+          "prompt": "Hva undersøker A15 i Woolfs essay?",
+          "correct": "Hvordan fremstillingsformen kan følge bevissthetens skiftende inntrykk.",
+          "distractors": [
+            "En empirisk universell modell for hjernens funksjon.",
+            "At ytre handling aldri kan være litterær.",
+            "At litteratur utvikler seg nøyaktig som teknologi."
+          ],
+          "explanation": "Studien gjelder litteraturkritikk og fortellerform."
+        },
+        {
+          "id": "fordypning-A15-2",
+          "prompt": "Hva gjør en assosiativ overgang lesbar?",
+          "correct": "En gjenkjennelig forbindelse mellom sanseinntrykk, minne og tanke.",
+          "distractors": [
+            "At tanker plasseres i helt tilfeldig rekkefølge.",
+            "At leseren aldri får ytre orientering.",
+            "At alle tanker får samme lengde."
+          ],
+          "explanation": "Oppmerksomhetskartet prøver forbindelsene, ikke bare fragmenteringen."
+        },
+        {
+          "id": "fordypning-A15-3",
+          "prompt": "Hvordan kan et dokumentarisk portrett bruke metoden?",
+          "correct": "Skildre dokumenterte erfaringer og tydelig avgrense personens egne utsagn.",
+          "distractors": [
+            "Tilskriv personen innbilte minner for litterær virkning.",
+            "Fremstill alle antakelser som indre monolog.",
+            "Erstatt intervju med fri fiksjon uten merking."
+          ],
+          "explanation": "Dokumentariske tanker og følelser krever belegg."
+        }
+      ]
+    }
+  },
+  "A16": {
+    "id": "A16",
+    "method": "Fireleddet kildeprøve",
+    "exercise": "En byggeprotokoll viser tillatelse i 1902, en avis åpning i 1904 og en senere lokalhistorie året 1902. Avgrens belegg og lag en presis fremstilling.",
+    "source": "fordypning/pulje-03.md",
+    "test": {
+      "id": "fordypning-A16",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A16-1",
+          "prompt": "Hvilke fire arbeidsmåter fremheves i A16?",
+          "correct": "Kildeopphav, kontekst, sammenhold og nærlesning.",
+          "distractors": [
+            "Bare datering, lengde, språk og filformat.",
+            "Bare flertallet av lenkene.",
+            "Kopiering, forenkling, rangering og publisering."
+          ],
+          "explanation": "Metoden behandler dokumenter som situerte utsagn."
+        },
+        {
+          "id": "fordypning-A16-2",
+          "prompt": "Hva kan tillatelsen og åpningsmeldingen støtte direkte?",
+          "correct": "Tillatelse i 1902 og meldt åpning i 1904, ikke sikker ferdigstillelsesdato.",
+          "distractors": [
+            "At bygget stod ferdig i 1902.",
+            "At byggingen nødvendigvis tok nøyaktig to år.",
+            "At lokalhistorien er bevis for alle faser."
+          ],
+          "explanation": "Hver dokumenttype har en begrenset rekkevidde."
+        },
+        {
+          "id": "fordypning-A16-3",
+          "prompt": "Tre nettsteder gjengir samme arkivdokument. Hva må undersøkes?",
+          "correct": "Om de har uavhengig belegg eller samme opphav.",
+          "distractors": [
+            "Om tre lenker alltid gir tre uavhengige kilder.",
+            "Om nettsidene har like logoer.",
+            "Om det nyeste nettstedet automatisk er sant."
+          ],
+          "explanation": "Sammenhold handler om kildeforbindelser, ikke antall lenker."
+        }
+      ]
+    }
+  },
+  "A17": {
+    "id": "A17",
+    "method": "Blikkbane og kontrast",
+    "exercise": "Lag tre komposisjonsbeskrivelser eller papirskisser om administrativ uorden. Varier hovedfigur, kontrast og detaljmengde; begrunn valget.",
+    "source": "fordypning/pulje-03.md",
+    "test": {
+      "id": "fordypning-A17",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A17-1",
+          "prompt": "Hva er forskjellen i kildegrunnlag mellom A05 og A17?",
+          "correct": "A17 undersøker en digital forhåndsvisning, A05 bygger på katalogbeskrivelse.",
+          "distractors": [
+            "A17 undersøker originalmaleriets kjemiske sammensetning.",
+            "A05 har fullstendig fysisk verkundersøkelse.",
+            "Begge dokumenterer kunstnerens indre motiver."
+          ],
+          "explanation": "Digital bildeobservasjon er mer direkte enn katalogbeskrivelse, men har begrensninger."
+        },
+        {
+          "id": "fordypning-A17-2",
+          "prompt": "Hva fremhever A17 i sin komposisjonslesning?",
+          "correct": "Forholdet mellom kroppsstillinger, bord, gjenstander og kostbart miljø.",
+          "distractors": [
+            "En eksakt statistikk over husholdningens økonomi.",
+            "En sikker måling av alle pigmenter.",
+            "Et ubestridt bevis på kunstnerens intensjon."
+          ],
+          "explanation": "Blikkbane og kontrast kan gjøre en plausibel visuell lesning begrunnbar."
+        },
+        {
+          "id": "fordypning-A17-3",
+          "prompt": "Hva skal en leserprøve av en ny skisse undersøke?",
+          "correct": "Om betrakteren oppfatter hovedsituasjonen før tittelen forklares.",
+          "distractors": [
+            "Om alle lesere velger samme politiske standpunkt.",
+            "Om skissen er identisk med Hogarths verk.",
+            "Om kunstneren har brukt dyrest mulig materiale."
+          ],
+          "explanation": "Leserprøven undersøker visuell selvstendighet og lesbarhet."
+        }
+      ]
+    }
+  },
+  "A18": {
+    "id": "A18",
+    "method": "Status- og identifiseringskontroll",
+    "exercise": "Skriv en hypotetisk notis om en uavklart rettslig prosess uten identifiserende detaljer. Kontroller status, samlet gjenkjennelighet og tittel.",
+    "source": "fordypning/pulje-03.md",
+    "test": {
+      "id": "fordypning-A18",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A18-1",
+          "prompt": "Hva dokumenterer en tiltale som rettslig opplysning?",
+          "correct": "At en anklage er fremmet, ikke at handlingen er bevist.",
+          "distractors": [
+            "At alle tiltalepunkter har skjedd.",
+            "At skyld er rettskraftig avgjort.",
+            "At presseetiske vurderinger er avsluttet."
+          ],
+          "explanation": "Rettslig status må skilles fra påstandens sannhet."
+        },
+        {
+          "id": "fordypning-A18-2",
+          "prompt": "Flere detaljer er hver for seg vanlige, men samlet peker de mot ett barn. Hva kreves?",
+          "correct": "Vurder samlet identifiseringsrisiko, også i lokalmiljøet.",
+          "distractors": [
+            "Vurder bare om fullt navn står i teksten.",
+            "Se bort fra tittel og delingsforhåndsvisning.",
+            "Publiser fordi hver detalj alene er ufarlig."
+          ],
+          "explanation": "Indirekte identifisering oppstår gjennom kombinasjoner."
+        },
+        {
+          "id": "fordypning-A18-3",
+          "prompt": "Hva viser studiens sammenligning av opprinnelig og redigert artikkel?",
+          "correct": "En senere redigering kan redusere belastning uten å oppheve vurderingen av første publisering.",
+          "distractors": [
+            "En rettelse sletter automatisk enhver tidligere presseetisk feil.",
+            "PFU fastslår strafferettslig skyld.",
+            "Alle senere versjoner vurderes alltid identisk."
+          ],
+          "explanation": "Publiseringer har egen status; presseetikk er ikke skyldavgjørelse."
+        }
+      ]
+    }
+  },
+  "A19": {
+    "id": "A19",
+    "method": "Uavhengighetsprøven",
+    "exercise": "Lag et kildekart for en fiktiv sak der tre personer gjengir samme rykte og én har dokumentert førstehåndskunnskap. Avgrens konklusjonen.",
+    "source": "fordypning/pulje-03.md",
+    "test": {
+      "id": "fordypning-A19",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A19-1",
+          "prompt": "Hvorfor skjerper anonymitet kildekontrollen i studien av PFU 26-162?",
+          "correct": "Publikum kan ikke selv vurdere kildenes identitet og relasjoner på samme måte.",
+          "distractors": [
+            "Anonyme kilder er alltid falske.",
+            "Anonymitet gjør alle kilder uavhengige.",
+            "Den omtalte må bevise at beskyldningen er usann."
+          ],
+          "explanation": "Redaksjonen må kompensere med grundigere kontroll."
+        },
+        {
+          "id": "fordypning-A19-2",
+          "prompt": "Tre anonyme personer gjengir ett rykte. Hva har redaksjonen ikke nødvendigvis?",
+          "correct": "Tre uavhengige bekreftelser.",
+          "distractors": [
+            "Tre separate utsagn.",
+            "Et mulig behov for kildekritikk.",
+            "En grunn til å undersøke opphavet."
+          ],
+          "explanation": "Kildeuavhengighet avhenger av direkte kunnskap og felles opphav."
+        },
+        {
+          "id": "fordypning-A19-3",
+          "prompt": "En berørt person avviser en sterk beskyldning etter å ha fått svarmulighet. Hva gjenstår?",
+          "correct": "Undersøk dokumentasjonen og vurder om påstanden kan publiseres.",
+          "distractors": [
+            "Publiser som sikker fordi imøtegåelse er innhentet.",
+            "Krev at personen beviser at ingenting skjedde.",
+            "Tell dementiet som bekreftelse av beskyldningen."
+          ],
+          "explanation": "Imøtegåelse er ikke en erstatning for dokumentasjon."
+        }
+      ]
+    }
+  }
+};
