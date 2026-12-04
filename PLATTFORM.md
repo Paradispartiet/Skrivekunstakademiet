@@ -93,3 +93,15 @@ Det ellevte fordypningskurset, Moderne historiografi og historisk narratologi, b
 ## Fordypning – pulje 10
 
 Det tolvte fordypningskurset, Avansert retorikk og argumentasjon, består av A50–A54, fem arbeidsmetoder, fem praktiske oppgaver og 15 flervalgsspørsmål. Quintilian-studien bygger på avgrensede primærtekstutdrag i oversettelse; de øvrige på faglige introduksjoner, verkpresentasjoner og enkelte gjengitte primærtekstpassasjer. Begge studiene av den nye retorikken krediterer Perelman og Olbrechts-Tyteca. Kurset skiller publikums tilslutning fra faktisk dokumentasjon og prøver slutninger, hjemler, identifikasjon og begrepsskiller. Tidligere elleve fordypningskurs og prøveversjoner er uendret. Samlet 54 fordypningsstudier, 162 fordypningsspørsmål og 507 spørsmål i alle banker. Hvert trinn krever praktisk arbeid med revisjon og begrunnelse samt 3/3 riktige. Ytterligere primærtekststudier, faglig sluttkontroll, nettlesertest og publisering gjenstår.
+
+## Fordypning – pulje 11–13 og prøver med varierte uttrekk
+
+Tre separate fordypningskurs er tilføyd uten å endre de tolv eksisterende kursenes studielister, prøve-ID-er eller prøveversjoner:
+
+- A55–A59: Argumentasjonskritikk og intellektuell redelighet (Mill, Popper, Habermas, Walton, van Eemeren og Grootendorst).
+- A60–A64: Vitenskapelig metode og kunnskapskontroll (Peirce, Dewey, Hempel, Kuhn, Merton).
+- A65–A69: Redaksjonell dokumentasjon og etterprøvbarhet (Reuters, IFCN, Office for Statistics Regulation, The Journalist’s Resource, SPJ).
+
+De 15 nye studiene har individuelle praktiske oppgaver med tre konkrete egenvurderingskriterier, fire spørsmål i hver prøvebank og tre spørsmål per forsøk. Bestått krever 3/3. Neste forsøk skal endre spørsmålsutvalget når banken tillater det. De 54 eksisterende bankene med tre spørsmål beholder samme krav. Endring av et praktisk utkast krever ny egenbekreftelse; i studier med kriterier må disse vurderes på nytt. Resultater bevares lokalt. Merkene krever fortsatt alle tidligere obligatoriske trinn. Studentens egenvurdering er ikke en ekstern faglig vurdering. Bibliotekets puljer genereres fra registrerte studier.
+
+Samlet: fem grunnfag, 15 fordypningskurs, 69 fordypningsstudier, 222 fordypningsspørsmål og 567 spørsmål i alle banker (300 øving, 45 eksamen, 222 fordypning). De nye 15 studiene har 45 eksplisitte egenvurderingskriterier. Kursene bruker avgrensede primærtekstpassasjer, faglige introduksjoner og offisielle normtekster; normative standarder er ikke dokumentasjon på etterlevelse eller akkreditering. Ingen tilslutning til IFCN eller andre eksterne ordninger hevdes. Faglig sluttkontroll, nettlesertest og publisering gjenstår.
