@@ -57,13 +57,13 @@ function selectAttempt(test,previous=[]){
  }
  return shuffle(selected);
 }
-function recordAttempt(test,score,qs){
+function recordAttempt(test,score,qs,answers){
  const old=state.tests[test.id],same=old?.version===test.version&&old.size===qs.length;
  const prior=Array.isArray(old?.history)?old.history.slice():[];
  if(old&&!same){const {history,...snapshot}=old;prior.push(snapshot);}
  const attempts=(same&&Number.isInteger(old.attempts)?old.attempts:0)+1;
  const recent=Array.isArray(old?.recent)&&same?old.recent.slice(-19):[];
- recent.push({score,ids:qs.map(q=>q.id),at:new Date().toISOString()});
+ recent.push({score,ids:qs.map(q=>q.id),at:new Date().toISOString(),...(answers instanceof Map?{items:qs.map(q=>({id:q.id,correct:answers.get(q.id)===q.correct}))}:{})});
  state.tests[test.id]={version:test.version,size:qs.length,best:Math.max(score,same&&Number.isInteger(old.best)?old.best:0),last:score,attempts,lastIds:qs.map(q=>q.id),recent,history:prior};
 }
 function testView(id,n){
@@ -73,7 +73,7 @@ function testView(id,n){
  const previous=state.tests[test.id]?.version===test.version?state.tests[test.id].lastIds:[];const qs=selectAttempt(test,previous),answers=new Map(),form=el("form"),feedback=el("section",undefined,"panel"),fields=[];feedback.hidden=true;
  qs.forEach((q,k)=>{const f=el("fieldset",undefined,"quiz-question");f.append(el("legend",(k+1)+". "+q.prompt));shuffle([q.correct,...q.distractors]).forEach((option,j)=>{const input=el("input");input.type="radio";input.name=q.id;input.id="q-"+k+"-"+j;input.value=option;input.required=true;input.addEventListener("change",()=>answers.set(q.id,option));const label=el("label");label.htmlFor=input.id;label.append(input,document.createTextNode(" "+option));f.append(label);});fields.push(f);form.append(f);});
  const submit=el("button","Lever svar");submit.type="submit";form.append(submit);let submitted=false;
- form.addEventListener("submit",e=>{e.preventDefault();if(submitted||answers.size!==qs.length)return;submitted=true;const score=qs.filter(q=>answers.get(q.id)===q.correct).length;recordAttempt(test,score,qs);save();
+ form.addEventListener("submit",e=>{e.preventDefault();if(submitted||answers.size!==qs.length)return;submitted=true;const score=qs.filter(q=>answers.get(q.id)===q.correct).length;recordAttempt(test,score,qs,answers);save();
  fields.forEach(f=>f.disabled=true);submit.disabled=true;feedback.hidden=false;feedback.tabIndex=-1;feedback.append(el("h2",(score>=Math.ceil(qs.length*PASS_PERCENT/100)?"Bestått":"Ikke bestått")+" – "+score+"/"+qs.length),el("p","Gjennomgå forklaringene før et eventuelt nytt forsøk."));
  qs.forEach(q=>{feedback.append(add(el("div",undefined,"quiz-explanation"),el("h3",q.prompt),el("p","Ditt svar: "+answers.get(q.id)),el("p","Riktig svar: "+q.correct),el("p",q.explanation),link("Repeter kapittel "+q.chapter,"#fag/"+id+"/"+q.chapter)));});
  feedback.append(button("Nytt forsøk",()=>{render();},"secondary"),link(" Til studieløpet","#studier/"+id));feedback.focus();});
