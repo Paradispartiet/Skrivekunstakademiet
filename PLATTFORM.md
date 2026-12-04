@@ -26,4 +26,10 @@ Før publisering: åpne hvert fag, første og siste kapittel, et illustrert kapi
 
 ## Videre arbeid
 
-Interaktive før/etter-øvelser, tydelig faglig progresjon med vurderingskriterier, oppgavesamling, eget søk, tilgjengelighetskontroll og publisering. De 40 praktiske revisjonene i egne PR-er er ikke antatt merget og skal ikke markeres som publiserte i plattformen. Når de er integrert, gjør dem tilgjengelige gjennom verkstedenes dokumentindekser. Ikke endre eksisterende fagtekster eller andre prosjekter for å oppnå teknisk integrasjon.
+Eget søk, flere øvelser, tydeligere læringsløp, tilgjengelighetskontroll og publisering. De 40 praktiske revisjonene i egne PR-er er ikke antatt merget og skal ikke markeres som publiserte i plattformen. Når de er integrert, gjør dem tilgjengelige gjennom verkstedenes dokumentindekser. Ikke endre eksisterende fagtekster eller andre prosjekter for å oppnå teknisk integrasjon.
+
+## Utvidelse: interaktivt redigeringsverksted
+
+Ti originale og konstruerte oppgaver (to per fag, grunnleggende og videregående), med lenke til relevant kapittel. Studenten skriver et førsteutkast før et mulig løsningsforslag blir tilgjengelig. Tre fagspesifikke kriterier per oppgave vurderes på skala 0–3 etter akademiets kvalitetsport. Deretter skrives en revidert versjon og en begrunnelse. Markering av gjennomføring krever begge utkast, begrunnelse og vurdering av alle kriterier; dette er egenrapportering, ikke faglig godkjenning. Visuelle oppgaver løses som komposisjonsbeskrivelse eller med egen papirskisse; ingen innebygd tegneflate. Alle svar lagres i den eksisterende lokale lagringsnøkkelen og inngår i JSON-eksporten. Tidligere kapittelprogresjon og utkast beholdes. Ingen brukerdata sendes til en server av øvingsfunksjonen.
+
+Kontroll før publisering: åpne en oppgave fra kapittel og verksted, filtrer fag, skriv førsteutkast, vis eksempel, vurder kriterier, revider, marker gjennomført, last om og eksporter. Kontroller også at gjennomføring oppheves hvis obligatorisk innhold tømmes. Test på mobil, iPad og med tastatur. Ingen nettlesertest hevdes gjennomført.
