@@ -54,6 +54,18 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 [Les studiene, øvelsene og metodene M20–M24](pulje-04.md).
 
+## Pulje 5 – psykologisk fortellerkunst og historisk forankring
+
+| Studie | Materiale | Omfang |
+|---|---|---|
+| A25 | Dostojevskij, Notes from the Underground | Del I, kapittel I, engelsk oversettelse |
+| A26 | Kafka, Die Verwandlung | Del I, åpningen, tysk tekst |
+| A27 | Flaubert, Madame Bovary | Første del, kapittel VIII, fransk tekst |
+| A28 | Hamsun, Sult | Første stykke, s. 10–13 |
+| A29 | Undset, Kransen | I. Jørundgaard, kapittel I, åpningen |
+
+[Les studiene, øvelsene og metodene M25–M29](pulje-05.md).
+
 ## Forskningsstandard
 
 Hver studie angir kilde, avgrenset materiale, observasjon, analyse, overførbar metode og begrensning. Statusen «utdrag undersøkt» gjelder bare den angitte passasjen, ikke hele verket. Kataloganalyse er ikke det samme som selvstendig bildeanalyse. Oppgi utgave og delnummer, side eller avsnitt når tilgjengelig. Skill kildens argument fra akademiets tolkning.
