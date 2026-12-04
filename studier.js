@@ -13,7 +13,7 @@ function studyIndex(){
  const root=el("section");heading(root,"Fra grunnkurs til selvstendig arbeid","Studieløp","Tre trinn per fag. Les, øv og bestå flervalgstesten. Avslutt med et selvstendig arbeid.");
  const grid=el("div",undefined,"grid");
  for(const plan of studyPlans){const c=courses.find(x=>x.id===plan.fag);const n=plan.stages.filter((_,i)=>earned(c,plan,i)).length;grid.append(add(el("article",undefined,"course"),el("div","3 trinn · "+c.count+" kapitler","eyebrow"),el("h2",c.title),el("p",plan.project.title+" som avsluttende arbeid."),el("p",n+" av 3 kompetansemerker · "+(courseComplete(c,plan)?"Internt kursbevis opptjent":"Kursbevis gjenstår"),"meta"),link("Åpne studieløpet","#studier/"+c.id,"button secondary")));}
- root.append(grid,examSummary(),link("Åpne skriveporteføljen","#portefolje"));return root;
+ root.append(grid,deepPortfolio(),examSummary(),link("Åpne skriveporteføljen","#portefolje"));return root;
 }
 async function studyView(id){
  const c=courses.find(x=>x.id===id),plan=studyPlans.find(x=>x.fag===id);if(!c||!plan)throw Error("Studieløpet finnes ikke.");
@@ -96,5 +96,5 @@ function projectView(id){
 function portfolioView(){
  const root=el("section");heading(root,"Mine arbeider","Skriveportefølje","Avsluttende arbeider, kompetansemerker og interne kursbevis. Opplysningene er lokale og ikke uavhengig verifisert.");
  for(const plan of studyPlans){const c=courses.find(x=>x.id===plan.fag),p=state.projects[c.id],n=plan.stages.filter((_,i)=>earned(c,plan,i)).length;const panel=el("section",undefined,"panel study-stage");panel.append(el("h2",c.title),el("p",n+"/3 kompetansemerker · "+(courseComplete(c,plan)?"Internt kursbevis opptjent":"Kursbevis gjenstår")),el("p",p?.title||plan.project.title),link("Åpne avsluttende arbeid","#prosjekt/"+c.id,"button secondary"));if(courseComplete(c,plan))panel.append(el("p","Gjennomføringsbevis for selvstudium. Ikke formell akkreditering eller dokumentasjon av ekstern vurdering.","meta"));root.append(panel);}
- root.append(examSummary(),link("Min side – eksporter alle arbeider","#min-side"));return root;
+ root.append(deepPortfolio(),examSummary(),link("Min side – eksporter alle arbeider","#min-side"));return root;
 }
