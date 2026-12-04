@@ -114,6 +114,18 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 [Les studiene, øvelsene og metodene M45–M49](pulje-09.md).
 
+## Pulje 10 – avansert retorikk og argumentasjon
+
+| Studie | Faggrunnlag | Omfang |
+|---|---|---|
+| A50 | Quintilian, Institutio Oratoria | Bok V, kap. 10 og 13, avgrensede utdrag i oversettelse |
+| A51 | Perelman og Olbrechts-Tyteca, The New Rhetoric | Forlagspresentasjon av publikumsteorien |
+| A52 | Toulmin, The Uses of Argument | Fagintroduksjoner og gjengitte primærtekstutdrag om hjemmel og unntak |
+| A53 | Burke, A Rhetoric of Motives | Sekundærkilder og gjengitte passasjer om identifikasjon |
+| A54 | Perelman og Olbrechts-Tyteca, Traité de l’argumentation | Sekundærstudie av begrepsdissosiasjon |
+
+[Les studiene, øvelsene og metodene M50–M54](pulje-10.md).
+
 ## Forskningsstandard
 
 Hver studie angir kilde, avgrenset materiale, observasjon, analyse, overførbar metode og begrensning. Statusen «utdrag undersøkt» gjelder bare den angitte passasjen, ikke hele verket. Kataloganalyse er ikke det samme som selvstendig bildeanalyse. Oppgi utgave og delnummer, side eller avsnitt når tilgjengelig. Skill kildens argument fra akademiets tolkning.
