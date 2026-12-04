@@ -137,6 +137,18 @@ const deepTracks = [
       "A54"
     ],
     "goal": "Analyser slutninger, publikum, hjemler, identifikasjon og begrepsskiller med dokumentert belegg og redelig gjendrivelse."
+  },
+  {
+    "id": "argumentasjonskritikk",
+    "title": "Argumentasjonskritikk og intellektuell redelighet",
+    "studies": [
+      "A55",
+      "A56",
+      "A57",
+      "A58",
+      "A59"
+    ],
+    "goal": "Prøv motargumenter, testbarhet, gyldighetskrav, argumentasjonsskjemaer og kritisk diskusjon."
   }
 ];
 const deepStudies = {
@@ -2620,6 +2632,316 @@ const deepStudies = {
             "En empirisk måling av effekten av alle begrepsdelinger."
           ],
           "explanation": "Både medforfatterskap og studiets kildeomfang må bevares."
+        }
+      ]
+    }
+  },
+  "A55": {
+    "id": "A55",
+    "method": "Motposisjonsprøven",
+    "exercise": "En konstruert kommentar forsvarer lengre bibliotekåpning. Budsjettet er begrenset, og en alternativ løsning gir flere tilbud på dagtid. Skriv et argument, et best mulig motargument og en revidert konklusjon.",
+    "criteria": [
+      "Fremstill motargumentet uten karikatur",
+      "bruk samme faktagrunnlag i begge versjoner",
+      "begrunn hvilke premisser som eventuelt endres."
+    ],
+    "source": "fordypning/pulje-11.md",
+    "test": {
+      "id": "fordypning-A55",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A55-1",
+          "prompt": "En kommentar hevder at et tiltak er kostnadseffektivt. Kritikerens beste innvending gjelder at sammenligningsalternativet er feil. Hva bør skribenten gjøre?",
+          "correct": "Prøve kostnadsargumentet mot det relevante alternativet før konklusjonen revideres.",
+          "distractors": [
+            "Beholde sammenligningen, men gi kritikeren plass i et eget sitat.",
+            "Erstatte kostnadsargumentet med et argument om tiltakets popularitet.",
+            "Be kritikeren dokumentere at tiltaket aldri kan virke."
+          ],
+          "explanation": "Innvendingen angriper sammenligningsgrunnlaget, ikke nødvendigvis tiltaket som helhet."
+        },
+        {
+          "id": "fordypning-A55-2",
+          "prompt": "Et godt belagt resultat bestrides av en påstand uten etterprøvbart grunnlag. Hva følger ikke av Mills argument om diskusjon?",
+          "correct": "At redaksjonen må gi begge påstander samme evidensvekt.",
+          "distractors": [
+            "At påstandens begrunnelse bør kunne undersøkes.",
+            "At kritikk kan gjøre premissene tydeligere.",
+            "At en mottaker kan ha rett til å uttrykke en innvending."
+          ],
+          "explanation": "Retten til uenighet er noe annet enn faglig likestilling av belegg."
+        },
+        {
+          "id": "fordypning-A55-3",
+          "prompt": "Et motargument gjelder rettferdig fordeling, mens hovedargumentet gjelder pris. Hva bør analysen skille?",
+          "correct": "Normative prioriteringer fra empiriske påstander om kostnader og virkninger.",
+          "distractors": [
+            "Hovedargumentets lengde fra motargumentets lengde.",
+            "Talernes erfaring fra publikums oppmerksomhet.",
+            "Om argumentene kan gjøres til samme numeriske mål uten begrunnelse."
+          ],
+          "explanation": "Verdier og faktapremisser krever ulike former for begrunnelse."
+        },
+        {
+          "id": "fordypning-A55-4",
+          "prompt": "En tekst beholder sin konklusjon etter å ha undersøkt en sterk innvending. Når er dette redelig?",
+          "correct": "Når innvendingen er korrekt fremstilt og det er begrunnet hvorfor den ikke rokker ved konklusjonen.",
+          "distractors": [
+            "Når en kortere innvending er valgt fordi den er lettere å besvare.",
+            "Når kritikken er sitert, men irrelevant for tekstens vurdering.",
+            "Når forfatteren har gjentatt den første begrunnelsen uten å kontrollere den."
+          ],
+          "explanation": "Revisjon kan bestå i bedre begrunnelse, ikke nødvendigvis nytt standpunkt."
+        }
+      ]
+    }
+  },
+  "A56": {
+    "id": "A56",
+    "method": "Motbeleggsprøven",
+    "exercise": "Et tenkt skrivekurs hevdes å øke korrekt faktagjengivelse. Lag en testbar hypotese, en plan for måling før og etter og et resultat som ville svekke påstanden. Skill kursvirkning fra andre endringer.",
+    "criteria": [
+      "Angi sammenligningsgrunnlag",
+      "definer måleenhet før resultatet",
+      "vurder alternative forklaringer og målefeil."
+    ],
+    "source": "fordypning/pulje-11.md",
+    "test": {
+      "id": "fordypning-A56",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A56-1",
+          "prompt": "Hvilken hypotese er lettest å undersøke empirisk?",
+          "correct": "Deltakerne får høyere score på en definert faktakontroll etter kurset enn en relevant sammenligningsgruppe.",
+          "distractors": [
+            "Kurset vil på en eller annen måte forbedre alle som gjennomfører det.",
+            "Kurset har en virkning som kan opptre nå eller senere uten bestemt mål.",
+            "Kursets verdi viser seg uansett hvilket resultat prøven gir."
+          ],
+          "explanation": "En testbar hypotese angir observerbare forventninger og mulige avvik."
+        },
+        {
+          "id": "fordypning-A56-2",
+          "prompt": "En måling avviker fra hypotesen, men måleinstrumentet kan være feilkalibrert. Hva bør gjøres?",
+          "correct": "Kontroller instrumentet og forsøksbetingelsene før avvikets betydning fastslås.",
+          "distractors": [
+            "Forkast straks alle teorier forsøket bygger på.",
+            "Behold teorien ved å omdefinere resultatet uten kontroll.",
+            "Fjern målingen fordi den var uventet."
+          ],
+          "explanation": "Et avvik må vurderes sammen med testens forutsetninger."
+        },
+        {
+          "id": "fordypning-A56-3",
+          "prompt": "Et forsøk støtter hypotesen. Hvilken formulering er mest presis?",
+          "correct": "Resultatet støtter hypotesen under de undersøkte betingelsene.",
+          "distractors": [
+            "Forsøket beviser at hypotesen gjelder i alle sammenhenger.",
+            "Hypotesen har nå blitt en definisjon.",
+            "Resultatet viser at alternative forklaringer er umulige."
+          ],
+          "explanation": "Empirisk støtte er ikke det samme som endelig universelt bevis."
+        },
+        {
+          "id": "fordypning-A56-4",
+          "prompt": "Et kriterium for suksess endres etter at dataene er sett. Hva er best?",
+          "correct": "Oppgi at det nye kriteriet er utforskende, og prøv det på nye data.",
+          "distractors": [
+            "Presenter det som det opprinnelige kriteriet dersom det passer bedre.",
+            "Slett det første kriteriet fra arbeidsloggen.",
+            "Behold bare dataene som støtter den nye definisjonen."
+          ],
+          "explanation": "Et etterfølgende mønster kan gi en ny hypotese, men er ikke samme test."
+        }
+      ]
+    }
+  },
+  "A57": {
+    "id": "A57",
+    "method": "Gyldighetskartet",
+    "exercise": "I en fiktiv debatt om adgang til et fritidstilbud: skill kapasitetsdata, fordelingsprinsipp og uttalt formål. Skriv tre spørsmål som undersøker hver påstandstype, og et revidert debattinnlegg.",
+    "criteria": [
+      "Skill fakta fra normer",
+      "gi berørte posisjoner relevant plass",
+      "begrunn valgte prioriteringer uten å gjøre tilslutning til faktabevis."
+    ],
+    "source": "fordypning/pulje-11.md",
+    "test": {
+      "id": "fordypning-A57",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A57-1",
+          "prompt": "En rapport viser at en regel er vedtatt. En taler sier derfor at regelen er rettferdig. Hva mangler?",
+          "correct": "En normativ begrunnelse for hvorfor den vedtatte regelen bør regnes som rettferdig.",
+          "distractors": [
+            "En ny bekreftelse på at vedtaket faktisk finnes.",
+            "En lengre gjengivelse av regeltittelen.",
+            "En undersøkelse av talerens stemmebruk."
+          ],
+          "explanation": "Vedtakets eksistens avgjør ikke det normative spørsmålet."
+        },
+        {
+          "id": "fordypning-A57-2",
+          "prompt": "Et møte ender med enighet fordi alle frykter å miste tilgang til et tilbud. Hva kan enigheten ikke alene dokumentere?",
+          "correct": "At deltakerne fritt har godtatt argumentenes begrunnelse.",
+          "distractors": [
+            "At enighet faktisk ble uttrykt i møtet.",
+            "At vilkårene for diskusjonen kan undersøkes.",
+            "At møtet kan ha praktiske konsekvenser."
+          ],
+          "explanation": "Tilslutning under press må skilles fra begrunnet tilslutning."
+        },
+        {
+          "id": "fordypning-A57-3",
+          "prompt": "En aktør oppgir et formål med et tiltak. Statistikken viser ingen forventet virkning. Hvordan analyseres dette?",
+          "correct": "Skill den uttalte hensikten fra den målte virkningen og vurder dem med relevant belegg.",
+          "distractors": [
+            "Regn manglende virkning som sikkert bevis på løgn.",
+            "Behandle formålsutsagnet som dokumentasjon på virkningen.",
+            "Gjør begge utsagn til normative vurderinger."
+          ],
+          "explanation": "Hensikt og effekt er ulike påstander."
+        },
+        {
+          "id": "fordypning-A57-4",
+          "prompt": "Hva er en redelig bruk av gyldighetskartet i en redaksjonell kommentar?",
+          "correct": "Klargjør hva som er dokumentert, hvilket prinsipp som forsvares og hvorfor innvendinger har ulik betydning.",
+          "distractors": [
+            "Gi alle innlegg identisk vekt uansett belegg.",
+            "Bruk enighet som eneste kriterium for korrekt faktagjengivelse.",
+            "Gjør filosofens ideal til et ubetinget mål på alle politiske samtaler."
+          ],
+          "explanation": "Kartet er et analyseverktøy, ikke en erstatning for dokumentasjon."
+        }
+      ]
+    }
+  },
+  "A58": {
+    "id": "A58",
+    "method": "Skjemaprøven",
+    "exercise": "En konstruert restaurantanmeldelse bruker en kokks uttalelse til å trekke en ernæringsfaglig konklusjon. Prøv ekspertargumentet, finn hva uttalelsen faktisk støtter, og skriv en presis erstatning.",
+    "criteria": [
+      "Kontroller kompetansens relevans",
+      "gjengi utsagnet korrekt",
+      "forklar hvilke kritiske spørsmål som endrer argumentets styrke."
+    ],
+    "source": "fordypning/pulje-11.md",
+    "test": {
+      "id": "fordypning-A58",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A58-1",
+          "prompt": "En kjent kokk uttaler seg om en medisinsk virkning av et måltid. Hva er den sentrale første kontrollen?",
+          "correct": "Om vedkommendes kompetanse faktisk omfatter den medisinske påstanden.",
+          "distractors": [
+            "Om kokken er kjent for mange gode restauranter.",
+            "Om uttalelsen ble publisert i en stor avis.",
+            "Om måltidet er populært i flere land."
+          ],
+          "explanation": "Ekspertise må være relevant for det konkrete spørsmålet."
+        },
+        {
+          "id": "fordypning-A58-2",
+          "prompt": "To byer har innført samme tiltak, men den andre har andre transportvilkår. Hvilket kritisk spørsmål passer analogien?",
+          "correct": "Er likhetene og forskjellene relevante for den forventede virkningen?",
+          "distractors": [
+            "Har de to byene like mange bokstaver i navnet?",
+            "Er tiltakets navn det samme i begge dokumentene?",
+            "Var den første beslutningen politisk populær?"
+          ],
+          "explanation": "Analogier krever relevante sammenlignbare betingelser."
+        },
+        {
+          "id": "fordypning-A58-3",
+          "prompt": "En fagperson har relevant kompetanse og godt belegg, men andre kvalifiserte fagpersoner bestrider konklusjonen. Hva er best?",
+          "correct": "Undersøk uenighetens grunnlag og gi utsagnet vekt i forhold til den samlede evidensen.",
+          "distractors": [
+            "Forkast ekspertens utsagn fordi enhver uenighet opphever ekspertise.",
+            "Bruk den mest erfarne fagpersonens vurdering som endelig avgjørelse.",
+            "Gi alle konklusjoner samme vekt uten å undersøke metodene."
+          ],
+          "explanation": "Kritiske spørsmål kan svekke eller styrke et presumptivt argument."
+        },
+        {
+          "id": "fordypning-A58-4",
+          "prompt": "Hva skiller skjemaprøven fra bare å merke et argument som en feilslutning?",
+          "correct": "Den undersøker hvilke vilkår som gjør slutningen holdbar i den konkrete sammenhengen.",
+          "distractors": [
+            "Den erstatter premisskontroll med en lengre liste av etiketter.",
+            "Den klassifiserer argumenter etter om man liker konklusjonen.",
+            "Den avgjør alltid et argument ut fra ordlyden alene."
+          ],
+          "explanation": "Argumenttypen gir grunnlag for målrettet prøving."
+        }
+      ]
+    }
+  },
+  "A59": {
+    "id": "A59",
+    "method": "Diskusjonskartet",
+    "exercise": "Lag en protokoll for en konstruert redaksjonell uenighet om en tittel. Den ene mener tittelen er faktuelt feil, den andre mener den er unyansert. Avklar påstandene og utform en begrunnet redigering.",
+    "criteria": [
+      "Identifiser uenighetens gjenstand",
+      "fordel bevisbyrde saklig",
+      "konkluder bare om det som er prøvd."
+    ],
+    "source": "fordypning/pulje-11.md",
+    "test": {
+      "id": "fordypning-A59",
+      "version": 1,
+      "attemptSize": 3,
+      "questions": [
+        {
+          "id": "fordypning-A59-1",
+          "prompt": "En part diskuterer om et tiltak virker, den andre om det er rettferdig. Hva bør avklares først?",
+          "correct": "Om uenigheten gjelder to forskjellige påstander som må undersøkes særskilt.",
+          "distractors": [
+            "Hvilken part som har skrevet den lengste teksten.",
+            "Hvilken påstand som kan få mest støtte i en avstemning.",
+            "Om den ene kan pålegges å godta den andres problemstilling."
+          ],
+          "explanation": "Konfrontasjonsfasen identifiserer uenighetens faktiske gjenstand."
+        },
+        {
+          "id": "fordypning-A59-2",
+          "prompt": "En deltaker hevder at en virksomhet har endret praksis. Hva er et rimelig krav?",
+          "correct": "Deltakeren må begrunne påstanden; en relevant innvending må deretter behandles.",
+          "distractors": [
+            "Motparten må først bevise at endring aldri har skjedd.",
+            "Påstanden kan legges til grunn til en tredjepart protesterer.",
+            "Bevisbyrden avgjøres av hvem som har høyest stilling."
+          ],
+          "explanation": "Den som fremmer en konkret påstand må kunne underbygge den."
+        },
+        {
+          "id": "fordypning-A59-3",
+          "prompt": "Etter diskusjon trekkes ett premiss tilbake, men partene er fortsatt uenige om konklusjonen. Hva bør protokollen si?",
+          "correct": "Hvilket premiss som ble oppgitt, og hvilket spørsmål som fortsatt er uavklart.",
+          "distractors": [
+            "At diskusjonen er avsluttet med full enighet.",
+            "At alle tidligere argumenter dermed er ugyldige.",
+            "At ingen fremgang er mulig før begge velger samme konklusjon."
+          ],
+          "explanation": "Delvis avklaring kan være et faglig resultat."
+        },
+        {
+          "id": "fordypning-A59-4",
+          "prompt": "Hvilken beskrivelse av de fire fasene er mest presis?",
+          "correct": "De er analytiske funksjoner som kan være implisitte eller opptre i ulik rekkefølge.",
+          "distractors": [
+            "De er fire obligatoriske tidsblokker i enhver faktisk samtale.",
+            "De er fire stemmegivninger som avgjør sannheten.",
+            "De er fire sjangre som ikke kan kombineres."
+          ],
+          "explanation": "Modellen vurderer funksjonen til diskusjonens ledd, ikke bare tidsrekkefølgen."
         }
       ]
     }
