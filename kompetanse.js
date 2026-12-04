@@ -1,0 +1,64 @@
+"use strict";
+// Formative chapter quizzes. Stage tests remain the mandatory certification gates.
+function chapterBank(id,n){
+ const bank=courseTests[id]?.find(t=>t.questions.some(q=>q.chapter===n));
+ if(!bank)return null;
+ const questions=bank.questions.filter(q=>q.chapter===n);
+ return {id:"kapittel-"+id+"-"+n,version:bank.version,attemptSize:Math.min(3,questions.length),questions,bank};
+}
+function chapterDraw(t,previous=[]){
+ const selected=shuffle(t.questions).slice(0,t.attemptSize);
+ if(!selected.some(q=>q.kind==="anvendelse")){
+  selected[0]=shuffle(t.questions.filter(q=>q.kind==="anvendelse"))[0];
+ }
+ const prev=new Set(Array.isArray(previous)?previous:[]);
+ if(selected.length===prev.size&&selected.every(q=>prev.has(q.id))){
+  const swaps=selected.flatMap((q,i)=>t.questions.filter(a=>!selected.some(x=>x.id===a.id)&&selected.some((x,j)=>j!==i&&x.kind==="anvendelse")||!selected.some(x=>x.id===a.id)&&a.kind==="anvendelse").map(a=>({i,a})));
+  if(swaps.length){const {i,a}=shuffle(swaps)[0];selected[i]=a;}
+ }
+ return shuffle(selected);
+}
+function chapterEvidence(id,n){
+ const t=chapterBank(id,n);if(!t)return {status:"untested",count:0};
+ const items=new Map(t.questions.map(q=>[q.id,q])),observations=[];
+ const addRecent=(r,source,version)=>{if(r?.version!==version||!Array.isArray(r.recent))return;
+  for(const attempt of r.recent){if(!Array.isArray(attempt.items)||!attempt.at)continue;for(const item of attempt.items){if(items.has(item.id)&&typeof item.correct==="boolean")observations.push({...item,source,at:attempt.at});}}
+ };
+ addRecent(state.tests[t.id],"Kapittelprøve",t.version);
+ addRecent(state.tests[t.bank.id],"Trinnprøve",t.bank.version);
+ // Final exam v1 uses v3 bank. Explicit version gate; do not infer old item results from total scores.
+ if(t.bank.version===3&&typeof academyExam!=="undefined")addRecent(state.tests[academyExam.id],"Akademieksamen",academyExam.version);
+ observations.sort((a,b)=>a.at.localeCompare(b.at));
+ const latest=new Map();for(const o of observations)latest.set(o.id,o);
+ const values=[...latest.values()],correct=values.filter(x=>x.correct).length;
+ const last=observations.at(-1);
+ return {status:!values.length?"untested":values.some(v=>!v.correct)?"review":values.length<2?"limited":"secure",count:values.length,correct,last,passed:passed(t)};
+}
+const evidenceLabels={untested:"Ingen registrerte svar",review:"Bør repeteres",limited:"Foreløpig forståelse",secure:"Godt resultat i øvingsspørsmål"};
+function chapterQuizEntry(c,n){
+ const t=chapterBank(c.id,n),v=chapterEvidence(c.id,n),panel=el("section",undefined,"panel workshop-entry");
+ panel.append(el("h2","Kapittelprøve"),el("p",t.attemptSize+" spørsmål · Bestått ved "+Math.ceil(t.attemptSize*PASS_PERCENT/100)+"/"+t.attemptSize+" riktige. Frivillig repetisjon før den obligatoriske trinnprøven."),el("p",evidenceLabels[v.status],"meta"),link("Ta kapittelprøven","#kapittelprove/"+c.id+"/"+n,"button secondary"));
+ return panel;
+}
+async function chapterQuizView(id,n){
+ const c=courses.find(c=>c.id===id),t=chapterBank(id,n);if(!c||!t||n<1||n>c.count)throw Error("Kapittelprøven finnes ikke.");
+ const all=await lessons(c),chapter=all.find(x=>x.n===n),root=el("section",undefined,"reading");root.append(link("Til kapittelet","#fag/"+id+"/"+n));heading(root,"Kapittelprøve",chapter.title,t.attemptSize+" spørsmål fra en bank på "+t.questions.length+". Bestått ved "+Math.ceil(t.attemptSize*PASS_PERCENT/100)+"/"+t.attemptSize+".");
+ const qs=chapterDraw(t,state.tests[t.id]?.version===t.version?state.tests[t.id].lastIds:[]),answers=new Map(),form=el("form"),feedback=el("section",undefined,"panel"),fields=[];feedback.hidden=true;
+ for(const [i,q] of qs.entries()){const f=el("fieldset",undefined,"quiz-question");f.append(el("legend",(i+1)+". "+q.prompt));for(const [j,option] of shuffle([q.correct,...q.distractors]).entries()){const input=el("input");input.type="radio";input.name=q.id;input.id="chapter-q-"+i+"-"+j;input.value=option;input.required=true;input.addEventListener("change",()=>answers.set(q.id,option));const lab=el("label");lab.htmlFor=input.id;lab.append(input,document.createTextNode(" "+option));f.append(lab);}fields.push(f);form.append(f);}
+ const submit=el("button","Lever svar");submit.type="submit";form.append(submit);let submitted=false;
+ form.addEventListener("submit",e=>{e.preventDefault();if(submitted||answers.size!==qs.length)return;submitted=true;const score=qs.filter(q=>answers.get(q.id)===q.correct).length;recordAttempt(t,score,qs,answers);save();fields.forEach(f=>f.disabled=true);submit.disabled=true;feedback.hidden=false;feedback.tabIndex=-1;feedback.append(el("h2",(score>=Math.ceil(qs.length*PASS_PERCENT/100)?"Bestått":"Ikke bestått")+" – "+score+"/"+qs.length));
+ for(const q of qs)feedback.append(add(el("div",undefined,"quiz-explanation"),el("h3",q.prompt),el("p","Ditt svar: "+answers.get(q.id)),el("p","Riktig svar: "+q.correct),el("p",q.explanation)));
+ feedback.append(link("Repeter kapittelet","#fag/"+id+"/"+n,"button secondary"),button("Nytt forsøk",()=>render(),"secondary"),link("Kompetansekart","#kompetanse"));feedback.focus();});
+ root.append(form,feedback);return root;
+}
+async function competencyView(filter="alle"){
+ const root=el("section");heading(root,"Personlig læringsoversikt","Kompetansekart","Se hvilke kapitler du har besvart spørsmål fra, og hvilke du bør repetere. Kartet viser siste registrerte svar per spørsmål, ikke en uavhengig vurdering av ferdigheter.");
+ const nav=el("nav",undefined,"task-filter");for(const [id,title] of [["alle","Alle fag"],...courses.map(c=>[c.id,c.title])]){const a=link(title,id==="alle"?"#kompetanse":"#kompetanse/"+id);if(id===filter)a.setAttribute("aria-current","page");nav.append(a);}root.append(nav);
+ const selected=courses.filter(c=>filter==="alle"||c.id===filter);const records=[];
+ for(const c of selected){const all=await lessons(c);for(const x of all)records.push({c,x,v:chapterEvidence(c.id,x.n)});}
+ const counts=Object.fromEntries(Object.keys(evidenceLabels).map(k=>[k,records.filter(r=>r.v.status===k).length]));
+ const stats=el("div",undefined,"stats");for(const [k,label] of Object.entries(evidenceLabels))stats.append(add(el("div",undefined,"stat"),el("strong",String(counts[k])),el("span",label)));root.append(stats);
+ const review=records.filter(r=>r.v.status==="review");const next=review[0]||records.find(r=>r.v.status==="limited")||records.find(r=>r.v.status==="untested");if(next)root.append(add(el("section",undefined,"panel"),el("h2",review.length?"Anbefalt repetisjon":"Neste faglige øvelse"),el("p",next.c.title+" – "+next.x.title),link("Les kapittelet","#fag/"+next.c.id+"/"+next.x.n,"button secondary"),link(" Ta kapittelprøven","#kapittelprove/"+next.c.id+"/"+next.x.n)));
+ for(const c of selected){const panel=el("section",undefined,"panel study-stage");panel.append(el("h2",c.title));for(const {x,v} of records.filter(r=>r.c.id===c.id)){const item=el("div",undefined,"competency-row");item.append(add(el("div"),link(x.n+". "+x.title,"#fag/"+c.id+"/"+x.n),el("div",evidenceLabels[v.status]+(v.count?" · "+v.correct+"/"+v.count+" siste svar":""),"meta")),link("Øv","#kapittelprove/"+c.id+"/"+x.n,"button secondary"));panel.append(item);}root.append(panel);}
+ root.append(el("p","Tidligere prøver med bare totalscore gir ikke kapitteldata. Nye svar lagres lokalt; et godt resultat er et begrenset signal fra en liten spørsmålsbank.","meta"));return root;
+}
