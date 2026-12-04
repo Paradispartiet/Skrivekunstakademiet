@@ -90,6 +90,18 @@ Dette er akademiets dokumenterte nærlesnings- og analyseverksted. Det supplerer
 
 [Les studiene, øvelsene og metodene M35–M39](pulje-07.md).
 
+## Pulje 8 – historieskrivingens fagtradisjoner
+
+| Studie | Materiale | Omfang |
+|---|---|---|
+| A40 | Ibn Khaldun, al-Muqaddima | Bok I, innledende kildekritisk drøfting |
+| A41 | Gibbon, The History of the Decline and Fall of the Roman Empire | Forordet 1776 og verkets plan |
+| A42 | Ranke, Geschichten der romanischen und germanischen Völker | Innledningen 1824, engelsk oversettelse |
+| A43 | Bloch, Apologie pour l’histoire ou métier d’historien | Innledningen, fransk tekst |
+| A44 | Braudel, La longue durée | Tidsskalaer og strukturer, s. 727 og 731 |
+
+[Les studiene, øvelsene og metodene M40–M44](pulje-08.md).
+
 ## Forskningsstandard
 
 Hver studie angir kilde, avgrenset materiale, observasjon, analyse, overførbar metode og begrensning. Statusen «utdrag undersøkt» gjelder bare den angitte passasjen, ikke hele verket. Kataloganalyse er ikke det samme som selvstendig bildeanalyse. Oppgi utgave og delnummer, side eller avsnitt når tilgjengelig. Skill kildens argument fra akademiets tolkning.
