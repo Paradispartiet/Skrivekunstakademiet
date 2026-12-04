@@ -4697,6 +4697,28 @@ const deepStudies = {
             "At fasaden ligner dagens fasade."
           ],
           "explanation": "Visuell identitet alene daterer ikke bildet."
+        },
+        {
+          "id": "fordypning-A70-5",
+          "prompt": "En adressebok fra 1910 oppgir virksomhet i nummer 12; dagens matrikkel viser at nummeret ble delt i 1930. Hva er beste neste kontroll?",
+          "correct": "Finn samtidige kart og dokumenter som knytter det gamle nummeret til riktig bygning.",
+          "distractors": [
+            "Bruk dagens nummer 12 som entydig identitet.",
+            "Bruk virksomhetens stiftelsesdato som byggeår.",
+            "Registrer begge moderne delene som samme historiske lokale."
+          ],
+          "explanation": "Historiske adresseopplysninger må knyttes til datidens eiendomsinndeling."
+        },
+        {
+          "id": "fordypning-A70-6",
+          "prompt": "En branntakst beskriver en bygning i 1895. Hva sier den om byggeåret?",
+          "correct": "Den dokumenterer at den beskrevne bygningen eksisterte da taksten ble utarbeidet; nøyaktig oppføring trenger eget belegg.",
+          "distractors": [
+            "Den fastslår alltid oppføring i 1895.",
+            "Den dokumenterer at bygningen ble revet i 1895.",
+            "Den fastslår at dagens fasade er fra 1895."
+          ],
+          "explanation": "Dokumentets dato og den refererte begivenheten er ulike."
         }
       ]
     }
@@ -4761,6 +4783,28 @@ const deepStudies = {
             "Slå dem sammen som samme hendelse."
           ],
           "explanation": "Bygningsfaser må holdes atskilt."
+        },
+        {
+          "id": "fordypning-A71-5",
+          "prompt": "En kilde bruker ordet rehabilitering, men tiltakene beskrives som nye vinduer. Hva er best leserprosa?",
+          "correct": "Oppgi de dokumenterte vindusarbeidene og bruk videre samlebetegnelse bare der den er dekkende.",
+          "distractors": [
+            "Skriv at hele bygget ble modernisert.",
+            "Bruk rehabilitering som dokumentasjon på ny funksjon.",
+            "Utelat vinduene fordi de er detaljer."
+          ],
+          "explanation": "Konkretisering bevarer tiltakets faktiske omfang."
+        },
+        {
+          "id": "fordypning-A71-6",
+          "prompt": "En stedshistorie har tre avsnitt om samme årstall og ingen om senere bruk. Hva bør redigeres?",
+          "correct": "Ordne relevante bruksendringer slik at leseren ser utviklingen, og fjern overflødig gjentakelse.",
+          "distractors": [
+            "Fordel årstallet i flere overskrifter.",
+            "Erstatt senere bruk med en generell vurdering av stedet.",
+            "Behold strukturen fordi kronologien er korrekt."
+          ],
+          "explanation": "Korrekte fakta må organiseres etter funksjon og relevans."
         }
       ]
     }
@@ -4825,6 +4869,28 @@ const deepStudies = {
             "At ID-en kan erstatte kildebelegget."
           ],
           "explanation": "Identitetsbevaring er ikke en erstatning for faglig kontroll."
+        },
+        {
+          "id": "fordypning-A72-5",
+          "prompt": "Et quizspørsmål om byggets første funksjon har fasiten «verksted», men kilden omtaler verksted i 1935 uten å angi tidligere bruk. Hva gjør redaktøren?",
+          "correct": "Endre spørsmålet til funksjonen som er dokumentert i 1935, eller finn belegg for førstefunksjonen.",
+          "distractors": [
+            "Behold ordet første fordi det gir enklere fasit.",
+            "Bruk 1935 som sikkert byggeår.",
+            "Legg til flere distraktorer uten å endre påstanden."
+          ],
+          "explanation": "Spørsmålets rekkevidde må samsvare med kilden."
+        },
+        {
+          "id": "fordypning-A72-6",
+          "prompt": "To quizspørsmål har ulik ordlyd, men tester nøyaktig samme påstand. Hva gir best faglig utvidelse?",
+          "correct": "Lag et nytt spørsmål om en annen dokumentert egenskap eller sammenheng.",
+          "distractors": [
+            "Gi begge nye ID-er og regn dem som ny kunnskap.",
+            "Bytt bare rekkefølge på svarene.",
+            "Fjern kildekoblingen fra det ene."
+          ],
+          "explanation": "En større bank bør også gi bredere læringsdekning."
         }
       ]
     }
@@ -4911,6 +4977,28 @@ const deepStudies = {
             "Erstatt det med et annet ubekreftet superlativ."
           ],
           "explanation": "Faglig integritet går foran retorisk effekt."
+        },
+        {
+          "id": "fordypning-A73-7",
+          "prompt": "En student viser åtte kilder, men to sentrale påstander har ingen presis kobling. Hva må forbedres?",
+          "correct": "Koble hver påstand til relevant dokumentdel og avgrens hva dokumentet viser.",
+          "distractors": [
+            "Øk kildelisten til ti uten å endre koblingene.",
+            "Gjør påstandene mer litterære.",
+            "Erstatt kildelisten med en generell fotnote."
+          ],
+          "explanation": "Antall kilder alene sikrer ikke påstandssporbarhet."
+        },
+        {
+          "id": "fordypning-A73-8",
+          "prompt": "Et revisjonsnotat korrigerer byggets funksjon, men lar et tidligere kunnskapskort stå uendret. Hva er nødvendig?",
+          "correct": "Kontroller kortets påstand, spørsmål, fasit og historikk mot den korrigerte funksjonen.",
+          "distractors": [
+            "Endre bare artikkelen fordi kortet er et annet format.",
+            "Gi kortet ny farge.",
+            "Slett alle andre kort uten kontroll."
+          ],
+          "explanation": "Faglige rettelser må videreføres til avledet kunnskap."
         }
       ]
     },
@@ -4935,7 +5023,8 @@ const deepStudies = {
         "label": "Endringslogg",
         "hint": "Hva er korrigert, og hvilke visninger eller quizdata berøres?"
       }
-    ]
+    ],
+    "fullModel": "spesialist/sluttarbeid-a73.md"
   },
   "A74": {
     "id": "A74",
@@ -4997,6 +5086,28 @@ const deepStudies = {
             "Definer alle andre varianter som falske."
           ],
           "explanation": "Vurderingsbegreper trenger avgrenset grunnlag."
+        },
+        {
+          "id": "fordypning-A74-5",
+          "prompt": "To regionale oppskrifter bruker ulike stivelser. Hva kan artikkelen beskrive?",
+          "correct": "De undersøkte variantene og deres respektive ingredienser, uten å generalisere til alle regioner.",
+          "distractors": [
+            "At den mest utbredte oppskriften er originalen.",
+            "At rettene ikke kan ha samme navn.",
+            "At alle regioner bruker begge stivelser."
+          ],
+          "explanation": "Dokumentert variasjon må avgrenses til faktisk kildegrunnlag."
+        },
+        {
+          "id": "fordypning-A74-6",
+          "prompt": "En kokebok daterer sin utgave til 1950. Hvilken opphavsslutning er holdbar?",
+          "correct": "Utgaven dokumenterer at denne oppskriften ble publisert der i 1950, ikke nødvendigvis at retten oppsto da.",
+          "distractors": [
+            "Retten ble oppfunnet i 1950.",
+            "Forfatteren skapte retten.",
+            "Alle tidligere varianter manglet."
+          ],
+          "explanation": "Publiseringstid og opphavstid er ikke samme forhold."
         }
       ]
     }
@@ -5061,6 +5172,28 @@ const deepStudies = {
             "En positiv anmeldelse."
           ],
           "explanation": "Medisinske påstander krever annet belegg enn matbeskrivelse."
+        },
+        {
+          "id": "fordypning-A75-5",
+          "prompt": "En oppskrift angir langkokt saus, men menyen omtaler bare tomatsaus. Hva er korrekt?",
+          "correct": "Beskriv langkoking for den undersøkte oppskriften; restaurantens metode krever eget belegg.",
+          "distractors": [
+            "Tilskriv restauranten langkoking automatisk.",
+            "Anta at all tomatsaus er langkokt.",
+            "Bruk rettens pris som metodebevis."
+          ],
+          "explanation": "En oppskrift og en restaurantrett må ikke blandes."
+        },
+        {
+          "id": "fordypning-A75-6",
+          "prompt": "Et bilde viser en blank saus. Hva kan det alene støtte?",
+          "correct": "En visuell observasjon av glans, ikke sikker opplysning om fettinnhold eller smak.",
+          "distractors": [
+            "At sausen har høyere fettinnhold enn alle alternativer.",
+            "At retten smaker søtt.",
+            "At en bestemt ingrediens er brukt."
+          ],
+          "explanation": "Visuell observasjon avgrenser ikke alle sensoriske og kjemiske egenskaper."
         }
       ]
     }
@@ -5125,6 +5258,28 @@ const deepStudies = {
             "Fjern originalmenyen fra kilderegisteret."
           ],
           "explanation": "Normalisering må ikke fordreie kildens innhold."
+        },
+        {
+          "id": "fordypning-A76-5",
+          "prompt": "En meny oppgir tillegg for ekstra fyll. Hvordan registreres dette?",
+          "correct": "Som separat tillegg med pris og vilkår knyttet til grunnretten.",
+          "distractors": [
+            "Som ny totalpris uten å oppgi grunnrett.",
+            "Som pris for hele menyen.",
+            "Som obligatorisk tillegg uansett bestilling."
+          ],
+          "explanation": "Prisdata må bevare hvilke valg som er inkludert."
+        },
+        {
+          "id": "fordypning-A76-6",
+          "prompt": "En PDF gjelder sommermeny, og dagens meny er vintermeny. Hva er riktig?",
+          "correct": "Bevar sommerversjonen historisk og avklar vintermenyens gyldige oppføringer separat.",
+          "distractors": [
+            "Slå sammen alle retter som dagens utvalg.",
+            "Vis sommerpris hvis den er lavere.",
+            "Slett kildeperioden."
+          ],
+          "explanation": "Sesong og menytype er del av kildeidentiteten."
         }
       ]
     }
@@ -5211,6 +5366,28 @@ const deepStudies = {
             "Gjenta ordet i alle avsnitt."
           ],
           "explanation": "Kvalitetsvurdering krever definerte kriterier."
+        },
+        {
+          "id": "fordypning-A77-7",
+          "prompt": "En student finner et offisielt menynavn, men oppskriften bak navnet er ukjent. Hva bør artikkelen gjøre?",
+          "correct": "Bevare originalnavnet og begrense leksikonkoblingen til det som er dokumentert.",
+          "distractors": [
+            "Fylle inn ingredienser fra en annen restaurant.",
+            "Gi rettens opphav ut fra navnet alene.",
+            "Klassifisere alle lignende navn som identiske."
+          ],
+          "explanation": "En menyoppføring er ikke en full oppskrift."
+        },
+        {
+          "id": "fordypning-A77-8",
+          "prompt": "En rettsartikkel har tre kilder som alle kopierer samme oppskrift. Hva bør kontrolleres?",
+          "correct": "Kildeavhengigheten og om det finnes selvstendig belegg for påstått variasjon eller opphav.",
+          "distractors": [
+            "At tre lenker automatisk dekker tre tradisjoner.",
+            "At den nyeste kopien er originalkilden.",
+            "At kopiene bekrefter all historisk informasjon."
+          ],
+          "explanation": "Kildeantall og selvstendig belegg må skilles."
         }
       ]
     },
@@ -5235,7 +5412,8 @@ const deepStudies = {
         "label": "Endringslogg",
         "hint": "Avgrensede rettelser og dokumentasjonsstatus"
       }
-    ]
+    ],
+    "fullModel": "spesialist/sluttarbeid-a77.md"
   },
   "A78": {
     "id": "A78",
@@ -5297,6 +5475,28 @@ const deepStudies = {
             "Gjør begge hendelsene til én årsakskjede."
           ],
           "explanation": "Redaksjonell relevans og belegg styrer vinklingen."
+        },
+        {
+          "id": "fordypning-A78-5",
+          "prompt": "Et utvalg anbefaler et tiltak som kommunestyret senere skal behandle. Hvilken tittel er dekkende?",
+          "correct": "Utvalget anbefaler tiltaket før kommunestyrets behandling.",
+          "distractors": [
+            "Kommunestyret vedtar tiltaket.",
+            "Tiltaket er iverksatt.",
+            "Kommunen måler allerede effekten."
+          ],
+          "explanation": "Anbefaling, vedtak og iverksettelse er forskjellige statusledd."
+        },
+        {
+          "id": "fordypning-A78-6",
+          "prompt": "En rapport offentliggjøres i dag, men undersøker fjorårets hendelser. Hva bør ingressen skille?",
+          "correct": "Rapportens publiseringstid og perioden resultatene gjelder.",
+          "distractors": [
+            "Begge deler som dagens hendelse.",
+            "Fjoråret som rapportens sikre publiseringsdato.",
+            "Bare rapportens tittel."
+          ],
+          "explanation": "Nyhetstid og observasjonsperiode må skilles."
         }
       ]
     }
@@ -5361,6 +5561,28 @@ const deepStudies = {
             "At andre kilder er overflødige."
           ],
           "explanation": "Dokumentets innhold og påstandens sannhet må skilles."
+        },
+        {
+          "id": "fordypning-A79-5",
+          "prompt": "Et intervjuobjekt gir en konkret opplysning de har hørt fra en annen. Hva er neste steg?",
+          "correct": "Avklar opphavet og søk førstehåndsbelegg eller relevant dokumentasjon.",
+          "distractors": [
+            "Siter utsagnet som førstehåndsobservasjon.",
+            "Gi opplysningen sikker status fordi intervjuet er opptatt.",
+            "Anonymiser kilden og regn påstanden som bekreftet."
+          ],
+          "explanation": "Intervjusitatet dokumenterer utsagnet, ikke nødvendigvis hendelsen."
+        },
+        {
+          "id": "fordypning-A79-6",
+          "prompt": "Et svar fra en berørt virksomhet inneholder en relevant ny tabell. Hva bør redaksjonen gjøre?",
+          "correct": "Kontroller tabellens definisjoner og vurder om den endrer hovedpåstanden.",
+          "distractors": [
+            "Legg den bare ved som svar uansett virkning.",
+            "Ignorer den fordi artikkelen er ferdigskrevet.",
+            "Bruk den som automatisk full tilbakevisning."
+          ],
+          "explanation": "Relevant imøtegåelse kan kreve ny faktakontroll."
         }
       ]
     }
@@ -5425,6 +5647,28 @@ const deepStudies = {
             "Legg inn et nytt tall uten sammenheng."
           ],
           "explanation": "Rettelser må følge opplysningen gjennom publiseringsflatene."
+        },
+        {
+          "id": "fordypning-A80-5",
+          "prompt": "En notis oppgir 30 færre klager, men mangler utgangspunkt og periode. Hva bør tilføyes?",
+          "correct": "Sammenligningsperioden og utgangspunktet, slik at endringen kan forstås.",
+          "distractors": [
+            "En dramatisk vurdering av utviklingen.",
+            "Et bilde av en vilkårlig bygning.",
+            "Et årsakssitat uten tallgrunnlag."
+          ],
+          "explanation": "Tallnyheter trenger sammenligningskontekst."
+        },
+        {
+          "id": "fordypning-A80-6",
+          "prompt": "En løpende notis får ny bekreftet informasjon uten at den første versjonen var feil. Hva er mest presist?",
+          "correct": "Oppdater saken med tidspunkt og ny status; skill dette fra rettelse av en feil.",
+          "distractors": [
+            "Merk alltid alle oppdateringer som feilretting.",
+            "Slett tidspunktet for den nye informasjonen.",
+            "Behold bare første versjon."
+          ],
+          "explanation": "Oppdatering og rettelse har forskjellige funksjoner."
         }
       ]
     }
@@ -5511,6 +5755,28 @@ const deepStudies = {
             "Slett rettelsesloggen."
           ],
           "explanation": "Vesentlige rettelser skal være forståelige."
+        },
+        {
+          "id": "fordypning-A81-7",
+          "prompt": "En nyhetsartikkel oppgir vedtatt budsjettramme som faktisk utgift. Hva bør revisjonen gjøre?",
+          "correct": "Skille planlagt ramme fra senere dokumenterte utgifter i alle tekstflater.",
+          "distractors": [
+            "Bare endre valutasymbolet.",
+            "Bruke rammen som faktisk utgift så lenge tiltaket er vedtatt.",
+            "Utelate budsjettet fra kildeloggen."
+          ],
+          "explanation": "Budsjett og regnskap dokumenterer ulike forhold."
+        },
+        {
+          "id": "fordypning-A81-8",
+          "prompt": "Et kontaktforsøk får ikke svar før fristen. Hva kan loggen fastslå?",
+          "correct": "Kanal, tidspunkt, konkrete spørsmål og manglende svar; ikke motivet for tausheten.",
+          "distractors": [
+            "At den berørte erkjenner beskyldningen.",
+            "At alle opplysninger derfor er verifisert.",
+            "At ny kontakt aldri kan være nødvendig."
+          ],
+          "explanation": "Manglende svar avgjør ikke påstandens sannhet."
         }
       ]
     },
@@ -5535,7 +5801,8 @@ const deepStudies = {
         "label": "Oppdatering og rettelse",
         "hint": "Vis ny informasjon, berørte tekstledd og begrunnelse"
       }
-    ]
+    ],
+    "fullModel": "spesialist/sluttarbeid-a81.md"
   },
   "A82": {
     "id": "A82",
@@ -5597,6 +5864,28 @@ const deepStudies = {
             "Bruk en filmatisering som belegg for romanens ordlyd."
           ],
           "explanation": "Leseomfanget må fremgå."
+        },
+        {
+          "id": "fordypning-A82-5",
+          "prompt": "Et utdrag har en repeterende lyd, men oversettelsen bruker ulike ord. Hva bør analysen av originalens rytme gjøre?",
+          "correct": "Kontrollere originalteksten eller avgrense vurderingen til den leste oversettelsen.",
+          "distractors": [
+            "Gjøre oversettelsens rytme til sikker originalrytme.",
+            "Utelate opplysning om utgave.",
+            "Tilskrive oversetterens valg direkte til forfatteren."
+          ],
+          "explanation": "Språklige slutninger må følge faktisk tekstgrunnlag."
+        },
+        {
+          "id": "fordypning-A82-6",
+          "prompt": "En kritiker finner en metafor, men argumentet handler om perspektiv. Hva gir best nærlesning?",
+          "correct": "Forklar hvordan metaforen faktisk virker i perspektivet, eller velg et mer relevant tekstbelegg.",
+          "distractors": [
+            "Gi metaforen symbolsk betydning uten kontekst.",
+            "Legg den til fordi sitater alltid styrker en analyse.",
+            "Erstatt perspektivanalysen med referat."
+          ],
+          "explanation": "Belegg må belyse den konkrete tesen."
         }
       ]
     }
@@ -5661,6 +5950,28 @@ const deepStudies = {
             "Om langsomt tempo alltid betyr dårlig prosa."
           ],
           "explanation": "Estetisk vurdering krever sjanger- og funksjonsbevissthet."
+        },
+        {
+          "id": "fordypning-A83-5",
+          "prompt": "Fortellingen lar leseren vite noe hovedpersonen ikke vet. Hva bør kartet vise?",
+          "correct": "Forskjellen mellom leserens kunnskapsposisjon og karakterens på det aktuelle tidspunktet.",
+          "distractors": [
+            "At hovedpersonen dermed forteller usant.",
+            "At alle fortellere er allvitende.",
+            "At hendelsesrekkefølgen må være feil."
+          ],
+          "explanation": "Kunnskapsforskjeller kan skape forventning og ironi."
+        },
+        {
+          "id": "fordypning-A83-6",
+          "prompt": "En rammefortelling vender tilbake til åpningen, men endrer fortellerens vurdering. Hva er relevant?",
+          "correct": "Hvordan den indre fortellingen gir rammen ny funksjon.",
+          "distractors": [
+            "Om rammen og hovedfortellingen har lik lengde.",
+            "Om tilbakevendingen inneholder flest mulig symboler.",
+            "Om rammen kan dateres historisk uten kilder."
+          ],
+          "explanation": "Ramme og indre fortelling kan endre hverandres betydning."
         }
       ]
     }
@@ -5725,6 +6036,28 @@ const deepStudies = {
             "Bytt vurderingskriterium uten forklaring."
           ],
           "explanation": "Kritisk redelighet innebærer reviderbare begrunnelser."
+        },
+        {
+          "id": "fordypning-A84-5",
+          "prompt": "En kritiker roser språklig økonomi, men mener en viktig scene blir uforståelig. Hva er en holdbar vurdering?",
+          "correct": "Skille virksom knapphet fra manglende nødvendig orientering med konkrete eksempler.",
+          "distractors": [
+            "Kreve at alle scener er like lange.",
+            "Trekke all ros tilbake uten å vurdere funksjonen.",
+            "Bruke egen preferanse som universell norm."
+          ],
+          "explanation": "Kritikk kan identifisere ulike kvaliteter i samme grep."
+        },
+        {
+          "id": "fordypning-A84-6",
+          "prompt": "Et verk sammenlignes med et annet bare fordi begge er korte. Hva bør styrkes?",
+          "correct": "Angi en relevant egenskap, eksempelvis hvordan begge organiserer et vendepunkt.",
+          "distractors": [
+            "Ranger verkene etter antall ord.",
+            "Gi dem samme karakter uten analyse.",
+            "Gjør lengden til bevis for samme sjanger."
+          ],
+          "explanation": "Sammenligning trenger et meningsfullt felles kriterium."
         }
       ]
     }
@@ -5811,6 +6144,28 @@ const deepStudies = {
             "Gi motivet en annen ordlyd."
           ],
           "explanation": "Kritikk er reviderbar i møte med tekstbelegg."
+        },
+        {
+          "id": "fordypning-A85-7",
+          "prompt": "En kritisk tese hevder at alle motivdetaljer uttrykker samme tema. En sentral detalj passer dårlig. Hva bør gjøres?",
+          "correct": "Undersøk detaljens selvstendige funksjon og avgrens tesen hvis nødvendig.",
+          "distractors": [
+            "Tving detaljen inn i samme tolkning.",
+            "Fjern detaljen fra tekstgrunnlaget.",
+            "Erstatt den med et konstruert sitat."
+          ],
+          "explanation": "En tese må prøves mot relevante tekstlige moteksempler."
+        },
+        {
+          "id": "fordypning-A85-8",
+          "prompt": "En student har skrevet et langt essay, men bare lest utdrag. Hva er faglig riktig?",
+          "correct": "Oppgi omfanget og begrens vurderingen til det leste materialet.",
+          "distractors": [
+            "Gi full verkdom fordi essayet oppfyller lengdekravet.",
+            "Skjul at teksten er et utdrag.",
+            "Bruk et sammendrag som erstatning for egen nærlesning."
+          ],
+          "explanation": "Lengde er ikke dokumentasjon på leseomfang."
         }
       ]
     },
@@ -5835,7 +6190,8 @@ const deepStudies = {
         "label": "Revisjons- og vurderingsnotat",
         "hint": "Kriterier, motbelegg og endret vurdering"
       }
-    ]
+    ],
+    "fullModel": "spesialist/sluttarbeid-a85.md"
   },
   "A86": {
     "id": "A86",
@@ -5897,6 +6253,28 @@ const deepStudies = {
             "Skjul inspirasjonen med et nytt navn."
           ],
           "explanation": "Originalitet og rettighetsgrunnlag må vurderes."
+        },
+        {
+          "id": "fordypning-A86-5",
+          "prompt": "En tegning om en stengt dør har et komplisert bakgrunnsmotiv uten forbindelse til tesen. Hva er best?",
+          "correct": "Prøv å fjerne bakgrunnen og se om hovedmotivet blir mer lesbart.",
+          "distractors": [
+            "Gjør bakgrunnen enda mer detaljert.",
+            "Flytt tesen til en lang bildetekst.",
+            "Gi døren et mer dramatisk navn."
+          ],
+          "explanation": "Visuell idé må prioriteres gjennom komposisjonen."
+        },
+        {
+          "id": "fordypning-A86-6",
+          "prompt": "Tre motivforslag bruker samme klisjé med ulik farge. Hva bør studenten gjøre?",
+          "correct": "Utvikle tre faktisk forskjellige visuelle relasjoner eller handlinger.",
+          "distractors": [
+            "Regne fargene som tre uavhengige ideer.",
+            "Velge den mest mettede fargen.",
+            "Kopiere et kjent motiv for å spare arbeid."
+          ],
+          "explanation": "Idévariasjon gjelder visuell løsning, ikke bare overflate."
         }
       ]
     }
@@ -5961,6 +6339,28 @@ const deepStudies = {
             "Konkluder med at enhver tvetydighet er feil."
           ],
           "explanation": "Lesbarhet og tolkningsrom er ulike kvaliteter."
+        },
+        {
+          "id": "fordypning-A87-5",
+          "prompt": "En miniatyrtest viser at et lite rødt symbol overskygger handlingen. Hva er riktig revisjon?",
+          "correct": "Juster kontrasten eller plasseringen i forhold til hovedhandlingen.",
+          "distractors": [
+            "Gjør alle symboler røde.",
+            "Fjern tittelen og behold hierarkiet uendret.",
+            "Øk antall detaljer."
+          ],
+          "explanation": "Kontrast skal styre oppmerksomhet mot tesen."
+        },
+        {
+          "id": "fordypning-A87-6",
+          "prompt": "Et motiv er lesbart stort, men linjene forsvinner i mobilvisning. Hva bør prøves?",
+          "correct": "Forenkle detaljene og juster strektykkelse med ny størrelsestest.",
+          "distractors": [
+            "Øk bare bildeoppløsningen uten å vurdere visningsstørrelse.",
+            "Legg inn en forklarende tekst over bildet.",
+            "Gjør alle konturer tynnere."
+          ],
+          "explanation": "Visningsformat påvirker praktisk lesbarhet."
         }
       ]
     }
@@ -6025,6 +6425,28 @@ const deepStudies = {
             "At verket har et dokumentert medium."
           ],
           "explanation": "Tilgang og bruksrett er forskjellige forhold."
+        },
+        {
+          "id": "fordypning-A88-5",
+          "prompt": "En kommentar om ventetid viser en identifiserbar saksbehandler med et symbol for latskap. Hva må vurderes?",
+          "correct": "Om bildet tilskriver personen et motiv eller en handling som ikke er belagt.",
+          "distractors": [
+            "Bare om personen er tegnet naturtro.",
+            "Om tegningen blir morsommere med navn.",
+            "At satire automatisk fritar fra faktakrav."
+          ],
+          "explanation": "Billedspråk kan fremsette belastende påstander."
+        },
+        {
+          "id": "fordypning-A88-6",
+          "prompt": "En illustrasjon av en restaurant bygger på en generell fasademodell, ikke det aktuelle lokalet. Hva er redelig?",
+          "correct": "Merk den som generell illustrasjon og unngå å presentere den som dokumentasjon av fasaden.",
+          "distractors": [
+            "Bruk den som bekreftet bilde av avdelingen.",
+            "Fjern merking fordi stilen er naturtro.",
+            "Kall den et arkivfoto."
+          ],
+          "explanation": "Bildets faktiske dokumentasjonsstatus må være tydelig."
         }
       ]
     }
@@ -6111,6 +6533,28 @@ const deepStudies = {
             "Skjul kildeloggen."
           ],
           "explanation": "Estetisk styrke opphever ikke dokumentasjonskrav."
+        },
+        {
+          "id": "fordypning-A89-7",
+          "prompt": "En sluttmappe har tre ferdige motiver og ingen dokumentert idéutvikling. Hva mangler?",
+          "correct": "Skisseloggen og begrunnede komposisjonsvalg som oppgaven krever.",
+          "distractors": [
+            "Bare en fjerde ferdig tegning.",
+            "En ny signatur på hvert bilde.",
+            "En generell tekst om at kunst er subjektivt."
+          ],
+          "explanation": "Sluttarbeidet omfatter både produkt og prosess."
+        },
+        {
+          "id": "fordypning-A89-8",
+          "prompt": "En student oppgir at tegningene er testet, men har bare vurdert dem selv. Hva er presist?",
+          "correct": "Oppgi egen miniatyrvurdering og skill den fra en faktisk leserprøve.",
+          "distractors": [
+            "Kall egenvurderingen en representativ leserundersøkelse.",
+            "Gi den status som uavhengig kvalitetssikring.",
+            "Slett alle opplysninger om testgrunnlaget."
+          ],
+          "explanation": "Egenprøve og ekstern leserobservasjon må skilles."
         }
       ]
     },
@@ -6145,6 +6589,7 @@ const deepStudies = {
         "label": "Seks fagspørsmål",
         "hint": "Spørsmål, alternativer, fasit og forklaring"
       }
-    ]
+    ],
+    "fullModel": "spesialist/sluttarbeid-a89.md"
   }
 };
