@@ -64,3 +64,7 @@ Praktiske spesialistløp skal ha tydelige sjangerspesifikke læringsmål, faglig
 ### Modelloppgaver og bevisoversikt
 
 Fullengde modellbesvarelser skal kontrolleres mot oppgavens faktiske leveranse- og lengdekrav. Skill modeller med konstruerte kilder fra virkelig dokumenterte arbeider. Kunstfaglige oppgaver skal skille faktiske bilder, skriftlige idéutkast og faktisk gjennomført leserprøve. Utvid prøvebanker med faglig likeverdige oppgaver uten å endre tidligere ID-er og prøveversjoner når beståttkravet er uendret. En samlet bevisoversikt skal tydelig angi at lokal egenrapportert fremdrift ikke er ekstern sertifisering.
+
+### Kapittelverksted som formativt læringsarbeid
+
+Hvert grunnkapittel bør ha en sjangerspesifikk praktisk oppgave, et konkret eksempelgrunnlag, et modellutdrag, en faglig begrunnelse og eksplisitte vurderingskriterier. Knytt oppgaven til en relevant kapittelprøve. Registrer praktisk egenrapportert gjennomføring separat fra prøveresultat; begge kreves for komplett verkstedstatus. Bevar etablerte obligatoriske trinnkrav og opptjente bevis når et nytt formativt tillegg innføres. Visuelle oppgaver skal kreve eget tegnearbeid og skisserevisjon, og skriftlige modellbeskrivelser må ikke presenteres som ferdige illustrasjoner. Konstruert undervisningsmateriale skal aldri presenteres som faktiske hendelser eller kilder.
