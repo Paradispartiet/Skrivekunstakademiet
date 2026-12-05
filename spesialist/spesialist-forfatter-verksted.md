@@ -16,7 +16,7 @@ På konvolutten sto navnet hennes. Inni lå en nøkkel, et kort og en gammel kvi
 
 Nøkkelen passet ikke i verksteddøren.
 
-Hun prøvde på nytt. Naboen kom rundt hjørnet med en tom tralle. 
+Hun prøvde på nytt. Gjennom glasset kunne hun se at hyllen der verktøykassen hadde stått, var tom. En stripe støv lå igjen langs kanten. Naboen kom rundt hjørnet med en tom tralle. 
 
 – De skiftet låsen i morges, sa han.
 
@@ -36,7 +36,7 @@ Naboen trillet stolen til bilen. Han hadde tydeligvis tenkt å ta den med seg.
 
 På baksiden sto det et kjellernummer og en kort liste. Høvelen, vateret, den lille sagen. Far hadde skrevet listen med samme hånd som han førte regnskap med. Nederst sto stol, overstrøket med to streker.
 
-Lena tok nøkkelen av konvolutten og la den i jakkelommen. Hun kunne fortsatt rekke boligblokken før vaktmesteren gikk hjem. Da naboen løftet stolen inn i bilen, holdt hun døren for ham.
+Lena la nøkkelen i jakkelommen og brettet kortet inn i konvolutten. Hun kunne fortsatt rekke boligblokken før vaktmesteren gikk hjem. Da naboen løftet stolen inn i bilen, holdt hun døren for ham.
 
 **Revisjon:** I førsteutkastet forklarte fortelleren tidlig at nøkkelen var til kjelleren. Her får kortet og kvitteringen funksjon først når verksteddøren ikke åpnes. Stolen innleder og avslutter scenen. Lena har ikke fått adgang til verkstedet, men har fått et nytt konkret handlingsalternativ. En kortere versjon kan stryke «tydeligvis» og setningen om regnskap dersom de ikke får videre betydning.
 
@@ -61,7 +61,7 @@ Sideforløp 1: brorens salg av pressen skaper en reell tidskonflikt og utfordrer
 
 **Prøveåpning**
 
-Ada hadde lagt flyttelisten på bordet i kartrommet. Ved siden av den lå en nøkkelknippe, en blyant og en linjal. Klokken elleve skulle flyttebilen komme. De andre hadde allerede tømt skapene; det eneste som gjensto, var å kontrollere numrene på kassene.
+Ada hadde lagt flyttelisten på bordet i kartrommet. Ved siden av den lå et nøkkelknippe, en blyant og en linjal. Klokken elleve skulle flyttebilen komme. De andre hadde allerede tømt skapene; det eneste som gjensto, var å kontrollere numrene på kassene.
 
 Hun leste dem høyt mens praktikanten satte kryss. Tolv, tretten, fjorten. Ved femten ble han stående med blyanten over papiret.
 
@@ -163,7 +163,7 @@ JON: Det er låneavtalen på baksiden.
 
 SARA: Står det hvilken sag som følger med?
 
-JON: Den lille. Hvorfor?
+JON: Den lille. Den store var pappas. Hvorfor?
 
 [Sara tar en større sag ut av kassen og legger den på bordet.]
 
@@ -179,7 +179,7 @@ JON: Skal jeg spørre om den lille også?
 
 SARA: Ikke i kveld.
 
-**Revisjonsnotat:** Før stod det «Sara er sint fordi Jon ikke forstår henne». Anvisningen er erstattet med åpning av kassen og håndtering av verktøyet. Vendingen er ikke bare opplysningen om eierskap; den gjør det mulig å skille det Sara trenger fra det Jon må levere. 18 replikker. Lesning med skuespillere gjenstår.
+**Revisjonsnotat:** Før stod det «Sara er sint fordi Jon ikke forstår henne». Anvisningen er erstattet med åpning av kassen og håndtering av verktøyet. Vendingen er ikke bare opplysningen om eierskap; den gjør det mulig å skille det Sara trenger fra det Jon må levere. 19 replikker. Lesning med skuespillere gjenstår.
 
 ## A101 – Litterær stil, rytme og fortellerstemme
 
@@ -189,15 +189,15 @@ SARA: Ikke i kveld.
 
 **Nøktern**
 
-Maja sto ved kjøkkenbenken. Kranen dryppet. Hun satte et glass under den og gikk bort til vinduet. Rommet var tømt for stoler og bord. På gulvet var det fire merker etter bordbeina. Hun så på merkene en stund før hun hørte det banke på døren. Hun gikk tilbake til benken, tok bort glasset og skrudde igjen kranen. Så gikk hun gjennom gangen og åpnet døren.
+Maja sto ved kjøkkenbenken. Kranen dryppet. Hun satte et glass under den og gikk bort til vinduet. Rommet var tømt for stoler og bord. På gulvet var det fire merker etter bordbeina. Hun så på merkene en stund. På benken sto det ikke annet enn glasset. Så hørte hun det banke på døren. Hun gikk tilbake til benken, tok bort glasset og skrudde igjen kranen. Så gikk hun gjennom gangen og åpnet døren.
 
 **Rytmisk fortettet**
 
-Kranen dryppet. Maja satte glasset under den. Hun gikk til vinduet, men det var ikke noe å sette seg på. Fire merker på gulvet. Der hadde bordet stått. En dråpe til. Hun så på merkene og hørte det banke. Først én gang. Så to. Hun gikk til benken, tok glasset bort og vred kranen til den stanset. Rommet ble stille. Hun gikk gjennom gangen. Åpnet døren.
+Kranen dryppet. Maja satte glasset under den. Hun gikk til vinduet, men det var ikke noe å sette seg på. Fire merker på gulvet. Der hadde bordet stått. En dråpe til. Hun så tilbake på benken. Bare glasset sto igjen der. Hun så på merkene og hørte det banke. Først én gang. Så to. Hun gikk til benken, tok glasset bort og vred kranen til den stanset. Rommet ble stille. Hun gikk gjennom gangen. Åpnet døren.
 
 **Sanseorientert**
 
-Maja kjente trekken fra vinduet mot håndleddet. Bak henne traff vannet bunnen av glasset med en kort, lys lyd. Hun så på de fire matte flekkene i gulvet der bordet hadde stått. Resten av treverket var mørkere. Det banket på døren. Lyden kom gjennom det tomme rommet uten møbler som kunne dempe den. Hun gikk tilbake, løftet det kjølige glasset og vred igjen kranen. Stillheten fulgte henne ut i gangen. Hun åpnet døren.
+Maja kjente trekken fra vinduet mot håndleddet. Bak henne traff vannet bunnen av glasset med en kort, lys lyd. Hun så på de fire matte flekkene i gulvet der bordet hadde stått. Resten av treverket var mørkere. På benken sto bare glasset. Det banket på døren. Lyden kom gjennom det tomme rommet uten møbler som kunne dempe den. Hun gikk tilbake, løftet det kjølige glasset og vred igjen kranen. Stillheten fulgte henne ut i gangen. Hun åpnet døren.
 
 **Valg:** Den nøkterne varianten lar gjenstandenes fravær være undertekst. Fire språkvalg: konkret verb «satte», presis romlig overgang, gjentatt kranmotiv, korte setninger ved avslutningen. De andre variantene prøver tempo og sansning. Ingen versjon forklarer hvorfor rommet er tomt eller hvem som banker.
 
@@ -207,6 +207,12 @@ Maja kjente trekken fra vinduet mot håndleddet. Bak henne traff vannet bunnen a
 
 **Eksempel på revidert løsning:**
 
+**Tidligere utdrag fra Nøkkelen:**
+
+Lena visste at nøkkelen var til kjelleren, men hun ønsket å besøke verkstedet først. Hun hadde mange minner fra tiden hun tilbrakte der sammen med faren. Nå var alt blitt pakket ned, og hun var trist og opprørt fordi hun ikke lenger kunne komme inn i rommet. Naboen hadde sagt at han skulle vente på henne. Hun gikk rolig bortover i retning av døren og så en stor mengde esker gjennom vinduet.
+
+På stolen ved døren lå en konvolutt med nøkkel, kort og kvittering. Hun hadde ikke lyst til å lese kortet ennå. Hun prøvde nøkkelen i døren selv om hun visste at den var til kjelleren. Da det ikke gikk, ble hun enda tristere. Naboen kom med en tralle. Han sa at låsen var skiftet, og hun svarte at han skulle vente. Han sa at det hadde han gjort. Hun skjønte alt da hun leste adressen. Farens verktøy var flyttet til boligblokken. Hun bestemte seg for å dra dit og ta med seg nøkkelen.
+
 **Diagnose:** I førsteutkastet heter det «Hun visste at nøkkelen var til kjelleren, men hun ønsket å besøke verkstedet først.» Dermed kan den låste verksteddøren ikke endre lesningen.
 
 **Strukturinngrep:** Flytt informasjonen om kjelleren til etter forsøket på å åpne verksteddøren. Gi kortet og kvitteringen plass i åpningen slik at det nye handlingsalternativet er forberedt.
@@ -215,7 +221,7 @@ Maja kjente trekken fra vinduet mot håndleddet. Bak henne traff vannet bunnen a
 
 **Motprøve:** Behold gjentakelsen av stolen i åpning og slutt. Den er ikke ren redundans, fordi forholdet til gjenstanden endres når naboen tar den med.
 
-**Revisjonsgrunnlag:** Den fullstendige A103-modellmappen inneholder et eget, lengre originalutdrag og ferdig novelle. Bruk denne som sammenligning etter egen revisjon. Dette korte eksemplet demonstrerer metoden, ikke alle ordkravene alene.
+**Revidert tekst:** Hele den reviderte novellen står i A97 i dette modellbiblioteket. Den viser strukturinngrepet og de fem linjevalgene. A103-modellmappen viser dessuten samme metode på en separat novelle, Arbeidsbenken, med eget tidligere utdrag. Ingen uavhengig leserprøve er utført.
 
 ## A103 – Avsluttende skjønnlitterær forfattermappe
 
