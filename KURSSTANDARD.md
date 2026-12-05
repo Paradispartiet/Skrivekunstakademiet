@@ -76,3 +76,7 @@ Utvid prøvebanker med oppgaver som krever et konkret faglig valg mellom relevan
 ### Visuelle modeller og verkanalyse
 
 Visuelle verksteder skal skille mellom faktisk produserte skisser, skriftlige idébeskrivelser, dokumenterte bildeobservasjoner og tolkning. Registrer verkets identitet, kilde, synlig utsnitt og publiseringskontekst. Ikke hevde full verkanalyse av beskårne eller utilgjengelige bilder. Modelltegninger skal merkes som skjematiske der de ikke dokumenterer virkelige forhold. Digitale strekforsøk er ikke det samme som fysisk materialstudie. En forventet lesning eller teknisk simulering er ikke faktisk leserrespons; uavhengig leserprøve, formatkontroll og kunstfaglig vurdering må dokumenteres separat.
+
+### Redaktørutdanning og dokumentert manusarbeid
+
+Redaktørutdanningen skal skille mandat, manusdiagnose, strukturredigering, linjeredigering, språkvask, faktakontroll, korrektur og publiseringsbeslutning. Større faglige inngrep dokumenteres med original, revisjon, grunnlag og ansvar. Ved ny redaksjonell risiko kreves avgrenset relevant kontroll før publisering. Et internt redaktørbevis forutsetter alle seks fagtrinn, avsluttende egenrapportert fagarbeid med åtte leveranser og bestått flervalgsprøve. Dette er ikke ekstern akkreditering eller uavhengig vurdering. Lengre spesialistløp kan ha egne forsøksstørrelser, uten å endre tidligere kurskrav.
