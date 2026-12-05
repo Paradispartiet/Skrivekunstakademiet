@@ -94,7 +94,7 @@ Ingress: Utvalget byttet møtelokale. Caset oppgir ingen praktiske konsekvenser 
 
 **Notis**
 
-Kommunen har sendt et forslag om å legge ned tilbudet på høring. Brukere og andre berørte kan gi innspill fram til 20. januar. Kommunestyret skal behandle saken etter at høringen er avsluttet. Ingen nedleggelse er vedtatt, og det er ikke fastsatt noen stengedato. Tilbudet fortsetter med ordinær drift inntil videre. En eventuell nedleggelse krever en ny beslutning etter høringen.
+Kommunen har sendt et forslag om å legge ned tilbudet på høring. Brukere og andre berørte kan gi innspill fram til 20. januar. Kommunestyret skal behandle saken etter at høringen er avsluttet. Ingen nedleggelse er vedtatt, og det er ikke fastsatt noen stengedato. Tilbudet fortsetter med ordinær drift for brukerne inntil videre. En eventuell nedleggelse krever en ny beslutning etter høringen.
 
 **Redaksjonelt notat:** Tilleggsopplysningene er konstruert for modellen. I en virkelig notis må dato, drift og behandling kontrolleres mot vedtak og høringsdokument.
 
