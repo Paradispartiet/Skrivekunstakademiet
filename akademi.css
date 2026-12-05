@@ -9,3 +9,6 @@
 
 /* Fordypningsverksted: respekter skjult tilstand og gi tydelig modellkontroll. */
 .deep-study [hidden]{display:none!important}.deep-model summary{cursor:pointer;font-weight:650;color:var(--green)}.deep-model[open] summary{margin-bottom:.75rem}.deep-model summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+
+/* Kapittelverksteder: behold modellens pedagogiske skjuleregler. */
+.chapter-workshop [hidden]{display:none!important}
