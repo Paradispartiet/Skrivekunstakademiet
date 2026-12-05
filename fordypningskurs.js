@@ -278,6 +278,21 @@ const deepTracks = [
       "A109",
       "A110"
     ]
+  },
+  {
+    "id": "spesialist-essay",
+    "title": "Essayistikk og litterær sakprosa",
+    "kind": "spesialist",
+    "goal": "Utvikle undersøkende litterær sakprosa gjennom personlig erfaring, begrepsarbeid, kulturkritikk, dokumentarisk scene, assosiativ komposisjon og sporbar revisjon.",
+    "studies": [
+      "A111",
+      "A112",
+      "A113",
+      "A114",
+      "A115",
+      "A116",
+      "A117"
+    ]
   }
 ];
 const deepStudies = {
@@ -9144,6 +9159,843 @@ const deepStudies = {
             "At all hypotetisk refleksjon skal slettes."
           ],
           "explanation": "Skill forestilt virkning fra dokumentert respons."
+        }
+      ]
+    }
+  },
+  "A111": {
+    "id": "A111",
+    "method": "Den personlige erfaringens rekkevidde",
+    "exercise": "Skriv et personlig essay på 350–500 ord med én konkret erfaring, ett undersøkende spørsmål og én motforestilling. Revider en generalisering.",
+    "criteria": [
+      "Forankre refleksjonen i en konkret erfaring",
+      "Skill egen erfaring fra påstander om andre",
+      "La en motforestilling endre eller avgrense undersøkelsen"
+    ],
+    "source": "spesialist/spesialist-essay.md",
+    "model": "spesialist/spesialist-essay-verksted.md",
+    "test": {
+      "id": "fordypning-A111",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A111-1",
+          "prompt": "Et essay åpner med at jeg glemmer en avtale, og konkluderer med at alle mennesker er upålitelige. Hva bør revideres?",
+          "correct": "Avgrens slutningen til erfaringen, og undersøk om den gir grunn til et bredere spørsmål.",
+          "distractors": [
+            "Legg til flere beskrivelser av den samme avtalen for å bevise generaliseringen.",
+            "Bytt jeg med vi for å utvide utsagnets rekkevidde.",
+            "Stryk erfaringen og behold konklusjonen som essayets tese."
+          ],
+          "explanation": "En enkelt erfaring kan åpne en undersøkelse, men dokumenterer ikke en universell påstand."
+        },
+        {
+          "id": "fordypning-A111-2",
+          "prompt": "Hva skiller et undersøkende personlig essay fra en ren hendelsesberetning?",
+          "correct": "Erfaringen bearbeides gjennom et spørsmål, refleksjon og prøving av forståelsen.",
+          "distractors": [
+            "Hendelsene må presenteres i omvendt kronologi.",
+            "Alle personer må anonymiseres uansett relevans.",
+            "Essayet må avsluttes med en allmenn livsregel."
+          ],
+          "explanation": "Det undersøkende arbeidet ligger i relasjonen mellom erfaring og refleksjon."
+        },
+        {
+          "id": "fordypning-A111-3",
+          "prompt": "En replikk fra barndommen huskes bare omtrent. Hva er redelig praksis?",
+          "correct": "Gjengi innholdet som erindret eller indirekte, og unngå å hevde ordrett gjengivelse.",
+          "distractors": [
+            "Skriv den som ordrett fordi hendelsen var viktig.",
+            "Gjør replikkens ordlyd mer elegant og behold anførselstegn.",
+            "Erstatt den med en ny replikk som uttrykker samme følelse uten merking."
+          ],
+          "explanation": "Skillet mellom erindring og dokumentert sitat må bevares."
+        },
+        {
+          "id": "fordypning-A111-4",
+          "prompt": "Hva er en motforestilling med faglig funksjon?",
+          "correct": "En innvending som faktisk kan utfordre eller avgrense essayets resonnement.",
+          "distractors": [
+            "En gjentakelse av hovedpoenget i en annen formulering.",
+            "En karikatur av en posisjon som ingen trenger å forsvare.",
+            "En innvending som straks avvises uten begrunnelse."
+          ],
+          "explanation": "En reell motforestilling prøver resonnementets holdbarhet."
+        },
+        {
+          "id": "fordypning-A111-5",
+          "prompt": "En scene handler om en ventende nabo, men essayet tillegger naboen bestemte tanker uten grunnlag. Hva er best?",
+          "correct": "Beskriv handlingen og marker egen tolkning som tolkning.",
+          "distractors": [
+            "Fyll inn tankene slik at karakteren blir mer levende.",
+            "Gjør naboens tanker til et generelt psykologisk faktum.",
+            "Stryk alle observasjoner og behold bare følelsen."
+          ],
+          "explanation": "Sakprosa må skille observasjon fra slutninger om andres indre liv."
+        },
+        {
+          "id": "fordypning-A111-6",
+          "prompt": "Hva kan en god essayavslutning gjøre?",
+          "correct": "Endre forståelsen av åpningsspørsmålet uten å late som alle sider er løst.",
+          "distractors": [
+            "Gjenta nødvendigvis innledningen med samme ord.",
+            "Gi leseren én obligatorisk moralsk regel.",
+            "Innlede en helt ny problemstilling uten forbindelse."
+          ],
+          "explanation": "Avslutningens funksjon vurderes mot undersøkelsen som faktisk er gjennomført."
+        },
+        {
+          "id": "fordypning-A111-7",
+          "prompt": "Et personlig essay har tre interessante minner, men bare ett belyser spørsmålet. Hva bør forfatteren prøve?",
+          "correct": "En versjon der bare det relevante minnet beholdes, og vurdere sammenhengen.",
+          "distractors": [
+            "Behold alle minnene fordi de er selvopplevde.",
+            "Gi hvert minne like mange ord før refleksjonen.",
+            "Stryk spørsmålet slik at alle minnene passer."
+          ],
+          "explanation": "Selvbiografisk materiale må velges etter essayets funksjon."
+        },
+        {
+          "id": "fordypning-A111-8",
+          "prompt": "En forfatter vil bruke en konstruert scene som undervisningsmodell for personlig essay. Hvordan merkes den?",
+          "correct": "Som konstruert eksempel, ikke dokumentert selvopplevd erfaring.",
+          "distractors": [
+            "Som sann erfaring dersom situasjonen er realistisk.",
+            "Som kildebelagt observasjon fordi teksten er detaljert.",
+            "Som anonymisert intervju uten intervjuobjekt."
+          ],
+          "explanation": "Fiktive øvingssituasjoner må ikke framstå som faktiske hendelser."
+        }
+      ]
+    }
+  },
+  "A112": {
+    "id": "A112",
+    "method": "Begrepets grenseprøve",
+    "exercise": "Skriv et essay på 350–500 ord om et begrep. Skill to betydninger, prøv et moteksempel og revider standpunktet.",
+    "criteria": [
+      "Definer arbeidsbegreper presist",
+      "Bruk eksempler og moteksempler til å prøve en slutning",
+      "Skill begrunnet standpunkt fra retorisk overbevisning"
+    ],
+    "source": "spesialist/spesialist-essay.md",
+    "model": "spesialist/spesialist-essay-verksted.md",
+    "test": {
+      "id": "fordypning-A112",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A112-1",
+          "prompt": "Hva er et relevant skille i ordet «ansvar»?",
+          "correct": "Ansvar for å ha forårsaket noe og ansvar for å håndtere følgene.",
+          "distractors": [
+            "Ansvar i en lang setning og ansvar i en kort setning.",
+            "Ansvar som substantiv og ansvar som tittel.",
+            "Ansvar i innledning og ansvar i avslutning."
+          ],
+          "explanation": "Distinksjonen skiller opphav fra en handlingsplikt."
+        },
+        {
+          "id": "fordypning-A112-2",
+          "prompt": "Påstanden «alle gaver skaper en plikt til gjengjeld» prøves mot en anonym gave uten forventning om svar. Hva undersøkes?",
+          "correct": "Om et relevant unntak svekker den universelle påstanden.",
+          "distractors": [
+            "Om gaven kan beskrives med flere adjektiv.",
+            "Om anonymitet gjør alle gaver identiske.",
+            "Om eksemplet automatisk beviser motsatt universell påstand."
+          ],
+          "explanation": "Et moteksempel kan avgrense en allmenn påstand uten å bevise dens motsetning."
+        },
+        {
+          "id": "fordypning-A112-3",
+          "prompt": "Hva er en normativ påstand?",
+          "correct": "Offentlige rom bør være tilgjengelige også for dem som ikke kjøper noe.",
+          "distractors": [
+            "Dette rommet har tre stoler.",
+            "Stolene står ved vinduet.",
+            "Jeg så to mennesker i rommet."
+          ],
+          "explanation": "Normative utsagn handler om hva som bør være."
+        },
+        {
+          "id": "fordypning-A112-4",
+          "prompt": "En analogi sammenligner en samtale med et sjakkspill. Hva må essayet undersøke?",
+          "correct": "Hvilke relevante relasjoner som ligner, og hvor analogien bryter sammen.",
+          "distractors": [
+            "Om begge ordene har samme grammatiske kjønn.",
+            "Om samtaler alltid har en vinner fordi sjakk har det.",
+            "Om analogien kan erstatte enhver begrunnelse."
+          ],
+          "explanation": "Analogiens rekkevidde avhenger av relevante likheter og forskjeller."
+        },
+        {
+          "id": "fordypning-A112-5",
+          "prompt": "Hva innebærer en velvillig rekonstruksjon av en motposisjon?",
+          "correct": "Gjengi dens sterkeste relevante argument før du undersøker det.",
+          "distractors": [
+            "Velg den lettest tilbakeviselige formuleringen.",
+            "Tilskriv motparten egne antakelser.",
+            "Unngå å gjengi noen begrunnelse."
+          ],
+          "explanation": "Kritikken bør treffe en faktisk holdbar versjon av motposisjonen."
+        },
+        {
+          "id": "fordypning-A112-6",
+          "prompt": "En tekst argumenterer for at en regel er rettferdig fordi den er rettferdig. Hva er problemet?",
+          "correct": "Begrunnelsen gjentar konklusjonen i stedet for å støtte den.",
+          "distractors": [
+            "Argumentet bruker en for kort setning.",
+            "Påstanden er normativ og kan derfor ikke diskuteres.",
+            "Begrepet må nødvendigvis fjernes fra hele essayet."
+          ],
+          "explanation": "En sirkulær begrunnelse tilfører ikke uavhengig støtte."
+        },
+        {
+          "id": "fordypning-A112-7",
+          "prompt": "Hva skjer når et moteksempel bare rammer en annen betydning av hovedbegrepet?",
+          "correct": "Undersøk begrepsbruken før du trekker slutningen.",
+          "distractors": [
+            "Avvis hele hovedpåstanden uten å undersøke betydningen.",
+            "Bruk eksemplet som bevis for begge betydningene.",
+            "Bytt til et mer abstrakt ord uten definisjon."
+          ],
+          "explanation": "Et moteksempel må ramme påstanden slik begrepet er definert."
+        },
+        {
+          "id": "fordypning-A112-8",
+          "prompt": "Et resonnement viser at en regel virker i én situasjon, men ikke i en annen. Hva kan være en presis slutt?",
+          "correct": "Angi vilkårene der regelen er holdbar og hvilke tilfeller som gjenstår.",
+          "distractors": [
+            "Påstå at regelen gjelder i alle situasjoner.",
+            "Påstå at ingen regler kan begrunnes.",
+            "Fjern forskjellen mellom situasjonene."
+          ],
+          "explanation": "En avgrenset konklusjon kan være mer presis enn en universell."
+        }
+      ]
+    }
+  },
+  "A113": {
+    "id": "A113",
+    "method": "Verkets kontekstprøve",
+    "exercise": "Skriv et kulturessay på 350–500 ord om et avgrenset verk eller kulturfenomen. Bruk tre observasjoner, én alternativ lesning og dokumentasjon for kontekstpåstander.",
+    "criteria": [
+      "Skill beskrivelse, tolkning og vurdering",
+      "Knytt vurdering til konkrete trekk ved verket",
+      "Dokumenter historiske og samfunnsmessige kontekstpåstander"
+    ],
+    "source": "spesialist/spesialist-essay.md",
+    "model": "spesialist/spesialist-essay-verksted.md",
+    "test": {
+      "id": "fordypning-A113",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A113-1",
+          "prompt": "En student ser en tom stol i en film og kaller den symbol på sorg. Hvilket steg styrker lesningen?",
+          "correct": "Vis hvordan stolens plassering og gjentakelse knytter den til tap i filmen.",
+          "distractors": [
+            "Slå fast at alle tomme stoler betyr sorg.",
+            "Vis til filmens popularitet alene.",
+            "Oppgi regissørens antatte følelser uten kilde."
+          ],
+          "explanation": "Symboltolkning krever konkrete forbindelser i verket."
+        },
+        {
+          "id": "fordypning-A113-2",
+          "prompt": "Hva er en beskrivende observasjon av en scene?",
+          "correct": "Kameraet viser den tomme gangen i ti sekunder før en dør åpnes.",
+          "distractors": [
+            "Scenen uttrykker nødvendigvis fremmedgjøring.",
+            "Regissøren forakter bygningens brukere.",
+            "Scenen er dårlig fordi den er langsom."
+          ],
+          "explanation": "Beskrivelse registrerer det synlige; tolkning og vurdering følger særskilt."
+        },
+        {
+          "id": "fordypning-A113-3",
+          "prompt": "Et essay hevder at et verk var dårlig mottatt ved utgivelsen. Hva kreves?",
+          "correct": "Kilder til faktisk mottakelse i den relevante perioden.",
+          "distractors": [
+            "Bare egen nåtidig vurdering av verket.",
+            "En liste over andre verk i samme sjanger.",
+            "En hypotese om kunstnerens intensjon."
+          ],
+          "explanation": "Mottakelseshistorie er en empirisk påstand."
+        },
+        {
+          "id": "fordypning-A113-4",
+          "prompt": "En kulturkritiker mener et verk mislykkes. Hva bør begrunnelsen vise?",
+          "correct": "Kriterier og konkrete trekk som forklarer vurderingen.",
+          "distractors": [
+            "At alle lesere nødvendigvis er enige.",
+            "At verket har få tilhengere uansett form.",
+            "At forfatteren har en bestemt sosial bakgrunn."
+          ],
+          "explanation": "Vurdering må forankres i materialet og avklarte kriterier."
+        },
+        {
+          "id": "fordypning-A113-5",
+          "prompt": "Hva er en begrensning ved å bruke én roman som belegg for en samfunnstrend?",
+          "correct": "Romanen kan belyse et tema, men dokumenterer ikke alene trendens omfang.",
+          "distractors": [
+            "Romaner kan ikke belyse samfunnsspørsmål.",
+            "En roman er alltid statistisk representativ.",
+            "Romanens lengde avgjør trendens utbredelse."
+          ],
+          "explanation": "Verksanalyse og empirisk samfunnsdokumentasjon er forskjellige oppgaver."
+        },
+        {
+          "id": "fordypning-A113-6",
+          "prompt": "To tolkninger av et fotografi støttes av forskjellige detaljer. Hva bør essayet gjøre?",
+          "correct": "Prøve begge mot utsnitt, komposisjon og relevant kontekst.",
+          "distractors": [
+            "Avvise den ene bare fordi den er nyere.",
+            "Velge den mest dramatiske fortolkningen uten belegg.",
+            "Gjøre begge til faktiske opplysninger om fotografens intensjon."
+          ],
+          "explanation": "Alternative lesninger kan vurderes uten å late som intensjonen er dokumentert."
+        },
+        {
+          "id": "fordypning-A113-7",
+          "prompt": "En student lager en fiktiv utstilling som øvingscase. Hva skal framgå?",
+          "correct": "At utstillingen er konstruert og ikke en faktisk kulturhendelse.",
+          "distractors": [
+            "At den fant sted dersom tittelen er plausibel.",
+            "At en virkelig kunstner står bak uten kilde.",
+            "At alle oppdiktede anmeldelser er publiserte."
+          ],
+          "explanation": "Konstruerte case må være tydelig merket."
+        },
+        {
+          "id": "fordypning-A113-8",
+          "prompt": "Et essay siterer en kurator som beskriver verkets formål. Hva kan sitatet støtte?",
+          "correct": "Kuratorens uttalte forståelse, ikke automatisk alle publikums fortolkninger.",
+          "distractors": [
+            "At alle besøkende hadde samme opplevelse.",
+            "At verket må vurderes positivt.",
+            "At kuratoren selv laget alle verkene."
+          ],
+          "explanation": "En kildes utsagn har avgrenset rekkevidde."
+        }
+      ]
+    }
+  },
+  "A114": {
+    "id": "A114",
+    "method": "Scenens dokumentasjonsprøve",
+    "exercise": "Skriv en litterær reportasje på 350–500 ord fra en faktisk observert situasjon eller et eksplisitt konstruert øvingscase. Lever observasjonslogg og marker opplysninger som krever kilde.",
+    "criteria": [
+      "Bruk dokumentert scene og sansedetaljer uten oppdiktet dokumentasjon",
+      "Skill observasjon, sitat, rekonstruksjon og tolkning",
+      "Avgrens faktapåstander og vurder hensynet til identifiserbare personer"
+    ],
+    "source": "spesialist/spesialist-essay.md",
+    "model": "spesialist/spesialist-essay-verksted.md",
+    "test": {
+      "id": "fordypning-A114",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A114-1",
+          "prompt": "En reporter husker innholdet i en samtale, men ikke ordlyden. Hva er den sikreste løsningen?",
+          "correct": "Gjengi innholdet indirekte dersom minnet er tilstrekkelig, eller verifiser ordlyden.",
+          "distractors": [
+            "Sett inn en sannsynlig replikk i anførselstegn.",
+            "Legg til et uttrykk som passer personens stil.",
+            "Oppgi et oppdiktet opptak som kilde."
+          ],
+          "explanation": "Direkte sitat krever grunnlag for ordlyden."
+        },
+        {
+          "id": "fordypning-A114-2",
+          "prompt": "Hva skiller en dokumentarisk scene fra en fiktiv scene?",
+          "correct": "Den dokumentariske scenens relevante faktiske detaljer må ha et redelig grunnlag.",
+          "distractors": [
+            "Den dokumentariske scenen kan ikke bruke dialog.",
+            "Den fiktive scenen kan aldri inneholde virkelige steder.",
+            "Den dokumentariske scenen må alltid være kronologisk."
+          ],
+          "explanation": "Litterære virkemidler opphever ikke dokumentasjonskravet."
+        },
+        {
+          "id": "fordypning-A114-3",
+          "prompt": "En person ser ned under et intervju. Hva kan reporteren skrive som observasjon?",
+          "correct": "Personen ser ned; eventuelle forklaringer på motivet må avgrenses eller dokumenteres.",
+          "distractors": [
+            "Personen skammer seg nødvendigvis.",
+            "Personen innrømmer skyld uten å si det.",
+            "Personen forsøker bevisst å skjule en bestemt opplysning."
+          ],
+          "explanation": "En observerbar bevegelse er ikke bevis for et bestemt indre motiv."
+        },
+        {
+          "id": "fordypning-A114-4",
+          "prompt": "En scene rekonstrueres med to uavhengige kilder. Hvordan bør teksten håndtere dette?",
+          "correct": "Angi rekonstruksjonsgrunnlaget og vesentlig usikkerhet der den har betydning.",
+          "distractors": [
+            "Presenter alt som reporterens egen øyenvitneobservasjon.",
+            "Velg de mest dramatiske detaljene uavhengig av kildene.",
+            "Fjern uenighet mellom kildene fra dokumentasjonen."
+          ],
+          "explanation": "Rekonstruksjon må ikke forveksles med direkte observasjon."
+        },
+        {
+          "id": "fordypning-A114-5",
+          "prompt": "Reporteren anslår 200 besøkende uten å ha telt. Hva er et presist grep?",
+          "correct": "Beskriv det observerte, eller innhent et dokumentert tall med relevant avgrensning.",
+          "distractors": [
+            "Bruk 200 som eksakt tall fordi rommet virket fullt.",
+            "Skriv 201 for å gjøre anslaget presist.",
+            "Påstå at arrangøren bekreftet tallet uten kontakt."
+          ],
+          "explanation": "Numerisk presisjon krever faktisk grunnlag."
+        },
+        {
+          "id": "fordypning-A114-6",
+          "prompt": "Navnet fjernes, men en sjelden stilling og bosted gjør en person gjenkjennelig. Hva må prøves?",
+          "correct": "Om identifisering fortsatt er mulig og nødvendig, og om detaljer bør avgrenses.",
+          "distractors": [
+            "Om navnet er erstattet med et kort nok pseudonym.",
+            "Om teksten kan få flere persondetaljer for litterær effekt.",
+            "Om alle identifiserbare opplysninger automatisk er offentlige."
+          ],
+          "explanation": "Anonymisering må vurderes i lys av kombinerte opplysninger."
+        },
+        {
+          "id": "fordypning-A114-7",
+          "prompt": "Hva bør en observasjonslogg skille?",
+          "correct": "Direkte observasjon, dokumenterte sitater, andre kilder og egne fortolkninger.",
+          "distractors": [
+            "Lange og korte setninger uten kildeskille.",
+            "Alle detaljer etter litterær skjønnhet.",
+            "Bare godkjente og forkastede overskrifter."
+          ],
+          "explanation": "Loggen gjør dokumentasjonsgrunnlaget sporbart."
+        },
+        {
+          "id": "fordypning-A114-8",
+          "prompt": "En undervisningsreportasje bruker en oppdiktet busstur. Hva er forsvarlig?",
+          "correct": "Merk den som konstruert øvelse, og skill de fiktive observasjonene fra virkelige fakta.",
+          "distractors": [
+            "Publiser den som faktisk reise dersom ruten finnes.",
+            "Oppgi en virkelig passasjer som kilde uten samtykke eller kontakt.",
+            "Fjern merking for å styrke innlevelsen."
+          ],
+          "explanation": "En modell kan være oppdiktet, men ikke utgi seg for dokumentert journalistikk."
+        }
+      ]
+    }
+  },
+  "A115": {
+    "id": "A115",
+    "method": "Overgangens funksjonsprøve",
+    "exercise": "Skriv et essay på 350–500 ord med tre ulike materialtyper, to begrunnede overganger og en tilbakevending til et åpningsmotiv. Lag en alternativ disposisjon.",
+    "criteria": [
+      "Bygg lesbare forbindelser mellom assosiasjoner",
+      "Styr vekslingen mellom scene, refleksjon og eksempel",
+      "Prøv rytme og tilbakevending uten mekanisk mønster"
+    ],
+    "source": "spesialist/spesialist-essay.md",
+    "model": "spesialist/spesialist-essay-verksted.md",
+    "test": {
+      "id": "fordypning-A115",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A115-1",
+          "prompt": "En tekst går fra et busstopp til et begrep om venting. Hva gir en funksjonell overgang?",
+          "correct": "En konkret detalj ved stoppet som åpner spørsmålet om hva venting betyr.",
+          "distractors": [
+            "En generell opplysning om et helt annet tema uten forbindelse.",
+            "En identisk overskrift over begge avsnitt.",
+            "En tilfeldig ny metafor bare fordi den er original."
+          ],
+          "explanation": "En overgang etablerer en lesbar forbindelse mellom materialtypene."
+        },
+        {
+          "id": "fordypning-A115-2",
+          "prompt": "Hva kjennetegner en produktiv digresjon?",
+          "correct": "Den vender tilbake med en innsikt som endrer hovedspørsmålet.",
+          "distractors": [
+            "Den øker tekstens omfang uten å påvirke undersøkelsen.",
+            "Den gjør alle avsnitt like lange.",
+            "Den introduserer flest mulig nye fagord."
+          ],
+          "explanation": "En digresjon får funksjon gjennom det den tilfører undersøkelsen."
+        },
+        {
+          "id": "fordypning-A115-3",
+          "prompt": "Et essay åpner med en tom stol og avslutter med samme stol etter en samtale. Hva bør undersøkes?",
+          "correct": "Hvordan mellomleddene endrer stolens betydning ved tilbakekomsten.",
+          "distractors": [
+            "Om stolen må beskrives med identisk ordlyd.",
+            "Om motivet kan erstatte all refleksjon.",
+            "Om to forekomster automatisk gjør komposisjonen sirkulær i betydning."
+          ],
+          "explanation": "Tilbakevending kan forskyve et etablert motiv."
+        },
+        {
+          "id": "fordypning-A115-4",
+          "prompt": "Et avsnitt med fire assosiasjoner virker tilfeldig. Hvilken revisjon prøver forbindelsene mest direkte?",
+          "correct": "Formuler relasjonen mellom hvert ledd og stryk eller flytt ledd uten funksjon.",
+          "distractors": [
+            "Gi hvert ledd en lengre beskrivelse uten å endre rekkefølge.",
+            "Gjør alle assosiasjoner til spørsmål uten svar.",
+            "Behold alle ledd fordi essayet har fri form."
+          ],
+          "explanation": "Assosiativ form trenger lesbare relasjoner."
+        },
+        {
+          "id": "fordypning-A115-5",
+          "prompt": "Hva bør sammenlignes mellom en scenisk og en reflekterende versjon?",
+          "correct": "Hvordan nærhet, tempo og analytisk avstand påvirker forståelsen.",
+          "distractors": [
+            "Bare antall komma i hver versjon.",
+            "Om all refleksjon kan fjernes uansett formål.",
+            "Om scenen har flest adjektiv."
+          ],
+          "explanation": "Scene og refleksjon har forskjellige funksjoner."
+        },
+        {
+          "id": "fordypning-A115-6",
+          "prompt": "En lang setning bærer tre betingelser i et argument. Hva prøves før den deles?",
+          "correct": "Om deling tydeliggjør eller svekker forbindelsene mellom betingelsene.",
+          "distractors": [
+            "Del alltid ved hvert komma.",
+            "Behold alltid lengden fordi essayet er litterært.",
+            "Erstatt alle betingelsene med ett abstrakt ord."
+          ],
+          "explanation": "Syntaks må vurderes etter tanke- og rytmefunksjon."
+        },
+        {
+          "id": "fordypning-A115-7",
+          "prompt": "En alternativ disposisjon plasserer motforestillingen før hovedpåstanden. Hva bør forfatteren sammenligne?",
+          "correct": "Hva leseren vet og forventer før og etter omplasseringen.",
+          "distractors": [
+            "Om avsnittene får like mange ord.",
+            "Om motforestillingen alltid må stå til slutt.",
+            "Om hovedpåstanden endrer grammatisk kjønn."
+          ],
+          "explanation": "Rekkefølge styrer forståelsen av resonnementet."
+        },
+        {
+          "id": "fordypning-A115-8",
+          "prompt": "Et essay skifter register fra hverdagslig til faglig. Hva er en god stilprøve?",
+          "correct": "Undersøk om skiftet har en tydelig funksjon og om sentrale begreper forblir forståelige.",
+          "distractors": [
+            "Standardiser alltid alt til hverdagsspråk.",
+            "Gjør alle ord mest mulig akademiske.",
+            "Fjern alle eksempler for å bevare registeret."
+          ],
+          "explanation": "Register kan variere dersom tanken og lesningen bærer skiftet."
+        }
+      ]
+    }
+  },
+  "A116": {
+    "id": "A116",
+    "method": "Påstandens og manusets revisjonsprøve",
+    "exercise": "Revider et eget essay på minst 250 ord. Klassifiser fem påstander, kontroller relevante faktapåstander, gjennomfør ett strukturelt inngrep og minst fem linjeinngrep.",
+    "criteria": [
+      "Skille kildebehov fra erfaring, tolkning og normative påstander",
+      "Dokumenter strukturell og språklig revisjon",
+      "Kontroller at endret ordlyd ikke overdriver kildegrunnlaget"
+    ],
+    "source": "spesialist/spesialist-essay.md",
+    "model": "spesialist/spesialist-essay-verksted.md",
+    "test": {
+      "id": "fordypning-A116",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A116-1",
+          "prompt": "En kilde viser at noen respondenter var misfornøyde, mens essayet sier at de fleste var det. Hva skal endres?",
+          "correct": "Ordlyden må avgrenses til det kilden faktisk viser, eller støttes med bedre data.",
+          "distractors": [
+            "Behold de fleste fordi det gir sterkere prosa.",
+            "Erstatt kilden med en annen tekst om samme tema.",
+            "Stryk kildehenvisningen og behold påstanden."
+          ],
+          "explanation": "Kildens faktiske rekkevidde setter grense for faktapåstanden."
+        },
+        {
+          "id": "fordypning-A116-2",
+          "prompt": "Hvilket utsagn er en tolkning?",
+          "correct": "Jeg leser det gjentatte dørmotivet som uttrykk for avstand.",
+          "distractors": [
+            "Boken har 180 sider, ifølge den aktuelle utgaven.",
+            "Boken ble utgitt i 2020, ifølge kolofonen.",
+            "Jeg leste kapitlet ved kjøkkenbordet."
+          ],
+          "explanation": "Tolkning foreslår mening ut fra materiale."
+        },
+        {
+          "id": "fordypning-A116-3",
+          "prompt": "En student skriver at en praksis er urettferdig. Hvilket arbeid er viktigst?",
+          "correct": "Gjør vurderingsgrunnlaget eksplisitt og kontroller faktiske premisser.",
+          "distractors": [
+            "Finn en kilde som alene avgjør alle normative spørsmål.",
+            "Bytt urettferdig med upopulær uten begrunnelse.",
+            "Fjern alle normative vurderinger fra essayet."
+          ],
+          "explanation": "Normative resonnementer trenger begrunnelse og korrekte faktapremisser."
+        },
+        {
+          "id": "fordypning-A116-4",
+          "prompt": "Hva bør en strukturell revisjon dokumentere?",
+          "correct": "Hvordan endret rekkefølge, utvalg eller argumentforløp påvirker helheten.",
+          "distractors": [
+            "Bare antall rettede skrivefeil.",
+            "Bare hvilken fil som er nyest.",
+            "Alle ord som er skrevet med stor bokstav."
+          ],
+          "explanation": "Strukturelle inngrep gjelder forbindelsene mellom større deler."
+        },
+        {
+          "id": "fordypning-A116-5",
+          "prompt": "En linjerevisjon endrer «kan ha bidratt» til «førte til». Hva skal kontrolleres?",
+          "correct": "Om dokumentasjonen støtter den sterkere årsakspåstanden.",
+          "distractors": [
+            "Bare om den nye setningen er kortere.",
+            "Om begge formuleringer har samme rytme.",
+            "Om avsnittet får et tydeligere subjekt uansett kilde."
+          ],
+          "explanation": "Språklig stramming kan endre faktapåstandens styrke."
+        },
+        {
+          "id": "fordypning-A116-6",
+          "prompt": "Hva gjør en revisjonslogg etterprøvbar?",
+          "correct": "Identifiserbar førtekst, ettertekst og begrunnelse knyttet til funksjon.",
+          "distractors": [
+            "En generell forsikring om bedre kvalitet.",
+            "En liste over synonymer uten valgte formuleringer.",
+            "En oversikt over antatt leserreaksjon uten faktisk lesning."
+          ],
+          "explanation": "Loggen må gjøre de konkrete inngrepene synlige."
+        },
+        {
+          "id": "fordypning-A116-7",
+          "prompt": "En modell har ingen faktiske eksterne lesere. Hva skal egenvurderingen oppgi?",
+          "correct": "At det er gjennomført egenanalyse, ikke uavhengig leserprøve.",
+          "distractors": [
+            "At en forestilt leser teller som ekstern vurdering.",
+            "At teksten er faglig godkjent fordi prøvene er bestått.",
+            "At dokumentasjon av leserrespons er irrelevant i alle essay."
+          ],
+          "explanation": "Arbeidet må ikke tillegges en kontroll som ikke er utført."
+        },
+        {
+          "id": "fordypning-A116-8",
+          "prompt": "Et essay har ett nødvendig forbehold gjentatt fire ganger. Hva er en målrettet revisjon?",
+          "correct": "Bevar avgrensningen der den trengs, og fjern overflødige gjentakelser.",
+          "distractors": [
+            "Fjern alle forbehold så teksten virker sikker.",
+            "Gjør hvert forbehold til et eget avsnitt.",
+            "Erstatt avgrensningen med en sterkere påstand."
+          ],
+          "explanation": "God revisjon bevarer presisjon uten unødig gjentakelse."
+        }
+      ]
+    }
+  },
+  "A117": {
+    "id": "A117",
+    "method": "Essayprøven",
+    "exercise": "Lever et originalt undersøkende essay på 800–1200 ord, tidligere utdrag på minst 150 ord, to disposisjoner, påstands- og kilderegister, motforestillingsnotat, revisjonslogg med minst fem linjeinngrep, egenvurdering og seks fagspørsmål.",
+    "criteria": [
+      "Utvikle en selvstendig litterær sakprosatekst med reell undersøkelse",
+      "Begrunn komposisjon, stemme, begrepsarbeid og dokumentasjon",
+      "Dokumenter revisjon og avgrens hva egenvurderingen viser"
+    ],
+    "source": "spesialist/spesialist-essay.md",
+    "model": "spesialist/spesialist-essay-verksted.md",
+    "capstone": true,
+    "fullModel": "spesialist/sluttarbeid-a117.md",
+    "deliverables": [
+      {
+        "id": "manus",
+        "label": "Originalt essay",
+        "hint": "800–1200 ord, uten vedlegg"
+      },
+      {
+        "id": "tidligere",
+        "label": "Tidligere utdrag",
+        "hint": "Minst 150 ord fra samme essay"
+      },
+      {
+        "id": "disposisjon",
+        "label": "To disposisjoner",
+        "hint": "Prøv ulik rekkefølge"
+      },
+      {
+        "id": "kilder",
+        "label": "Påstands- og kilderegister",
+        "hint": "Minst fem klassifiserte påstander og dokumentasjon for eksterne fakta"
+      },
+      {
+        "id": "motforestilling",
+        "label": "Motforestillingsnotat",
+        "hint": "Sterk innvending og konsekvens for argumentet"
+      },
+      {
+        "id": "revisjon",
+        "label": "Revisjonslogg",
+        "hint": "Ett større grep og minst fem linjevalg"
+      },
+      {
+        "id": "vurdering",
+        "label": "Faglig egenvurdering",
+        "hint": "Styrker, svakheter og faktisk utførte kontroller"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Fire alternativer, fasit og forklaring"
+      }
+    ],
+    "test": {
+      "id": "fordypning-A117",
+      "version": 1,
+      "attemptSize": 10,
+      "questions": [
+        {
+          "id": "fordypning-A117-1",
+          "prompt": "En student leverer et sammendrag på 950 ord i stedet for essayet. Hva mangler?",
+          "correct": "Den faktiske sammenhengende essayteksten med utviklet undersøkelse.",
+          "distractors": [
+            "En tittel med et filosofisk begrep.",
+            "Et lengre sammendrag med alle vedlegg.",
+            "En liste med mulige framtidige avsnitt."
+          ],
+          "explanation": "Sluttoppgaven krever et manus, ikke bare en plan."
+        },
+        {
+          "id": "fordypning-A117-2",
+          "prompt": "Essaymanuset er 760 ord, mens vedleggene har 400 ord. Hva er status for lengdekravet?",
+          "correct": "Manuset må utvides til minst 800 ord gjennom relevant faglig arbeid.",
+          "distractors": [
+            "Ordkravet er oppfylt fordi alle vedlegg teller.",
+            "Studenten kan telle tittelen flere ganger.",
+            "Ordkravet gjelder bare kilderegisteret."
+          ],
+          "explanation": "Omfanget gjelder selve essayet."
+        },
+        {
+          "id": "fordypning-A117-3",
+          "prompt": "Et tidligere utdrag kommer fra et annet essay om samme emne. Hva mangler?",
+          "correct": "En tidligere versjon fra det samme sluttmanuset.",
+          "distractors": [
+            "En ny tittel til det tidligere essayet.",
+            "Et felles tema for de to tekstene.",
+            "En lengre biografisk innledning."
+          ],
+          "explanation": "Revisjon må kunne sammenlignes med det aktuelle manuset."
+        },
+        {
+          "id": "fordypning-A117-4",
+          "prompt": "Hva viser et godt påstands- og kilderegister?",
+          "correct": "Utsagnets type, dokumentasjonsbehov, relevant grunnlag og eventuelle avgrensninger.",
+          "distractors": [
+            "Bare en liste over nettadresser uten påstandskobling.",
+            "Bare antall kilder per side.",
+            "En generell vurdering av kildenes litterære stil."
+          ],
+          "explanation": "Registeret skal gjøre konkrete utsagn etterprøvbare."
+        },
+        {
+          "id": "fordypning-A117-5",
+          "prompt": "En konstruert øvingsscene er realistisk. Hvordan skal den behandles?",
+          "correct": "Merk den som konstruert og unngå å framstille den som faktisk observasjon.",
+          "distractors": [
+            "Oppgi den som dokumentert hvis den kunne ha skjedd.",
+            "Tilskriv den et anonymt virkelig vitne uten kontakt.",
+            "Bruk et fiktivt kildebelegg uten merking."
+          ],
+          "explanation": "Realistisk form gjør ikke fiktivt materiale dokumentarisk."
+        },
+        {
+          "id": "fordypning-A117-6",
+          "prompt": "En motforestilling får ingen konsekvens i teksten eller notatet. Hva bør prøves?",
+          "correct": "Undersøk dens sterkeste begrunnelse og vis hva den faktisk endrer eller hvorfor den avvises.",
+          "distractors": [
+            "Legg til enda en svak motforestilling.",
+            "Stryk alle innvendinger og behold påstanden.",
+            "Gjør motforestillingen til en ny tittel uten begrunnelse."
+          ],
+          "explanation": "Motforestillinger må ha en reell funksjon i undersøkelsen."
+        },
+        {
+          "id": "fordypning-A117-7",
+          "prompt": "Hva bør en sammenligning av to disposisjoner vise?",
+          "correct": "Hvordan rekkefølgen påvirker spørsmål, forventning og argumentforløp.",
+          "distractors": [
+            "At én disposisjon alltid må være kronologisk.",
+            "At begge har identisk avsnittslengde.",
+            "At den lengste nødvendigvis er best."
+          ],
+          "explanation": "Alternative disposisjoner prøver komposisjonens funksjon."
+        },
+        {
+          "id": "fordypning-A117-8",
+          "prompt": "Hva er et egnet selvlaget flervalgsspørsmål om essayet?",
+          "correct": "Hvilken setning avgrenser hovedpåstanden etter moteksemplet?",
+          "distractors": [
+            "Hvilken tekst må alle lesere foretrekke?",
+            "Hvilken forfatter er best uten kriterier?",
+            "Hvilken reaksjon vil alle lesere ha?"
+          ],
+          "explanation": "Prøven kan teste tekstlige og faglige funksjoner."
+        },
+        {
+          "id": "fordypning-A117-9",
+          "prompt": "Studenten endrer manuset etter egenbekreftelse. Hva kreves?",
+          "correct": "Oppdater relevant dokumentasjon og bekreft revidert arbeid på nytt.",
+          "distractors": [
+            "Slett alle tidligere kursresultater.",
+            "Behold egenbekreftelsen uendret fordi tittelen er lik.",
+            "Erstatt revisjonsloggen med en ny prøve."
+          ],
+          "explanation": "Bekreftelsen skal gjelde det aktuelle arbeidet."
+        },
+        {
+          "id": "fordypning-A117-10",
+          "prompt": "En student har bestått sluttprøven, men mangler kilderegisteret. Hva er status?",
+          "correct": "Sluttarbeidet er ikke komplett før den obligatoriske leveransen er oppfylt.",
+          "distractors": [
+            "Spesialistbeviset er opptjent på grunnlag av testen alene.",
+            "Kilderegisteret kan erstattes av enda en quiz.",
+            "Alle tidligere fagtrinn må tas på nytt."
+          ],
+          "explanation": "Praktiske leveranser og prøve er separate krav."
+        },
+        {
+          "id": "fordypning-A117-11",
+          "prompt": "En sluttmappe nevner en leserprøve som ikke er gjennomført. Hva skal korrigeres?",
+          "correct": "Skill planlagt respons fra faktisk egenlesning og faktisk ekstern respons.",
+          "distractors": [
+            "Beskriv den planlagte prøven som utført hvis den virker nyttig.",
+            "Erstatt leserprøven med en oppdiktet fagvurdering.",
+            "Oppgi en sikker universell leserreaksjon."
+          ],
+          "explanation": "Vurderingsnivået må beskrives korrekt."
+        },
+        {
+          "id": "fordypning-A117-12",
+          "prompt": "Hva dokumenterer akademiets interne essaybevis?",
+          "correct": "Registrert egenarbeid, oppfylte interne kriterier og beståtte lokale prøver.",
+          "distractors": [
+            "At et tidsskrift har antatt essayet.",
+            "At et universitet har akkreditert utdanningen.",
+            "At en uavhengig fagjury har godkjent litterær kvalitet."
+          ],
+          "explanation": "Beviset er et internt selvstudiebevis."
         }
       ]
     }
