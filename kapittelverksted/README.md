@@ -115,3 +115,16 @@ Oppgaveregister: [historieskriving.js](historieskriving.js).
 | 19 | Fem forsidebilder som redaksjonell serie | M23, M65, M17 |
 
 Oppgaveregister: [avistegning.js](avistegning.js).
+
+## Fullstendige tekstmodeller
+
+- [Skrivekunst – 12 modeller](modeller-skrivekunst.md)
+- [Retorikk – 14 modeller](modeller-retorikk.md)
+- [Journalistikk – 16 modeller](modeller-journalistikk.md)
+- [Historieskriving – 16 modeller](modeller-historieskriving.md)
+
+De 58 tekstmodellene dekker oppgavens ulike leveranser, med faglig egenvurdering. Der det er oppgitt lengdekrav, er de kontrollert. Konstruerte tilleggsopplysninger merkes særskilt. De 19 visuelle verkstedene beholder sine korte skissebeskrivelser; faktiske tegningsmodeller og selvstendige verkanalyser er ikke fullført i denne puljen. Modeller kan åpnes enkeltvis fra kapittelverkstedets løsningspanel, og er også tilgjengelige i det åpne fagbiblioteket.
+
+## Utvidede prøvebanker
+
+Ett nytt anvendelsescase per grunnkapittel (77 nye). Femten eldre spørsmålssett har fått mer faglig plausible distraktorer; [originalene og revisjonene er arkivert](distraktorrevisjon-01.json). Spørsmåls-ID, ordlyd i spørsmål, fasit og forklaring for de eldre oppgavene er bevart. Prøvelengder og beståttkrav er uendret, inkludert de 13 kapittelprøvene som fortsatt har to spørsmål per forsøk.
