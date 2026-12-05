@@ -80,3 +80,7 @@ Visuelle verksteder skal skille mellom faktisk produserte skisser, skriftlige id
 ### Redaktørutdanning og dokumentert manusarbeid
 
 Redaktørutdanningen skal skille mandat, manusdiagnose, strukturredigering, linjeredigering, språkvask, faktakontroll, korrektur og publiseringsbeslutning. Større faglige inngrep dokumenteres med original, revisjon, grunnlag og ansvar. Ved ny redaksjonell risiko kreves avgrenset relevant kontroll før publisering. Et internt redaktørbevis forutsetter alle seks fagtrinn, avsluttende egenrapportert fagarbeid med åtte leveranser og bestått flervalgsprøve. Dette er ikke ekstern akkreditering eller uavhengig vurdering. Lengre spesialistløp kan ha egne forsøksstørrelser, uten å endre tidligere kurskrav.
+
+### Avansert skjønnlitterært sluttarbeid
+
+Skill novelle som avsluttet helhet fra et faktisk romanutdrag og fra synopsis. Krev egen originaltekst, tidligere versjon av samme manus, komposisjons- og perspektivnotater, stilprøve, sporbar revisjon, faglig egenvurdering og flervalgsspørsmål som undersøker tekstfunksjon. Ikke gjør estetiske preferanser eller flertydige fortolkninger til én obligatorisk fasit. Ordkrav og faglig kvalitet skal egenvurderes og kan prøves manuelt; et registrert leveransefelt er ikke automatisk kvalitetsgodkjenning. Skill egenlesning, hypotetisk leserrespons og faktisk ekstern respons. Forfatterbevis er internt selvstudiebevis etter seks fagtrinn, åtte sluttarbeidsleveranser og bestått sluttprøve.
