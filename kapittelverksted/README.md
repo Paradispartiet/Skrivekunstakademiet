@@ -128,3 +128,10 @@ De 58 tekstmodellene dekker oppgavens ulike leveranser, med faglig egenvurdering
 ## Utvidede prøvebanker
 
 Ett nytt anvendelsescase per grunnkapittel (77 nye). Femten eldre spørsmålssett har fått mer faglig plausible distraktorer; [originalene og revisjonene er arkivert](distraktorrevisjon-01.json). Spørsmåls-ID, ordlyd i spørsmål, fasit og forklaring for de eldre oppgavene er bevart. Prøvelengder og beståttkrav er uendret, inkludert de 13 kapittelprøvene som fortsatt har to spørsmål per forsøk.
+
+## Visuelle modellark
+
+- [Avistegning, kapittel 1–10](modeller-avistegning-01-10.md): ti SVG-ark, 21 motivvarianter.
+- [Avistegning, kapittel 11–19](modeller-avistegning-11-19.md): ni SVG-ark, 24 motivvarianter.
+
+Alle 77 grunnkapitler har nå utvidet modellmateriale (58 tekstbesvarelser og 19 visuelle modellark med faglige begrunnelser). De visuelle oppgavene er ikke alle komplett gjennomførte studentbesvarelser: modeller er skjematiske, verkstudiene har avgrenset kildegrunnlag, og ingen uavhengige leserprøver er utført. Kapittel 19 viderefører dokumentert bildegranskning fra 30. november 2026 uten ny inspeksjon av originalene. Ingen produksjonsbilder er erstattet.
