@@ -18,7 +18,11 @@
 | Flaskehals | Lang kø | To store kanaler mot én åpning | En stengt dør | Idé 2: kapasitet synlig gjennom bredde og innsnevring |
 | Ventetid | Stor klokke | Kø foran skjerm | Klokke, bunke og skjerm | Idé 3: sammenstiller tid, arbeid og teknologi |
 
-Dette er ni skriftlige idéutkast, ikke ni separat tegnede skisser. Studenten skal lage egne faktiske skisser. Miniatyrprøve: vis hvert motiv i ca. 160 px bredde, uten tittel; be en betrakter beskrive første blikkpunkt og handling. Ingen uavhengig leserprøve er gjennomført i modellen.
+De ni idéutkastene er nå tegnet som separate ruter i ett modellark: [ni idéskisser](tegninger/ni-ideskisser.svg).
+
+![Ni separate skjematiske idéskisser](tegninger/ni-ideskisser.svg)
+
+Studenten skal lage egne skisser. Miniatyrprøve: vis hvert motiv i ca. 160 px bredde, uten tittel; be en betrakter beskrive første blikkpunkt og handling. Ingen uavhengig leserprøve er gjennomført i modellen.
 
 ## Revisjon og faglig begrunnelse
 
@@ -37,4 +41,4 @@ Før: en gjenkjennelig ansatt som med vilje ødelegger papirer. Etter: anonyme s
 
 ## Begrensning
 
-Tre vektorillustrasjoner er levert. Ni idéutkast er beskrevet, men ikke separat tegnet. Ingen faktisk leserprøve eller ekstern kunstfaglig vurdering er utført. Derfor er mappen en omfattende modell, ikke en ferdig godkjent studentbesvarelse av alle oppgavekrav.
+Tre vektorillustrasjoner og ni separat tegnede idéutkast er levert. Skissene er samlet i ett SVG-ark. Ingen faktisk leserprøve eller ekstern kunstfaglig vurdering er utført. Derfor er mappen en omfattende modell, ikke en ferdig godkjent studentbesvarelse av alle oppgavekrav.
