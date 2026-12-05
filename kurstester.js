@@ -1,4 +1,4 @@
-// Grunnfagenes prøvebanker. Opprinnelige spørsmål og v3-beståttkrav er bevart; nye anvendelsescase er tillegg.
+// Grunnfagenes prøvebanker. V3-spørsmåls-ID-er, fasiter og beståttkrav er bevart; nye anvendelsescase og arkiverte distraktorrevisjoner.
 const courseTests = {
   "skrivekunst": [
     {
@@ -52,9 +52,9 @@ const courseTests = {
           "prompt": "Hvordan kan setningsrytme påvirke en scene?",
           "correct": "Den kan variere tempo og vektlegging.",
           "distractors": [
-            "Korte setninger er alltid bedre.",
-            "Lange setninger er alltid mer presise.",
-            "Rytme gjelder bare dikt."
+            "Rytme bestemmes primært av hvor mange adjektiver en scene inneholder.",
+            "Rytme bør holde samme tempo gjennom scenen for å gi kontinuitet.",
+            "Setningsrytme markerer tekstens sjanger, men har liten betydning for leserens opplevelse av handlingen."
           ],
           "explanation": "Rytme er et funksjonelt valg.",
           "topic": 4,
@@ -354,9 +354,9 @@ const courseTests = {
           "prompt": "Når er referat nyttig?",
           "correct": "Når et lengre tidsrom kan sammenfattes uten å miste nødvendig mening.",
           "distractors": [
-            "Når alle hendelser må gjengis ordrett.",
-            "Når dialog ikke er tillatt.",
-            "Bare ved dokumentarisk prosa."
+            "Når hvert øyeblikk i et avgjørende møte må oppleves i sanntid.",
+            "Når en replikkveksling bærer historiens viktigste konflikt og ordvalget i hver replikk er avgjørende.",
+            "Når leserens kunnskap om scenens sanseinntrykk er nødvendig for å forstå vendepunktet."
           ],
           "explanation": "Referat komprimerer tid.",
           "topic": 2,
@@ -726,9 +726,9 @@ const courseTests = {
           "prompt": "Hva bør revisjon undersøke først?",
           "correct": "Om komposisjon, perspektiv og innhold fungerer.",
           "distractors": [
-            "Bare komma.",
-            "Bare ordantall.",
-            "Bare tittelens lengde."
+            "Om tittel og innledning gir størst mulig språklig effekt uavhengig av resten av teksten.",
+            "Om setningslengde og tegnsetting følger den valgte stilnormen før tekstens struktur vurderes.",
+            "Om ordforrådet kan varieres uten å undersøke hva leseren trenger å forstå."
           ],
           "explanation": "Strukturelle problemer bør vurderes før finpuss.",
           "topic": 5,
@@ -1248,9 +1248,9 @@ const courseTests = {
           "prompt": "En avsender bruker egen erfaring som belegg for en nasjonal påstand. Hva er problemet?",
           "correct": "Erfaringen kan styrke ethos, men dokumenterer ikke hele befolkningen.",
           "distractors": [
-            "Personlig erfaring kan aldri omtales.",
-            "Ethos innebærer alltid statistikk.",
-            "Nasjonale påstander trenger bare en tydelig forteller."
+            "Erfaringen kan generaliseres nasjonalt dersom fortelleren har lang yrkeserfaring.",
+            "Erfaringen gir direkte belegg for nasjonale forhold hvis den presenteres som et typisk eksempel.",
+            "Erfaringens representativitet kan erstattes av en sterk følelsesmessig appell."
           ],
           "explanation": "Troverdighet og representativitet er forskjellige."
         },
@@ -1487,9 +1487,9 @@ const courseTests = {
           "prompt": "Alle lokaler over kapasiteten må stenges. Dette lokalet er over kapasiteten. Hva følger hvis premissene holder?",
           "correct": "Lokalet må stenges.",
           "distractors": [
-            "Alle lokaler må stenges.",
-            "Lokalet har alltid vært stengt.",
-            "Kapasiteten er ukjent."
+            "Lokalet må undersøkes før det kan avgjøres om stengeregelen gjelder.",
+            "Alle lokaler som har vært i bruk samtidig med dette lokalet, må stenges.",
+            "Lokalet må reduseres til halv kapasitet i stedet for å stenges."
           ],
           "explanation": "Dette er en deduktiv slutning fra de gitte premissene."
         },
@@ -1895,9 +1895,9 @@ const courseTests = {
           "prompt": "Et muntlig innlegg er vanskelig å følge fordi det inneholder mange nye tall. Hva kan forbedres?",
           "correct": "Prioriter hovedtall, forklar sammenligningen og bruk tydelige pauser.",
           "distractors": [
-            "Les opp alle tall enda raskere.",
-            "Fjern alle tall, også nødvendige belegg.",
-            "Gjenta alle tall i tilfeldig rekkefølge."
+            "Vis samtlige tall på én plansje og les dem opp i den samme rekkefølgen.",
+            "Presenter hvert tall med måleenhet, men uten å forklare hvilke tall som er viktigst for slutningen.",
+            "Bruk en jevn fremføringsrytme gjennom alle tallene og spar sammenligningen til avslutningen."
           ],
           "explanation": "Fremføring må støtte forståelsen av belegget."
         },
@@ -2227,9 +2227,9 @@ const courseTests = {
           "prompt": "En sak har to kilder med direkte kunnskap og én med bare en antakelse. Hva betyr kildebredde?",
           "correct": "Bruk relevante perspektiver og avgrens hva hver kilde faktisk vet.",
           "distractors": [
-            "Gi alle utsagn samme dokumentasjonsverdi.",
-            "Bruk bare den mest selvsikre kilden.",
-            "Tell alle tre som like uavhengige observasjoner."
+            "Velg én kilde fra hvert perspektiv og gi påstandene tilsvarende vekt i teksten.",
+            "Bruk de direkte kildene som belegg og la den tredje kilden bekrefte deres felles tolkning.",
+            "Prioriter de to kildene med direkte kunnskap og utelat den tredje også dersom antakelsen gir et relevant kontrollspørsmål."
           ],
           "explanation": "Kildebredde er ikke mekanisk lik vekt."
         },
@@ -2390,9 +2390,9 @@ const courseTests = {
           "prompt": "Hva skiller reportasjeobservasjon fra rekonstruksjon?",
           "correct": "Egen observasjon er sett av journalisten; rekonstruksjon må dokumenteres og merkes.",
           "distractors": [
-            "Begge kan alltid oppdiktes.",
-            "Rekonstruksjon er alltid førstehåndskunnskap.",
-            "Forskjellen gjelder bare bilder."
+            "Egen observasjon gjelder dagens situasjon, mens rekonstruksjon alltid gjelder en historisk hendelse.",
+            "En rekonstruksjon kan behandles som egen observasjon dersom journalisten selv har arrangert den.",
+            "En rekonstruksjon trenger bare merking når den endelige fremstillingen inneholder bilder."
           ],
           "explanation": "Leseren må kunne skille dokumentasjonsformene.",
           "topic": 2,
@@ -2760,9 +2760,9 @@ const courseTests = {
           "prompt": "Når er samtidig imøtegåelse særlig relevant?",
           "correct": "Ved sterke beskyldninger av faktisk art.",
           "distractors": [
-            "Bare ved ros.",
-            "Bare ved sport.",
-            "Aldri før publisering."
+            "Ved ethvert kritisk verdivalg, uavhengig av om noen tilskrives konkrete faktiske handlinger.",
+            "Når en berørt person selv har bedt om å bli intervjuet, uavhengig av innholdet.",
+            "Først når en belastende faktisk påstand er publisert og den omtalte vil korrigere den."
           ],
           "explanation": "Berørte må få reell anledning til å svare etter presseetiske regler.",
           "topic": 3,
@@ -3078,9 +3078,9 @@ const courseTests = {
           "prompt": "Hva kan et historisk fasadefoto normalt dokumentere direkte?",
           "correct": "Bygningens synlige utseende på opptakstidspunktet.",
           "distractors": [
-            "Byggherrens indre motiv.",
-            "Alle byggekostnader.",
-            "Alle tidligere ombygginger."
+            "Hvilke deler av fasaden som skriver seg fra den opprinnelige byggefasen, uten ytterligere kilder.",
+            "Hvilken virksomhet som faktisk brukte alle rommene på opptakstidspunktet.",
+            "Hvilke av fasadens trekk som ble endret i den neste ombyggingen."
           ],
           "explanation": "Kildens belegg må avgrenses til det den viser.",
           "topic": 2,
@@ -3448,9 +3448,9 @@ const courseTests = {
           "prompt": "Hva skiller restaurert utseende fra opprinnelig tilstand?",
           "correct": "Restaureringen kan ha endret eller gjenskapt bygningsdeler.",
           "distractors": [
-            "De er alltid identiske.",
-            "Restaurering fjerner alltid all historie.",
-            "Fotografier er aldri relevante."
+            "Restaurert utseende viser i utgangspunktet den siste dokumenterte fasen før restaureringen.",
+            "Når restaureringen bygger på en opprinnelig tegning, kan dagens synlige tilstand brukes som direkte belegg for at alle tegningsdetaljer faktisk ble realisert opprinnelig.",
+            "En stilhistorisk samsvarende rekonstruksjon gjør det overflødig å datere de enkelte bygningsdelene."
           ],
           "explanation": "Dater synlige deler og senere inngrep separat.",
           "topic": 3,
@@ -3832,9 +3832,9 @@ const courseTests = {
           "prompt": "Hva må kontrolleres når en stedstekst revideres?",
           "correct": "At historiske fakta, kildegrunnlag og tilknyttede quizopplysninger samsvarer.",
           "distractors": [
-            "Bare ordantall.",
-            "Bare kartets farge.",
-            "Bare den nye tittelen."
+            "At ny leserprosa er mer presis, mens eldre quizfasiter kan beholdes uavhengig av endrede faktapåstander.",
+            "At kildelisten bevares i uendret form, også dersom ny research erstatter grunnlaget for en påstand.",
+            "At alle endringer gis nye ID-er, også når opplysningens identitet og betydning er uendret."
           ],
           "explanation": "Revisjon må bevare faglig sammenheng.",
           "topic": 5,
@@ -4108,9 +4108,9 @@ const courseTests = {
           "prompt": "Hva skiller visuell kommentar fra dokumentasjon?",
           "correct": "Kommentaren uttrykker en idé eller vurdering; dokumentasjon viser en faktisk situasjon.",
           "distractors": [
-            "Alle tegninger er fotografier.",
-            "Kommentarer trenger aldri merking.",
-            "Dokumentasjon er alltid satire."
+            "Kommentaren skiller seg fra dokumentasjon ved at den bruker stilisering i stedet for et realistisk formspråk.",
+            "Dokumentasjon er en nøytral vurdering, mens kommentar er en vurdering der kunstneren uttrykker følelser.",
+            "Et naturtro bilde har dokumentarisk status uavhengig av om situasjonen er observert eller konstruert."
           ],
           "explanation": "Status og sjanger må være tydelige.",
           "topic": 1,
@@ -4593,9 +4593,9 @@ const courseTests = {
           "prompt": "To stilutkast uttrykker samme budskap; ett er realistisk, ett stilisert. Hva bør sammenlignes?",
           "correct": "Hvilke trekk som gjør ideen klarere og uttrykket mer egnet.",
           "distractors": [
-            "Bare hvilket utkast som har flest detaljer.",
-            "Bare hvor lenge det tok å tegne dem.",
-            "Bare hvilken stil som vanligvis får flest likerklikk."
+            "Hvilket uttrykk som viser størst detaljmengde og teknisk vanskelighetsgrad.",
+            "Hvilket uttrykk som ligger nærmest den opprinnelige skissen, uavhengig av budskapets lesbarhet.",
+            "Hvilket uttrykk som best samsvarer med en generell stilpreferanse hos tegneren."
           ],
           "explanation": "Stilverkstedet vurderer virkning, ikke en mekanisk rangering."
         },
@@ -4888,9 +4888,9 @@ const courseTests = {
           "prompt": "Hva bør bildekritikk undersøke?",
           "correct": "Om motiv, komposisjon og virkemidler formidler den tilsiktede ideen.",
           "distractors": [
-            "Bare om bildet er pent.",
-            "Bare om det er stort.",
-            "Bare om det har mange detaljer."
+            "Om det estetiske uttrykket er konsistent med tegnerens øvrige arbeider, uavhengig av den aktuelle saken.",
+            "Om bildet følger tekniske normer for oppløsning og fargebruk, uten å vurdere hva motivet påstår.",
+            "Om betrakteren legger merke til motivet, uten å undersøke hvilken handling eller sammenheng som blir forstått."
           ],
           "explanation": "Kritikk skal undersøke funksjon og redelighet.",
           "topic": 4,
