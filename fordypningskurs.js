@@ -263,6 +263,21 @@ const deepTracks = [
       "A102",
       "A103"
     ]
+  },
+  {
+    "id": "spesialist-lyrikk",
+    "title": "Lyrikk og poetisk skrivekunst",
+    "goal": "Utvikle en original diktsamling gjennom verslære, rytme, klang, billedspråk, komposisjon og sporbar revisjon.",
+    "kind": "spesialist",
+    "studies": [
+      "A104",
+      "A105",
+      "A106",
+      "A107",
+      "A108",
+      "A109",
+      "A110"
+    ]
   }
 ];
 const deepStudies = {
@@ -8292,6 +8307,843 @@ const deepStudies = {
             "Et nytt kurs med andre faglige læringsmål."
           ],
           "explanation": "Prøveresultat alene erstatter ikke oppdatert praktisk arbeid."
+        }
+      ]
+    }
+  },
+  "A104": {
+    "id": "A104",
+    "method": "Verslinjens motprøve",
+    "exercise": "Skriv ett dikt på 12–20 verslinjer. Lag en alternativ linjedeling med samme ordlyd, marker minst tre brudd og begrunn hvilken form du velger.",
+    "criteria": [
+      "Skill verslinje fra setning og strofe",
+      "Prøv semantisk og rytmisk virkning av linjebrudd",
+      "Begrunn formvalg gjennom konkret sammenligning"
+    ],
+    "source": "spesialist/spesialist-lyrikk.md",
+    "model": "spesialist/spesialist-lyrikk-verksted.md",
+    "test": {
+      "id": "fordypning-A104",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A104-1",
+          "prompt": "I «Jeg bar den tomme / kassen hjem» hva undersøker linjebruddet først?",
+          "correct": "At «tomme» får en foreløpig sluttposisjon før substantivet kommer.",
+          "distractors": [
+            "At kassen nødvendigvis er et symbol.",
+            "At en ny strofe oppstår etter «tomme».",
+            "At verbet skifter tempus."
+          ],
+          "explanation": "Bruddet forskyver syntaktisk fullføring."
+        },
+        {
+          "id": "fordypning-A104-2",
+          "prompt": "En student leser alle linjeslutt med like lange pauser. Hva bør prøves?",
+          "correct": "Les også syntaktisk sammenheng og sammenlign med markert linjeslutt.",
+          "distractors": [
+            "Fjern alle brudd før lesning.",
+            "Gjør alle linjer grammatisk fullstendige.",
+            "Tell bare stavelser."
+          ],
+          "explanation": "Linjebruddet gir ikke en obligatorisk pustelengde."
+        },
+        {
+          "id": "fordypning-A104-3",
+          "prompt": "Hva skiller et enjambement fra et sluttstopp?",
+          "correct": "Syntaktisk eller meningsmessig fortsettelse over linjegrensen.",
+          "distractors": [
+            "Om linjen inneholder rim.",
+            "Om linjen har flere enn åtte stavelser.",
+            "Om det finnes et pronomen."
+          ],
+          "explanation": "Enjambement gjelder forholdet mellom verslinje og syntaks."
+        },
+        {
+          "id": "fordypning-A104-4",
+          "prompt": "Et dikt skifter fra kjøkken til havn. Hvilket grep kan tydeliggjøre overgangen uten forklaring?",
+          "correct": "Prøv en strofegrense der rommet skifter.",
+          "distractors": [
+            "Behold samme strofe og øk alle linjer likt.",
+            "La alle substantiv rime.",
+            "Sett tankestrek etter hvert ord."
+          ],
+          "explanation": "Strofedeling kan artikulere et kompositorisk skifte."
+        },
+        {
+          "id": "fordypning-A104-5",
+          "prompt": "En ombrytning endrer både ord og linjer. Hvordan isoleres linjebruddets virkning?",
+          "correct": "Lag en variant med identisk ordlyd.",
+          "distractors": [
+            "Velg korteste versjon.",
+            "Gjør alle nye ord konkrete.",
+            "Les bare den nye versjonen høyt."
+          ],
+          "explanation": "Kontrollert sammenligning avgrenser variabelen."
+        },
+        {
+          "id": "fordypning-A104-6",
+          "prompt": "Hva er fri versform i denne undervisningen?",
+          "correct": "Vers uten krav om gjennomgående fast metrisk skjema, men med mulige formmønstre.",
+          "distractors": [
+            "Prosa som alltid mangler rytme.",
+            "Vers som aldri har rim.",
+            "Vers der alle linjer må ha ulik lengde."
+          ],
+          "explanation": "Frie vers kan være sterkt formet."
+        },
+        {
+          "id": "fordypning-A104-7",
+          "prompt": "Et dikt lar hver linje slutte på et preposisjonsord. Hva er en relevant motprøve?",
+          "correct": "Flytt enkelte brudd og sammenlign spenning, lesbarhet og mønster.",
+          "distractors": [
+            "Gjør alle preposisjoner om til substantiv.",
+            "Behold bruddene fordi enjambement alltid øker kvaliteten.",
+            "Fjern tegnsetting for å bevare formen."
+          ],
+          "explanation": "Formgrep må prøves i sin sammenheng."
+        },
+        {
+          "id": "fordypning-A104-8",
+          "prompt": "En lang setning fordeles over fire verslinjer. Hvilket utsagn er holdbart?",
+          "correct": "Én syntaktisk enhet kan omfatte flere verslinjer.",
+          "distractors": [
+            "Fire verslinjer betyr fire setninger.",
+            "Hver linje må utgjøre en strofe.",
+            "Setningen blir automatisk prosa."
+          ],
+          "explanation": "Vers og syntaks er ulike organiseringsnivåer."
+        }
+      ]
+    }
+  },
+  "A105": {
+    "id": "A105",
+    "method": "Rytmisk variasjonsprøve",
+    "exercise": "Skriv to strofer med hørbart gjentakende trykkmønster og én fri versvariant. Marker trykktopper, les høyt og begrunn minst tre avvik.",
+    "criteria": [
+      "Skill metrum fra faktisk rytme",
+      "Prøv trykk, tempo, pauser og variasjon",
+      "Knytt avvik til diktets betydning"
+    ],
+    "source": "spesialist/spesialist-lyrikk.md",
+    "model": "spesialist/spesialist-lyrikk-verksted.md",
+    "test": {
+      "id": "fordypning-A105",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A105-1",
+          "prompt": "Hva er forholdet mellom metrum og rytme?",
+          "correct": "Metrum er et abstrakt mønster; rytmen er den konkrete språklige bevegelsen.",
+          "distractors": [
+            "Metrum er all faktisk framføring, rytme bare antall stavelser.",
+            "De er identiske hvis diktet rimer.",
+            "Rytme finnes bare i frie vers."
+          ],
+          "explanation": "En realisering kan variere fra mønsteret."
+        },
+        {
+          "id": "fordypning-A105-2",
+          "prompt": "En planlagt jambisk linje krever unaturlig ordtrykk. Hva er første motprøve?",
+          "correct": "Les naturlig og vurder om ordvalg eller metrum bør justeres.",
+          "distractors": [
+            "Beton alle svake stavelser hardere.",
+            "Endre bare tegnsettingen.",
+            "Erstatt alle ord med enstavelsesord."
+          ],
+          "explanation": "Metrum bør prøves mot språkets faktiske trykk."
+        },
+        {
+          "id": "fordypning-A105-3",
+          "prompt": "Hvilket skjema beskriver en troké?",
+          "correct": "Sterk–svak.",
+          "distractors": [
+            "Svak–sterk.",
+            "Svak–svak–sterk.",
+            "Sterk–svak–svak."
+          ],
+          "explanation": "Trokeen har sterk første posisjon."
+        },
+        {
+          "id": "fordypning-A105-4",
+          "prompt": "Hvilket skjema beskriver en anapest?",
+          "correct": "Svak–svak–sterk.",
+          "distractors": [
+            "Sterk–svak.",
+            "Svak–sterk.",
+            "Sterk–svak–svak."
+          ],
+          "explanation": "Anapesten har to svake før en sterk."
+        },
+        {
+          "id": "fordypning-A105-5",
+          "prompt": "Et regelmessig dikt får en brå kort linje ved en ulykke. Hva bør analysen sammenligne?",
+          "correct": "Den korte linjens funksjon mot forventningen tidligere linjer etablerte.",
+          "distractors": [
+            "Antall rimpar alene.",
+            "Forfatterens biografi alene.",
+            "Bare hvor raskt alle linjene kan leses."
+          ],
+          "explanation": "Avvik får virkning i forhold til et etablert mønster."
+        },
+        {
+          "id": "fordypning-A105-6",
+          "prompt": "To linjer har like mange stavelser. Hva kan likevel gi ulik rytme?",
+          "correct": "Trykkfordeling, ordgrenser, pauser og tempo.",
+          "distractors": [
+            "Kun skrifttype.",
+            "Kun strofenummer.",
+            "Kun tittelens lengde."
+          ],
+          "explanation": "Stavelsestall alene beskriver ikke rytmen."
+        },
+        {
+          "id": "fordypning-A105-7",
+          "prompt": "Hva er en daktyl i den brukte trykkmodellen?",
+          "correct": "Sterk–svak–svak.",
+          "distractors": [
+            "Svak–svak–sterk.",
+            "Svak–sterk.",
+            "Sterk–sterk–svak."
+          ],
+          "explanation": "Daktylen begynner med sterk posisjon."
+        },
+        {
+          "id": "fordypning-A105-8",
+          "prompt": "En student vil undersøke om gjentatt syntaks bærer rytmen. Hvilket forsøk passer?",
+          "correct": "Les en variant der syntaksen endres, men situasjonen bevares.",
+          "distractors": [
+            "Bytt samtidig tema og stemme.",
+            "Tell antall strofer uten lesning.",
+            "Legg inn enderim i alle linjer og konkluder."
+          ],
+          "explanation": "Et avgrenset alternativ gjør rytmefunksjonen lettere å sammenligne."
+        }
+      ]
+    }
+  },
+  "A106": {
+    "id": "A106",
+    "method": "Klangens funksjonsprøve",
+    "exercise": "Skriv et dikt med to bevisste lydmønstre. Lag en mindre lydtett variant og forklar hvilke betydninger og rytmer som påvirkes.",
+    "criteria": [
+      "Skill rim, allitterasjon, assonans og konsonans",
+      "Prøv lydbaserte virkemidler i naturlig språk",
+      "Unngå at klangkrav tvinger fram uvedkommende innhold"
+    ],
+    "source": "spesialist/spesialist-lyrikk.md",
+    "model": "spesialist/spesialist-lyrikk-verksted.md",
+    "test": {
+      "id": "fordypning-A106",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A106-1",
+          "prompt": "Hvilket grep kjennetegner «sanden siger»?",
+          "correct": "Allitterasjon med gjentatt begynnelseslyd.",
+          "distractors": [
+            "Omsluttende enderim.",
+            "Metrisk jamb uansett framføring.",
+            "Sammenfallende strofegrense."
+          ],
+          "explanation": "De betonte ordene begynner med samme lyd."
+        },
+        {
+          "id": "fordypning-A106-2",
+          "prompt": "Hvilken lydlikhet er sentral i assonans?",
+          "correct": "Gjentatt vokallyd.",
+          "distractors": [
+            "Samme antall bokstaver.",
+            "Gjentatt tegnsetting.",
+            "Identisk verslengde."
+          ],
+          "explanation": "Assonans gjelder vokaler."
+        },
+        {
+          "id": "fordypning-A106-3",
+          "prompt": "Hva betyr rimskjemaet ABAB?",
+          "correct": "Første og tredje linje rimer; andre og fjerde rimer.",
+          "distractors": [
+            "Alle fire linjer rimer på hverandre.",
+            "Bare de to første linjene rimer.",
+            "Første og fjerde linje danner par."
+          ],
+          "explanation": "ABAB er kryssrim."
+        },
+        {
+          "id": "fordypning-A106-4",
+          "prompt": "Et enderim passer lydlig, men innfører et irrelevant objekt. Hva bør prøves?",
+          "correct": "Bytt rimord eller rimskjema og behold semantisk presisjon.",
+          "distractors": [
+            "Behold objektet fordi fullrim alltid må prioriteres.",
+            "Fjern hele diktets motiv.",
+            "Bytt skrifttype på rimordet."
+          ],
+          "explanation": "Rim har funksjon, men kan svekke motivet hvis det styrer innholdet vilkårlig."
+        },
+        {
+          "id": "fordypning-A106-5",
+          "prompt": "To ord har lik stavemåte i slutten, men ulik uttale. Hva avgjør om de rimer?",
+          "correct": "Den relevante lydlikheten i faktisk uttale.",
+          "distractors": [
+            "Bokstavenes form på siden.",
+            "Hvor vanlige ordene er.",
+            "Om de står i samme strofe."
+          ],
+          "explanation": "Rim er et lydfenomen."
+        },
+        {
+          "id": "fordypning-A106-6",
+          "prompt": "En dikter gjentar k-lyder. Hvilken analyse er mest holdbar?",
+          "correct": "Beskriv lydmønsteret og prøv det mot situasjon, rytme og ordvalg.",
+          "distractors": [
+            "Konkluder med at k alltid uttrykker sinne.",
+            "Klassifiser allitterasjon som en type metafor.",
+            "Tell k-bokstaver og vurder ikke uttalen."
+          ],
+          "explanation": "Lydvirkning er kontekstavhengig."
+        },
+        {
+          "id": "fordypning-A106-7",
+          "prompt": "Hvilket skjema betegner omsluttende rim?",
+          "correct": "ABBA.",
+          "distractors": [
+            "ABAB.",
+            "AABB.",
+            "ABCD."
+          ],
+          "explanation": "Det ytre rimparet omslutter det indre."
+        },
+        {
+          "id": "fordypning-A106-8",
+          "prompt": "To verslinjer har gjentatte konsonantlyder inne i ordene. Hvilket begrep er relevant?",
+          "correct": "Konsonans.",
+          "distractors": [
+            "Assonans alene.",
+            "Enjambement alene.",
+            "Strofedeling."
+          ],
+          "explanation": "Konsonans betegner gjentakelse av konsonantlyd."
+        }
+      ]
+    }
+  },
+  "A107": {
+    "id": "A107",
+    "method": "Bildets presisjonsprøve",
+    "exercise": "Skriv et dikt med ett gjennomgående motiv og minst to billedgrep. Lag en variant uten det mest opplagte bildet og analyser forskjellen.",
+    "criteria": [
+      "Skill metafor, sammenligning og metonymi",
+      "Bygg en lesbar forbindelse mellom bilde og motiv",
+      "Prøv flertydighet mot konkrete tekstlige holdepunkter"
+    ],
+    "source": "spesialist/spesialist-lyrikk.md",
+    "model": "spesialist/spesialist-lyrikk-verksted.md",
+    "test": {
+      "id": "fordypning-A107",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A107-1",
+          "prompt": "I «hele salen klappet» hvilken figur er mest presis når salen står for publikum?",
+          "correct": "Metonymi.",
+          "distractors": [
+            "Enjambement.",
+            "Enderim.",
+            "Metrum."
+          ],
+          "explanation": "Uttrykket bygger på nærhet mellom rom og mennesker."
+        },
+        {
+          "id": "fordypning-A107-2",
+          "prompt": "Hva skiller «byen er en ovn» fra «byen er som en ovn»?",
+          "correct": "Den første er en metafor, den andre en eksplisitt sammenligning.",
+          "distractors": [
+            "Den første er bokstavelig, den andre alltid symbolsk.",
+            "Den første er rim, den andre rytme.",
+            "De kan ikke undersøkes med samme billedfelt."
+          ],
+          "explanation": "Forbindelsen markeres ulikt."
+        },
+        {
+          "id": "fordypning-A107-3",
+          "prompt": "En poet skriver «trappa glemte føttene våre». Hvilket grep er tydelig?",
+          "correct": "Personifikasjon.",
+          "distractors": [
+            "Parrim.",
+            "Metonymi alene.",
+            "Anapest."
+          ],
+          "explanation": "Trappa får en menneskelig egenskap."
+        },
+        {
+          "id": "fordypning-A107-4",
+          "prompt": "Et dikt gjentar en ubrukt kopp. Hva gjør en symboltolkning faglig holdbar?",
+          "correct": "Knytt tolkningen til koppens plassering, endring og tekstlige sammenhenger.",
+          "distractors": [
+            "Vis at kopper alltid betyr ensomhet.",
+            "Bruk bare poetens oppgitte alder.",
+            "Tell forekomstene uten å lese omgivelsene."
+          ],
+          "explanation": "Symbolfunksjon trenger tekstbelegg."
+        },
+        {
+          "id": "fordypning-A107-5",
+          "prompt": "En metafor om et frø går over til et bilde av en maskin uten tydelig forbindelse. Hva bør undersøkes?",
+          "correct": "Om skiftet skaper en meningsfull kontrast eller forstyrrer motivets utvikling.",
+          "distractors": [
+            "Om alle dikt må bruke ett eneste billedfelt.",
+            "Om maskinordet rimer.",
+            "Om frøet nevnes minst tre ganger."
+          ],
+          "explanation": "Billedskifte kan virke, men må prøves i sammenheng."
+        },
+        {
+          "id": "fordypning-A107-6",
+          "prompt": "Hva er forskjellen mellom motiv og tema i denne modellen?",
+          "correct": "Motiv er et konkret eller gjenkjennelig tekstelement; tema er et overordnet meningsspørsmål.",
+          "distractors": [
+            "Motiv er alltid rim, tema alltid tittel.",
+            "Motiv er bare forfatterens biografi.",
+            "Tema er antall gjentakelser."
+          ],
+          "explanation": "De opererer på ulike abstraksjonsnivåer."
+        },
+        {
+          "id": "fordypning-A107-7",
+          "prompt": "En konkret detalj viser tap uten ordet «sorg». Hva er en relevant revisjon?",
+          "correct": "Prøv om detaljen kan stå uten en forklarende abstrakt setning.",
+          "distractors": [
+            "Legg alltid til en følelsesforklaring.",
+            "Erstatt detaljen med et tilfeldig symbol.",
+            "Fjern detaljen fordi den ikke er metaforisk."
+          ],
+          "explanation": "Sansning kan bære betydning uten forklaring."
+        },
+        {
+          "id": "fordypning-A107-8",
+          "prompt": "To lesninger av et bilde er forskjellige, men begge støttes av teksten. Hva følger?",
+          "correct": "Flertydigheten kan være holdbar; vurder styrken i hver begrunnelse.",
+          "distractors": [
+            "Bare den første lesningen er riktig.",
+            "Begge må avvises fordi bildet er tvetydig.",
+            "Den mest omfattende lesningen vinner automatisk."
+          ],
+          "explanation": "Litterær tolkning er ikke nødvendigvis entydig."
+        }
+      ]
+    }
+  },
+  "A108": {
+    "id": "A108",
+    "method": "Komposisjonens vendepunkt",
+    "exercise": "Skriv to dikt på 12–24 linjer med samme motiv, men ulike komposisjoner og lyriske stemmer. Prøv omplassering av strofer og begrunn avslutningen.",
+    "criteria": [
+      "Skill lyrisk jeg fra den empiriske forfatteren",
+      "Prøv motivutvikling, gjentakelse og kompositorisk vending",
+      "Vurder avslutningen mot diktets etablerte form"
+    ],
+    "source": "spesialist/spesialist-lyrikk.md",
+    "model": "spesialist/spesialist-lyrikk-verksted.md",
+    "test": {
+      "id": "fordypning-A108",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A108-1",
+          "prompt": "Et dikt sier «jeg mistet huset». Hva er det faglig tryggeste utsagnet?",
+          "correct": "Diktets stemme forteller om tap; forfatterens biografi krever separat belegg.",
+          "distractors": [
+            "Forfatteren har nødvendigvis mistet et hus.",
+            "Diktet kan ikke være fiktivt.",
+            "Jeget må være en upålitelig forteller."
+          ],
+          "explanation": "Lyrisk jeg og empirisk forfatter er forskjellige nivåer."
+        },
+        {
+          "id": "fordypning-A108-2",
+          "prompt": "I et dikt står «Du, gamle bru, husk oss». Hvilket grep er tydelig?",
+          "correct": "Apostrofe til brua.",
+          "distractors": [
+            "Kryssrim.",
+            "Enjambement alene.",
+            "En daktyl alene."
+          ],
+          "explanation": "Stemmen henvender seg direkte til et objekt."
+        },
+        {
+          "id": "fordypning-A108-3",
+          "prompt": "En gjentatt linje betyr noe annet i avslutningen. Hva bør analysen beskrive?",
+          "correct": "Hvordan den nye sammenhengen forskyver tidligere forventninger.",
+          "distractors": [
+            "Bare antallet gjentakelser.",
+            "Om gjentakelsen er grammatisk identisk.",
+            "Forfatterens antatte livshendelse."
+          ],
+          "explanation": "Refreng kan endre funksjon gjennom kontekst."
+        },
+        {
+          "id": "fordypning-A108-4",
+          "prompt": "Hva beskriver volta i sonettradisjonen?",
+          "correct": "En tankemessig eller kompositorisk vending.",
+          "distractors": [
+            "Et obligatorisk enderim i alle dikt.",
+            "En bestemt vokallyd.",
+            "En enkelt stavelses trykk."
+          ],
+          "explanation": "Vendingen forskyver diktets retning."
+        },
+        {
+          "id": "fordypning-A108-5",
+          "prompt": "Hvilket trekk kjennetegner den tradisjonelle sonetten?",
+          "correct": "Fjorten verslinjer, med varierende historiske formmønstre.",
+          "distractors": [
+            "Alltid fire strofer på fire linjer.",
+            "Ingen rim under noen omstendigheter.",
+            "Obligatorisk identisk siste og første linje."
+          ],
+          "explanation": "Sonetttradisjonen har fjorten linjer, men flere former."
+        },
+        {
+          "id": "fordypning-A108-6",
+          "prompt": "En avsluttende strofe oppsummerer alt de tidligere bildene allerede viser. Hva kan prøves?",
+          "correct": "Fjern oppsummeringen og vurder om motivene selv danner en avslutning.",
+          "distractors": [
+            "Legg til en forklaring av hvert bilde.",
+            "Stryk de tidligere motivene før du sammenligner.",
+            "Gjør oppsummeringen til tittel uten motprøve."
+          ],
+          "explanation": "En avslutning må vurderes etter funksjon, ikke forklaringsgrad."
+        },
+        {
+          "id": "fordypning-A108-7",
+          "prompt": "Et dikt åpner med resultatet av en hendelse og flytter årsaken sist. Hvilket kompositorisk spørsmål er relevant?",
+          "correct": "Hvilke forventninger og nytolkninger rekkefølgen etablerer.",
+          "distractors": [
+            "Om alle dikt må følge kronologi.",
+            "Om den siste strofen nødvendigvis er lengre.",
+            "Om stemmen alltid er i første person."
+          ],
+          "explanation": "Rekkefølgen styrer informasjons- og betydningsutvikling."
+        },
+        {
+          "id": "fordypning-A108-8",
+          "prompt": "En du-form virker intim i ett dikt og anklagende i et annet. Hva bør sammenlignes?",
+          "correct": "Henvendelsens ordvalg, situasjon, rytme og relasjon.",
+          "distractors": [
+            "Bare pronomenets stavemåte.",
+            "Bare antall linjer.",
+            "Forfatterens antatte personlighet."
+          ],
+          "explanation": "Stemme og adresse får virkning gjennom tekstlig sammenheng."
+        }
+      ]
+    }
+  },
+  "A109": {
+    "id": "A109",
+    "method": "Samlingens sekvensprøve",
+    "exercise": "Sett sammen fire egne dikt. Lag to rekkefølger, revider minst fem konkrete linjer, og dokumenter én bevart uregelmessighet og én motprøve.",
+    "criteria": [
+      "Vurder dikt både som enkeltverk og som del av en sekvens",
+      "Dokumenter strukturelle og språklige revisjoner",
+      "Skill egenlesning, prøvd alternativ og faktisk leserrespons"
+    ],
+    "source": "spesialist/spesialist-lyrikk.md",
+    "model": "spesialist/spesialist-lyrikk-verksted.md",
+    "test": {
+      "id": "fordypning-A109",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A109-1",
+          "prompt": "To dikt i en samling bruker samme nøkkelmotiv. Hva bør undersøkes før ett strykes?",
+          "correct": "Om motivet endrer funksjon mellom diktene og bidrar til sekvensen.",
+          "distractors": [
+            "Om ordet finnes i tittelen på begge.",
+            "Om alle gjentatte motiver alltid er feil.",
+            "Om det andre diktet er kortere."
+          ],
+          "explanation": "Gjentakelse kan skape utvikling i en samling."
+        },
+        {
+          "id": "fordypning-A109-2",
+          "prompt": "En dikter bytter om første og siste dikt. Hva bør revisjonsloggen beskrive?",
+          "correct": "Endret åpning, forventning og etterklang i samlingen.",
+          "distractors": [
+            "Bare nytt sidetall.",
+            "At begge ordener er like fordi tekstene er uendret.",
+            "Kun endrede titler."
+          ],
+          "explanation": "Rekkefølge er en egen kompositorisk variabel."
+        },
+        {
+          "id": "fordypning-A109-3",
+          "prompt": "En ujevn rytme virker nødvendig i en ellers regelmessig strofe. Hva bør gjøres?",
+          "correct": "Prøv både utjevning og bevart avvik, og begrunn valget.",
+          "distractors": [
+            "Utjevn alltid rytmen.",
+            "Bevar alle avvik uten å lese dem.",
+            "Fjern strofen hvis den har avvik."
+          ],
+          "explanation": "Motprøven undersøker faktisk funksjon."
+        },
+        {
+          "id": "fordypning-A109-4",
+          "prompt": "En student har lest eget dikt høyt, men ingen annen har lest det. Hvordan registreres dette?",
+          "correct": "Som egen høytlesning; ekstern respons er ikke innhentet.",
+          "distractors": [
+            "Som ekstern leserprøve.",
+            "Som dokumentert publikumsreaksjon.",
+            "Som uavhengig litterær godkjenning."
+          ],
+          "explanation": "Arbeidslogg må skille faktisk metode fra antakelse."
+        },
+        {
+          "id": "fordypning-A109-5",
+          "prompt": "Hva er en god revisjonsloggpost?",
+          "correct": "Før- og etterlinje med begrunnelse og beskrivelse av konsekvens.",
+          "distractors": [
+            "Bare dato og antall endringer.",
+            "Et påstått kvalitetsløft uten tekstbelegg.",
+            "En liste over alle synonymer uten valg."
+          ],
+          "explanation": "Revisjon skal være sporbar."
+        },
+        {
+          "id": "fordypning-A109-6",
+          "prompt": "Samlingens siste dikt forklarer alle tidligere motiver. Hva bør sammenlignes?",
+          "correct": "En alternativ avslutning som lar motivene virke uten full forklaring.",
+          "distractors": [
+            "Bare rim i det siste diktet.",
+            "Antall dikt før og etter uten lesning.",
+            "En lengre forklaring av alle motiver."
+          ],
+          "explanation": "En avslutning kan skape etterklang uten fasit."
+        },
+        {
+          "id": "fordypning-A109-7",
+          "prompt": "En leser mener et dikt er uklart, men kan ikke angi hvor. Hva er et nyttig neste grep?",
+          "correct": "Be om konkret tekststed og prøv en avgrenset variant.",
+          "distractors": [
+            "Følg enhver generell respons uansett konsekvens.",
+            "Avvis responsen fordi den ikke er en fagdom.",
+            "Slett alle metaforer umiddelbart."
+          ],
+          "explanation": "Respons bør omsettes til etterprøvbare tekstspørsmål."
+        },
+        {
+          "id": "fordypning-A109-8",
+          "prompt": "En ny linje er mer musikalsk, men gjør den fysiske handlingen utydelig. Hva er faglig relevant?",
+          "correct": "Vurder avveiningen mellom klang og betydningspresisjon i sammenheng.",
+          "distractors": [
+            "Velg automatisk den mest musikalske.",
+            "Velg automatisk den korteste.",
+            "Behandle klang og mening som uavhengige."
+          ],
+          "explanation": "Lyriske valg kan virke på flere nivåer samtidig."
+        }
+      ]
+    }
+  },
+  "A110": {
+    "id": "A110",
+    "method": "Lyrikkprøven",
+    "exercise": "Lever en original samling på seks dikt med til sammen 72–120 verslinjer, to tidligere diktversjoner, to alternative sekvenser, form- og motivnotat, klangprøve, revisjonslogg med minst fem linjeinngrep, egenvurdering og seks fagspørsmål.",
+    "criteria": [
+      "Skap en sammenhengende, variert original diktsamling",
+      "Begrunn form, stemme, klang og komposisjon med tekstbelegg",
+      "Dokumenter reell revisjon og avgrens vurderingsgrunnlaget"
+    ],
+    "source": "spesialist/spesialist-lyrikk.md",
+    "model": "spesialist/spesialist-lyrikk-verksted.md",
+    "capstone": true,
+    "fullModel": "spesialist/sluttarbeid-a110.md",
+    "deliverables": [
+      {
+        "id": "samling",
+        "label": "Original diktsamling",
+        "hint": "Seks dikt, 72–120 verslinjer uten titler og blanklinjer"
+      },
+      {
+        "id": "tidligere",
+        "label": "To tidligere diktversjoner",
+        "hint": "Fra samme sluttmanus"
+      },
+      {
+        "id": "sekvens",
+        "label": "To alternative sekvenser",
+        "hint": "Begrunn valgt orden"
+      },
+      {
+        "id": "form",
+        "label": "Form-, stemme- og motivnotat",
+        "hint": "Konkrete tekststeder"
+      },
+      {
+        "id": "klang",
+        "label": "Klang- og formprøve",
+        "hint": "Høytlesning og samme ordlyd med alternative linjebrudd"
+      },
+      {
+        "id": "revisjon",
+        "label": "Revisjonslogg",
+        "hint": "Minst fem linjeinngrep med begrunnelser"
+      },
+      {
+        "id": "vurdering",
+        "label": "Faglig egenvurdering",
+        "hint": "Styrker, svakheter, prøvd materiale og eventuell faktisk leserrespons"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Fire alternativer, fasit og forklaring"
+      }
+    ],
+    "test": {
+      "id": "fordypning-A110",
+      "version": 1,
+      "attemptSize": 10,
+      "questions": [
+        {
+          "id": "fordypning-A110-1",
+          "prompt": "En student leverer seks titler og et prosasammendrag. Hva mangler?",
+          "correct": "Seks faktisk skrevne dikt innenfor linjekravet.",
+          "distractors": [
+            "Bare en lengre samlingstittel.",
+            "Et ekstra motivnotat i stedet for dikt.",
+            "En liste over rimord."
+          ],
+          "explanation": "Sluttarbeidet krever originaltekst."
+        },
+        {
+          "id": "fordypning-A110-2",
+          "prompt": "En samling har seks dikt på samlet 68 verslinjer uten titler. Hva gjenstår?",
+          "correct": "Oppfylle kravet om minst 72 verslinjer uten å fylle mekanisk.",
+          "distractors": [
+            "Telle de seks titlene som verslinjer.",
+            "Registrere blanklinjer som verslinjer.",
+            "Erstatte linjekravet med antall ord."
+          ],
+          "explanation": "Omfanget må oppfylles etter den avtalte tellemetoden."
+        },
+        {
+          "id": "fordypning-A110-3",
+          "prompt": "To tidligere versjoner gjelder dikt som ikke finnes i sluttmanuset. Hva er problemet?",
+          "correct": "De dokumenterer ikke revisjonen av de aktuelle sluttdiktene.",
+          "distractors": [
+            "De kan aldri være litterære tekster.",
+            "De er automatisk plagiert.",
+            "De må ha identisk tittel og ingen endrede linjer."
+          ],
+          "explanation": "Tidligere versjoner må være knyttet til de reviderte diktene."
+        },
+        {
+          "id": "fordypning-A110-4",
+          "prompt": "Hvilken formmotprøve undersøker linjebruddet mest direkte?",
+          "correct": "Samme ordlyd med alternativ linjedeling.",
+          "distractors": [
+            "En ny tittel og et helt nytt motiv.",
+            "Et nytt rimskjema med alle nye ord.",
+            "En prosaanalyse uten tekstvariant."
+          ],
+          "explanation": "Samme ordlyd avgrenser sammenligningen."
+        },
+        {
+          "id": "fordypning-A110-5",
+          "prompt": "Hva er et holdbart fagspørsmål om studentens egen tekst?",
+          "correct": "Hvilken tidligere linje forbereder den konkrete motivendringen mest direkte?",
+          "distractors": [
+            "Hvilken tolkning vil absolutt alle lesere foretrekke?",
+            "Hvilket dikt er kunstnerisk best i alle situasjoner?",
+            "Hvilken følelse hadde forfatteren i virkeligheten?"
+          ],
+          "explanation": "Spørsmål kan teste tekstfunksjon uten å fastsette smak."
+        },
+        {
+          "id": "fordypning-A110-6",
+          "prompt": "En student har alle prøver bestått, men mangler revisjonsloggen. Hva gjenstår?",
+          "correct": "Registrere og egenvurdere den obligatoriske praktiske leveransen.",
+          "distractors": [
+            "Ingen ting fordi prøven erstatter manusarbeid.",
+            "En ny tittel på kurset.",
+            "En ekstra historisk eksamen."
+          ],
+          "explanation": "Praktisk arbeid og test er separate krav."
+        },
+        {
+          "id": "fordypning-A110-7",
+          "prompt": "Hva dokumenterer det interne lyrikkbeviset?",
+          "correct": "Registrert egenarbeid og beståtte lokale prøver etter kursets krav.",
+          "distractors": [
+            "At en ekstern jury godkjente samlingen.",
+            "At et forlag har antatt diktene.",
+            "Offentlig akkreditering som poet."
+          ],
+          "explanation": "Beviset beskriver faktisk vurderingsnivå."
+        },
+        {
+          "id": "fordypning-A110-8",
+          "prompt": "En sluttmappe har bare frie vers uten hørbart gjentakende formmønster. Hva krever oppgaven?",
+          "correct": "Prøve et dikt med et hørbart gjentakende formmønster i tillegg.",
+          "distractors": [
+            "Gjøre alle seks dikt til sonetter.",
+            "Erstatte samlingen med én analyse.",
+            "Legge inn tilfeldig rim i alle linjer."
+          ],
+          "explanation": "Oppgaven krever formvariasjon, ikke én bestemt form."
+        },
+        {
+          "id": "fordypning-A110-9",
+          "prompt": "Hva bør en begrunnelse for samlingens orden vise?",
+          "correct": "Hvordan to alternative ordener påvirker forventning, motivutvikling og etterklang.",
+          "distractors": [
+            "Bare hvilken tittel som kommer alfabetisk først.",
+            "At én orden er universelt riktig.",
+            "At alle dikt har samme antall linjer."
+          ],
+          "explanation": "Sekvensen har en lesbar kompositorisk funksjon."
+        },
+        {
+          "id": "fordypning-A110-10",
+          "prompt": "Et dikt er endret etter praktisk egenbekreftelse. Hva bør gjøres før fullført status?",
+          "correct": "Gjennomgå egenvurderingen og bekreft det reviderte arbeidet på nytt.",
+          "distractors": [
+            "Slett alle tidligere kurstester.",
+            "Ikke gjør noe fordi flervalgstesten er bestått.",
+            "Start hele grunnkurset om igjen."
+          ],
+          "explanation": "Praktisk godkjenning må gjelde den aktuelle leveransen."
+        },
+        {
+          "id": "fordypning-A110-11",
+          "prompt": "En modell bruker et annet bilde enn studentens dikt. Hva er riktig bruk av modellen?",
+          "correct": "Sammenlign funksjon og metode uten å kreve identisk ordlyd.",
+          "distractors": [
+            "Kopier modellens bilde for å bestå.",
+            "Erstatt eget dikt med modellen.",
+            "Unngå alle litterære bilder i egen tekst."
+          ],
+          "explanation": "Modellen er et mulig svar, ikke en kreativ fasit."
+        },
+        {
+          "id": "fordypning-A110-12",
+          "prompt": "En student beskriver hypotetisk publikumsrespons i egenvurderingen. Hva skal presiseres?",
+          "correct": "At responsen er en hypotese dersom ingen faktisk leserprøve ble gjort.",
+          "distractors": [
+            "At hypotesen er ekstern fagvurdering.",
+            "At egenlesning er publikumsmåling.",
+            "At all hypotetisk refleksjon skal slettes."
+          ],
+          "explanation": "Skill forestilt virkning fra dokumentert respons."
         }
       ]
     }
