@@ -4372,6 +4372,84 @@ const courseTests = {
             "Fjern all visuell handling."
           ],
           "explanation": "Leserprøven undersøker motivets selvstendighet."
+        },
+        {
+          "id": "case-avistegning-1-1",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "En katalog oppgir at en avistegning ble trykt i 1920; motivet viser en låst dør. Hvilket belegg trenger en påstand om at tegningen kritiserte datidens sensur?",
+          "correct": "Undersøk publiseringskontekst, tilhørende tekst og samtidige ytringsvilkår før tolkningen knyttes til konkret sensur.",
+          "distractors": [
+            "Bruk den låste døren som tilstrekkelig dokumentasjon på kunstnerens personlige erfaring.",
+            "Bruk utgivelsesåret og dagens forståelse av symbolet som bevis for motivets opprinnelige betydning.",
+            "Avgrens analysen til strek og materialbruk, og konkluder deretter om sensurspørsmålet."
+          ],
+          "explanation": "Historisk kontekst kan underbygge fortolkning, men et symbol alene dokumenterer ikke en bestemt hendelse eller intensjon."
+        },
+        {
+          "id": "case-avistegning-2-1",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "En digital søknad må skrives ut før behandling. Hvilket motiv gir den mest selvstendige visuelle argumentasjonen om dobbeltarbeid?",
+          "correct": "Samme ark går fra skjermen til skriveren og tilbake gjennom en sammenhengende sirkel.",
+          "distractors": [
+            "En stor datamaskin står foran en liten papirbunke, begge med samme kontrast.",
+            "En saksbehandler sitter ved en datamaskin under tittelen «Dobbeltarbeid».",
+            "To forskjellige søknader ligger på hver sin skranke."
+          ],
+          "explanation": "Sirkelen viser at det samme dokumentet beveger seg gjennom begge ledd. De andre motivene viser nærhet, tekstforklaring eller parallelle oppgaver uten samme presise relasjon."
+        },
+        {
+          "id": "case-avistegning-3-1",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "To kontorer behandler samme skjema i hvert sitt register. Hvilket idésett prøver faktisk tre forskjellige visuelle mekanismer?",
+          "correct": "To stempler på samme felt; et delt papirspor som møtes igjen; to skjermer med identisk dokument.",
+          "distractors": [
+            "En papirbunke i rødt, blått og grønt.",
+            "Tre nærbilder av samme skriver fra forskjellige vinkler.",
+            "Tre ulike figurer som hver holder et skilt med ordet dobbeltarbeid."
+          ],
+          "explanation": "Stempling, delt bevegelse og parallell registrering er forskjellige relasjoner, ikke bare variasjon i stil eller person."
+        },
+        {
+          "id": "case-avistegning-4-1",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "En notis omtaler vedtatt utvidet bibliotekåpning, men ingen resultater. Hvilken illustrasjon har best dokumentasjonsmessig dekning?",
+          "correct": "En tydelig merket illustrasjon av en bibliotekdør og to ekstra tidsfelt, uten påstand om faktisk oppmøte.",
+          "distractors": [
+            "Et naturtro bilde av en full lesesal, omtalt som situasjonen etter vedtaket.",
+            "En tegning av økende besøkskurver uten målt datagrunnlag.",
+            "En jubelscene som bildeteksten presenterer som brukernes reaksjon."
+          ],
+          "explanation": "Vedtaket gjelder åpningstid, ikke målt bruk eller brukernes reaksjoner. Illustrasjonen må bevare riktig status."
+        },
+        {
+          "id": "case-avistegning-5-1",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "En museumskatalog beskriver et historisk verk, men bildefilen kan ikke åpnes. Hvilket arbeid kan leveres på dette grunnlaget?",
+          "correct": "En attribuert kataloganalyse av identitet, medium og datering, med visuell analyse uttrykkelig utsatt.",
+          "distractors": [
+            "En full komposisjonsanalyse basert på katalogens tittel og oppgitt størrelse.",
+            "En selvstendig beskrivelse av figurplassering basert på en annen tegning av samme kunstner.",
+            "En vurdering av hvilke detaljer kunstneren selv så under den avbildede hendelsen."
+          ],
+          "explanation": "Kataloggrunnlag kan gi objektopplysninger, men erstatter ikke faktisk bildeobservasjon eller kilder til kunstnerens kunnskap."
+        },
+        {
+          "id": "case-avistegning-6-1",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "En avistegning skal kommentere motsetningen mellom «Én søknad» og dobbel behandling. Hvilket grep gir komikken en konkret strukturell funksjon?",
+          "correct": "En enkelt innboks fører synlig til to separate utbokser med samme ark.",
+          "distractors": [
+            "En saksbehandler tegnes med et komisk ansiktsuttrykk og et stort hode.",
+            "Tittelen sier at ordningen er absurd, mens bildet viser en ordinær skranke.",
+            "Papirbunkene får mange farger for å gjøre situasjonen livlig."
+          ],
+          "explanation": "Den synlige fordoblingen bryter forventningen om én prosess. Ansiktsuttrykk og dekorasjon kan være komiske, men bærer ikke nødvendigvis den aktuelle tesen."
         }
       ],
       "attemptSize": 6,
@@ -4650,6 +4728,110 @@ const courseTests = {
             "Fotografisk dokumentasjon fordi formen er tydelig."
           ],
           "explanation": "Formspråk avgjør ikke alene hva slags redaksjonell ytring bildet er."
+        },
+        {
+          "id": "case-avistegning-7-1",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En konstruert husholdning har 30 000 kroner i månedsinntekt og 15 000 i husleie. Hvilken visuell metafor bevarer forholdstallet uten overgeneralisering?",
+          "correct": "En merket eksempelinntekt deles i to like deler, én med husnøkkel og én med øvrige utgifter.",
+          "distractors": [
+            "En nøkkel dekker tre firedeler av flaten for å vise at leie er dyrt.",
+            "To husholdninger tegnes med samme utgiftsfordeling selv om bare én er beskrevet.",
+            "En husnøkkel fyller hele budsjettflaten som symbol på press."
+          ],
+          "explanation": "Halvparten er det dokumenterte forholdet i øvingscaset. En illustrasjon som fremstår kvantitativ, må ikke fordreie størrelsen eller utvalget."
+        },
+        {
+          "id": "case-avistegning-8-1",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "Tre skisser uttrykker samme dokumenterte tese. Hvilket sett bruker kontrast, metafor og repetisjon på distinkt måte?",
+          "correct": "Ett ark mot to; en sti som deler seg; samme ark stemples to ganger.",
+          "distractors": [
+            "Tre identiske todelte stier med ulik linjetykkelse.",
+            "Tre ark tegnet i henholdsvis blyant, tusj og kull.",
+            "Tre titler om dobbeltarbeid over samme motiv."
+          ],
+          "explanation": "Kontrast sammenstiller størrelser, metafor overfører en relasjon, repetisjon gjentar en handling. Material- og tittelvariasjon er andre valg."
+        },
+        {
+          "id": "case-avistegning-9-1",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "En liten rød detalj trekker blikket bort fra hovedhandlingen. Hva er en målrettet komposisjonsrevisjon?",
+          "correct": "Reduser kontrasten i detaljen eller flytt den slik at den støtter den ønskede blikkbanen.",
+          "distractors": [
+            "Øk kontrasten i alle andre detaljer like mye som i den røde.",
+            "Gjør hovedmotivet større uten å endre konkurrerende kontrast.",
+            "Behold kontrasten og forklar hovedhandlingen i en lengre tittel."
+          ],
+          "explanation": "Den konkurrerende detaljens visuelle vekt må vurderes i forhold til tesen. Størrelse kan hjelpe, men løser ikke nødvendigvis den spesifikke kontrastkonflikten."
+        },
+        {
+          "id": "case-avistegning-10-1",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "Et regnskap viser en uavklart differanse. Tegningen viser en identifiserbar leder med penger i egen lomme. Hva er best redaksjonell revisjon?",
+          "correct": "Fremstill den uavklarte tallforskjellen uten å tilskrive en konkret person tilegnelse av penger.",
+          "distractors": [
+            "Fjern lederens navn, men behold alle andre tydelige kjennetegn.",
+            "Behold motivet og legg til spørsmålstegn i tittelen.",
+            "Gjør pengene mindre synlige, men behold handlingen som antyder tilegnelse."
+          ],
+          "explanation": "Motivet tilfører en sterk faktisk beskyldning. Navnefjerning og spørsmålstegn løser ikke nødvendigvis påstands- eller identifikasjonsproblemet."
+        },
+        {
+          "id": "case-avistegning-11-1",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "En student har studert lærebokas illustrerte grep og skal anvende visuell kontrast. Hva er mest selvstendig faglig arbeid?",
+          "correct": "Utvikle en ny gjenstandsrelasjon fra eget case og forklar hvordan kontrasten bærer tesen.",
+          "distractors": [
+            "Beholde lærebokmotivets komposisjon og bytte ut ett objekt uten videre vurdering.",
+            "Tegne motivet på nytt med en annen strek og presentere det som en ny idé.",
+            "Kopiere komposisjonen som øvingsstudie, men omtale den som et selvstendig publiseringsmotiv."
+          ],
+          "explanation": "Et faglig grep kan gjenbrukes. Øvingskopi, bearbeidelse og original billedidé må likevel holdes atskilt."
+        },
+        {
+          "id": "case-avistegning-12-1",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "En tegning fungerer i stor størrelse, men hovedobjektets tynne kontur forsvinner på mobil. Hvilket materialforsøk er mest relevant?",
+          "correct": "Prøv tykkere eller mer kontrastfylt kontur rundt hovedobjektet, og sammenlign i faktisk visningsstørrelse.",
+          "distractors": [
+            "Øk bare filens pikseloppløsning og vis den fortsatt stort.",
+            "Legg mer tekstur i bakgrunnen for å tydeliggjøre håndverket.",
+            "Bruk samme strek, men legg inn en bildetekst som forklarer objektet."
+          ],
+          "explanation": "Problemet gjelder gjengivelse og visuelt hierarki ved liten størrelse. Oppløsning alene endrer ikke konturens relative tykkelse i visningen."
+        },
+        {
+          "id": "case-avistegning-13-1",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "En datagrafikk og en avistegning skal belyse økning i registrerte besøk, men ikke i unike personer. Hva er riktig sjangerforskjell?",
+          "correct": "Grafikken viser målte besøk med periode og enhet; kommentaren kan bruke én figur som går gjennom samme dør flere ganger.",
+          "distractors": [
+            "Grafikken viser nye personer, mens kommentaren beholder besøk som måleenhet.",
+            "Begge viser en like stor folkemengde fordi de formidler samme budskap.",
+            "Kommentaren må vise det nøyaktige målte antallet i realistisk form for å kunne være satire."
+          ],
+          "explanation": "Grafikken formidler den kvantitative opplysningen; kommentaren belyser en begrepsforskjell. Ingen av dem skal gjøre besøk til unike personer."
+        },
+        {
+          "id": "case-avistegning-14-1",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "En stilprøve sammenligner minimalistisk, silhuettbasert og fortellende uttrykk. Hvordan undersøkes effekten av stilen mest presist?",
+          "correct": "Bevar den samme tesen og sammenlign hvordan de ulike formgrepene påvirker forståelsen av handlingen.",
+          "distractors": [
+            "Bytt tema i hver versjon og sammenlign hvilken som får mest oppmerksomhet.",
+            "Bevar samme komposisjon og vurder bare hvilken bakgrunnsfarge som er penest.",
+            "Velg den mest detaljerte varianten fordi den nødvendigvis formidler mest informasjon."
+          ],
+          "explanation": "Et felles budskap gjør det mulig å sammenligne stilens funksjon; ulike temaer og subjektiv fargepreferanse gjør vurderingen mindre presis."
         }
       ],
       "attemptSize": 8,
@@ -4928,6 +5110,71 @@ const courseTests = {
             "Gjør alle elementer helt tvetydige."
           ],
           "explanation": "Visuell selvstendighet og redaksjonell redelighet må begge bevares."
+        },
+        {
+          "id": "case-avistegning-15-1",
+          "kind": "anvendelse",
+          "chapter": 15,
+          "prompt": "Et nytt køsystem beholder den gamle flaskehalsen. Hvilken idé er mer presis enn den generelle klisjeen «byråkratisk skilpadde»?",
+          "correct": "To brede innkanaler møter den samme smale åpningen, også etter at den ene er gjort digital.",
+          "distractors": [
+            "En større skilpadde med en moderne skjerm på ryggen.",
+            "Et stort ur uten visuell forbindelse til køsystemet.",
+            "En figur med oppgitt ansikt ved siden av ordet modernisering."
+          ],
+          "explanation": "Innsnevringen visualiserer mekanismen bak tesen. De øvrige uttrykker generell treghet eller misnøye uten samme konkrete forbindelse."
+        },
+        {
+          "id": "case-avistegning-16-1",
+          "kind": "anvendelse",
+          "chapter": 16,
+          "prompt": "En tegning viser en ryddig digital innboks, med et lite papirspor under skranken tilbake til skriveren. Hva gjør detaljen underfundig?",
+          "correct": "Den endrer førsteinntrykket av forenkling når betrakteren oppdager den fortsatte papirprosessen.",
+          "distractors": [
+            "Den fungerer som et separat symbol som kan bety hva betrakteren ønsker.",
+            "Den gjør motivet mer realistisk ved å tilføre flere detaljer.",
+            "Den lar tittelen forklare at systemet har to prosesser."
+          ],
+          "explanation": "Undertekst oppstår gjennom forholdet mellom den første lesningen og en senere oppdagelse, ikke bare gjennom detaljmengde."
+        },
+        {
+          "id": "case-avistegning-17-1",
+          "kind": "anvendelse",
+          "chapter": 17,
+          "prompt": "Fem motivideer prøves for en sak om et møte uten beslutning. Én viser sovende deltakere. Hvilket utvalgskriterium bør veie tyngst?",
+          "correct": "Velg en original og lesbar relasjon som viser manglende beslutning uten å konstruere deltakernes oppførsel.",
+          "distractors": [
+            "Velg sovende deltakere fordi gjenkjennelig personkomikk gir tydeligst reaksjon.",
+            "Velg det mest detaljerte motivet uavhengig av sakens belegg.",
+            "Behold alle ideene som like publiserbare siden de er satiriske."
+          ],
+          "explanation": "Idélaboratoriet må prøve både estetisk funksjon og hva motivet faktisk påstår. Konstruert individuell opptreden kan endre påstandsinnholdet."
+        },
+        {
+          "id": "case-avistegning-18-1",
+          "kind": "anvendelse",
+          "chapter": 18,
+          "prompt": "En detaljert gateillustrasjon er estetisk vellykket, men en liten person ved en stengt dør skulle bære kommentaren om tilgang. Hvilken revisjon er mest målrettet?",
+          "correct": "Gjør relasjonen mellom person og dør tydeligere og demp konkurrerende bakgrunn, deretter prøv forståelsen uten tittel.",
+          "distractors": [
+            "Øk detaljnivået i gaten for å gi mer kontekst.",
+            "Fjern personen og behold arkitekturen som hovedmotiv.",
+            "Behold bildet og gi døren en lang forklarende etikett."
+          ],
+          "explanation": "Tesen ligger i adgangshindringen. Kompositorisk prioritering av relasjonen tjener den bedre enn generell finish eller full tekstforklaring."
+        },
+        {
+          "id": "case-avistegning-19-1",
+          "kind": "anvendelse",
+          "chapter": 19,
+          "prompt": "Fem forsidebilder har ulike feil: svak kontrast, feil bildestatus, ubekreftet påstand, dekorativt motiv og feil avdeling. Hva er en faglig redigeringsplan?",
+          "correct": "Gjennomgå hvert bilde mot den konkrete feilen og velg en særskilt revisjon, inkludert identitets- og kildekontroll.",
+          "distractors": [
+            "Gi alle fem samme nye stil og behold motivene uendret.",
+            "Bytt alle til nøytrale generiske illustrasjoner uten å undersøke sakstilknytning.",
+            "Behold bildene med best estetisk kvalitet og kontroller bare de andre."
+          ],
+          "explanation": "Ulike feil krever ulike tiltak. Estetisk forbedring alene løser ikke dokumentasjonsstatus eller feil objektidentitet."
         }
       ],
       "attemptSize": 5,
