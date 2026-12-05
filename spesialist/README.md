@@ -1,6 +1,6 @@
 # Spesialistakademiet
 
-Seks praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbeid. Hvert trinn har egne praktiske oppgaver, modellutdrag, kriterier og flervalgstest. De fem opprinnelige kursene krever minst fire av fem riktige i sluttprøven; redaktørutdanningen krever åtte av ti. Alle tidligere trinn og sluttarbeidets leveranser må være gjennomført. Kursbevis er interne selvstudiebevis.
+Sju praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbeid. Hvert trinn har egne praktiske oppgaver, modellutdrag, kriterier og flervalgstest. De fem opprinnelige kursene krever minst fire av fem riktige i sluttprøven; redaktør- og forfatterutdanningen krever åtte av ti. Alle tidligere trinn og sluttarbeidets leveranser må være gjennomført. Kursbevis er interne selvstudiebevis.
 
 | Kurs | Studier | Undervisning | Løsningsverksted |
 |---|---|---|---|
@@ -10,6 +10,7 @@ Seks praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbe
 | Litteraturkritikk | A82–85 | [Les](spesialist-litteraturkritikk.md) | [Modellutdrag](spesialist-litteraturkritikk-verksted.md) |
 | Avistegning og visuell kommentar | A86–89 | [Les](spesialist-avistegning.md) | [Modellutdrag](spesialist-avistegning-verksted.md) |
 | Redaktørutdanning | A90–96 | [Les](spesialist-redaktor.md) | [Modellutdrag](spesialist-redaktor-verksted.md) |
+| Avansert forfatterutdanning | A97–103 | [Les](spesialist-forfatter.md) | [Løsningsverksted](spesialist-forfatter-verksted.md) |
 
 Undervisningscasene er konstruerte. Studenten må bruke kontrollert kildemateriale eller tydelig merke et fiktivt case. Tegningsoppgaver krever egne arbeider; modellene omfatter skjematiske tegninger og skissebeskrivelser. Filer lagres utenfor plattformen og kan refereres til i leveransefeltene. Ingen automatisk faglig vurdering eller ekstern godkjenning hevdes.
 
@@ -23,9 +24,12 @@ Undervisningscasene er konstruerte. Studenten må bruke kontrollert kildemateria
 | Litteraturkritikk | [A85 – essay og tekstgrunnlag](sluttarbeid-a85.md) |
 | Avistegning | [A89 – tre SVG-modeller og ni tegnede idéutkast](sluttarbeid-a89.md) |
 | Redaktørutdanning | [A96 – komplett redaktørmappe](sluttarbeid-a96.md) |
+| Avansert forfatterutdanning | [A103 – Arbeidsbenken, komplett novellemappe](sluttarbeid-a103.md) |
 
-De fire tekstmodellene følger oppgavenes lengdekrav. Tegningsmappen inneholder tre enkle originale vektortegninger og ni tegnede idéskisser, men ingen utført leserprøve. Alt er konstruert øvingsmateriale. De fem opprinnelige kursenes prøvebanker har seks spørsmål per undervisningstrinn og åtte per sluttarbeid; tre eller fem trekkes som før. Redaktørutdanningen har åtte spørsmål per undervisningstrinn (fem trekkes) og tolv i sluttbanken (ti trekkes).
+De fire tekstmodellene følger oppgavenes lengdekrav. Tegningsmappen inneholder tre enkle originale vektortegninger og ni tegnede idéskisser, men ingen utført leserprøve. Alt er konstruert øvingsmateriale. De fem opprinnelige kursenes prøvebanker har seks spørsmål per undervisningstrinn og åtte per sluttarbeid; tre eller fem trekkes som før. Redaktør- og forfatterutdanningen har åtte spørsmål per undervisningstrinn (fem trekkes) og tolv i sluttbanken (ti trekkes).
 
 **Oppdatering 5. desember 2026:** [A89](sluttarbeid-a89.md) inneholder også [ni faktisk tegnede idéskisser](tegninger/ni-ideskisser.svg), samlet på ett SVG-ark. Tre tidligere vektormodeller er bevart. Uavhengig leserprøve og kunstfaglig godkjenning gjenstår.
 
 Redaktørutdanningen gir et internt spesialistbevis etter seks beståtte fagtrinn, åtte registrerte leveranser i sluttarbeidet og bestått sluttprøve. Ingen ekstern akkreditering eller uavhengig manusvurdering.
+
+Forfatterutdanningen krever seks fagtrinn, åtte leveranser i sluttarbeidet og bestått sluttprøve. Sluttarbeidet kan være en original novelle på 700–1000 ord eller et originalt romanutdrag på 1000–1500 ord. Modellen Arbeidsbenken er en original novelle på 800 ord (replikkstreker ikke regnet som ord) med tidligere utdrag på 180 ord. Romanalternativet har ikke en fullengde sluttarbeidsmodell. Praktisk arbeid og ordkrav egenrapporteres; ingen ekstern vurdering eller automatisk innholdskontroll.
