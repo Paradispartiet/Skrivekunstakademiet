@@ -1,4 +1,4 @@
-// Versjon 3: 20 spørsmål per trinn. Dekker alle kapitler. Konstruerte case; faglig godkjenning gjenstår.
+// Grunnfagenes prøvebanker. Opprinnelige spørsmål og v3-beståttkrav er bevart; nye anvendelsescase er tillegg.
 const courseTests = {
   "skrivekunst": [
     {
@@ -274,6 +274,58 @@ const courseTests = {
             "Slå sammen instruksjonen med bakgrunnshistorien."
           ],
           "explanation": "Setningsstruktur kan støtte oppgavens praktiske hensikt."
+        },
+        {
+          "id": "case-skrivekunst-1-1",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "En kommune vil varsle innbyggere om stengt inngang mandag, men resten av bygget er åpent via bakdøren. Hvilken åpning tjener leserens praktiske behov best?",
+          "correct": "Bruk bakdøren mandag; hovedinngangen er stengt på grunn av byggearbeid.",
+          "distractors": [
+            "Hovedinngangen stenges mandag på grunn av en planlagt bygningsmessig endring.",
+            "Byggearbeidet mandag inngår i kommunens plan for vedlikehold av bygget.",
+            "Bygget er åpent mandag, men det er enkelte endringer i adkomsten."
+          ],
+          "explanation": "Den første formuleringen gir både handlingsanvisning og årsak. De øvrige kan være sanne, men utelater enten den alternative inngangen eller konkret status."
+        },
+        {
+          "id": "case-skrivekunst-2-1",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "«Han var utålmodig.» Hvilken revisjon konkretiserer utsagnet uten å fastslå mer enn handlingen viser?",
+          "correct": "Han sjekket klokken tre ganger mens skjemaet ble skrevet ut.",
+          "distractors": [
+            "Han trippet nervøst fordi han fryktet å komme for sent.",
+            "Han ventet i tjue minutter, en uvanlig lang tid for ham.",
+            "Han hadde en utålmodig og rastløs fremtoning."
+          ],
+          "explanation": "Den første versjonen gir en konkret handling leseren kan fortolke. Frykt, vaner og karakteristikker i de andre krever tilleggsgrunnlag."
+        },
+        {
+          "id": "case-skrivekunst-3-1",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En fortelling har tre rolige setninger om en perrong, før karakteren oppdager at toget kjører. Hvilken rytmisk revisjon understøtter vendepunktet best?",
+          "correct": "Han passerte kiosken, benkene og billettautomaten. Dørene lukket seg. Han løp.",
+          "distractors": [
+            "Han passerte kiosken. Benkene. Billettautomaten. Dørene. Han løp.",
+            "Mens han passerte kiosken, benkene og billettautomaten, lukket dørene seg, og han begynte å løpe.",
+            "Han løp. Dørene lukket seg. Tidligere hadde han passert kiosken, benkene og billettautomaten."
+          ],
+          "explanation": "Den første versjonen etablerer et rolig forløp og et markert temposkifte. Den andre har ikke samme kontrast, den tredje jevner ut rytmen, den fjerde endrer rekkefølgen."
+        },
+        {
+          "id": "case-skrivekunst-4-1",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "En fortelling bruker en nøkkel som motiv ved åpning og avslutning. Hvilket grep gjør gjentakelsen mest kompositorisk virksom?",
+          "correct": "Nøkkelen gir adgang i åpningen, men legges frivillig fra seg i avslutningen.",
+          "distractors": [
+            "Nøkkelen beskrives med stadig flere adjektiver gjennom hele teksten.",
+            "Fortelleren forklarer ved hver forekomst at nøkkelen betyr frihet.",
+            "Nøkkelen erstattes i avslutningen av et annet symbol på frihet."
+          ],
+          "explanation": "Samme gjenstand får en endret handlingsfunksjon. Det er sterkere motivarbeid enn gjentatt dekorasjon eller en fast symbolforklaring."
         }
       ],
       "attemptSize": 5,
@@ -552,6 +604,58 @@ const courseTests = {
             "Han leser en definisjon av mot."
           ],
           "explanation": "Handling under motstand viser egenskapen."
+        },
+        {
+          "id": "case-skrivekunst-5-1",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "En novelle er tett knyttet til Annas perspektiv. Hun ser at en kollega fjerner et ark før møtet. Hvilken formulering holder perspektivgrensen?",
+          "correct": "Kollegaen skjøv arket inn i mappen. Anna lurte på om det var ment for henne.",
+          "distractors": [
+            "Kollegaen skjulte arket fordi han visste hva Anna hadde oppdaget.",
+            "Kollegaen var redd, men Anna misforsto følelsen som skyld.",
+            "Anna så arket og forsto straks hva kollegaen hadde planlagt."
+          ],
+          "explanation": "Det observerbare og Annas antakelse skilles. De andre tilfører den andres tanker eller gjør Annas fortolkning sikker uten at caset gir grunnlag."
+        },
+        {
+          "id": "case-skrivekunst-6-1",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "En fortelling dekker en måned med like arbeidsdager, før en uventet oppsigelse. Hvordan fordeles scenisk plass mest målrettet?",
+          "correct": "Komprimer de gjentatte dagene, og gi oppsigelsen en scene med konkrete handlinger og replikk.",
+          "distractors": [
+            "Gi hver arbeidsdag like mye scenisk plass for å bevare kronologien.",
+            "Fortell både arbeidsdagene og oppsigelsen i ett kort referat for å holde tempoet jevnt.",
+            "Begynn med et detaljert referat av oppsigelsen og gjenta det senere som scene uten ny informasjon."
+          ],
+          "explanation": "Scenisk tid kan prioriteres etter hendelsens funksjon. Gjentakelser kan komprimeres, mens vendepunktet får konkret utfoldelse."
+        },
+        {
+          "id": "case-skrivekunst-7-1",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En karakter vil rekke siste buss, men finner en lommebok ved kiosken. Hva er den mest presise måten å vise et motsetningsfylt valg på?",
+          "correct": "Hun løp mot bussen, stoppet ved døren og gikk tilbake til kiosken med lommeboken.",
+          "distractors": [
+            "Hun tenkte at hun måtte velge mellom egoisme og altruisme.",
+            "Hun leverte lommeboken etter at hun hadde fått vite at bussen var innstilt.",
+            "Hun ga lommeboken til en venn og rakk bussen uten ytterligere problem."
+          ],
+          "explanation": "Den første versjonen bevarer de to handlingsalternativene og kostnaden ved valget. De andre forklarer valget abstrakt eller fjerner motstanden."
+        },
+        {
+          "id": "case-skrivekunst-8-1",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "To søsken snakker om salg av et arvet bord. Hvilken replikkveksling gir den tydeligste underteksten om beslutningsrett?",
+          "correct": "– Jeg har bestilt bilen. – Til hvilket bord? – Det står jo her. – Jeg har ikke sagt ja.",
+          "distractors": [
+            "– Skal vi selge bordet? – Ja, det synes jeg. – Da er vi enige.",
+            "– Jeg er sint fordi du bestemmer. – Jeg bestemmer fordi jeg vil bli ferdig.",
+            "– Bilen kommer klokken tre. – Bordet er stort. – Det blir tungt."
+          ],
+          "explanation": "Den første replikken forutsetter en beslutning, den neste utfordrer den. De andre viser enighet, forklarer konflikten direkte eller blir ved det praktiske."
         }
       ],
       "attemptSize": 5,
@@ -830,6 +934,58 @@ const courseTests = {
             "Erstatt alle konkrete situasjoner med abstrakte begreper."
           ],
           "explanation": "Leseren trenger sammenheng, ikke nødvendigvis dobbeltforklaring."
+        },
+        {
+          "id": "case-skrivekunst-9-1",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "En avsløring viser at et brev var en kopi. Hvilken tidligere detalj gir avsløringen en rettferdig forberedelse uten å røpe den?",
+          "correct": "Mottakeren kjenner igjen søsterens håndskrift på en uvanlig ny konvolutt.",
+          "distractors": [
+            "Fortelleren slår fast at brevet er den opprinnelige originalen.",
+            "En tilfeldig person nevner at alle dokumenter alltid kopieres.",
+            "Fortelleren skjuler at brevet eksisterer helt til avslutningen."
+          ],
+          "explanation": "Den første detaljen kan forstås på en måte før avsløringen og på en annen etterpå. Den andre motsier avsløringen, den tredje er påfallende, den fjerde mangler forberedelse."
+        },
+        {
+          "id": "case-skrivekunst-10-1",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "En scene krever at hovedpersonen ikke kan levere en nøkkel etter stengetid. Hvilken miljødetalj får tydeligst handlingsfunksjon?",
+          "correct": "Nøkkelkassen står synlig bak glasset i den låste døren.",
+          "distractors": [
+            "Gangen har en grønn vegg som minner om barndommen.",
+            "En stol har slitt trekk og en flekk på armlenet.",
+            "Bygningen har en symmetrisk fasade mot gaten."
+          ],
+          "explanation": "Glass og lås gjør konflikten fysisk forståelig. De andre detaljene kan tjene andre funksjoner, men caset etablerer ingen slik forbindelse."
+        },
+        {
+          "id": "case-skrivekunst-11-1",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "En karakter legger en nøkkel på bordet før hun går. En kritiker tolker handlingen som brudd, en annen som praktisk overlevering. Hvordan bør lesningene prøves?",
+          "correct": "Sammenlign de foregående replikkene, nøkkelens tidligere funksjon og avslutningens handling.",
+          "distractors": [
+            "Gi begge lesninger samme vekt fordi en nøkkel kan ha flere betydninger.",
+            "Velg bruddlesningen fordi den har størst dramatisk kraft.",
+            "Velg praktisk overlevering fordi gjenstanden har en praktisk funksjon."
+          ],
+          "explanation": "Flertydighet åpner flere lesninger, men tekstlig belegg avgjør deres relative styrke."
+        },
+        {
+          "id": "case-skrivekunst-12-1",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "En historisk artikkel har sikker dato for en skoleåpning, men ingen beskrivelser av elevenes reaksjoner. Hvilken revisjon passer faktasjangeren?",
+          "correct": "Skolen åpnet i 1904. Den nye bygningen hadde tre undervisningsrom, ifølge den dokumenterte romlisten.",
+          "distractors": [
+            "Skolen åpnet i 1904, og elevene må ha vært spente på de nye rommene.",
+            "Skolen åpnet i 1904. Tenk deg hvordan elevene følte seg da døren gikk opp.",
+            "Skolen åpnet muligens i 1904, siden vi ikke vet hvordan elevene reagerte."
+          ],
+          "explanation": "Dokumentert dato og rombruk kan beskrives konkret. Manglende kunnskap om følelser gjør ikke den sikre åpningen usikker."
         }
       ],
       "attemptSize": 5,
@@ -1110,6 +1266,58 @@ const courseTests = {
             "Induksjon – generalisering fra utvalg."
           ],
           "explanation": "Tilpasning kan skje uten å endre fakta."
+        },
+        {
+          "id": "case-retorikk-1-1",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "Et forslag om kveldsåpent bibliotek skal begrunnes før effekten er målt. Hvilket argument er faglig redelig og samtidig handlingsrettet?",
+          "correct": "Prøv to ekstra kvelder og mål bruken før en permanent beslutning.",
+          "distractors": [
+            "Innfør tilbudet permanent, siden flere åpningstimer nødvendigvis gir bedre tilgang.",
+            "Avstå fra tiltaket inntil enhver mulig effekt er kjent.",
+            "Innfør tiltaket fordi tilhengerne har sterkere engasjement enn motstanderne."
+          ],
+          "explanation": "Et tidsavgrenset forsøk er en begrunnet handling under usikkerhet. Det lover ikke resultater som ennå ikke er målt."
+        },
+        {
+          "id": "case-retorikk-2-1",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "Et budsjettutvalg og en brukergruppe skal høre om samme forsøk på 40 000 kroner. Hva kan taleren legitimt variere?",
+          "correct": "Rekkefølge og forklaring: kostnad først for utvalget, praktisk tilgjengelighet først for brukerne.",
+          "distractors": [
+            "Oppgi kostnaden til utvalget, men omtale forsøket som kostnadsfritt overfor brukerne uten presisering.",
+            "Presentere forventet effekt som målt overfor brukerne, men som hypotese overfor utvalget.",
+            "Gi de to gruppene ulike datoer dersom det gjør budskapet mer relevant."
+          ],
+          "explanation": "Aptum gjelder situasjonstilpasset form, ikke endring av faktastatus eller vesentlig informasjon."
+        },
+        {
+          "id": "case-retorikk-3-1",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En fagperson argumenterer for flere fritidsplasser med erfaring fra feltet, et dokumentert søkertall og en konkret beskrivelse av en søker uten plass. Hva er mest presis analyse?",
+          "correct": "Erfaringen kan styrke ethos, søkertallet støtter logos, og situasjonsbeskrivelsen kan vekke pathos.",
+          "distractors": [
+            "Erfaringen utgjør logos, mens tallene primært gir ethos.",
+            "Søkertallet er pathos fordi det gjelder mennesker, og erfaringen er tilstrekkelig belegg.",
+            "Alle tre elementene er logos fordi de inngår i et argument."
+          ],
+          "explanation": "Appellformene kan samvirke, men skill troverdighet, slutningsgrunnlag og følelsesmessig appell."
+        },
+        {
+          "id": "case-retorikk-4-1",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "Premiss: Mandag har færre registrerte besøk enn lørdag. Konklusjon: Mandagstilbudet bør avvikles. Hvilken underforstått slutningsregel trenger mest kontroll?",
+          "correct": "At lavere registrert besøkstall er tilstrekkelig grunn til avvikling når behov, åpningstid og alternativer vurderes.",
+          "distractors": [
+            "At mandag og lørdag er forskjellige ukedager.",
+            "At de registrerte besøkstallene kan uttrykkes som heltall.",
+            "At mandagstilbudet faktisk eksisterer i den undersøkte perioden."
+          ],
+          "explanation": "Hovedgapet ligger i overgangen fra empirisk sammenligning til normativ beslutning, ikke i de trivielle premissene."
         }
       ],
       "attemptSize": 5,
@@ -1388,6 +1596,84 @@ const courseTests = {
             "Om forskjellene kan utelates for å forenkle argumentet."
           ],
           "explanation": "En analogi må hvile på relevante likheter."
+        },
+        {
+          "id": "case-retorikk-5-1",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "En sammenligning bygger på 4 prosent fravær ved skole A og 6 prosent ved B. Hvilket ledd i Toulmins modell gir den nødvendige forbindelsen til påstanden om lavere fravær?",
+          "correct": "Hjemmelen: tallene må måle sammenlignbart fravær i samme relevante periode.",
+          "distractors": [
+            "Belegget: tallene er 4 og 6 prosent.",
+            "Styrkemarkøren: påstanden gjelder foreløpig.",
+            "Unntaket: en registreringsendring kan bryte sammenligningen."
+          ],
+          "explanation": "Belegget er tallene; hjemmelen er regelen som tillater slutningen. Styrkemarkør og unntak avgrenser den, men utgjør ikke selve forbindelsen."
+        },
+        {
+          "id": "case-retorikk-6-1",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "Fem registrerte saker har blitt forsinket etter et systemskifte. En analytiker foreslår at dataimporten kan være årsaken. Hvilken slutningstype beskriver hypotesen?",
+          "correct": "Abduksjon: en mulig forklaring på observasjonene som må prøves.",
+          "distractors": [
+            "Induksjon: alle senere saker vil nødvendigvis bli forsinket.",
+            "Deduksjon: systemskiftet må ha forårsaket forsinkelsene.",
+            "Deduksjon: fem observasjoner etablerer en allmenn regel."
+          ],
+          "explanation": "Abduksjon formulerer en mulig forklaring. Det er ikke et deduktivt bevis eller en statistisk generalisering."
+        },
+        {
+          "id": "case-retorikk-7-1",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "Tre avisartikler viser til samme undersøkelse av 100 medlemmer i én forening. Hvilken konklusjon er proporsjonal med belegget?",
+          "correct": "Undersøkelsen viser det rapporterte resultatet for det undersøkte utvalget; de tre artiklene gir ikke selvstendige målinger.",
+          "distractors": [
+            "Tre redaksjoner har bekreftet resultatet uavhengig for hele medlemsmassen.",
+            "Utvalget på 100 er stort nok til å representere alle innbyggere uten videre kontroll.",
+            "Resultatet er uten verdi fordi det er gjengitt i flere medier."
+          ],
+          "explanation": "Kildeavhengighet begrenser antall uavhengige belegg; utvalgets representativitet er et separat spørsmål."
+        },
+        {
+          "id": "case-retorikk-8-1",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "Ventetiden faller etter et IT-skifte, samtidig som bemanningen øker. Hvilket datagrunnlag er mest direkte relevant for å skille forklaringene?",
+          "correct": "Sammenlignbare data om saksvolum, bemanning, systembruk og ventetid før og etter, med variasjon som kan skille tiltakene.",
+          "distractors": [
+            "En undersøkelse av hvor fornøyde ansatte er med systemets utseende.",
+            "Den totale nedgangen i ventetid uten data om endrede arbeidsforhold.",
+            "En liste over andre systemskifter som også fant sted samme år."
+          ],
+          "explanation": "Årsaksprøven trenger informasjon som kan skille konkurrerende mekanismer, ikke bare samtidighet eller generell likhet."
+        },
+        {
+          "id": "case-retorikk-9-1",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "En debattant avviser en innvending om usammenlignbare tall med at kritikeren tidligere har tatt feil. Hvilket svar er mest faglig presist?",
+          "correct": "Undersøk sammenlignbarheten direkte; tidligere feil avgjør ikke om denne innvendingen holder.",
+          "distractors": [
+            "Avvis kritikerens innvending fordi troverdighet aldri er relevant for argumenter.",
+            "Godta kritikerens innvending uten kontroll fordi avvisningen var usaklig.",
+            "Undersøk hvor mange ganger kritikeren har tatt feil, og bruk antallet som mål på dagens innvending."
+          ],
+          "explanation": "Personens historikk avgjør ikke den konkrete metodiske innvendingens holdbarhet. Det er heller ikke grunnlag for å godta den automatisk."
+        },
+        {
+          "id": "case-retorikk-10-1",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "En taler vil svare på alternativet dagveiledning i stedet for kveldsåpent. Hvilken gjengivelse er et redelig motargument?",
+          "correct": "Dagveiledning kan dekke behov som kveldsåpent ikke dekker; sammenlign målgrupper og faktisk bruk ved lik kostnad.",
+          "distractors": [
+            "Motstanderne vil helst holde biblioteket utilgjengelig om kvelden.",
+            "Dagveiledning er irrelevant fordi kveldsåpent er det foreslåtte tiltaket.",
+            "Alternativet er å bruke pengene på ingenting."
+          ],
+          "explanation": "Motargumentet bevarer den reelle alternativkostnaden. De øvrige fordreier eller avviser alternativet uten faglig prøving."
         }
       ],
       "attemptSize": 6,
@@ -1666,6 +1952,58 @@ const courseTests = {
             "At taleren slipper å forklare resultatet."
           ],
           "explanation": "Stilistisk kraft bør bygge på relevant sammenligning."
+        },
+        {
+          "id": "case-retorikk-11-1",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "En tale skal få et utvalg til å velge mellom to lokaler. Hvilken disposisjon tjener beslutningssituasjonen best?",
+          "correct": "Presenter beslutningen, sammenlign relevante kriterier, prøv motargumentet og avslutt med begrunnet anbefaling.",
+          "distractors": [
+            "Begynn med talerens biografi, presenter alle data kronologisk og la utvalget selv finne anbefalingen.",
+            "Presenter anbefalingen, gjenta den med flere appellformer og utelat de mest krevende kriteriene.",
+            "Presenter først alle innvendinger mot begge lokaler og avslutt med de historiske leieprisene."
+          ],
+          "explanation": "Disposisjonen skal gjøre beslutningsspørsmålet og begrunnelsen tilgjengelig. En liste med stoff eller gjentatt anbefaling er ikke nok."
+        },
+        {
+          "id": "case-retorikk-12-1",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "En virksomhet har én digital innsending, men to separate manuelle behandlingsledd. Hvilken retorisk kontrast har best dekning?",
+          "correct": "Én innsending, to manuelle behandlingsledd.",
+          "distractors": [
+            "Digitalt i navnet, papirløst i praksis.",
+            "Enkel for alle, umulig for ansatte.",
+            "Fra ett system til fullstendig kaos."
+          ],
+          "explanation": "Den første parallellismen uttrykker de dokumenterte forholdene uten å introdusere udokumenterte virkninger eller vurderinger."
+        },
+        {
+          "id": "case-retorikk-13-1",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "I en debatt blir taleren spurt om finansieringen av et forslag. Den er ikke avklart. Hvilken respons er mest redelig og relevant?",
+          "correct": "Finansieringen er uavklart; før vedtak må kostnad, finansieringsalternativer og eventuelt omfang legges fram.",
+          "distractors": [
+            "Kostnaden blir neppe et problem, siden formålet er viktig.",
+            "Finansieringen kan diskuteres etter at tiltaket er gjennomført.",
+            "Motparten må først bevise at tiltaket ikke virker."
+          ],
+          "explanation": "Responsen erkjenner den konkrete mangelen og beskriver hva som må avklares før beslutning."
+        },
+        {
+          "id": "case-retorikk-14-1",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "En meningsmåling viser 70 prosent støtte blant de spurte. Hvilken avslutning skiller faktisk tilslutning fra normativ anbefaling?",
+          "correct": "70 prosent av de spurte støtter forslaget. Jeg anbefaler det på grunn av de oppgitte fordelene og kostnadene.",
+          "distractors": [
+            "Vi er alle enige om at forslaget er riktig.",
+            "Målingen viser at forslaget objektivt er det beste.",
+            "Et mindretall er imot; derfor kan forslaget ikke begrunnes faglig."
+          ],
+          "explanation": "Støtte i et utvalg er en empirisk opplysning. En normativ anbefaling trenger en egen begrunnelse."
         }
       ],
       "attemptSize": 5,
