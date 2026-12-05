@@ -2284,6 +2284,84 @@ const courseTests = {
             "To påstander uten kilde eller status."
           ],
           "explanation": "Notisen konsentrerer nyheten uten å miste presisjon."
+        },
+        {
+          "id": "case-journalistikk-1-1",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "En virksomhet tilbyr en redaksjon eksklusiv tilgang hvis artikkelen bruker virksomhetens egen kvalitetsrangering. Hva bør redaksjonen gjøre?",
+          "correct": "Vurdere nyhetsverdien selvstendig og avstå fra vilkåret som gir virksomheten kontroll over en udokumentert vurdering.",
+          "distractors": [
+            "Gjengi rangeringen med attribusjon og godta kravet om at den må stå i tittelen.",
+            "Godta vilkåret dersom redaksjonen får kontrollere de øvrige faktaene.",
+            "Publisere rangeringen som kommentar, men la virksomheten godkjenne ordlyden."
+          ],
+          "explanation": "Attribusjon kan vise hvem som hevder noe, men redaksjonell uavhengighet omfatter også valg av tittel, vinkling og publiserbart belegg."
+        },
+        {
+          "id": "case-journalistikk-2-1",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "Et utvalg vedtar lengre åpningstid ved biblioteket og diskuterer et nytt møtelokale. Hva er beste vinkling for en lokal nyhet rettet mot bibliotekbrukere?",
+          "correct": "Vedtaket om lengre åpningstid, med presisering av hva som ennå er uavklart om oppstart.",
+          "distractors": [
+            "Møtets nye lokale, siden endringen er gjennomført mens åpningstiden ennå ikke er endret.",
+            "Utvalgets samlede dagsorden, fordi alle saker bør få like mye plass.",
+            "Den forventede økningen i besøk, fordi dette er tiltakets antatte formål."
+          ],
+          "explanation": "Nyhetsvinkling følger dokumentert endring og målgruppens relevans. Forventet virkning kan omtales som forventning, ikke resultat."
+        },
+        {
+          "id": "case-journalistikk-3-1",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "Et nettsted og to aviser gjengir en pressemelding om at et lokale stenger. En oppdatert offentlig oversikt viser fortsatt åpent. Hva bør researchen prioritere?",
+          "correct": "Avklar avdeling, dato og betydningen av stengingen med originalkilden og en aktuell bekreftelse på driftsstatus.",
+          "distractors": [
+            "Bruk pressemeldingen fordi den er den opprinnelige kilden til de tre artiklene.",
+            "Bruk den offentlige oversikten fordi en offisiell oversikt har høyere autoritet enn presseomtale.",
+            "Oppgi begge versjoner som like sannsynlige og avslutt kontrollen."
+          ],
+          "explanation": "Motstridende opplysninger kan gjelde ulike perioder, avdelinger eller planlagt og faktisk status. Opphav og aktualitet må undersøkes."
+        },
+        {
+          "id": "case-journalistikk-4-1",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "Et datasett viser 120 klager blant 2 000 brukere og senere 150 klager blant 3 000 brukere. Hvilken faktasjekk er mest presis?",
+          "correct": "Antallet klager steg 25 prosent; klageandelen falt ett prosentpoeng, fra 6 til 5 prosent.",
+          "distractors": [
+            "Antallet klager steg 25 prosent; klageandelen falt 1 prosent relativt.",
+            "Klageandelen falt 20 prosent, fordi differansen er én av fem prosent.",
+            "Antallet klager steg 30 prosent, men den relative andelen falt ett prosentpoeng."
+          ],
+          "explanation": "Relativ økning i antall er 30/120. Andelen endres fra 6 til 5 prosent, altså ett prosentpoeng eller omtrent 16,7 prosent relativ nedgang."
+        },
+        {
+          "id": "case-journalistikk-5-1",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "En nyhetssak har fire sikre fakta: et tiltak ble vedtatt, rammen er 80 000 kroner, det varer åtte uker, og startdato er uavklart. Hvilken ingress gir best prioritering?",
+          "correct": "Utvalget vedtok et åtteukers forsøk til 80 000 kroner. Startdatoen er ennå ikke fastsatt.",
+          "distractors": [
+            "Utvalget har diskutert et tiltak i flere møter. Nå foreligger en budsjettramme på 80 000 kroner.",
+            "Et tiltak til 80 000 kroner starter snart. Utvalget vedtok det etter flere møter.",
+            "Utvalget vil gjennomføre et omfattende forsøk. Det skal vare i åtte uker."
+          ],
+          "explanation": "Den første ingressen samler status, omfang, kostnad og praktisk kunnskapsgrense. De andre underprioriterer eller forskutterer hovedopplysningen."
+        },
+        {
+          "id": "case-journalistikk-6-1",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "En rapport om fjorårets fravær publiseres i dag. Hvilken notistittel skiller nyhetstid og måleperiode best?",
+          "correct": "Ny rapport viser økt registrert fravær i fjor.",
+          "distractors": [
+            "Fraværet øker i dag, viser ny rapport.",
+            "Fraværet har økt siden rapporten ble publisert.",
+            "Ny rapport dokumenterer økt fravær i år."
+          ],
+          "explanation": "Publiseringen er dagens hendelse; dataene gjelder fjoråret. En presis tittel binder ikke målingen til feil periode."
         }
       ],
       "attemptSize": 6,
@@ -2562,6 +2640,84 @@ const courseTests = {
             "Bruk den korteste forkortelsen i hele saken."
           ],
           "explanation": "Presis begrepsbruk forhindrer misvisende sammenligninger."
+        },
+        {
+          "id": "case-journalistikk-7-1",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En intervjukilde sier: «Dette vet jeg fra en kollega, men jeg har sett det samme dokumentet.» Hva er den beste oppfølgingen?",
+          "correct": "Spør hvilke deler kilden selv har lest eller observert, hva kollegaen opplyste, og om dokumentet kan kontrolleres.",
+          "distractors": [
+            "Be kilden gjenta opplysningen med egne ord, slik at den kan brukes som førstehåndsutsagn.",
+            "Be om kollegaens navn og regn deretter de to som uavhengige kilder.",
+            "Bruk dokumenthenvisningen som bekreftelse på at hele opplysningen er korrekt."
+          ],
+          "explanation": "Intervjuet må skille kildens faktiske tilgang fra videreformidling. Dokumentet kan kontrollere noe, men ikke nødvendigvis hele utsagnet."
+        },
+        {
+          "id": "case-journalistikk-8-1",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "En reporter observerer tre personer i kø ved en skranke. Én sier at hun har ventet lenge. Hva kan reportasjen si?",
+          "correct": "Tre personer sto i kø. Én av dem fortalte at hun hadde ventet lenge.",
+          "distractors": [
+            "Tre personer sto lenge i kø, og alle opplevde ventetiden som urimelig.",
+            "Køen viser at skranken har hatt for lav kapasitet hele dagen.",
+            "Tre personer sto i kø, trolig fordi bemanningen var redusert."
+          ],
+          "explanation": "Observasjonens rekkevidde er antall og situasjon. Én persons utsagn gjelder hennes erfaring, ikke hele køen eller årsaken."
+        },
+        {
+          "id": "case-journalistikk-9-1",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "En portrettkilde forteller at verkstedet åpnet i 2005 og viser en arbeidsbenk. Hva er en god inngang til portrettet?",
+          "correct": "Beskriv den observerte arbeidsbenken og attribuer opplysningen om åpningen; undersøk betydningen av arbeidet i intervjuet.",
+          "distractors": [
+            "Bruk arbeidsbenken som bevis på at kilden alltid har foretrukket ensomt arbeid.",
+            "Slå fast at verkstedet er fra 2005 fordi kilden eier det nå.",
+            "Beskriv kildens stolthet som et sikkert indre motiv fordi han viser fram arbeidsplassen."
+          ],
+          "explanation": "Konkrete detaljer og attribuert livshistorie kan kombineres. Psykologisk karakterisering og historiske datoer må ha passende grunnlag."
+        },
+        {
+          "id": "case-journalistikk-10-1",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "En regel krever svar innen ti dager; en rapport viser at 72 av 100 undersøkte saker fikk svar innen fristen. Hvilken forklaring holder?",
+          "correct": "Regelen fastsetter fristen. Rapporten måler etterlevelse i utvalget, men viser ikke i seg selv regelens effekt.",
+          "distractors": [
+            "Regelen har forbedret saksbehandlingen med 72 prosent.",
+            "28 prosent av alle kommunens saker bryter loven.",
+            "Rapporten viser at regelen ikke fungerer, siden ikke alle i utvalget oppfyller den."
+          ],
+          "explanation": "Norm, observert etterlevelse, utvalgets omfang og kausal effekt er forskjellige spørsmål."
+        },
+        {
+          "id": "case-journalistikk-11-1",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "Et vedtak viser 100 000 kroner, et regnskap 120 000. Hvilken undersøkelse bør gå foran en påstand om overforbruk?",
+          "correct": "Kontroller regnskapsperiode, budsjettpost, tilleggsvedtak og eventuelle avgrensningsforskjeller; forelegg det konkrete avviket.",
+          "distractors": [
+            "Intervju den ansvarlige først og behandle svaret som avgjørende for om overforbruk er bevist.",
+            "Publiser beløpsforskjellen som overforbruk dersom begge dokumentene er offentlige.",
+            "Undersøk om tilsvarende beløpsforskjeller finnes i andre kommuner og bruk det som forklaring."
+          ],
+          "explanation": "Dokumentene kan måle ulike forhold. Korrekt sammenligning og redelig svarmulighet er nødvendig før en belastende konklusjon."
+        },
+        {
+          "id": "case-journalistikk-12-1",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "Registrerte besøk faller fra 250 til 200 i sammenlignbare perioder. Antall unike personer er ukjent. Hvilken tittel er best?",
+          "correct": "20 prosent færre registrerte besøk.",
+          "distractors": [
+            "Hver femte bruker har sluttet å komme.",
+            "Besøksandelen falt 20 prosentpoeng.",
+            "Besøkstallet er 25 prosent lavere enn før."
+          ],
+          "explanation": "Nedgangen er 50/250 = 20 prosent. Besøk er en registreringsenhet, ikke nødvendigvis personer."
         }
       ],
       "attemptSize": 6,
@@ -2840,6 +2996,58 @@ const courseTests = {
             "En påstand fra sitt avsendernavn, men ikke belegget."
           ],
           "explanation": "Normative og empiriske ledd må være tydelige."
+        },
+        {
+          "id": "case-journalistikk-13-1",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "Et essay tar utgangspunkt i en tom, reservert stol. Hvilket grep utvikler en prøvende tanke fremfor en ubekreftet generalisering?",
+          "correct": "Undersøk spenningen mellom forutsigbarhet for den som har reservert, og tilgang for den som venter.",
+          "distractors": [
+            "Bruk stolen som bevis på at alle offentlige regler er dårlig utformet.",
+            "Legg til flere tomme stoler som dekorasjon uten å endre hovedpåstanden.",
+            "Konkluder med at reservasjon aldri bør tillates før motargumentet presenteres."
+          ],
+          "explanation": "Essayet kan utvikle en avgrenset problemstilling gjennom detaljen og prøve dens ulike sider."
+        },
+        {
+          "id": "case-journalistikk-14-1",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "En leder støtter et prøveprosjekt som ennå ikke er gjennomført. Hvilken formulering skiller anbefaling og belegg best?",
+          "correct": "Vi støtter forsøket fordi det gir mulighet til å undersøke behovet. Virkningen er ennå ikke målt.",
+          "distractors": [
+            "Prosjektet er dokumentert vellykket fordi redaksjonen støtter det.",
+            "Prosjektet bør videreføres fordi det har fått en budsjettramme.",
+            "Resultatene blir positive, men redaksjonen har foreløpig ikke tilgang til målingene."
+          ],
+          "explanation": "En leder kan argumentere normativt, men kan ikke gjøre forventning eller støtte til dokumentert effekt."
+        },
+        {
+          "id": "case-journalistikk-15-1",
+          "kind": "anvendelse",
+          "chapter": 15,
+          "prompt": "En kilde kritiserer åpningstidene og hevder samtidig at en navngitt leder har skjult penger. Hva krever de to utsagnene?",
+          "correct": "Vurderingsutsagnet og den konkrete belastende påstanden må behandles særskilt; sistnevnte krever dokumentasjon og vurdering av samtidig imøtegåelse.",
+          "distractors": [
+            "Begge kan gjengis som meninger når avsenderen navngis.",
+            "Begge må behandles som like sterke faktiske beskyldninger fordi de kom i samme intervju.",
+            "Den belastende påstanden kan gjengis uten ekstra kontroll dersom det står tydelig at kilden hevder det."
+          ],
+          "explanation": "Påstandstype avgjøres av innhold og kontekst. Attribusjon alene erstatter ikke dokumentasjon eller relevant imøtegåelse."
+        },
+        {
+          "id": "case-journalistikk-16-1",
+          "kind": "anvendelse",
+          "chapter": 16,
+          "prompt": "En redaksjon retter besøkstall fra 200 til 225, med utgangspunkt 250. Hva omfatter en dekkende rettelse?",
+          "correct": "Korriger nedgangen fra 20 til 10 prosent i artikkel, tittel og relevante delingsflater, og forklar endringen.",
+          "distractors": [
+            "Korriger 200 til 225 i brødteksten og la prosenten stå fordi den ble beregnet riktig på det gamle grunnlaget.",
+            "Endre prosenten i tittelen, men behold den opprinnelige regneoperasjonen i teksten.",
+            "Publiser en ny notis uten å forklare hvorfor den gamle opplysningen var feil."
+          ],
+          "explanation": "Tallrettelsen endrer den avledede konklusjonen. Leseren skal kunne forstå både feilen og den korrigerte opplysningen."
         }
       ],
       "attemptSize": 5,
@@ -3120,6 +3328,84 @@ const courseTests = {
             "Om historien kan skrives uten kilder."
           ],
           "explanation": "Historiske årsaker kan være sammensatte."
+        },
+        {
+          "id": "case-historieskriving-1-1",
+          "kind": "anvendelse",
+          "chapter": 1,
+          "prompt": "To historikere skriver om samme nedleggelse: én om arbeidsplasser, én om bygningsbruk. Når er ulik fremstilling faglig holdbar?",
+          "correct": "Når de ulike problemstillingene styrer relevant kildeutvalg, men dokumenterte hendelser og datoer ikke endres.",
+          "distractors": [
+            "Når de deler identiske kilder og bruker samme fortellingsstruktur.",
+            "Når hver historiker velger de dokumentene som støtter ønsket konklusjon.",
+            "Når den ene fremstillingen opphever den andre fordi den har et annet hovedtema."
+          ],
+          "explanation": "Historiografisk perspektiv kan variere uten at faktagrunnlaget blir vilkårlig."
+        },
+        {
+          "id": "case-historieskriving-2-1",
+          "kind": "anvendelse",
+          "chapter": 2,
+          "prompt": "En byggesøknad er datert 1902, en avis melder åpning i 1904, og en senere bok oppgir ferdigstillelse i 1903 uten kilde. Hva er mest presist?",
+          "correct": "Søknaden og den meldte åpningen dokumenteres separat; ferdigstillelsen i 1903 føres som en opplysning som krever kontroll.",
+          "distractors": [
+            "Byggeåret settes til 1902 fordi samtidige primærkilder har forrang.",
+            "Ferdigstillelsen settes til 1903 fordi datoen ligger mellom de to andre.",
+            "Åpningsåret settes til 1904 og brukes også som byggeår for å unngå uenighet."
+          ],
+          "explanation": "Søknad, ferdigstillelse og åpning er forskjellige hendelser. Kildetype alene avgjør ikke alle dateringer."
+        },
+        {
+          "id": "case-historieskriving-3-1",
+          "kind": "anvendelse",
+          "chapter": 3,
+          "prompt": "En skole åpnet med 80 elever i 1901. Hvilket kildearbeid kan underbygge en påstand om at skolen hadde en særskilt regional betydning?",
+          "correct": "Undersøk skolens tilbud, elevgrunnlag, geografisk rekkevidde og sammenlignbare institusjoner i perioden.",
+          "distractors": [
+            "Finn flest mulig jubileumstekster som omtaler skolens betydning.",
+            "Dokumenter at bygningen fortsatt står og at åpningen var tidlig på 1900-tallet.",
+            "Bruk en moderne elevkapasitet som mål på skolens betydning i 1901."
+          ],
+          "explanation": "Historisk betydning krever definert kriterium og relevant sammenligningsgrunnlag, ikke bare alder eller senere omdømme."
+        },
+        {
+          "id": "case-historieskriving-4-1",
+          "kind": "anvendelse",
+          "chapter": 4,
+          "prompt": "Et verksted ble reist i 1900, skiftet eier i 1920, avsluttet drift i 1960 og fikk kontorer i 1965. Hva er en periodisering etter funksjon?",
+          "correct": "Produksjon 1900–1960, overgangsperiode 1960–1965, kontorbruk fra 1965.",
+          "distractors": [
+            "Før 1920 og etter 1920, fordi eierskiftet deler historien i to.",
+            "1900–1965 som én produksjonsperiode, fordi bygningen fortsatt eksisterte.",
+            "1900–1920, 1920–1960 og 1960–1965 som tre likeverdige funksjonsperioder."
+          ],
+          "explanation": "Funksjonsperiodisering følger bruken. Eierskiftet er et relevant alternativt kriterium, ikke nødvendigvis funksjonelt vendepunkt."
+        },
+        {
+          "id": "case-historieskriving-5-1",
+          "kind": "anvendelse",
+          "chapter": 5,
+          "prompt": "Fabrikkdrift opphørte i 1980. Omregulering ble vedtatt i 1982, men et referat viser at planene ble diskutert i 1978. Hva kan hevdes?",
+          "correct": "Planene ble diskutert før nedleggelsen, men deres eventuelle betydning for beslutningen krever ytterligere belegg.",
+          "distractors": [
+            "Omreguleringen i 1982 førte til nedleggelsen fordi den var diskutert tidligere.",
+            "Nedleggelsen kan ikke ha noen forbindelse med planene, siden vedtaket kom senere.",
+            "Referatet fra 1978 dokumenterer at fabrikkeieren kjente alle planene og handlet deretter."
+          ],
+          "explanation": "Tidligere diskusjon gjør en årsakshypotese mulig, men dokumenterer ikke at planene påvirket den konkrete beslutningen."
+        },
+        {
+          "id": "case-historieskriving-6-1",
+          "kind": "anvendelse",
+          "chapter": 6,
+          "prompt": "Et lager får verksteddrift, men en ny tegning beholder et rom betegnet lager. Hvilken fremstilling er best?",
+          "correct": "Verkstedet tok i bruk deler av anlegget; lagerfunksjon er fortsatt dokumentert i det angitte rommet.",
+          "distractors": [
+            "Lageret opphørte helt da verkstedet åpnet, fordi hovedfunksjonen skiftet.",
+            "Verkstedet var egentlig et lager, fordi én rombetegnelse er uendret.",
+            "Lager- og verksteddrift var nødvendigvis like omfattende i hele perioden."
+          ],
+          "explanation": "Kontinuitet og endring kan eksistere samtidig. Romfunksjon må avgrenses til det kilden faktisk viser."
         }
       ],
       "attemptSize": 6,
@@ -3398,6 +3684,84 @@ const courseTests = {
             "Oppdikt et motiv som samler livet."
           ],
           "explanation": "Biografisk komposisjon krever avgrensning."
+        },
+        {
+          "id": "case-historieskriving-7-1",
+          "kind": "anvendelse",
+          "chapter": 7,
+          "prompt": "En kontrakt dokumenterer at en kvinne overtok et hus i 1875. Hva er en faglig forsvarlig mikrohistorisk utvidelse?",
+          "correct": "Bruk kontrakten til å undersøke hennes konkrete handlingsrom og sammenlign med samtidige eiendomsregler og andre overføringer.",
+          "distractors": [
+            "Gjør kontrakten til bevis på at kvinner på stedet ønsket økonomisk frigjøring.",
+            "Beskriv kontrakten som representativ for hele landet fordi den er en primærkilde.",
+            "Unngå all kontekst fordi en enkelt sak ikke kan si noe om bredere forhold."
+          ],
+          "explanation": "Mikrohistorie kan undersøke større strukturer gjennom en enkeltsak, men representativitet og motiv må begrunnes separat."
+        },
+        {
+          "id": "case-historieskriving-8-1",
+          "kind": "anvendelse",
+          "chapter": 8,
+          "prompt": "En museumstekst åpner med dagens funksjon i et lager fra 1880; museet åpnet i 1975. Hvilken formulering er mest presis?",
+          "correct": "Museet holder til i en lagerbygning fra 1880. Det åpnet i lokalene i 1975.",
+          "distractors": [
+            "Museet fra 1880 åpnet i sin nåværende form i 1975.",
+            "Bygningen ble museum i 1880 og fikk ny virksomhet i 1975.",
+            "Museet har eksistert på stedet siden bygningen ble reist, men åpnet først i 1975."
+          ],
+          "explanation": "Nåtidsorientert fremstilling er fullt mulig når bygningens alder og institusjonens åpning holdes atskilt."
+        },
+        {
+          "id": "case-historieskriving-9-1",
+          "kind": "anvendelse",
+          "chapter": 9,
+          "prompt": "En yrkesregistrering viser et skifte i 1932, og en senere slektning sier at personen ønsket frihet. Hvordan brukes opplysningene?",
+          "correct": "Oppgi det dokumenterte yrkesskiftet; attribuer den senere erindringen og vurder dens tilgang til motivet.",
+          "distractors": [
+            "Presenter frihetsmotivet som sikkert, fordi slektningen kjente familien.",
+            "Forkast erindringen uten å undersøke dens opphav, fordi den er senere.",
+            "Gi yrkesskiftet som bevis på at frihetsmotivet er den mest sannsynlige årsaken."
+          ],
+          "explanation": "Biografisk kildekritikk skiller handling, senere erindring og kunnskap om motiv."
+        },
+        {
+          "id": "case-historieskriving-10-1",
+          "kind": "anvendelse",
+          "chapter": 10,
+          "prompt": "En institusjon ble stiftet 1885 og flyttet i 1910 til en bygning fra 1908. Hvilken metadataoppføring bevarer identiteten?",
+          "correct": "Institusjon stiftet 1885; hovedbygning oppført 1908; innflytting 1910.",
+          "distractors": [
+            "Sted grunnlagt 1885; byggeår 1910; institusjon oppført 1908.",
+            "Bygning grunnlagt 1885; institusjon åpnet 1908; renovert 1910.",
+            "Stedets byggeår 1885–1910, uten særskilte hendelsesfelt."
+          ],
+          "explanation": "Separate felt for ulike objekter og hendelser forebygger at samme årstall får feil betydning."
+        },
+        {
+          "id": "case-historieskriving-11-1",
+          "kind": "anvendelse",
+          "chapter": 11,
+          "prompt": "En plantegning viser to etasjer og et separat tilbygg i 1906. Et fotografi fra en ukjent dato viser en dekorert fasade. Hva kan en arkitekturhistorisk tekst sikkert kombinere?",
+          "correct": "Beskriv de dokumenterte etasjene og tilbygget; dater fasadedekoren først etter kontroll av fotografi og bygningsfaser.",
+          "distractors": [
+            "Tilskriv fasadedekoren 1906 fordi tilbygget er den eneste daterte bygningsendringen.",
+            "Gi hele bygningen stilhistorisk datering ut fra fotografiets dekor alene.",
+            "Bruk fotografiet som bevis for at plantegningen ble gjennomført i alle detaljer."
+          ],
+          "explanation": "Plan, realisert bygg og fotografiets tidspunkt må sammenholdes før man knytter konkrete fasadetrekk til en fase."
+        },
+        {
+          "id": "case-historieskriving-12-1",
+          "kind": "anvendelse",
+          "chapter": 12,
+          "prompt": "Et litografi er produsert 1840 og viser en hendelse datert 1839 i tittelen. Bildet er ikke undersøkt. Hvilken museumsetikett er mest presis?",
+          "correct": "Litografi fra 1840; katalogtittelen viser til en hendelse i 1839. Bildets detaljer må undersøkes særskilt.",
+          "distractors": [
+            "Samtidig fotografisk dokumentasjon fra hendelsen i 1839.",
+            "Kunstnerens øyenvitneskildring, publisert året etter hendelsen.",
+            "Litografi fra 1839, siden hendelsen i tittelen fastsetter produksjonsåret."
+          ],
+          "explanation": "Medium, produksjonstid og referert hendelse er sikre katalogkategorier. De dokumenterer ikke øyenvitnestatus eller egen bildeanalyse."
         }
       ],
       "attemptSize": 6,
@@ -3676,6 +4040,58 @@ const courseTests = {
             "Erstatt den konkrete opplysningen med abstrakt prosa."
           ],
           "explanation": "Revisjon skal øke informasjonsverdi og sammenheng."
+        },
+        {
+          "id": "case-historieskriving-13-1",
+          "kind": "anvendelse",
+          "chapter": 13,
+          "prompt": "En skoleåpning er dokumentert, men ingen samtidige elevreaksjoner er kjent. Hvilken litterær sakprosateknikk har best faglig grunnlag?",
+          "correct": "Bygg scenisk nærhet gjennom dokumenterte rom, tid og handlinger uten å tilskrive elever følelser.",
+          "distractors": [
+            "Lag en sannsynlig elevscene og presenter den uten merking fordi den er historisk typisk.",
+            "Sett inn et fiktivt elevsitat med et autentisk årstall for å styrke lesbarheten.",
+            "Fjern alle konkrete detaljer fordi litterær sakprosa ellers kan bli spekulativ."
+          ],
+          "explanation": "Litterære virkemidler kan organisere dokumentasjon; fiktive reaksjoner må ikke få status som historisk fakta."
+        },
+        {
+          "id": "case-historieskriving-14-1",
+          "kind": "anvendelse",
+          "chapter": 14,
+          "prompt": "En oppdragsgiver ber om at en dokumentert nedleggelse utelates fra en bedrifts historie. Hva bør historikeren gjøre?",
+          "correct": "Vurder relevansen ut fra problemstillingen; behold nedleggelsen dersom den er sentral, og dokumenter eventuelle saklige innvendinger.",
+          "distractors": [
+            "Utelat den fordi oppdragsgiveren eier materialet og bestemmer historisk relevans.",
+            "Behold alle negative opplysninger, også irrelevante, for å vise uavhengighet.",
+            "Erstatt nedleggelsen med en positiv formulering om en ny æra, uten å nevne driftsopphøret."
+          ],
+          "explanation": "Uavhengighet betyr faglig utvalg basert på relevans og belegg, ikke automatisk positiv eller negativ vinkling."
+        },
+        {
+          "id": "case-historieskriving-15-1",
+          "kind": "anvendelse",
+          "chapter": 15,
+          "prompt": "«Her finner vi spor etter en utvikling som preget området.» Kildene dokumenterer trykkeriåpning 1912, maskinhall 1928 og bibliotek 1982. Hvilken ingress er mest informativ?",
+          "correct": "Trykkeriet åpnet i 1912 og fikk en ny maskinhall i 1928. Biblioteket åpnet i de tidligere lokalene i 1982.",
+          "distractors": [
+            "Bygningen har vært sentral i utviklingen av området siden tidlig 1900-tall.",
+            "Trykkeriet åpnet i 1912 og la grunnlaget for bibliotekets utvikling i 1982.",
+            "Det finnes flere kilder som tyder på at bygget hadde betydning både industrielt og kulturelt."
+          ],
+          "explanation": "Konkrete hendelser og funksjoner gir historisk sammenheng uten ubegrunnede årsakspåstander eller synlig researchmetode."
+        },
+        {
+          "id": "case-historieskriving-16-1",
+          "kind": "anvendelse",
+          "chapter": 16,
+          "prompt": "Et quizspørsmål har fasiten 1902 som skolens åpningsår. Ny kontroll viser tillatelse i 1902, åpning i 1904. Hva er den mest forsvarlige revisjonen?",
+          "correct": "Korriger åpning til 1904 og avgrens 1902 til tillatelsen; vurder ID og versjon ut fra om kunnskapspåstanden endres.",
+          "distractors": [
+            "Behold 1902 som fasit fordi spørsmåls-ID-en er etablert.",
+            "Endre årstallet til 1904 og behold kildehenvisningen til tillatelsen fra 1902.",
+            "Endre spørsmålet til byggeår 1902 uten videre dokumentasjon."
+          ],
+          "explanation": "ID-bevaring skal ikke opprettholde feil kunnskap. Hendelsesidentitet, fasit og kilde må samsvare; endring av selve påstanden kan kreve versjonering."
         }
       ],
       "attemptSize": 5,
