@@ -162,7 +162,7 @@ Komposisjonen har et konkret mål, en frist, en fysisk motstand, et tredje handl
 
 | Spørsmål | A | B | C | D | Fasit og forklaring |
 |---|---|---|---|---|---|
-| Hva korrigerer Signes forståelse av fristen? | En kvittering | Meldingen med bilde av lappen | Linjalen | Sjåførens rem | B – hun finner meldingen på telefonen |
+| Hva finner Signe som viser at Morten allerede har sendt henne fristen? | En kvittering | Meldingen med bilde av lappen | Linjalen | Sjåførens rem | B – hun finner meldingen på telefonen |
 | Hvilken handling skaper et tredje alternativ? | Hun går hjem | Hun låser døren | Hun oppdager den løse skuffen | Hun måler trappen | C – skuffen kan tas med separat |
 | Hvilken opplysning er en fortolkning snarere enn direkte tekstfaktum? | Benken står på høykant | Klokken er ti på seks | Signe bærer skuffen | Hun har helt forsonet seg med fortiden | D – fortellingen fastslår ikke dette |
 | Hva viser Morten sitt mål gjennom? | Frist, måling og handling | Fortellerens tilgang til hans tanker | En biografisk forklaring | En moralsk dom | A – perspektivet følger Signe |
