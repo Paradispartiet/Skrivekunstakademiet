@@ -48,6 +48,14 @@ Metaforen overfører egenskaper eller forbindelser mellom betydningsområder: «
 
 Det lyriske jeget er en stemme i teksten, ikke automatisk den empiriske forfatteren. Stemmen kan henvende seg til en du-person, til seg selv, til et objekt eller til en ubestemt leser. Apostrofe er en direkte henvendelse til noen eller noe som ikke nødvendigvis kan svare. En komposisjon kan utvikles gjennom tid, rom, katalog, kontrast, assosiasjon eller en vending (ofte kalt volta i sonettradisjonen). En sonett har tradisjonelt fjorten linjer, men historiske og moderne sonettformer varierer i rim, metrum og disposisjon. Gjentakelse kan skape et mønster som endrer mening når konteksten skifter. Avslutningen trenger ikke forklare diktets budskap; den kan forskyve, avbryte eller tilbakeføre et motiv. Prøv strofeorden og sammenlign hvilke forventninger hver rekkefølge etablerer.
 
+### Formfamilier og historiske konvensjoner
+
+En vanlig petrarkisk sonett består av en oktav og en sekstett, ofte med ABBA ABBA i oktaven og ulike rimordninger i sekstetten. En vanlig shakespearesk sonett har tre kvartetter og en kuplett, med ABAB CDCD EFEF GG. Vendingens plassering varierer. Fjorten linjer uten fast rim kan prøves som en sonettinspirert form uten å oppfylle alle kravene i en historisk sonettradisjon.
+
+Et prosadikt kan arbeide lyrisk med syntaks, repetisjon, billedspråk og fortetning uten typografiske verslinjer. En ballade kan organisere fortelling gjennom strofer, gjentakelser og omkved. En elegi er først og fremst en sjanger knyttet til tap eller klage; den kan ha flere formuttrykk. Skillet mellom form, sjanger og motiv er viktig: et dikt om sorg er ikke nødvendigvis en sonett, og en sonett trenger ikke handle om kjærlighet.
+
+Studer hvordan formbegrensning påvirker ordvalg og komposisjon. Prøv å skrive samme motiv i en strammere og en friere form, uten å betrakte den ene som et uferdig stadium av den andre. Formprøven er et frivillig supplement til den obligatoriske oppgaven nedenfor.
+
 **Praktisk oppgave:** Skriv to dikt på 12–24 linjer med samme motiv, men ulike komposisjoner og lyriske stemmer. Prøv omplassering av strofer og begrunn avslutningen.
 
 **Kriterier:** Skill lyrisk jeg fra den empiriske forfatteren; Prøv motivutvikling, gjentakelse og kompositorisk vending; Vurder avslutningen mot diktets etablerte form.
