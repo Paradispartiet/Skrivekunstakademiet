@@ -1,6 +1,6 @@
 # A124 – Den siste skuffen
 
-Originalt kortfilmmanus for selvstudium. Konstruert fiksjon. 8 scener, 754 ord i manus (sceneoverskrifter, talernavn, handling og replikker; frittstående tankestrek ikke regnet som ord), tidligere utdrag 167 ord. Forenklet Markdown-lesemanus. Ingen bordlesning, tidsmålt opptaksprøve, ferdig film eller faktisk budsjett foreligger.
+Originalt kortfilmmanus for selvstudium. Konstruert fiksjon. 8 sceneblokker, 770 ord i manus (sceneoverskrifter, talernavn, handling og replikker; frittstående tankestrek ikke regnet som ord), tidligere utdrag 167 ord. Forenklet Markdown-lesemanus. Ingen bordlesning, tidsmålt opptaksprøve, ferdig film eller faktisk budsjett foreligger.
 
 ## 1. Sluttmanus
 
@@ -14,7 +14,7 @@ Hun krysser av på en liste. Nederst på arket står det: «Nøkkel leveres 16.0
 
 Det banker på døra.
 
-**INT. VERKSTED – DAG**
+**INT. VERKSTED – INNGANGSPARTI – DAG**
 
 Anna åpner. JON står i døråpningen med en sammenbrettet tøypose.
 
@@ -38,7 +38,7 @@ Anna ser på den tapede esken for gaver. Hun tar opp lista. Der står det «dive
 
 Jon bretter ut posen. Anna legger lista tilbake.
 
-**INT. VERKSTED – DAG**
+**INT. VERKSTED – ARBEIDSBENK – DAG**
 
 Anna løfter esken ned på benken. Hun skjærer gjennom tapen og åpner klaffene. Jon står på den andre siden av benken.
 
@@ -60,7 +60,7 @@ Anna legger det svarte målebåndet tilbake. Hun ser på klokka, så på den ned
 
 Anna legger hånden på den åpne esken. Hun lar den stå.
 
-**INT. VERKSTED – DAG**
+**INT. VERKSTED – VED SKUFFENE – DAG**
 
 Jon går bort til skuffen. Han trekker den ut til den stanser. Han løfter i forkanten og får den løs fra skinnene. Anna tar imot den andre enden.
 
@@ -72,7 +72,7 @@ Anna legger linjalen på benken. Jon tar opp målebåndet. Ved låseknappen er d
 
 Han trekker ut noen centimeter av båndet. Det går inn igjen med et kort knepp.
 
-**INT. VERKSTED – DAG**
+**INT. VERKSTED – ARBEIDSBENK – SENERE**
 
 Jon legger målebåndet i posen. Anna skyver den tomme skuffen inn på skinnene. Den stanser halvveis. Jon tar hånden ut av posen og løfter skuffen litt. Anna skyver. Den går helt inn.
 
@@ -82,7 +82,7 @@ Jon ser på esken som står åpen.
 
 **JON:** Skal den ned?
 
-Anna nikker. Han tar tak i den ene siden. Hun løfter den andre. Den blå skåla klirrer mot de to tvingene.
+Anna nikker. Hun legger de to tvingene, den blå skåla og boreesken tilbake. Han tar tak i den ene siden. Hun løfter den andre. Den blå skåla klirrer mot de to tvingene.
 
 Ved døra setter de esken ned. Anna går tilbake etter tapen. Jon holder klaffene sammen mens hun fester en ny stripe. Hun lar et stykke tape stikke ut fra kanten og bretter det tilbake som en liten flik.
 
@@ -143,7 +143,7 @@ Hun tok ut skuffen og fant målebåndet med en gang. Jon ble glad. Han sa at han
 | 7 | Anna registrerer hentingen og tar nøkkelen. | Lista oppdateres; verkstedet forlates. |
 | 8 | Nøkkelen leveres i postkassen. | Det lokale målet fra scene 1 fullføres. |
 
-Alternativ komposisjon: åpne med at Jon holder målebåndet ved trappa (scene 6), gå tilbake til scene 1–5 og fortsett med scene 7–8. Alternativet gir tidlig kunnskap om funnet, men svekker den konkrete spenningen i letingen. Kronologisk rekkefølge velges. De fem påfølgende verkstedscenene er separate dramatiske enheter på samme location og i samme tidsforløp; i et produksjonsmanus kan de grupperes i én lengre fysisk scene med avsnitt eller delsekvenser. Oppgaven teller de åtte eksplisitt angitte sceneblokkene i denne lesemanusmodellen.
+Alternativ komposisjon: åpne med at Jon holder målebåndet ved trappa (scene 6), gå tilbake til scene 1–5 og fortsett med scene 7–8. Alternativet gir tidlig kunnskap om funnet, men svekker den konkrete spenningen i letingen. Kronologisk rekkefølge velges. De fem første sceneblokkene er dramatiske enheter i samme location, med angitte delområder eller tidsforskyvning; i et produksjonsmanus kan sammenhengende handling grupperes i færre fysiske scener med underoverskrifter. Oppgaven teller de åtte eksplisitt angitte sceneblokkene i denne lesemanusmodellen.
 
 ## 4. Karakter- og informasjonsnotat
 
@@ -164,11 +164,11 @@ Viktige bildebehov: lista med fristen, den tomme skuffen, det svarte målebånde
 | Han sa at han hadde mange minner knyttet til det. | «Det er det jeg har brukt.» | Avgrenser forklaringen og lar videre bruk få funksjon. |
 | Hun var lettet fordi alt var ferdig. | Hun står et øyeblikk med hånden på skuffehåndtaket. Hun åpner ikke skuffen. | Lar et synlig valg avslutte ryddingen uten å fastslå følelse. |
 
-Større inngrep: den umiddelbare hentingen er erstattet av en scenekjede med tom skuff, åpen gaveeske, feil målebånd, identifikasjon og praktisk bruk. Beholdt: fristen og den endelige nøkkelleveringen. Kontinuitet: lista introduseres i scene 1, leses i scene 2, oppdateres i scene 7; den blå skåla legges i gaveesken, tas ut ved letingen, legges tilbake før esken bæres (underforstått av klirret i scene 5; kan gjøres eksplisitt i produksjonsutkast); målebåndet har gul kant og sprekk før det legges i posen, brukes på avsatsen og legges tilbake. Nøkkelen blir på kroken til scene 7 og leveres i scene 8. Ingen karakter vet på forhånd at målebåndet ligger bak skuffen.
+Større inngrep: den umiddelbare hentingen er erstattet av en scenekjede med tom skuff, åpen gaveeske, feil målebånd, identifikasjon og praktisk bruk. Beholdt: fristen og den endelige nøkkelleveringen. Kontinuitet: lista introduseres i scene 1, leses i scene 2, oppdateres i scene 7; den blå skåla legges i gaveesken, tas ut ved letingen og legges uttrykkelig tilbake i scene 5 før esken bæres; målebåndet har gul kant og sprekk før det legges i posen, brukes på avsatsen og legges tilbake. Nøkkelen blir på kroken til scene 7 og leveres i scene 8. Ingen karakter vet på forhånd at målebåndet ligger bak skuffen.
 
 ## 7. Faglig egenvurdering
 
-Styrke: målebåndet er både konfliktens gjenstand og et praktisk redskap i neste handlingsledd. Anna og Jons relasjon får uttrykk gjennom små arbeidsbevegelser. Svakhet: målebåndets eierskap er uavklart, og enkelte overganger kan trenge tydeligere fysisk orientering. Den blå skålas tilbakeføring bør vises eksplisitt hvis klippet ellers skaper kontinuitetstvil. En prøvevariant med kortere leting kan undersøkes uten å fjerne den feilaktige identifikasjonen. Skriftlig manus, revisjon, scenekart og kontinuitetsanalyse er utført. Ingen høytlesning, bordlesning, tidsmåling, ekstern fagvurdering, opptak eller ferdig film er gjennomført.
+Styrke: målebåndet er både konfliktens gjenstand og et praktisk redskap i neste handlingsledd. Anna og Jons relasjon får uttrykk gjennom små arbeidsbevegelser. Svakhet: målebåndets eierskap er uavklart, og enkelte overganger kan trenge tydeligere fysisk orientering. Den blå skålas tilbakeføring er skrevet inn i handlingen; et eventuelt opptak må bevare rekvisittens plassering. En prøvevariant med kortere leting kan undersøkes uten å fjerne den feilaktige identifikasjonen. Skriftlig manus, revisjon, scenekart og kontinuitetsanalyse er utført. Ingen høytlesning, bordlesning, tidsmåling, ekstern fagvurdering, opptak eller ferdig film er gjennomført.
 
 ## 8. Seks fagspørsmål
 
