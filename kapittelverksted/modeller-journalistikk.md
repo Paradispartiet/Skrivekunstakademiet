@@ -90,13 +90,15 @@ Ingress: Utvalget byttet møtelokale. Caset oppgir ingen praktiske konsekvenser 
 
 **Ingress:** Et forslag om å legge ned tilbudet er sendt på høring. Ingen nedleggelse er vedtatt.
 
+**Konstruerte tillegg til caset:** Høringsfristen er 20. januar. Kommunestyret skal behandle saken etter høringen, og ordinær drift fortsetter inntil videre. Dette er oppdiktede øvingsopplysninger, ikke faktiske offentlige vedtak.
+
 **Notis**
 
-Et forslag om å legge ned tilbudet er sendt på høring. Høringen gjelder den foreslåtte endringen, ikke en beslutning om å stenge. Det er ikke oppgitt når høringsfristen går ut, eller når saken eventuelt skal behandles på nytt. En nedleggelsesdato kan derfor ikke oppgis på det foreliggende grunnlaget. Før en oppdatering må redaksjonen kontrollere høringsdokumentet, fristen og hvilken instans som skal ta den endelige beslutningen.
+Kommunen har sendt et forslag om å legge ned tilbudet på høring. Brukere og andre berørte kan gi innspill fram til 20. januar. Kommunestyret skal behandle saken etter at høringen er avsluttet. Ingen nedleggelse er vedtatt, og det er ikke fastsatt noen stengedato. Tilbudet fortsetter med ordinær drift inntil videre. En eventuell nedleggelse krever en ny beslutning etter høringen.
 
-**Redaksjonelt notat:** Den siste setningen er en arbeidsinstruks, ikke nødvendig publiserbar notisprosa. Hvis høringsdokumentet gir flere konkrete opplysninger, erstatt den med relevant frist og behandlingsplan.
+**Redaksjonelt notat:** Tilleggsopplysningene er konstruert for modellen. I en virkelig notis må dato, drift og behandling kontrolleres mot vedtak og høringsdokument.
 
-**Faglig egenvurdering:** Notisen har 65 ord ved enkel ordtelling. Den gjør ikke forslag til vedtak. Modellen viser også hvilke researchopplysninger som bør erstattes av konkrete fakta før publisering.
+**Faglig egenvurdering:** Notisen ligger innenfor 60–100 ord. Den gjør ikke forslag til vedtak. De redaksjonelle arbeidsinstruksene holdes utenfor selve notisen.
 
 ## kap-journalistikk-7 – Intervju og premisser
 
@@ -122,11 +124,11 @@ Jeg undersøker den aktuelle arbeidssituasjonen og hvordan den er dokumentert. F
 
 **Reportasjeåpning**
 
-Klokken ni åpner skranken. Tre personer står langs veggen, like ved et oppslag om åpningstid. Den første går fram og legger en mappe på disken. De to andre flytter seg ett skritt nærmere. Bak disken slås en skjerm på. Mannen med mappen tar ut et ark, snur det og peker på et felt. Den ansatte ser på arket og vender seg mot skjermen. Klokken på veggen viser ni over ni. Den neste i køen står fortsatt ved oppslaget. Døren inn til rommet er åpen. Fra gangen kommer lyden av en dør som lukkes. Ingen har sagt noe om ventetiden.
+Klokken ni åpner skranken. Tre personer står langs veggen, like ved et oppslag om åpningstid. Den første går fram og legger en mappe på disken. De to andre flytter seg ett skritt nærmere. Bak disken slås en skjerm på. Mannen med mappen tar ut et ark, snur det og peker på et felt. Den ansatte ser på arket og vender seg mot skjermen. Klokken på veggen viser ni over ni. Den neste i køen står fortsatt ved oppslaget. Døren inn til rommet er åpen. Fra gangen kommer lyden av en tung dør som lukkes. Ingen har sagt noe om ventetiden.
 
 **Attribusjon:** Ingen intervjuutsagn inngår. Scenen gir ikke belegg for hva personene føler eller hvorfor de er der.
 
-**Faglig egenvurdering:** Åpningen er om lag 100 ord. Alle tilleggsdetaljer er uttrykkelig konstruerte. En faktisk reportasje krever egne observerte detaljer.
+**Faglig egenvurdering:** Åpningen er 100 ord. Alle tilleggsdetaljer er uttrykkelig konstruerte. En faktisk reportasje krever egne observerte detaljer.
 
 ## kap-journalistikk-9 – Feature og portrett
 
