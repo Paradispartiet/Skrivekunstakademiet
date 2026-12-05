@@ -248,6 +248,21 @@ const deepTracks = [
       "A95",
       "A96"
     ]
+  },
+  {
+    "id": "spesialist-forfatter",
+    "title": "Avansert forfatterutdanning",
+    "goal": "Utvikle original skjønnlitteratur gjennom novellekunst, romankomposisjon, karakterarbeid, dramatikk, stilprøve og sporbar revisjon.",
+    "kind": "spesialist",
+    "studies": [
+      "A97",
+      "A98",
+      "A99",
+      "A100",
+      "A101",
+      "A102",
+      "A103"
+    ]
   }
 ];
 const deepStudies = {
@@ -7440,6 +7455,843 @@ const deepStudies = {
             "Endringen trenger ikke registreres fordi testen er bestått."
           ],
           "explanation": "Revidert praktisk arbeid må fortsatt oppfylle kurskravene."
+        }
+      ]
+    }
+  },
+  "A97": {
+    "id": "A97",
+    "method": "Vendepunktets funksjonsprøve",
+    "exercise": "Skriv en novelle på 250–400 ord med en konkret konflikt, to forberedende detaljer og en avslutning som endrer situasjonen eller lesningen. Lag en strammere revisjon.",
+    "criteria": [
+      "Bygg en avgrenset konflikt med konkrete handlingsalternativer",
+      "Forbered vendepunktet uten å forklare det på forhånd",
+      "La avslutningen få en funksjon i helheten"
+    ],
+    "source": "spesialist/spesialist-forfatter.md",
+    "model": "spesialist/spesialist-forfatter-verksted.md",
+    "test": {
+      "id": "fordypning-A97",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A97-1",
+          "prompt": "En novelle slutter med at en nøkkel viser seg å åpne et annet rom enn leseren trodde. Hvilken åpning forbereder vendingen best?",
+          "correct": "La nøkkelen ligge sammen med en kvittering med en adresse karakteren ennå ikke har lest.",
+          "distractors": [
+            "Oppgi i første setning hvilket rom nøkkelen åpner.",
+            "Introduser den andre adressen først i siste setning uten tidligere holdepunkter.",
+            "La fortelleren først bekrefte at nøkkelen åpner den opprinnelige døren."
+          ],
+          "explanation": "Detaljen kan få ny betydning uten at fortelleren villeder med et uriktig faktum."
+        },
+        {
+          "id": "fordypning-A97-2",
+          "prompt": "En novelle har ingen dramatisk ytre avsløring, men hovedpersonen endrer forståelsen av en tidligere replikk. Hva bør avgjøre om slutten fungerer?",
+          "correct": "Om erkjennelsen er forberedt og endrer lesningen av helheten.",
+          "distractors": [
+            "Om slutten kan gjøres om til en fysisk konflikt.",
+            "Om den inneholder en eksplisitt moral.",
+            "Om hovedpersonen får alle sine ønsker oppfylt."
+          ],
+          "explanation": "En erkjennelsesvending kan gi avslutningen funksjon uten ytre sjokk."
+        },
+        {
+          "id": "fordypning-A97-3",
+          "prompt": "En scene bruker en stol både i første og siste avsnitt. Hva taler for å bevare gjentakelsen?",
+          "correct": "Stolen får en ny funksjon når karakteren til slutt lar en annen ta den.",
+          "distractors": [
+            "Stolen er beskrevet med forskjellige adjektiver begge ganger.",
+            "Gjentakelsen gjør teksten lengre og dermed mer litterær.",
+            "Stolen representerer nødvendigvis samme symbol gjennom hele teksten."
+          ],
+          "explanation": "Virksom gjentakelse kan skape en forbindelse med endret betydning."
+        },
+        {
+          "id": "fordypning-A97-4",
+          "prompt": "To detaljer kan fjernes uten at handlingsforløpet endres. Hvordan velges mellom dem?",
+          "correct": "Prøv også funksjonen i rytme, perspektiv og atmosfære før de strykes.",
+          "distractors": [
+            "Fjern begge fordi detaljer bare skal føre handlingen fram.",
+            "Behold begge fordi miljøbeskrivelse alltid er nødvendig.",
+            "Behold den lengste for å gi scenen mer litterær tyngde."
+          ],
+          "explanation": "Fortellerøkonomi omfatter mer enn ytre handling."
+        },
+        {
+          "id": "fordypning-A97-5",
+          "prompt": "En karakter må rekke en buss eller hjelpe en nabo. Forfatteren avslører at bussen er innstilt før valget. Hva endres?",
+          "correct": "Valgets opprinnelige kostnad forsvinner, med mindre en ny reell motstand etableres.",
+          "distractors": [
+            "Konflikten blir sterkere fordi leseren vet mer.",
+            "Karakteren får større ansvar fordi valget blir lettere.",
+            "Valget beholder automatisk samme funksjon."
+          ],
+          "explanation": "Motstand og konsekvens gir valget betydning."
+        },
+        {
+          "id": "fordypning-A97-6",
+          "prompt": "En novelle åpner med tre sider om familiehistorie før en kort konfrontasjon. Hva er en egnet revisjonsprøve?",
+          "correct": "Begynn ved konfrontasjonen og tilbakefør bare bakgrunn som får konkret funksjon.",
+          "distractors": [
+            "Stryk all fortid og la konfrontasjonen stå uten orientering.",
+            "Utvid familiehistorien slik at alle motiver er forklart.",
+            "Flytt bakgrunnen uendret til etter avslutningen."
+          ],
+          "explanation": "Prøven undersøker nødvendig kontekst, ikke et mekanisk krav om korthet."
+        },
+        {
+          "id": "fordypning-A97-7",
+          "prompt": "Et vendepunkt er overraskende, men avhenger av en opplysning fortelleren tidligere har motsagt. Hva er den mest målrettede revisjonen?",
+          "correct": "Revider den tidligere påstanden til karakterens antakelse, og gi leseren et relevant holdepunkt.",
+          "distractors": [
+            "Forklar i slutten at fortelleren hadde glemt opplysningen.",
+            "Legg inn enda en overraskelse som skjuler motsigelsen.",
+            "Fjern alle tidligere opplysninger om situasjonen."
+          ],
+          "explanation": "Skillet mellom antakelse og fortellerfakta gjør vendingen redelig innen fiksjonens premiss."
+        },
+        {
+          "id": "fordypning-A97-8",
+          "prompt": "En åpen slutt lar leseren være usikker på hva karakteren gjør neste dag. Hvilket kriterium er relevant?",
+          "correct": "Om den etablerte konflikten har fått en meningsfull forskyvning selv om framtiden er åpen.",
+          "distractors": [
+            "Om enhver framtidig handling kan utledes entydig.",
+            "Om slutten har færre ord enn åpningen.",
+            "Om forfatteren har forklart alle mulige fortolkninger."
+          ],
+          "explanation": "Åpenhet kan fungere når den avsluttede teksten har en lesbar helhet."
+        }
+      ]
+    }
+  },
+  "A98": {
+    "id": "A98",
+    "method": "Bue- og konsekvenskartet",
+    "exercise": "Lag en romanskisse med åtte scener fordelt på begynnelse, utvikling og avslutning, to sideforløp og en revisjon av én sceneovergang. Skriv en prøveåpning på 120–180 ord.",
+    "criteria": [
+      "Organiser handling som konsekvenser fremfor løs hendelsesliste",
+      "Gi sideforløp selvstendig funksjon i hovedforløpet",
+      "Hold tidslinje, perspektiv og informasjon lesbar"
+    ],
+    "source": "spesialist/spesialist-forfatter.md",
+    "model": "spesialist/spesialist-forfatter-verksted.md",
+    "test": {
+      "id": "fordypning-A98",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A98-1",
+          "prompt": "En romanskisse har åtte dramatiske hendelser, men ingen påvirker den neste. Hva er den viktigste revisjonen?",
+          "correct": "Knytt karaktervalg og konsekvenser til endrede vilkår i neste scene.",
+          "distractors": [
+            "Legg inn større hendelser mellom de eksisterende.",
+            "Ordne hendelsene etter økende ordlengde.",
+            "Gi alle scener en ny cliffhanger uten å endre årsakssammenheng."
+          ],
+          "explanation": "En handlingsbue krever utvikling, ikke bare hendelsesrekkefølge."
+        },
+        {
+          "id": "fordypning-A98-2",
+          "prompt": "Et sideforløp om brorens salg av en trykkpresse skal integreres i hovedforløpet. Hvilket grep gir det selvstendig funksjon?",
+          "correct": "La brorens frist endre hovedpersonens handlingsrom, samtidig som salget har et eget dilemma.",
+          "distractors": [
+            "La broren gjenta hovedpersonens mål i hver scene.",
+            "Bruk salget bare som tilfeldig grunn til et sceneskifte.",
+            "Avslutt salget i samme avsnitt som hovedkonflikten uansett funksjon."
+          ],
+          "explanation": "Et sideforløp kan ha egen konflikt og konkret forbindelse til helheten."
+        },
+        {
+          "id": "fordypning-A98-3",
+          "prompt": "Leseren får vite om en feilregistrering i kapittel 2; hovedpersonen først i kapittel 5. Hva bør informasjonskartet vise?",
+          "correct": "Forskjellige kunnskapsposisjoner og hvordan de påvirker forventning og handling.",
+          "distractors": [
+            "At karakteren må få samme kunnskap som leseren samtidig.",
+            "At feilen er en inkonsistens som må fjernes.",
+            "At begge kapitler bør gjenta hele forklaringen."
+          ],
+          "explanation": "Kunnskapsforskjell kan være et bevisst kompositorisk grep."
+        },
+        {
+          "id": "fordypning-A98-4",
+          "prompt": "En ny scene begynner «Neste morgen», men foregående scene er tre dager tidligere i manusets tidslinje. Hva må avklares?",
+          "correct": "Hvilken dag uttrykket viser til og om tidshoppet er lesbart.",
+          "distractors": [
+            "Bare om scenen har riktig antall avsnitt.",
+            "Om ordet morgen kan erstattes med et synonym.",
+            "Om tidshopp alltid bør fjernes fra romaner."
+          ],
+          "explanation": "Tidsreferanser må fungere også etter flytting."
+        },
+        {
+          "id": "fordypning-A98-5",
+          "prompt": "En karakter finner løsningen ved en tilfeldighet, mens tidligere valg ikke har betydning. Hvordan kan avslutningen styrkes?",
+          "correct": "La tidligere handlinger skape eller begrense den muligheten som fører til løsningen.",
+          "distractors": [
+            "Legg inn en ny tilfeldig hendelse med større dramatisk verdi.",
+            "Forklar i etterordet at løsningen var uunngåelig.",
+            "La alle karakterer fortelle at utfallet var ventet."
+          ],
+          "explanation": "Konsekvenser av tidligere valg kan gi avslutningen kompositorisk forankring."
+        },
+        {
+          "id": "fordypning-A98-6",
+          "prompt": "En planlagt åttescenes struktur passer ikke lenger etter at en karakter har utviklet seg under skriving. Hva er faglig forsvarlig?",
+          "correct": "Revider kartet etter manusets nye sammenhenger og prøv konsekvensene.",
+          "distractors": [
+            "Tving karakteren tilbake til den opprinnelige planen.",
+            "Stryk alle uplanlagte scener uten å lese dem.",
+            "Behold både gammelt og nytt forløp uendret."
+          ],
+          "explanation": "Planlegging er et revisjonsredskap, ikke en ufravikelig form."
+        },
+        {
+          "id": "fordypning-A98-7",
+          "prompt": "En scene er hovedsakelig en transportetappe til neste sted. Hva kan gjøre den mer virksom?",
+          "correct": "La et relevant valg, en ny opplysning eller relasjonsendring oppstå der, eller komprimer transporten.",
+          "distractors": [
+            "Gjør transporten lengre med flere geografiske detaljer.",
+            "Avslutt scenen med et vilkårlig dramatisk spørsmål.",
+            "Flytt transporten til begynnelsen uansett kronologi."
+          ],
+          "explanation": "En scene kan ha selvstendig funksjon; ren transport kan også refereres kort."
+        },
+        {
+          "id": "fordypning-A98-8",
+          "prompt": "Hovedforløpet er avsluttet, men et sideforløp om en relasjon forblir åpent. Når kan det fungere?",
+          "correct": "Når den åpne relasjonen har fått en lesbar utvikling og ikke etterlater et nødvendig handlingsledd uforklart.",
+          "distractors": [
+            "Bare dersom alle personene får en avsluttende replikk.",
+            "Når sideforløpet ikke lenger nevnes etter midten av romanen.",
+            "Bare dersom sideforløpet aldri påvirket hovedforløpet."
+          ],
+          "explanation": "Ulike forløp kan få ulike typer avslutning."
+        }
+      ]
+    }
+  },
+  "A99": {
+    "id": "A99",
+    "method": "Valg–relasjon–konsekvens",
+    "exercise": "Lag karakterkart for to personer med ulike mål. Skriv samme konflikt i to perspektivversjoner, 100–180 ord hver, og begrunn tre forskjeller i informasjonsutvalg.",
+    "criteria": [
+      "Utvikle karakter gjennom valg under motstand",
+      "Skill karakterens kunnskap fra fortellerens og leserens",
+      "La relasjoner forandre handlingsrommet uten å forklare alle motiver"
+    ],
+    "source": "spesialist/spesialist-forfatter.md",
+    "model": "spesialist/spesialist-forfatter-verksted.md",
+    "test": {
+      "id": "fordypning-A99",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A99-1",
+          "prompt": "To søsken vil begge rydde et verksted, men én vil bevare en gjenstand og den andre må levere nøkkelen. Hva gjør konflikten nyansert?",
+          "correct": "Begge har legitime mål og valg med reelle konsekvenser.",
+          "distractors": [
+            "Den ene får et negativt personlighetstrekk som forklarer all motstand.",
+            "Begge sier eksplisitt at de har samme mål.",
+            "Fortelleren fastslår at den ene har rett før scenen begynner."
+          ],
+          "explanation": "Ulike legitime mål kan skape konflikt uten karikatur."
+        },
+        {
+          "id": "fordypning-A99-2",
+          "prompt": "En scene skrives i to perspektiver. Hva bør holdes stabilt i en kontrollert perspektivprøve?",
+          "correct": "Det ytre hendelsesforløpet, mens kunnskap og oppmerksomhet varierer.",
+          "distractors": [
+            "Alle detaljer og setninger, bortsett fra navnene.",
+            "Hver karakters fortolkning og følelser.",
+            "Fortellerens tilgang til begge personers indre liv."
+          ],
+          "explanation": "Perspektivprøven undersøker informasjonsutvalg uten å endre hendelsen."
+        },
+        {
+          "id": "fordypning-A99-3",
+          "prompt": "Ada ser at Emil flytter trykkpressen. Hun vet ikke hvorfor. Hvilken setning holder hennes kunnskapsgrense?",
+          "correct": "Emil hadde flyttet pressen mot døren. Kanskje kjøperen kom tidligere enn avtalt.",
+          "distractors": [
+            "Emil flyttet pressen fordi han ønsket å unngå Ada.",
+            "Han fryktet at Ada skulle stanse salget, men hun skjønte det ikke.",
+            "Ada visste at han løy om kjøperen, uten å ha fått noen opplysninger."
+          ],
+          "explanation": "Observasjon og karakterens antakelse må skilles."
+        },
+        {
+          "id": "fordypning-A99-4",
+          "prompt": "En karakter beskrives som modig, men møter aldri et valg med risiko. Hva bør revideres?",
+          "correct": "Gi karakteren en konkret handling med et alternativ og en mulig kostnad.",
+          "distractors": [
+            "Gjenta adjektivet modig i ulike situasjoner.",
+            "Gi karakteren en mer detaljert barndomsbiografi.",
+            "La en annen karakter bekrefte at hun er modig."
+          ],
+          "explanation": "Karakterisering gjennom valg krever reell motstand."
+        },
+        {
+          "id": "fordypning-A99-5",
+          "prompt": "I andre perspektivversjon blir alle setningene identiske bortsett fra pronomen. Hva mangler?",
+          "correct": "Et annet oppmerksomhetsmønster, kunnskapsgrunnlag og relevant fortolkning.",
+          "distractors": [
+            "En annen avslutning på den ytre handlingen.",
+            "En ny sjanger i andre versjon.",
+            "En forklaring av hele den andre karakterens liv."
+          ],
+          "explanation": "Perspektiv er mer enn grammatisk person."
+        },
+        {
+          "id": "fordypning-A99-6",
+          "prompt": "Emil har ikke fortalt Ada om overleveringsfristen. Hva kan den opplysningen gjøre i scenen?",
+          "correct": "Forandre Adas handlingsrom og leserens forståelse av Emils tidligere valg.",
+          "distractors": [
+            "Bevise at Emil alltid er uærlig.",
+            "Fjerne behovet for at Ada tar et eget valg.",
+            "Gjøre hele den tidligere scenen overflødig."
+          ],
+          "explanation": "Ny kunnskap kan endre relasjonen uten en universell persondom."
+        },
+        {
+          "id": "fordypning-A99-7",
+          "prompt": "En karakter endrer mening etter en samtale. Hva gjør endringen troverdig innen fortellingen?",
+          "correct": "At samtalen påvirker et etablert mål, en antakelse eller en relevant risiko.",
+          "distractors": [
+            "At fortelleren erklærer at karakteren har blitt et nytt menneske.",
+            "At samtalen inneholder flest mulig argumenter.",
+            "At karakterens tidligere valg aldri omtales."
+          ],
+          "explanation": "Utvikling bør ha forbindelse til det etablerte handlingsmønsteret."
+        },
+        {
+          "id": "fordypning-A99-8",
+          "prompt": "En karakter lyver om sin egen motivasjon. Hva kan teksten vise uten å gi leseren en full psykologisk forklaring?",
+          "correct": "Avstand mellom utsagn, tidligere valg og observerbar handling.",
+          "distractors": [
+            "At karakteren har en bestemt diagnose.",
+            "At alle replikker fra personen er falske.",
+            "At fortelleren må avsløre det egentlige motivet umiddelbart."
+          ],
+          "explanation": "Motsetninger kan gi fortolkningsgrunnlag uten at hele motivasjonen forklares."
+        }
+      ]
+    }
+  },
+  "A100": {
+    "id": "A100",
+    "method": "Scenens handlingsprøve",
+    "exercise": "Skriv en dramatisk scene på minst tolv replikker med to uforenlige mål, spillbare sceneanvisninger, et vendepunkt og en revisjon som styrker undertekst.",
+    "criteria": [
+      "Gjør motstand og mål spillbare gjennom replikk og handling",
+      "Bruk sceneanvisninger til det som kan realiseres på scenen",
+      "La vendingen endre situasjonen og prøv dialogens undertekst"
+    ],
+    "source": "spesialist/spesialist-forfatter.md",
+    "model": "spesialist/spesialist-forfatter-verksted.md",
+    "test": {
+      "id": "fordypning-A100",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A100-1",
+          "prompt": "En sceneanvisning sier bare «Hun innser at broren har sviktet henne». Hva gir mer spillbart materiale?",
+          "correct": "Hun legger kontrakten tilbake på bordet og trekker stolen bort fra ham.",
+          "distractors": [
+            "Hun føler en omfattende og vanskelig sorg.",
+            "Hun har en indre konflikt som ikke kan sees.",
+            "Hun forstår familiens historie på nytt."
+          ],
+          "explanation": "En konkret handling gir skuespilleren materiale; den indre tolkningen kan fortsatt være åpen."
+        },
+        {
+          "id": "fordypning-A100-2",
+          "prompt": "To figurer snakker om hvem som skal ta en kasse. Hvilken replikk skaper mest direkte motstand mot «Jeg tar den i kveld»?",
+          "correct": "Jeg har lovet å levere den før sju.",
+          "distractors": [
+            "Kassen er laget av tre.",
+            "Det har vært en lang dag.",
+            "Jeg husker at vi brukte den i fjor."
+          ],
+          "explanation": "Replikken setter et konkurrerende mål og en frist."
+        },
+        {
+          "id": "fordypning-A100-3",
+          "prompt": "En scene har ti replikker som uttrykker samme krav. Hvordan kan dialogen utvikles?",
+          "correct": "La figuren skifte strategi når kravet møter motstand, for eksempel fra overtaling til et nytt tilbud.",
+          "distractors": [
+            "Gjør alle replikkene lengre.",
+            "La den andre gjenta kravet i andre ord.",
+            "Legg inn en sceneanvisning som oppsummerer konflikten."
+          ],
+          "explanation": "Strategisk endring skaper scenisk fremdrift."
+        },
+        {
+          "id": "fordypning-A100-4",
+          "prompt": "En kvittering viser at verktøykassen er lånt. Hvilken vending gir opplysningen handlingsfunksjon?",
+          "correct": "Sara oppdager at hun kan beholde sagen hun trenger uten å beholde den lånte kassen.",
+          "distractors": [
+            "Jon leser kvitteringen høyt og scenen fortsetter identisk.",
+            "Fortelleren forklarer hvorfor kvitteringen er symbolsk viktig.",
+            "Sara sier at hun nå kjenner hele familiens historie."
+          ],
+          "explanation": "Vendingen endrer tilgjengelige handlinger."
+        },
+        {
+          "id": "fordypning-A100-5",
+          "prompt": "Hva er en egnet dialogprøve for å undersøke undertekst?",
+          "correct": "Les scenen høyt og prøv om replikk, pause og handling uttrykker konflikten uten forklaringen.",
+          "distractors": [
+            "Tell antall metaforer i hver replikk.",
+            "Fjern alle pauser for å få raskere tempo.",
+            "La hver figur uttale sitt underliggende motiv før hver replikk."
+          ],
+          "explanation": "Undertekst oppstår i forholdet mellom tale, situasjon og handling."
+        },
+        {
+          "id": "fordypning-A100-6",
+          "prompt": "En sceneanvisning krever et skifte mellom mange steder uten funksjon for konflikten. Hva kan prøves?",
+          "correct": "Samle den spillbare handlingen i ett rom og la nødvendige hendelser utenfor få en lesbar funksjon.",
+          "distractors": [
+            "Krev alltid en realistisk scenografi for hvert sted.",
+            "Fjern alle sceneanvisninger.",
+            "La replikkene beskrive alle kulissene i detalj."
+          ],
+          "explanation": "Scenisk økonomi er et funksjonsvalg, ikke et absolutt romkrav."
+        },
+        {
+          "id": "fordypning-A100-7",
+          "prompt": "En scene slutter med at en figur legger nøkkelen på bordet uten replikk. Når er dette en virksom slutt?",
+          "correct": "Når den tidligere konflikten har etablert nøkkelens betydning og handlingen endrer situasjonen.",
+          "distractors": [
+            "Når en etterfølgende monolog forklarer hver mulig betydning.",
+            "Når nøkkelen er et generelt symbol uansett tidligere handling.",
+            "Når alle andre gjenstander også blir lagt på bordet."
+          ],
+          "explanation": "Stillhet og fysisk handling kan bære en vending."
+        },
+        {
+          "id": "fordypning-A100-8",
+          "prompt": "Forfatteren har lest scenen alene og mener den fungerer. Hva er presis dokumentasjon?",
+          "correct": "Egen høytlesning og faglig vurdering; en faktisk skuespillerprøve er ikke gjennomført.",
+          "distractors": [
+            "Godkjent av en uavhengig teatergruppe.",
+            "Publikumsreaksjonen er dokumentert.",
+            "Scenen er ferdig oppført."
+          ],
+          "explanation": "Egenprøve må skilles fra ekstern respons."
+        }
+      ]
+    }
+  },
+  "A101": {
+    "id": "A101",
+    "method": "Stilkontrast og funksjonsprøve",
+    "exercise": "Skriv tre versjoner av samme korte scene, hver på 70–120 ord: nøktern, rytmisk fortettet og sanseorientert. Velg en stil og begrunn minst fire konkrete språkvalg.",
+    "criteria": [
+      "Varier syntaks, rytme og detaljutvalg med funksjon",
+      "Bevar hendelse og perspektiv gjennom stilprøven",
+      "Begrunn valg uten å forveksle litterær kvalitet med pynt"
+    ],
+    "source": "spesialist/spesialist-forfatter.md",
+    "model": "spesialist/spesialist-forfatter-verksted.md",
+    "test": {
+      "id": "fordypning-A101",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A101-1",
+          "prompt": "Tre stilversjoner skal sammenlignes. Hvilken variabel bør bevares?",
+          "correct": "Samme hendelse og perspektiv, mens rytme og detaljutvalg endres.",
+          "distractors": [
+            "Samme syntaks og alle ord, mens utfallet endres.",
+            "Samme antall adjektiver, mens personene byttes.",
+            "Samme sjangerbetegnelse, mens tid og konflikt endres."
+          ],
+          "explanation": "En kontrollert stilprøve avgrenser hva som faktisk varierer."
+        },
+        {
+          "id": "fordypning-A101-2",
+          "prompt": "En rytmisk fortettet scene bruker mange korte setninger. Hvorfor er det ikke tilstrekkelig å telle dem?",
+          "correct": "Rytmens funksjon avhenger av kontrast, rekkefølge og situasjon.",
+          "distractors": [
+            "Korte setninger er bare egnet i sakprosa.",
+            "Rytme bestemmes utelukkende av tegnsetting.",
+            "Lange setninger gir alltid sterkere litterær kvalitet."
+          ],
+          "explanation": "Rytme er et mønster i lesningen, ikke bare en ordtelling."
+        },
+        {
+          "id": "fordypning-A101-3",
+          "prompt": "En sanseorientert scene beskriver lys, lukt og lyd, men leseren forstår ikke hvor figuren står. Hva bør revideres først?",
+          "correct": "Etabler romlig orientering og behold de sansedetaljene som har funksjon.",
+          "distractors": [
+            "Legg til flere sanseinntrykk for å gjøre rommet rikere.",
+            "Fjern alle stedsangivelser for å styrke subjektiviteten.",
+            "Gjør hvert sanseinntrykk til en metafor."
+          ],
+          "explanation": "Sansning må ikke erstatte nødvendig orientering."
+        },
+        {
+          "id": "fordypning-A101-4",
+          "prompt": "En metafor tilfører et bilde som bryter med scenens øvrige konkrete motiver. Hva er beste prøve?",
+          "correct": "Sammenlign passasjen med og uten metaforen og vurder funksjon og sammenheng.",
+          "distractors": [
+            "Behold metaforen fordi teksten ellers virker for nøktern.",
+            "Legg til to nye metaforer i samme setning.",
+            "Stryk alle bilder fra hele manuset."
+          ],
+          "explanation": "Stilprøven vurderer konkrete alternativer."
+        },
+        {
+          "id": "fordypning-A101-5",
+          "prompt": "En karakterforteller bruker et uvanlig ord som uttrykker hennes bakgrunn. Hva bør styre språkrevisjonen?",
+          "correct": "Om ordet bidrar til stemmen og er lesbart i konteksten.",
+          "distractors": [
+            "Om ordet er vanligst i en redaksjonell stilmanual.",
+            "Om det kan erstattes av et mer høytidelig ord.",
+            "Om alle karakterer bruker samme ordforråd."
+          ],
+          "explanation": "Forfatterstemme og karakterstemme har funksjonelle særtrekk."
+        },
+        {
+          "id": "fordypning-A101-6",
+          "prompt": "En nøktern scene gjentar lyden av en dryppende kran. Hva kan gjentakelsen gjøre?",
+          "correct": "Organisere oppmerksomhet og markere forskjellen når lyden stanses.",
+          "distractors": [
+            "Bare gi unødvendig redundans fordi lyden er kjent.",
+            "Fastslå hovedpersonens følelser entydig.",
+            "Gjøre en ytre konflikt overflødig i alle fortellinger."
+          ],
+          "explanation": "Gjentakelse kan få rytmisk og kompositorisk funksjon."
+        },
+        {
+          "id": "fordypning-A101-7",
+          "prompt": "Forfatteren vil skrive mer litterært og erstatter alle konkrete verb med abstrakte metaforer. Hva er en egnet kritisk kontroll?",
+          "correct": "Prøv om handlingen fortsatt er lesbar og om bildene tilfører en relevant erfaring.",
+          "distractors": [
+            "Kontroller bare om metaforene er originale.",
+            "Øk antallet bilder for å gjøre stilen konsekvent.",
+            "Unngå konkrete substantiver i alle versjoner."
+          ],
+          "explanation": "Litterær kvalitet følger ikke automatisk av virkemiddelmengde."
+        },
+        {
+          "id": "fordypning-A101-8",
+          "prompt": "To stilvarianter har ulik virkning. Hvilken begrunnelse for valg er sterkest?",
+          "correct": "Den nøkterne varianten passer fordi fraværet av møblene skal oppdages gjennom handling, ikke forklaring.",
+          "distractors": [
+            "Den lengste er best fordi den er mest gjennomarbeidet.",
+            "Den med flest adjektiver er mest litterær.",
+            "Den korteste er riktig fordi moderne litteratur bør være knapp."
+          ],
+          "explanation": "Stilvalg må knyttes til tekstens konkrete formål."
+        }
+      ]
+    }
+  },
+  "A102": {
+    "id": "A102",
+    "method": "Revisjonsstigen",
+    "exercise": "Revider et eget skjønnlitterært utdrag på minst 150 ord. Lever diagnose, en strukturell endring, minst fem begrunnede linjeinngrep og en motprøve der ett opprinnelig grep beholdes.",
+    "criteria": [
+      "Prioriter fortellingsfunksjon før detaljspråk",
+      "Dokumenter strukturelle og språklige endringer",
+      "Prøv alternativer og bevar virksomme trekk"
+    ],
+    "source": "spesialist/spesialist-forfatter.md",
+    "model": "spesialist/spesialist-forfatter-verksted.md",
+    "test": {
+      "id": "fordypning-A102",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A102-1",
+          "prompt": "Et manus har en avsløring som kommer for tidlig og flere svake setninger. Hva prioriteres i første revisjon?",
+          "correct": "Prøv informasjonsrekkefølgen og vendingen før linjearbeidet.",
+          "distractors": [
+            "Rett alle komma før strukturen vurderes.",
+            "Bytt tittelen og behold handlingen.",
+            "Stryk alle detaljer som antyder avsløringen."
+          ],
+          "explanation": "Større inngrep kan endre hvilke setninger som skal bearbeides."
+        },
+        {
+          "id": "fordypning-A102-2",
+          "prompt": "En revisjon fjerner en gjentakelse som senere gjorde slutten forståelig. Hva viser dette?",
+          "correct": "Kuttet må prøves mot helheten; detaljen kan ha en nødvendig forberedende funksjon.",
+          "distractors": [
+            "At alle opprinnelige gjentakelser bør beholdes.",
+            "At kortere tekster ikke kan ha vendepunkt.",
+            "At sluttavsnittet alltid må omskrives etter hvert kutt."
+          ],
+          "explanation": "Økonomi vurderes etter funksjon, ikke bare omfang."
+        },
+        {
+          "id": "fordypning-A102-3",
+          "prompt": "Et revisjonsnotat sier bare «teksten ble bedre». Hva mangler?",
+          "correct": "Konkret tekststed, inngrep, begrunnelse og forventet virkning.",
+          "distractors": [
+            "En rangering av andre forfatteres stil.",
+            "En liste over antall tegn i hver versjon.",
+            "En karakteristikk av forfatterens personlighet."
+          ],
+          "explanation": "Sporbar revisjon gjør det faglige valget etterprøvbart."
+        },
+        {
+          "id": "fordypning-A102-4",
+          "prompt": "En forfatter er usikker på om en lang setning skal deles. Hvilken motprøve er best?",
+          "correct": "Les begge versjoner i avsnittet og sammenlign rytme, orientering og trykk.",
+          "distractors": [
+            "Del setningen fordi den har mer enn tjue ord.",
+            "Behold den fordi lange setninger viser erfaring.",
+            "Tell komma og velg varianten med færrest."
+          ],
+          "explanation": "Motprøven undersøker faktisk tekstfunksjon."
+        },
+        {
+          "id": "fordypning-A102-5",
+          "prompt": "En leser opplever et motiv som uklart, men forfatteren vil bevare flertydighet. Hva bør undersøkes?",
+          "correct": "Om leseren mangler nødvendig handlingsorientering eller bare en entydig fortolkning.",
+          "distractors": [
+            "Om leseren kan overtales til å gi positiv tilbakemelding.",
+            "Om hele motivet må forklares uansett funksjon.",
+            "Om alle andre lesere nødvendigvis vil være enige."
+          ],
+          "explanation": "Produktiv flertydighet og utilsiktet uklarhet er ulike problemer."
+        },
+        {
+          "id": "fordypning-A102-6",
+          "prompt": "Et manusutdrag revideres i flere omganger. Hvorfor bør originalen bevares?",
+          "correct": "For å kunne sammenligne virkningen av inngrep og eventuelt tilbakeføre virksomme trekk.",
+          "distractors": [
+            "For å unngå at den nye versjonen noen gang kan brukes.",
+            "For å dokumentere at førsteutkastet alltid er bedre.",
+            "For å beregne en litterær kvalitetsscore fra ordantall."
+          ],
+          "explanation": "Originalen er et sammenligningsgrunnlag."
+        },
+        {
+          "id": "fordypning-A102-7",
+          "prompt": "En student skriver at leserne opplevde en scene som sterk, men ingen andre har lest den. Hva må korrigeres?",
+          "correct": "Merk vurderingen som egen hypotese eller egenlesning.",
+          "distractors": [
+            "Gi vurderingen status som faktisk leserundersøkelse.",
+            "Fjern all egenvurdering fra mappen.",
+            "Anta at én framtidig leser vil bekrefte den."
+          ],
+          "explanation": "Dokumenter hva som faktisk er prøvd."
+        },
+        {
+          "id": "fordypning-A102-8",
+          "prompt": "En sluttrevisjon forbedrer rytmen, men gjør perspektivet inkonsekvent. Hva bør skje?",
+          "correct": "Bevar det virksomme rytmegrepet der det er mulig, men reparer kunnskapsgrensen.",
+          "distractors": [
+            "Godta perspektivfeilen fordi stilen er bedre.",
+            "Tilbakefør hele manus uten å undersøke alternativet.",
+            "Legg til en forklaring om at alle fortellere kan vite alt."
+          ],
+          "explanation": "Revisjon kan skape nye problemer; prøv berørte funksjoner sammen."
+        }
+      ]
+    }
+  },
+  "A103": {
+    "id": "A103",
+    "method": "Forfatterprøven",
+    "exercise": "Skriv en original novelle på 700–1000 ord eller et originalt romanutdrag på 1000–1500 ord. Lever manus, tidligere utdrag, komposisjonskart, karakter- og perspektivnotat, stilprøve, revisjonslogg, egenvurdering og seks fagspørsmål.",
+    "criteria": [
+      "Skap en selvstendig litterær tekst med begrunnet komposisjon",
+      "Vis sammenheng mellom karakter, perspektiv, stil og handling",
+      "Dokumenter reell revisjon og kritisk egenvurdering"
+    ],
+    "source": "spesialist/spesialist-forfatter.md",
+    "model": "spesialist/spesialist-forfatter-verksted.md",
+    "capstone": true,
+    "fullModel": "spesialist/sluttarbeid-a103.md",
+    "deliverables": [
+      {
+        "id": "manus",
+        "label": "Originalt sluttmanus",
+        "hint": "Novelle 700–1000 ord eller romanutdrag 1000–1500 ord"
+      },
+      {
+        "id": "tidligere",
+        "label": "Tidligere utdrag",
+        "hint": "Minst 150 ord fra samme manus"
+      },
+      {
+        "id": "komposisjon",
+        "label": "Komposisjonskart",
+        "hint": "Scener, utvikling og avslutning"
+      },
+      {
+        "id": "karakter",
+        "label": "Karakter- og perspektivnotat",
+        "hint": "Valg, motstand og kunnskapsposisjon"
+      },
+      {
+        "id": "stil",
+        "label": "Stilprøve",
+        "hint": "Konkret alternativ med begrunnelse"
+      },
+      {
+        "id": "revisjon",
+        "label": "Revisjonslogg",
+        "hint": "Ett større inngrep og minst fem linjevalg"
+      },
+      {
+        "id": "vurdering",
+        "label": "Faglig egenvurdering",
+        "hint": "Styrker, svakheter og faktisk prøvd materiale"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Fire alternativer, fasit og forklaring"
+      }
+    ],
+    "test": {
+      "id": "fordypning-A103",
+      "version": 1,
+      "attemptSize": 10,
+      "questions": [
+        {
+          "id": "fordypning-A103-1",
+          "prompt": "En student leverer en synopsis på 1200 ord i stedet for et romanutdrag. Hva mangler?",
+          "correct": "En faktisk sammenhengende skjønnlitterær tekst fra romanprosjektet.",
+          "distractors": [
+            "En lengre synopsis som dekker hele handlingen.",
+            "Et ekstra karakterkart i stedet for prosa.",
+            "En kortere tittel og en sjangerbetegnelse."
+          ],
+          "explanation": "Sammendrag og romanutdrag er forskjellige leveranser."
+        },
+        {
+          "id": "fordypning-A103-2",
+          "prompt": "En novelle har en åpen slutt. Hva må forfatterens komposisjonsnotat begrunne?",
+          "correct": "Hvordan den etablerte situasjonen har endret seg og hvilke forbindelser slutten har til åpningen.",
+          "distractors": [
+            "Hvilken entydig moral alle lesere må finne.",
+            "Hva alle karakterer gjør resten av livet.",
+            "Hvor mange avsnitt en novelle skal ha."
+          ],
+          "explanation": "En åpen slutt kan fungere som helhet."
+        },
+        {
+          "id": "fordypning-A103-3",
+          "prompt": "Et tidligere utdrag er fra en annen fortelling enn sluttmanuset. Hva er problemet?",
+          "correct": "Det dokumenterer ikke revisjonen av det aktuelle manuset.",
+          "distractors": [
+            "Det har feil litterær sjanger uansett innhold.",
+            "Det kan aldri brukes som en separat øvelse.",
+            "Det er bare et problem dersom utdraget er kort."
+          ],
+          "explanation": "Sammenligningsgrunnlaget må gjelde samme tekst."
+        },
+        {
+          "id": "fordypning-A103-4",
+          "prompt": "En stilprøve endrer hovedpersonens valg i tillegg til språkformen. Hva bør forfatteren gjøre?",
+          "correct": "Lag også en variant som bevarer hendelsen, slik at stilens egen virkning kan prøves.",
+          "distractors": [
+            "Kall endret handling en ren rytmeendring.",
+            "Fjern alle karaktervalg fra teksten.",
+            "Velg den mest dramatiske varianten uten begrunnelse."
+          ],
+          "explanation": "Stilprøven bør skille språkvalg fra endret handlingsforløp."
+        },
+        {
+          "id": "fordypning-A103-5",
+          "prompt": "En karakterbeskrivelse sier at hovedpersonen er lojal, men teksten viser bare praktiske opplysninger. Hva bør notatet gjøre?",
+          "correct": "Peke på konkrete valg som kan støtte tolkningen, eller avgrense påstanden.",
+          "distractors": [
+            "Legge til flere personlighetstrekk i notatet.",
+            "Gjøre karakterbeskrivelsen til fortellerens fasit.",
+            "Bruke forfatterens intensjon som eneste tekstbelegg."
+          ],
+          "explanation": "Notatet må knyttes til faktisk tekstfunksjon."
+        },
+        {
+          "id": "fordypning-A103-6",
+          "prompt": "En elevs tolkning av et motiv avviker fra modellens. Når er den faglig holdbar?",
+          "correct": "Når den begrunnes med relevante tekstlige forbindelser og ikke motsier klare hendelser.",
+          "distractors": [
+            "Bare når den bruker modellens ordlyd.",
+            "Når den er original uansett tekstbelegg.",
+            "Når den har flest mulige symbolske betydninger."
+          ],
+          "explanation": "Litterær flertydighet krever begrunnet lesning, ikke identisk fasit."
+        },
+        {
+          "id": "fordypning-A103-7",
+          "prompt": "Hvilket spørsmål passer best til en faglig flervalgstest om egen novelle?",
+          "correct": "Hvilken tidligere detalj forbereder den etablerte vendingen mest direkte?",
+          "distractors": [
+            "Hvilken av alle mulige tolkninger må være den eneste riktige?",
+            "Hvilken karakter er moralsk best i alle situasjoner?",
+            "Hvilken setning vil enhver leser like best?"
+          ],
+          "explanation": "Prøven kan undersøke konkrete tekstfunksjoner uten å gjøre smak til fasit."
+        },
+        {
+          "id": "fordypning-A103-8",
+          "prompt": "En forfatter bruker en faktisk historisk hendelse som ramme for en oppdiktet scene. Hva skal arbeidsnotatet skille?",
+          "correct": "Dokumenterte forhold og bevisst fiktive personer, handlinger eller replikker.",
+          "distractors": [
+            "Bare lange og korte setninger.",
+            "Fiksjon og fakta etter hvor realistiske de virker.",
+            "Bare navn på virkelige og oppdiktede byer."
+          ],
+          "explanation": "Fiksjon kan ha historisk ramme uten å framstå som dokumentasjon."
+        },
+        {
+          "id": "fordypning-A103-9",
+          "prompt": "Sluttmanuset er ferdig, men forfatteren har ikke dokumentert fem linjeinngrep. Hva gjenstår?",
+          "correct": "En sporbar revisjonslogg med konkrete før- og ettervalg og begrunnelser.",
+          "distractors": [
+            "En ny slutt som gir mer dramatikk.",
+            "Fem nye metaforer i manuset.",
+            "En lengre flervalgstest i stedet for loggen."
+          ],
+          "explanation": "Sluttarbeidet omfatter både produkt og prosess."
+        },
+        {
+          "id": "fordypning-A103-10",
+          "prompt": "En ekstern leser gir et kritisk forslag som forfatteren ikke følger. Hva er faglig forsvarlig?",
+          "correct": "Registrer responsen og begrunn hvorfor tekstfunksjonen taler for et annet valg.",
+          "distractors": [
+            "Gjennomfør alle forslag for å vise revisjonsvilje.",
+            "Slett leserens respons fra arbeidsloggen.",
+            "Behandle kritikken som objektivt uriktig uten tekstprøve."
+          ],
+          "explanation": "Egenkritikk omfatter også begrunnet motstand mot forslag."
+        },
+        {
+          "id": "fordypning-A103-11",
+          "prompt": "Hva dokumenterer akademiets interne forfatterbevis?",
+          "correct": "Registrert egenarbeid, vurderingskriterier og beståtte lokale prøver etter kursets krav.",
+          "distractors": [
+            "At et forlag har antatt manuset.",
+            "At en ekstern komité har godkjent kunstnerisk kvalitet.",
+            "En offentlig akkreditering som forfatter."
+          ],
+          "explanation": "Beviset må beskrive det faktiske kontrollnivået."
+        },
+        {
+          "id": "fordypning-A103-12",
+          "prompt": "Studenten endrer et obligatorisk manusfelt etter egenbekreftelse. Hva kreves før fullført status?",
+          "correct": "Ny egenvurdering og bekreftelse av det reviderte praktiske arbeidet.",
+          "distractors": [
+            "Automatisk sletting av alle tidligere kursbevis.",
+            "Ingen handling så lenge en prøve er bestått.",
+            "Et nytt kurs med andre faglige læringsmål."
+          ],
+          "explanation": "Prøveresultat alene erstatter ikke oppdatert praktisk arbeid."
         }
       ]
     }
