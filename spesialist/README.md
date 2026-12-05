@@ -23,3 +23,5 @@ Undervisningscasene er konstruerte. Studenten må bruke kontrollert kildemateria
 | Avistegning | [A89 – tre SVG-modeller og ni skriftlige idéutkast](sluttarbeid-a89.md) |
 
 De fire tekstmodellene følger oppgavenes lengdekrav. Tegningsmappen inneholder tre enkle originale vektortegninger, men ikke ni faktisk tegnede skisser eller en utført leserprøve. Alt er konstruert øvingsmateriale. Prøvebankene har seks spørsmål per undervisningstrinn og åtte per sluttarbeid; tre eller fem trekkes som før.
+
+**Oppdatering 5. desember 2026:** [A89](sluttarbeid-a89.md) inneholder også [ni faktisk tegnede idéskisser](tegninger/ni-ideskisser.svg), samlet på ett SVG-ark. Tre tidligere vektormodeller er bevart. Uavhengig leserprøve og kunstfaglig godkjenning gjenstår.
