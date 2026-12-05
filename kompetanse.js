@@ -1,10 +1,102 @@
 "use strict";
 // Formative chapter quizzes. Stage tests remain the mandatory certification gates.
+// V3 chapter attempt lengths are frozen to preserve previously passed results when banks expand.
+const chapterAttemptSizesV3 = {
+  "skrivekunst": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 3,
+    "9": 3,
+    "10": 3,
+    "11": 3,
+    "12": 3
+  },
+  "retorikk": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 3,
+    "9": 3,
+    "10": 3,
+    "11": 3,
+    "12": 3,
+    "13": 3,
+    "14": 3
+  },
+  "journalistikk": {
+    "1": 2,
+    "2": 3,
+    "3": 3,
+    "4": 2,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 3,
+    "9": 2,
+    "10": 3,
+    "11": 3,
+    "12": 3,
+    "13": 3,
+    "14": 3,
+    "15": 3,
+    "16": 3
+  },
+  "historieskriving": {
+    "1": 3,
+    "2": 3,
+    "3": 2,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 3,
+    "9": 3,
+    "10": 3,
+    "11": 3,
+    "12": 3,
+    "13": 3,
+    "14": 3,
+    "15": 3,
+    "16": 3
+  },
+  "avistegning": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 2,
+    "5": 3,
+    "6": 2,
+    "7": 2,
+    "8": 3,
+    "9": 3,
+    "10": 2,
+    "11": 2,
+    "12": 2,
+    "13": 2,
+    "14": 2,
+    "15": 3,
+    "16": 3,
+    "17": 3,
+    "18": 3,
+    "19": 2
+  }
+};
 function chapterBank(id,n){
  const bank=courseTests[id]?.find(t=>t.questions.some(q=>q.chapter===n));
  if(!bank)return null;
  const questions=bank.questions.filter(q=>q.chapter===n);
- return {id:"kapittel-"+id+"-"+n,version:bank.version,attemptSize:Math.min(3,questions.length),questions,bank};
+ const attemptSize=bank.version===3?chapterAttemptSizesV3[id]?.[n]:Math.min(3,questions.length);
+ if(!Number.isInteger(attemptSize)||attemptSize<1||attemptSize>questions.length)throw Error("Ugyldig kapittelprøvelengde");
+ return {id:"kapittel-"+id+"-"+n,version:bank.version,attemptSize,questions,bank};
 }
 function chapterDraw(t,previous=[]){
  const selected=shuffle(t.questions).slice(0,t.attemptSize);
