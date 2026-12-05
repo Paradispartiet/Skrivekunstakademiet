@@ -1,6 +1,6 @@
 # Spesialistakademiet
 
-Åtte praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbeid. Hvert trinn har egne praktiske oppgaver, modellutdrag, kriterier og flervalgstest. De fem opprinnelige kursene krever minst fire av fem riktige i sluttprøven; redaktør-, forfatter- og lyrikkutdanningen krever åtte av ti. Alle tidligere trinn og sluttarbeidets leveranser må være gjennomført. Kursbevis er interne selvstudiebevis.
+Ni praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbeid. Hvert trinn har egne praktiske oppgaver, modellutdrag, kriterier og flervalgstest. De fem opprinnelige kursene krever minst fire av fem riktige i sluttprøven; redaktør-, forfatter-, lyrikk- og essayutdanningen krever åtte av ti. Alle tidligere trinn og sluttarbeidets leveranser må være gjennomført. Kursbevis er interne selvstudiebevis.
 
 | Kurs | Studier | Undervisning | Løsningsverksted |
 |---|---|---|---|
@@ -12,6 +12,7 @@
 | Redaktørutdanning | A90–96 | [Les](spesialist-redaktor.md) | [Modellutdrag](spesialist-redaktor-verksted.md) |
 | Avansert forfatterutdanning | A97–103 | [Les](spesialist-forfatter.md) | [Løsningsverksted](spesialist-forfatter-verksted.md) |
 | Lyrikk og poetisk skrivekunst | A104–110 | [Les](spesialist-lyrikk.md) | [Løsningsverksted](spesialist-lyrikk-verksted.md) |
+| Essayistikk og litterær sakprosa | A111–117 | [Les](spesialist-essay.md) | [Løsningsverksted](spesialist-essay-verksted.md) |
 
 Undervisningscasene er konstruerte. Studenten må bruke kontrollert kildemateriale eller tydelig merke et fiktivt case. Tegningsoppgaver krever egne arbeider; modellene omfatter skjematiske tegninger og skissebeskrivelser. Filer lagres utenfor plattformen og kan refereres til i leveransefeltene. Ingen automatisk faglig vurdering eller ekstern godkjenning hevdes.
 
@@ -27,6 +28,7 @@ Undervisningscasene er konstruerte. Studenten må bruke kontrollert kildemateria
 | Redaktørutdanning | [A96 – komplett redaktørmappe](sluttarbeid-a96.md) |
 | Avansert forfatterutdanning | [A103 – Arbeidsbenken, komplett novellemappe](sluttarbeid-a103.md) |
 | Lyrikk og poetisk skrivekunst | [A110 – Rom for avreise, modellmappe](sluttarbeid-a110.md) |
+| Essayistikk og litterær sakprosa | [A117 – Stolen ved døra, fullengdemodell](sluttarbeid-a117.md) |
 
 De fire tekstmodellene følger oppgavenes lengdekrav. Tegningsmappen inneholder tre enkle originale vektortegninger og ni tegnede idéskisser, men ingen utført leserprøve. Alt er konstruert øvingsmateriale. De fem opprinnelige kursenes prøvebanker har seks spørsmål per undervisningstrinn og åtte per sluttarbeid; tre eller fem trekkes som før. Redaktør- og forfatterutdanningen har åtte spørsmål per undervisningstrinn (fem trekkes) og tolv i sluttbanken (ti trekkes).
 
@@ -38,3 +40,6 @@ Forfatterutdanningen krever seks fagtrinn, åtte leveranser i sluttarbeidet og b
 
 
 Lyrikkutdanningen: seks undervisningstrinn med fem spørsmål trukket fra åtte (4/5), åtte leveranser i sluttmappen og ti spørsmål trukket fra tolv (8/10). Seks originaldikt, 72–120 verslinjer; modellen har 72. Praktiske leveranser og faglig kvalitet egenvurderes. Faktisk høytlesning og uavhengig vurdering av modellen gjenstår.
+
+
+Essayutdanningen: seks undervisningstrinn, 60 flervalgsspørsmål, 21 kriterier og åtte sluttarbeidsleveranser. Sluttmanus 800–1200 ord; modellen har 904 ord og et tidligere utdrag på 184 ord. Personlige og dokumentariske øvingscase er merket som konstruerte. Faktiske eksterne påstander i studentarbeid må dokumenteres. Modellene til undervisningstrinnene er utdrag. Internt selvstudiebevis, ikke ekstern godkjenning.
