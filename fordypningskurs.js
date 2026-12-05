@@ -233,6 +233,21 @@ const deepTracks = [
       "A88",
       "A89"
     ]
+  },
+  {
+    "id": "spesialist-redaktor",
+    "title": "Redaktørutdanning",
+    "goal": "Vurder og rediger manus, led redaksjonelt arbeid og dokumenter en forsvarlig publiseringsbeslutning.",
+    "kind": "spesialist",
+    "studies": [
+      "A90",
+      "A91",
+      "A92",
+      "A93",
+      "A94",
+      "A95",
+      "A96"
+    ]
   }
 ];
 const deepStudies = {
@@ -6591,5 +6606,842 @@ const deepStudies = {
       }
     ],
     "fullModel": "spesialist/sluttarbeid-a89.md"
+  },
+  "A90": {
+    "id": "A90",
+    "method": "Mandat- og diagnoseprøven",
+    "exercise": "Lag et redaktørnotat til et manus på 150–250 ord. Angi sjanger, leser, mandat, tre prioriterte inngrep, spørsmål til forfatteren og hva som skal bevares.",
+    "criteria": [
+      "Avklar mandat og leserbehov",
+      "Prioriter konkrete manusproblemer etter konsekvens",
+      "Bevar forfatterens intensjon og begrunn åpne spørsmål"
+    ],
+    "source": "spesialist/spesialist-redaktor.md",
+    "model": "spesialist/spesialist-redaktor-verksted.md",
+    "test": {
+      "id": "fordypning-A90",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A90-1",
+          "prompt": "Et bestilt stedskort åpner med politisk anbefaling, mens oppdraget er en dokumentert historisk tekst. Hva bør redaktøren gjøre først?",
+          "correct": "Avklare mandatet og skille historisk fremstilling fra anbefalingen før tekstinngrep.",
+          "distractors": [
+            "Omskrive anbefalingen til nøytral ordlyd uten å undersøke dens funksjon.",
+            "Beholde åpningen fordi den er tydelig skrevet.",
+            "Flytte anbefalingen til avslutningen uten å drøfte sjangeren."
+          ],
+          "explanation": "Mandatet bestemmer hva teksten skal gjøre."
+        },
+        {
+          "id": "fordypning-A90-2",
+          "prompt": "Et manus har uklart byggeår, gjentakelser og ujevn tegnsetting. Hva prioriteres?",
+          "correct": "Avklar byggeåret og strukturen før detaljkorrektur.",
+          "distractors": [
+            "Rett tegnsetting først fordi det gir raskt synlig resultat.",
+            "Fjern gjentakelsene og velg det mest sannsynlige byggeåret.",
+            "Gjør alle endringer samtidig uten prioritering."
+          ],
+          "explanation": "Faktarisiko og helhet går foran kosmetiske rettelser."
+        },
+        {
+          "id": "fordypning-A90-3",
+          "prompt": "En forfatter bruker et særpreget uttrykk som fungerer godt i fortellerstemmen. Hva er redaktørens beste respons?",
+          "correct": "Bevar uttrykket med mindre en konkret funksjons- eller forståelsesfeil tilsier endring.",
+          "distractors": [
+            "Normaliser det til redaksjonens vanligste formulering.",
+            "Behold det bare dersom uttrykket står i en stilmanual.",
+            "Fjern uttrykket for å sikre enhetlig setningsrytme."
+          ],
+          "explanation": "Stilpreferanse alene er ikke et tilstrekkelig inngrep."
+        },
+        {
+          "id": "fordypning-A90-4",
+          "prompt": "Hvilket redaktørnotat er mest handlingsrettet?",
+          "correct": "Avsnitt 3 mangler kilde til årsaksforklaringen; undersøk referatet eller avgrens påstanden.",
+          "distractors": [
+            "Avsnitt 3 er svakt og bør få mer dybde.",
+            "Forfatteren må skrive mer profesjonelt.",
+            "Manuset trenger bedre flyt i alle deler."
+          ],
+          "explanation": "Notatet identifiserer sted, problem og mulig tiltak."
+        },
+        {
+          "id": "fordypning-A90-5",
+          "prompt": "Oppdragsgiver ønsker språkvask, men manusets hovedkonklusjon motsies av kildene. Hva gjør redaktøren?",
+          "correct": "Varsler om substansproblemet og avklarer utvidet mandat før meningsendring.",
+          "distractors": [
+            "Omskriver konklusjonen uten å varsle.",
+            "Fullfører språkvask og lar risikoen stå uomtalt.",
+            "Stopper all redigering uten å forklare funnet."
+          ],
+          "explanation": "Mandatgrenser opphever ikke ansvaret for å flagge vesentlige feil."
+        },
+        {
+          "id": "fordypning-A90-6",
+          "prompt": "En tekst fungerer for fagfolk, men ikke for bestilte førstegangslesere. Hva bør diagnosen vise?",
+          "correct": "Hvilke forkunnskaper teksten forutsetter og hvor nødvendig orientering mangler.",
+          "distractors": [
+            "At fagterminologi i seg selv er et kvalitetsproblem.",
+            "At alle fagord må erstattes med hverdagsord.",
+            "At teksten bør halveres uansett innhold."
+          ],
+          "explanation": "Leserbehov vurderes konkret, ikke etter mekaniske regler."
+        },
+        {
+          "id": "fordypning-A90-7",
+          "prompt": "En forfatter er uenig i et redigeringsforslag. Hva bør loggen inneholde?",
+          "correct": "Begrunnelse, forfatterens innvending og hvem som avgjør innen mandatet.",
+          "distractors": [
+            "Bare den endelige versjonen.",
+            "En vurdering av forfatterens samarbeidsvilje.",
+            "Redaktørens preferanse som endelig fasit."
+          ],
+          "explanation": "Sporbarhet og ansvar gjør uenigheten håndterbar."
+        },
+        {
+          "id": "fordypning-A90-8",
+          "prompt": "Hva skiller en manusvurdering fra en ferdig publiseringsgodkjenning?",
+          "correct": "Vurderingen identifiserer styrker, mangler og tiltak; godkjenningen krever at vesentlige kontroller er avklart.",
+          "distractors": [
+            "Manusvurderingen gjelder bare grammatikk.",
+            "Godkjenning følger automatisk av et positivt manusnotat.",
+            "Godkjenning krever at alle stilforslag gjennomføres."
+          ],
+          "explanation": "Et godt manusnotat er ikke i seg selv en publiseringsport."
+        }
+      ]
+    }
+  },
+  "A91": {
+    "id": "A91",
+    "method": "Funksjonskartet",
+    "exercise": "Lag disposisjon før og etter for en tekst med minst fem avsnittsfunksjoner. Flytt, stryk eller del avsnitt og skriv ny åpning og overgang.",
+    "criteria": [
+      "Identifiser avsnittenes faktiske funksjon",
+      "Bygg en lesbar komposisjon tilpasset sjangeren",
+      "Bevar kronologi, argument og nødvendig kontekst"
+    ],
+    "source": "spesialist/spesialist-redaktor.md",
+    "model": "spesialist/spesialist-redaktor-verksted.md",
+    "test": {
+      "id": "fordypning-A91",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A91-1",
+          "prompt": "Et avsnitt gjentar konklusjonen uten nytt belegg. Hva er et godt strukturgrep?",
+          "correct": "Undersøk om gjentakelsen har funksjon; slå sammen eller stryk hvis ikke.",
+          "distractors": [
+            "Flytt det til innledningen for å forsterke tesen.",
+            "Legg inn en ny overgang uten å endre innhold.",
+            "Forkort hvert avsnitt like mye."
+          ],
+          "explanation": "Strukturredigering følger avsnittenes funksjon."
+        },
+        {
+          "id": "fordypning-A91-2",
+          "prompt": "En motinnvending gjør teksten lengre, men er vesentlig for konklusjonens holdbarhet. Hva bør skje?",
+          "correct": "Bevar motinnvendingen og integrer svaret i argumentets struktur.",
+          "distractors": [
+            "Stryk den av hensyn til tempo.",
+            "Flytt den til en usynlig arbeidslogg.",
+            "Behold den bare hvis den støtter konklusjonen."
+          ],
+          "explanation": "Lesbarhet opphever ikke kravet om relevant motbelegg."
+        },
+        {
+          "id": "fordypning-A91-3",
+          "prompt": "Et historisk avsnitt flyttes foran hendelsen det omtaler som «dette vedtaket». Hva må kontrolleres?",
+          "correct": "Referenten og tidsforbindelsen i ny plassering.",
+          "distractors": [
+            "Bare avsnittets lengde.",
+            "Om vedtaket kan omtales med et mer variert synonym.",
+            "Om alle avsnitt starter med årstall."
+          ],
+          "explanation": "Flytting kan bryte tekstens referanser."
+        },
+        {
+          "id": "fordypning-A91-4",
+          "prompt": "Hva viser en omvendt disposisjon?",
+          "correct": "Hva hvert eksisterende avsnitt faktisk gjør i teksten.",
+          "distractors": [
+            "Den ideelle disposisjonen før manus skrives.",
+            "En rangering av avsnittenes ordlengde.",
+            "En liste over alle overskrifter uten innholdsanalyse."
+          ],
+          "explanation": "Metoden gjør faktisk komposisjon synlig."
+        },
+        {
+          "id": "fordypning-A91-5",
+          "prompt": "En nyhetssak åpner med tre historiske avsnitt før et aktuelt vedtak. Hva er beste første grep?",
+          "correct": "Prøv å flytte vedtak og praktisk status frem, og behold relevant bakgrunn etterpå.",
+          "distractors": [
+            "Stryk all historie uavhengig av relevans.",
+            "Gjør de historiske avsnittene mer dramatiske.",
+            "Behold kronologi fordi den alltid er riktig."
+          ],
+          "explanation": "Sjanger og leserbehov avgjør rekkefølgen."
+        },
+        {
+          "id": "fordypning-A91-6",
+          "prompt": "En novelle avslører konflikt gradvis. Hva bør vurderes før en forklarende åpning settes inn?",
+          "correct": "Om det vil ødelegge perspektiv, spenning eller vendepunkt.",
+          "distractors": [
+            "Om åpningen inneholder flest mulig fakta.",
+            "Om den kan formuleres i nyhetsstil.",
+            "Om alle lesere får samme fortolkning."
+          ],
+          "explanation": "Strukturprinsipper er sjangeravhengige."
+        },
+        {
+          "id": "fordypning-A91-7",
+          "prompt": "En romliste fra 1975 står under en beskrivelse av byggets oppføring i 1880. Hva er løsningen?",
+          "correct": "Knytt romlisten til museumsfasen i 1975 og marker tidsforholdet.",
+          "distractors": [
+            "Bruk romlisten som dokumentasjon av opprinnelig bygg.",
+            "Stryk datoen fra romlisten.",
+            "Kombiner oppføring og museumsåpning i ett hendelsesfelt."
+          ],
+          "explanation": "Kilder må knyttes til riktig historisk fase."
+        },
+        {
+          "id": "fordypning-A91-8",
+          "prompt": "Et kapittel trenger både større omorganisering og språkvask. Hvilken rekkefølge er normalt mest effektiv?",
+          "correct": "Avklar helheten først og bearbeid deretter de avsnittene som skal beholdes.",
+          "distractors": [
+            "Språkvask alle avsnitt før noe flyttes.",
+            "Gjennomfør korrektur før strukturendring.",
+            "Endre tegnsetting først for å finne disposisjonen."
+          ],
+          "explanation": "Arbeidsrekkefølgen reduserer unødvendig dobbeltarbeid."
+        }
+      ]
+    }
+  },
+  "A92": {
+    "id": "A92",
+    "method": "Minste tilstrekkelige inngrep",
+    "exercise": "Rediger en tekst på minst 120 ord eller et konstruert tilsvarende manus. Lag endringslogg med minst seks konkrete språkvalg og en stilprøve før/etter.",
+    "criteria": [
+      "Presiser syntaks, referenter og ordvalg",
+      "Bevar sjanger og forfatterstemme",
+      "Skill meningsendringer fra språklige rettelser"
+    ],
+    "source": "spesialist/spesialist-redaktor.md",
+    "model": "spesialist/spesialist-redaktor-verksted.md",
+    "test": {
+      "id": "fordypning-A92",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A92-1",
+          "prompt": "«Det antas at tiltaket kan redusere ventetiden.» Hvilken revisjon bevarer modaliteten?",
+          "correct": "Tiltaket kan redusere ventetiden, ifølge den foreløpige vurderingen.",
+          "distractors": [
+            "Tiltaket reduserer ventetiden.",
+            "Tiltaket har redusert ventetiden.",
+            "Tiltaket skal redusere ventetiden for alle."
+          ],
+          "explanation": "Språkvask må ikke endre kunnskapsstatus."
+        },
+        {
+          "id": "fordypning-A92-2",
+          "prompt": "En tekst sier «det ble foretatt en vurdering av søknaden». Aktøren er kjent. Hva er presist?",
+          "correct": "Utvalget vurderte søknaden.",
+          "distractors": [
+            "Søknaden ble godkjent av utvalget.",
+            "Utvalget gjennomførte en omfattende analyse.",
+            "Søknaden fikk en positiv vurdering."
+          ],
+          "explanation": "Presisering av subjekt og verb skal ikke tilføre resultat."
+        },
+        {
+          "id": "fordypning-A92-3",
+          "prompt": "Et skjønnlitterært avsnitt bruker en bevisst setningsgjentakelse. Hva undersøkes før den fjernes?",
+          "correct": "Gjentakelsens rytmiske og fortellermessige funksjon.",
+          "distractors": [
+            "Om ordet forekommer mer enn én gang.",
+            "Om den passer en nyhetsnotis.",
+            "Om en synonymordbok gir alternativer."
+          ],
+          "explanation": "Stilistiske avvik kan være funksjonelle."
+        },
+        {
+          "id": "fordypning-A92-4",
+          "prompt": "To personer omtales med samme pronomen i et avsnitt. Hva er et godt inngrep?",
+          "correct": "Navngi riktig referent der tvetydigheten oppstår.",
+          "distractors": [
+            "Erstatt alle pronomen med begge navn.",
+            "Gjør alle setninger kortere uten å avklare hvem.",
+            "Flytt problemet til en fotnote."
+          ],
+          "explanation": "Presis referanse løser den konkrete forståelsesfeilen."
+        },
+        {
+          "id": "fordypning-A92-5",
+          "prompt": "Et manus veksler mellom «forsøk» og «fast ordning» om samme vedtak. Hva er viktigst?",
+          "correct": "Kontroller hva som er vedtatt og bruk riktig betegnelse konsekvent.",
+          "distractors": [
+            "Velg den mest elegante betegnelsen.",
+            "Varier uttrykkene for å unngå gjentakelse.",
+            "Bruk begge uten avklaring fordi leseren kan forstå konteksten."
+          ],
+          "explanation": "Terminologisk konsistens må bygge på faktisk status."
+        },
+        {
+          "id": "fordypning-A92-6",
+          "prompt": "Hva skal en stilside primært registrere?",
+          "correct": "Avtalte valg for navn, tall, tegn, terminologi og andre relevante skrivemåter.",
+          "distractors": [
+            "Alle forfatterens antatte personlige preferanser.",
+            "En liste over ord som alltid skal fjernes.",
+            "Bare redaktørens favorittformuleringer."
+          ],
+          "explanation": "Stilsiden gjør konsekvente valg etterprøvbare."
+        },
+        {
+          "id": "fordypning-A92-7",
+          "prompt": "En setning er lang, men klar og rytmisk passende. Hva er mest faglig?",
+          "correct": "Bevar den dersom den fyller sin funksjon.",
+          "distractors": [
+            "Del den alltid ved en bestemt ordgrense.",
+            "Gjør den om til punktliste.",
+            "Bytt ut lange ord uten å undersøke betydningen."
+          ],
+          "explanation": "Setningslengde er ikke et selvstendig kvalitetsmål."
+        },
+        {
+          "id": "fordypning-A92-8",
+          "prompt": "En redigering gjør «noen deltakere» til «deltakerne». Hva er problemet?",
+          "correct": "Omfanget av påstanden er utvidet uten dokumentasjon.",
+          "distractors": [
+            "Bestemt form er alltid grammatisk feil.",
+            "Setningen er nødvendigvis blitt for kort.",
+            "Endringen er kun typografisk."
+          ],
+          "explanation": "Et lite språkgrep kan endre generaliseringens rekkevidde."
+        }
+      ]
+    }
+  },
+  "A93": {
+    "id": "A93",
+    "method": "Påstand–flate-kontrollen",
+    "exercise": "Lag en påstandslogg med minst seks rader, kontroller ett regnestykke, opprett en stilside og korrekturles en ferdig visningsversjon.",
+    "criteria": [
+      "Koble faktapåstander til relevant grunnlag",
+      "Kontroller tall, enheter, navn og status",
+      "Skill språkvask fra korrektur av publiseringsflaten"
+    ],
+    "source": "spesialist/spesialist-redaktor.md",
+    "model": "spesialist/spesialist-redaktor-verksted.md",
+    "test": {
+      "id": "fordypning-A93",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A93-1",
+          "prompt": "Registrerte besøk faller fra 250 til 225. Hvilken korrektur skal godkjennes?",
+          "correct": "10 prosent færre registrerte besøk.",
+          "distractors": [
+            "25 prosent færre besøk.",
+            "10 prosentpoeng færre besøk.",
+            "Hver tiende bruker sluttet å komme."
+          ],
+          "explanation": "25/250 er 10 prosent; besøk er ikke personer."
+        },
+        {
+          "id": "fordypning-A93-2",
+          "prompt": "En meny viser 299 kroner per person for en hel meny. Hva må en produktoppføring bevare?",
+          "correct": "Beløp, valuta, enhet, menytype og gyldighetsgrunnlag.",
+          "distractors": [
+            "Bare beløpet som pris på hovedretten.",
+            "Prisen avrundet til en omtrentlig rettspris.",
+            "Beløpet med en generell restaurantkategori."
+          ],
+          "explanation": "Enheten avgjør hva prisen gjelder."
+        },
+        {
+          "id": "fordypning-A93-3",
+          "prompt": "Kilden oppgir at en institusjon ble stiftet i 1900 og flyttet inn i 1912. Hva kontrolleres?",
+          "correct": "At stiftelse, innflytting og eventuelt byggeår ikke blandes.",
+          "distractors": [
+            "At det tidligste årstallet brukes overalt.",
+            "At alle årstall kan slås sammen til én tidsperiode.",
+            "At innflytting registreres som byggeår."
+          ],
+          "explanation": "Ulike hendelser krever ulike påstander."
+        },
+        {
+          "id": "fordypning-A93-4",
+          "prompt": "Et sitat er språklig elegant etter redigering, men avviker vesentlig fra opptaket. Hva er riktig?",
+          "correct": "Kontroller og gjenopprett meningen; bruk eventuell parafrase med korrekt attribusjon.",
+          "distractors": [
+            "Behold sitatet fordi meningen virker plausibel.",
+            "Fjern anførselstegn uten å kontrollere innholdet.",
+            "Behold det som sitat hvis kilden ikke har protestert."
+          ],
+          "explanation": "Ordlyd og meningsinnhold må ha dekning."
+        },
+        {
+          "id": "fordypning-A93-5",
+          "prompt": "En budsjettramme er dokumentert, men utgiftene er ukjente. Hva registreres i faktaloggen?",
+          "correct": "Rammen som dokumentert; faktiske utgifter som uavklart.",
+          "distractors": [
+            "Begge som samme beløp.",
+            "Utgiftene som forventet sikker kostnad.",
+            "Rammen som et foreløpig regnskap."
+          ],
+          "explanation": "Budsjett og regnskap dokumenterer forskjellige forhold."
+        },
+        {
+          "id": "fordypning-A93-6",
+          "prompt": "Et korrekturlest manus får et nytt diagram etterpå. Hva krever det?",
+          "correct": "Kontroll av diagrammets data, enhet, etiketter og berørte henvisninger.",
+          "distractors": [
+            "Bare ny stavekontroll.",
+            "Ingen kontroll fordi teksten allerede er godkjent.",
+            "Full omskriving av hele manuset."
+          ],
+          "explanation": "Endret publiseringsflate trenger relevant ny kontroll."
+        },
+        {
+          "id": "fordypning-A93-7",
+          "prompt": "Hva skiller korrektur fra faktaredigering?",
+          "correct": "Korrektur undersøker ferdig visning og feil; faktaredigering prøver påstandenes belegg.",
+          "distractors": [
+            "Korrektur kan automatisk verifisere kildenes innhold.",
+            "Faktaredigering gjelder bare regnefeil.",
+            "Korrektur er alltid en full ny strukturredigering."
+          ],
+          "explanation": "Arbeidsoppgavene har ulike tyngdepunkt."
+        },
+        {
+          "id": "fordypning-A93-8",
+          "prompt": "En faktalogg har lenke til en rapport, men ingen dokumentdel. Hva bør forbedres?",
+          "correct": "Angi konkret side, tabell eller avsnitt og hva som er dokumentert.",
+          "distractors": [
+            "Legg til flere lenker til samme rapport.",
+            "Bruk rapportens tittel som bevis for alle detaljer.",
+            "Fjern statusfeltet fordi kilden er offisiell."
+          ],
+          "explanation": "Påstandens sporbarhet krever mer enn en generell lenke."
+        }
+      ]
+    }
+  },
+  "A94": {
+    "id": "A94",
+    "method": "Beslutnings- og ansvarsmatrisen",
+    "exercise": "Lag en redaksjonell plan for fem saker med ansvar, kontrollbehov, prioritering, beslutningsfrist og tydelige stoppkriterier.",
+    "criteria": [
+      "Prioriter etter relevans, risiko og modenhet",
+      "Fordel ansvar og beslutningsmyndighet",
+      "Håndter interessepress og dokumenter beslutninger"
+    ],
+    "source": "spesialist/spesialist-redaktor.md",
+    "model": "spesialist/spesialist-redaktor-verksted.md",
+    "test": {
+      "id": "fordypning-A94",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A94-1",
+          "prompt": "En ferdig dokumentert kortnotis og en stor undersøkelse uten belegg konkurrerer om tid. Hva prioriteres?",
+          "correct": "Publiser den modne notisen etter relevant kontroll og avgrens undersøkelsens neste steg.",
+          "distractors": [
+            "Publiser undersøkelsen først fordi den er større.",
+            "Hold begge til undersøkelsen er ferdig.",
+            "Gi begge samme kontrollplan uavhengig av risiko."
+          ],
+          "explanation": "Modenhet og alvorlighet må vurderes separat."
+        },
+        {
+          "id": "fordypning-A94-2",
+          "prompt": "En redaksjonell kø har mange saker uten tydelig eier. Hva er mest nyttig?",
+          "correct": "Angi ansvarlig, neste kontrollpunkt, avhengighet og beslutningseier per sak.",
+          "distractors": [
+            "Øk antall samtidige oppgaver uten å endre ansvar.",
+            "Sett én felles tidsfrist for alt.",
+            "La hver skribent godkjenne egne risikopåstander."
+          ],
+          "explanation": "Tydelig ansvar gir fremdrift og kontroll."
+        },
+        {
+          "id": "fordypning-A94-3",
+          "prompt": "Eier ønsker å fjerne en relevant dokumentert opplysning av omdømmehensyn. Hva gjør redaktøren?",
+          "correct": "Prøver opplysningen faglig og dokumenterer presset uten å la eierinteressen avgjøre konklusjonen.",
+          "distractors": [
+            "Fjerner den fordi eieren finansierer virksomheten.",
+            "Beholder alle negative detaljer uansett relevans.",
+            "Overlater publiseringsbeslutningen til eieren."
+          ],
+          "explanation": "Redaksjonell uavhengighet krever saklig utvalg og eget ansvar."
+        },
+        {
+          "id": "fordypning-A94-4",
+          "prompt": "En restaurantpris er sikker for én avdeling, men brukes på tre. Hva er egnet stoppkriterium?",
+          "correct": "Uavklart avdelingstilknytning hindrer publisering av de to ukontrollerte oppføringene.",
+          "distractors": [
+            "Stopp alle restaurantartikler til hele byen er kartlagt.",
+            "Publiser alle tre fordi kjeden er den samme.",
+            "Kontroller bare logoen."
+          ],
+          "explanation": "Avgrenset risiko krever avgrenset kontroll."
+        },
+        {
+          "id": "fordypning-A94-5",
+          "prompt": "En lavrisiko språkendring er klar, mens en alvorlig beskyldning mangler svarmulighet. Hva bør gjøres?",
+          "correct": "Håndter språkendringen separat og behold den relevante publiseringsstoppen for beskyldningen.",
+          "distractors": [
+            "Vent med alt for å unngå parallelle oppgaver.",
+            "Publiser beskyldningen siden språket er godt.",
+            "Behandle begge som teknisk korrektur."
+          ],
+          "explanation": "Køhåndtering må ikke svekke faglige porter."
+        },
+        {
+          "id": "fordypning-A94-6",
+          "prompt": "En redaktør har bare én time før en planlagt publisering. Hva er riktig prioriteringsprinsipp?",
+          "correct": "Kontroller vesentlige påstander og stopp hvis nødvendig; flytt uviktige forbedringer til senere.",
+          "distractors": [
+            "Bruk tiden på overskrifter og layout uansett faktarisiko.",
+            "Reduser alle kontroller med samme prosent.",
+            "Publiser alt og regn senere rettelser som erstatning for kontroll."
+          ],
+          "explanation": "Tidsfrist gjør ikke uavklart belegg mindre vesentlig."
+        },
+        {
+          "id": "fordypning-A94-7",
+          "prompt": "Hva er hensikten med en beslutningslogg?",
+          "correct": "Dokumentere grunnlag, ansvar, åpent kontrollbehov og beslutning.",
+          "distractors": [
+            "Erstatte kildedokumentasjon med redaktørens godkjenning.",
+            "Registrere bare saker som ble publisert.",
+            "Gi alle saker samme risikovurdering."
+          ],
+          "explanation": "Loggen gjør redaksjonelle valg sporbare."
+        },
+        {
+          "id": "fordypning-A94-8",
+          "prompt": "En fagredaktør og nyhetsredaktør er uenige om et årstall. Hva bør lederen gjøre?",
+          "correct": "Avklar kildekonflikten og beslutningsansvaret før årstallet brukes som sikkert.",
+          "distractors": [
+            "Velg den mest erfarne redaktørens årstall.",
+            "Bruk gjennomsnittet av årstallene.",
+            "Skjul uenigheten med en mer dramatisk formulering."
+          ],
+          "explanation": "Autoritet erstatter ikke belegg."
+        }
+      ]
+    }
+  },
+  "A95": {
+    "id": "A95",
+    "method": "Publiseringsporten",
+    "exercise": "Vurder en konstruert sak med belastende påstand, tittel, illustrasjon og senere rettelse. Lag påstandskart, kontaktplan, beslutning og korrigerte publiseringsflater.",
+    "criteria": [
+      "Prøv påstandsdekning og identifikasjonsrisiko",
+      "Planlegg reell samtidig imøtegåelse når relevant",
+      "Korriger feil og avledede publiseringsflater"
+    ],
+    "source": "spesialist/spesialist-redaktor.md",
+    "model": "spesialist/spesialist-redaktor-verksted.md",
+    "test": {
+      "id": "fordypning-A95",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A95-1",
+          "prompt": "Brødteksten omtaler et uavklart regnskapsavvik, mens tittelen sier at en leder stjal penger. Hva kreves?",
+          "correct": "Stopp eller revider tittelen slik at den ikke går lenger enn dokumentasjonen.",
+          "distractors": [
+            "Behold tittelen fordi brødteksten har forbehold.",
+            "Legg inn et spørsmålstegn uten ny vurdering.",
+            "Fjern personens navn, men behold beskyldningen som faktum."
+          ],
+          "explanation": "Presentasjonen må ha dekning i stoffet."
+        },
+        {
+          "id": "fordypning-A95-2",
+          "prompt": "En konkret sterk faktisk beskyldning vurderes publisert. Hva er en relevant foreleggelse?",
+          "correct": "Oppgi den konkrete handlingen som påstås, relevant grunnlag og gi reell mulighet til å svare.",
+          "distractors": [
+            "Spør bare om den berørte ønsker å kommentere saken.",
+            "Send en generell pressemelding etter publisering.",
+            "Be om et ja eller nei uten å opplyse påstanden."
+          ],
+          "explanation": "Samtidig imøtegåelse må gjelde beskyldningens faktiske innhold."
+        },
+        {
+          "id": "fordypning-A95-3",
+          "prompt": "Den berørte svarer ikke innen en rimelig frist. Hva kan redaktøren konkludere?",
+          "correct": "At svar ikke er mottatt; belegget må fortsatt prøves selvstendig.",
+          "distractors": [
+            "At beskyldningen dermed er bekreftet.",
+            "At alle detaljer i kildens versjon er korrekte.",
+            "At ny kontakt alltid er unødvendig."
+          ],
+          "explanation": "Taushet dokumenterer ikke skyld."
+        },
+        {
+          "id": "fordypning-A95-4",
+          "prompt": "Et generert bilde viser en fiktiv hendelse naturtro. Hva må redaksjonen gjøre?",
+          "correct": "Vurder om bildet er egnet og merk tydelig at det er en illustrasjon, ikke dokumentarfoto.",
+          "distractors": [
+            "Publiser det som arkivfoto hvis motivet er realistisk.",
+            "Merk bare filnavnet internt.",
+            "Bruk det som bevis for at hendelsen skjedde."
+          ],
+          "explanation": "Bildets dokumentasjonsstatus må være redelig."
+        },
+        {
+          "id": "fordypning-A95-5",
+          "prompt": "Et tall korrigeres fra 120 000 til 110 000 mot ramme 100 000. Hva er nødvendig?",
+          "correct": "Korriger både tallet og avledet differanse fra 20 000 til 10 000 på berørte flater.",
+          "distractors": [
+            "Rett bare regnskapstallet.",
+            "Behold differansen som historisk fakta uten merking.",
+            "Endre bare artikkelens publiseringsdato."
+          ],
+          "explanation": "Rettelse må omfatte konsekvensene av feilen."
+        },
+        {
+          "id": "fordypning-A95-6",
+          "prompt": "Et vedtak var korrekt omtalt som forslag mandag og blir vedtatt tirsdag. Hvordan håndteres dette?",
+          "correct": "Oppdater status og tidspunkt; ikke kall korrekt mandagsopplysning en feil.",
+          "distractors": [
+            "Skriv at redaksjonen tok feil mandag.",
+            "Overskriv all historikk slik at forslaget aldri nevnes.",
+            "Behold mandagens status for alltid."
+          ],
+          "explanation": "Ny utvikling og faktisk rettelse er forskjellige."
+        },
+        {
+          "id": "fordypning-A95-7",
+          "prompt": "Et anonymisert bilde har arbeidssted og særegne kjennetegn. Hva bør vurderes?",
+          "correct": "Om kombinasjonen gjør personen gjenkjennelig og om identifikasjonen er saklig begrunnet.",
+          "distractors": [
+            "Bare om navnet er fjernet.",
+            "Om bildet har tilstrekkelig høy oppløsning.",
+            "Om anonymiseringen er nevnt i filnavnet."
+          ],
+          "explanation": "Identifisering vurderes ut fra samlet presentasjon."
+        },
+        {
+          "id": "fordypning-A95-8",
+          "prompt": "En kilde har sterk egeninteresse, men fremlegger et relevant dokument. Hva er riktig?",
+          "correct": "Vurder dokumentets ekthet, innhold og kildeinteresse uten automatisk avvisning eller aksept.",
+          "distractors": [
+            "Avvis dokumentet fordi kilden er part.",
+            "Godta hele kildens fortolkning hvis dokumentet er ekte.",
+            "Bruk bare utsagn som støtter den planlagte vinklingen."
+          ],
+          "explanation": "Kildekritikk skiller dokumentets bevisverdi fra avsenderens interesse."
+        }
+      ]
+    }
+  },
+  "A96": {
+    "id": "A96",
+    "method": "Redaktørprøven",
+    "exercise": "Rediger et konstruert eller dokumentert manus på 250–500 ord. Lever original, revidert manus, redaktørnotat, strukturkart, språklogg, påstandslogg, korrektur og publiseringsbeslutning. Lag seks flervalgsspørsmål.",
+    "criteria": [
+      "Vis sporbar revisjon fra original til ferdig manus",
+      "Dokumenter faglige og redaksjonelle beslutninger",
+      "Kontroller alle vesentlige påstander og publiseringsflater"
+    ],
+    "source": "spesialist/spesialist-redaktor.md",
+    "model": "spesialist/spesialist-redaktor-verksted.md",
+    "capstone": true,
+    "fullModel": "spesialist/sluttarbeid-a96.md",
+    "deliverables": [
+      {
+        "id": "original",
+        "label": "Originalmanus",
+        "hint": "250–500 ord, kildegrunnlag og avgrensning"
+      },
+      {
+        "id": "revidert",
+        "label": "Revidert manus",
+        "hint": "Helhetlig redigert tekst"
+      },
+      {
+        "id": "notat",
+        "label": "Redaktørnotat",
+        "hint": "Mandat, prioriteringer og forfatterspørsmål"
+      },
+      {
+        "id": "struktur",
+        "label": "Strukturkart",
+        "hint": "Før og etter, begrunnede inngrep"
+      },
+      {
+        "id": "sprak",
+        "label": "Språklogg og stilside",
+        "hint": "Minst seks konkrete språkvalg"
+      },
+      {
+        "id": "fakta",
+        "label": "Påstandslogg",
+        "hint": "Kilde, dokumentdel, status og handling"
+      },
+      {
+        "id": "korrektur",
+        "label": "Korrektur og publiseringsbeslutning",
+        "hint": "Berørte flater, status og eventuell stopp"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Fire alternativer, fasit og forklaring"
+      }
+    ],
+    "test": {
+      "id": "fordypning-A96",
+      "version": 1,
+      "attemptSize": 10,
+      "questions": [
+        {
+          "id": "fordypning-A96-1",
+          "prompt": "En redaktør får et manus med en ubelagt effektpåstand og svak rytme. Hva skal beslutningsloggen prioritere?",
+          "correct": "Effektpåstandens dokumentasjon før stilforbedring.",
+          "distractors": [
+            "Rytmen først, fordi faktaproblemet kan tones ned.",
+            "Begge som likestilte typografiske feil.",
+            "Fjern påstanden uten å registrere inngrepet."
+          ],
+          "explanation": "Vesentlige substansinngrep skal dokumenteres."
+        },
+        {
+          "id": "fordypning-A96-2",
+          "prompt": "Hva må bevares når et manus revideres omfattende?",
+          "correct": "En identifiserbar original og sporbar kobling til revidert versjon.",
+          "distractors": [
+            "Bare siste versjon.",
+            "Bare de setningene som ble godkjent.",
+            "Et sammendrag uten original ordlyd."
+          ],
+          "explanation": "Original og revisjon gjør inngrep etterprøvbare."
+        },
+        {
+          "id": "fordypning-A96-3",
+          "prompt": "En redigert artikkel har korrekt brødtekst, men feil delingstittel. Hva er status?",
+          "correct": "Den berørte publiseringsflaten må korrigeres før endelig godkjenning.",
+          "distractors": [
+            "Klar fordi brødteksten er riktig.",
+            "Klar hvis delingstittelen er kortere.",
+            "Klar hvis feilen ikke er synlig i korrekturfilen."
+          ],
+          "explanation": "Alle vesentlige flater inngår i kontrollen."
+        },
+        {
+          "id": "fordypning-A96-4",
+          "prompt": "Forfatterens godkjenning mangler i et fiktivt øvingscase. Hvordan registreres dette?",
+          "correct": "Som simulert spørsmål eller beslutning, uten å hevde reell godkjenning.",
+          "distractors": [
+            "Som godkjent fordi studenten skrev begge versjoner.",
+            "Som ekstern redaktørvurdering.",
+            "Som automatisk samtykke ved innlevering."
+          ],
+          "explanation": "Konstruerte arbeidsprosesser må merkes."
+        },
+        {
+          "id": "fordypning-A96-5",
+          "prompt": "En faktalogg viser bare 80 000 kroner i budsjettramme. Hvilken tittel er forsvarlig?",
+          "correct": "Forsøket har en ramme på 80 000 kroner.",
+          "distractors": [
+            "Forsøket kostet 80 000 kroner.",
+            "Forsøket sparte 80 000 kroner.",
+            "Forsøket har dokumentert effekt til 80 000 kroner."
+          ],
+          "explanation": "Budsjett er ikke faktisk utgift eller effekt."
+        },
+        {
+          "id": "fordypning-A96-6",
+          "prompt": "Hva er et godt sluttarbeidsbevis for strukturendring?",
+          "correct": "Før- og etterdisposisjon med begrunnelse og kontroll av referanser.",
+          "distractors": [
+            "Et dokument med flere overskrifter enn originalen.",
+            "En påstand om at teksten flyter bedre.",
+            "En liste over antall slettede ord."
+          ],
+          "explanation": "Strukturarbeid må kunne følges i teksten."
+        },
+        {
+          "id": "fordypning-A96-7",
+          "prompt": "Et regneeksempel er korrekt, men gjelder en annen periode enn artikkelen. Hva må gjøres?",
+          "correct": "Avklar periodene og korriger eller fjern sammenligningen.",
+          "distractors": [
+            "Behold det fordi regnestykket er riktig.",
+            "Flytt det til bildeteksten.",
+            "Bytt periodens navn uten dokumentkontroll."
+          ],
+          "explanation": "Matematisk riktighet er ikke tilstrekkelig ved feil kontekst."
+        },
+        {
+          "id": "fordypning-A96-8",
+          "prompt": "En endring erstatter «kan gi» med «gir». Hva krever den?",
+          "correct": "Belegg for sterkere kunnskapsstatus eller tilbakeføring av modaliteten.",
+          "distractors": [
+            "Ingen kontroll fordi bare ett ord endres.",
+            "Bare en ny tegnsettingskontroll.",
+            "En ny tittel uten vurdering av påstanden."
+          ],
+          "explanation": "Meningsendringer kan oppstå i små språkgrep."
+        },
+        {
+          "id": "fordypning-A96-9",
+          "prompt": "Et manus er faglig holdbart, men det mangler kontroll av faktisk ferdig layout. Hva er presis beslutning?",
+          "correct": "Klar som redigert manus; avvent relevant korrektur av publiseringsflaten.",
+          "distractors": [
+            "Fullt publiseringsgodkjent uten forbehold.",
+            "Ikke faglig holdbart fordi layout mangler.",
+            "Eksternt sertifisert som ferdig produkt."
+          ],
+          "explanation": "Manuskvalitet og publiseringsklar visning er ulike statuser."
+        },
+        {
+          "id": "fordypning-A96-10",
+          "prompt": "En publiseringsplan har en viktig uavklart påstand. Hva bør sluttbeslutningen vise?",
+          "correct": "Avgrenset stopp med ansvarlig, nødvendig belegg og neste beslutning.",
+          "distractors": [
+            "Godkjenning dersom tidsfristen er nær.",
+            "En generell oppfordring om mer research uten ansvar.",
+            "Fjern kontrollpunktet fra loggen."
+          ],
+          "explanation": "En stopp må være konkret og håndterbar."
+        },
+        {
+          "id": "fordypning-A96-11",
+          "prompt": "Hva viser et internt redaktørbevis i denne plattformen?",
+          "correct": "Registrert praktisk egenarbeid og beståtte lokale prøver etter kurskravene.",
+          "distractors": [
+            "Ekstern akkreditering som ansvarlig redaktør.",
+            "Uavhengig faglig vurdering av manus.",
+            "Rett til å bruke en offentlig beskyttet yrkestittel."
+          ],
+          "explanation": "Bevisets faktiske dokumentasjonsnivå må være tydelig."
+        },
+        {
+          "id": "fordypning-A96-12",
+          "prompt": "Studenten har bestått sluttprøven, men endrer manus etter egenbekreftelsen. Hva bør skje?",
+          "correct": "Praktisk arbeid må vurderes og bekreftes på nytt før fullført status.",
+          "distractors": [
+            "Beviset skal alltid stå uendret uansett endringer.",
+            "Alle tidligere prøver skal slettes.",
+            "Endringen trenger ikke registreres fordi testen er bestått."
+          ],
+          "explanation": "Revidert praktisk arbeid må fortsatt oppfylle kurskravene."
+        }
+      ]
+    }
   }
 };
