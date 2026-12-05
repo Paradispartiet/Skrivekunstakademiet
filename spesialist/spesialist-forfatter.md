@@ -28,7 +28,7 @@ Et sideforløp bør ha egen spenning og en konkret forbindelse til helheten: det
 
 Lag et kart med scene, mål, hindring, utfall, endret kunnskap og åpne spørsmål. Merk tidshopp. Dersom en hendelse bare skjer for å føre karakteren til neste scene, prøv å gi den en selvstendig funksjon. Planlegging og oppdagende skriving kan kombineres; kartet kan revideres etter manusarbeidet.
 
-Relater arbeidet til A02 (konsekvensvending), A07 (målestokkskontrast) og A33 (komprimering av fortalt tid).
+Relater arbeidet til A02 (konsekvensvending), A07 (målestokkskontrast) og A33 (terskelprøven).
 
 **Praktisk oppgave:** Lag en romanskisse med åtte scener fordelt på begynnelse, utvikling og avslutning, to sideforløp og en revisjon av én sceneovergang. Skriv en prøveåpning på 120–180 ord.
 
