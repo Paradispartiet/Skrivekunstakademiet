@@ -28,7 +28,7 @@ Fire stoler sto langs veggen. Mannen satt på den nærmest døren. Klokken over 
 
 **Detaljprøve:** Hvis klokkeslettet er uten funksjon i resten av fortellingen, kan det fjernes. Den stoppede sekundviseren kan beholdes som kontrast til gjentatt handling.
 
-**Faglig egenvurdering:** Scenen består av 70 ord ved enkel ordtelling. Den er konstruert fiksjon. Leserens mulige fortolkning av uro støttes av handlingen, men følelsen navngis ikke.
+**Faglig egenvurdering:** Scenen består av 72 ord ved enkel ordtelling. Den er konstruert fiksjon. Leserens mulige fortolkning av uro støttes av handlingen, men følelsen navngis ikke.
 
 ## kap-skrivekunst-3 – Setning, rytme og avsnitt
 
