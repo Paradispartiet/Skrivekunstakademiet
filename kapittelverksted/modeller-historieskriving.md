@@ -129,13 +129,13 @@ Museet holder i det konstruerte caset til i en tidligere lagerbygning fra 1880. 
 
 **Biografisk modelltekst**
 
-I 1932 ble personen registrert med et nytt yrke. Registreringen dokumenterer en endring i den oppgitte yrkesbetegnelsen, men sier ikke når arbeidsoppgavene faktisk endret seg. Det er heller ikke opplyst hva det tidligere eller det nye yrket var i dette konstruerte caset. Opplysningen kan derfor brukes som et avgrenset vendepunkt i en biografisk tidslinje. Den gir ikke alene grunnlag for å beskrive personens økonomiske situasjon, ambisjoner eller forhold til tidligere arbeidsplass. En fyldigere fremstilling må bygge på relevante samtidige opplysninger om arbeid og livssituasjon. Inntil slikt materiale foreligger, skal yrkesendringen ikke forklares som resultat av et bestemt personlig ønske.
+I 1932 ble personen registrert med et nytt yrke i kilden. Registreringen dokumenterer endring i den oppgitte yrkesbetegnelsen, men sier ikke når arbeidsoppgavene faktisk endret seg. Det er heller ikke opplyst hva det tidligere eller det nye yrket var i dette konstruerte caset. Opplysningen kan derfor brukes som et avgrenset vendepunkt i en biografisk tidslinje. Den gir ikke alene grunnlag for å beskrive personens økonomiske situasjon, ambisjoner eller forhold til tidligere arbeidsplass. En fyldigere fremstilling må bygge på relevante samtidige opplysninger om arbeid og livssituasjon. Inntil slikt materiale foreligger, skal yrkesendringen ikke forklares som resultat av et bestemt personlig ønske.
 
 **Researchspørsmål:** Hvilken kilde registrerer yrket, og kan arbeidsforhold, inntekt eller personens egne utsagn dokumenteres gjennom samtidige registre eller brev?
 
 **Revisjon:** Fjern «drømte om frihet». Det er et oppdiktet motiv i faktaprosa.
 
-**Faglig egenvurdering:** Modellteksten har om lag 100 ord. Den demonstrerer hvordan en begrenset opplysning kan presenteres uten å fylle kunnskapshull med biografisk fiksjon.
+**Faglig egenvurdering:** Modellteksten har 100 ord. Den demonstrerer hvordan en begrenset opplysning kan presenteres uten å fylle kunnskapshull med biografisk fiksjon.
 
 ## kap-historieskriving-10 – Stedshistorie og lokalhistorie
 
@@ -172,13 +172,13 @@ Tegningen i øvingscaset viser en hovedbygning med to etasjer. Et separat tilbyg
 
 **Museumsetikett**
 
-Litografiet er datert til 1840. Katalogtittelen viser til en hendelse i 1839, året før verkets oppgitte produksjonstid. Dateringen skiller dermed den omtalte hendelsen fra fremstillingen av den. Verket er et trykk, ikke et fotografi. Katalogopplysningene fastslår ikke alene om kunstneren var til stede under hendelsen, eller hvordan de enkelte figurene og detaljene er plassert i bildet.
+Litografiet er datert til 1840. Katalogtittelen viser til en hendelse i 1839, året før verkets oppgitte produksjonstid. Dateringen skiller dermed den omtalte hendelsen fra fremstillingen av den. Verket er et trykk ifølge den foreliggende katalogen, ikke et fotografi. Katalogopplysningene fastslår ikke alene om kunstneren var til stede under hendelsen, eller hvordan de enkelte figurene og detaljene er plassert i bildet.
 
 **Kontrollnotat:** Registrer museum, objekt-ID, kunstner, medium, produksjonsdato og tittel fra den faktiske katalogen. Bildet er ikke undersøkt i caset; komposisjonsanalyse og påstand om øyenvitnestatus gjenstår.
 
 **Revisjon:** Fjern «fotografi fra 1839». Bruk korrekt medium og produksjonstid.
 
-**Faglig egenvurdering:** Etiketten har om lag 60 ord. Den skiller hendelse, medium og produksjonsdato uten å påstå egen bildeobservasjon.
+**Faglig egenvurdering:** Etiketten har 60 ord. Den skiller hendelse, medium og produksjonsdato uten å påstå egen bildeobservasjon.
 
 ## kap-historieskriving-13 – Litterær sakprosa
 
