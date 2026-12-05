@@ -293,6 +293,21 @@ const deepTracks = [
       "A116",
       "A117"
     ]
+  },
+  {
+    "id": "spesialist-manus",
+    "title": "Manusforfatterskap for film og TV",
+    "kind": "spesialist",
+    "goal": "Utvikle originale audiovisuelle fortellinger gjennom filmbar handling, scenekonstruksjon, dialog, komposisjon, episodisk utvikling og sporbar manusrevisjon.",
+    "studies": [
+      "A118",
+      "A119",
+      "A120",
+      "A121",
+      "A122",
+      "A123",
+      "A124"
+    ]
   }
 ];
 const deepStudies = {
@@ -9996,6 +10011,843 @@ const deepStudies = {
             "At en uavhengig fagjury har godkjent litterær kvalitet."
           ],
           "explanation": "Beviset er et internt selvstudiebevis."
+        }
+      ]
+    }
+  },
+  "A118": {
+    "id": "A118",
+    "method": "Bildets handlingsprøve",
+    "exercise": "Skriv en ordløs scene på 100–180 ord med et synlig mål, hindring og endret situasjon. Revider tre forklarende formuleringer til filmbar handling.",
+    "criteria": [
+      "Skill filmbar handling fra uformidlet indre tilstand",
+      "Bruk bilde, lyd og gjenstand med konkret funksjon",
+      "Skriv lesbar sceneoverskrift og handlingsbeskrivelse"
+    ],
+    "source": "spesialist/spesialist-manus.md",
+    "model": "spesialist/spesialist-manus-verksted.md",
+    "test": {
+      "id": "fordypning-A118",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A118-1",
+          "prompt": "Hva er en vanlig funksjon for «INT. VERKSTED – DAG»?",
+          "correct": "Angi innendørs scenested og tid på døgnet.",
+          "distractors": [
+            "Angi hvem som snakker først.",
+            "Angi objektiv og brennvidde.",
+            "Angi scenens fortolkning."
+          ],
+          "explanation": "Sceneoverskriften orienterer leser og produksjon."
+        },
+        {
+          "id": "fordypning-A118-2",
+          "prompt": "Hvilken formulering gir mest direkte filmbar handling?",
+          "correct": "Liv skyver konvolutten inn under døra.",
+          "distractors": [
+            "Liv innser i sitt indre at fortiden er tapt.",
+            "Liv forstår hele sammenhengen uten synlig reaksjon.",
+            "Liv føler en udefinerbar fremmedhet."
+          ],
+          "explanation": "Den første gir en konkret handling som kan vises."
+        },
+        {
+          "id": "fordypning-A118-3",
+          "prompt": "En person hører en nøkkel i låsen uten at nøkkelen vises. Hva kan manuset gjøre?",
+          "correct": "Angi den hørbare lyden og personens eventuelle reaksjon.",
+          "distractors": [
+            "Utelate lyden fordi fortellingen er visuell.",
+            "Beskrive låsen som synlig uansett kamerabilde.",
+            "Erstatte lyden med en påstand om personens barndom."
+          ],
+          "explanation": "Lyd utenfor bildet kan gi informasjon og spenning."
+        },
+        {
+          "id": "fordypning-A118-4",
+          "prompt": "Hva skiller en sceneoverskrift fra et kamerautsnitt?",
+          "correct": "Overskriften etablerer scenens sted og tid; utsnittet angir hvordan bildet avgrenses.",
+          "distractors": [
+            "Overskriften bestemmer alltid objektivets brennvidde.",
+            "Et kamerautsnitt krever alltid nytt scenested.",
+            "De er to navn på replikkens plassering."
+          ],
+          "explanation": "Manusformat og bildeplan er ulike informasjonsnivåer."
+        },
+        {
+          "id": "fordypning-A118-5",
+          "prompt": "En karakter legger en billett i lomma. Hva avgjør om handlingen formidler nøling?",
+          "correct": "Kontekst, forberedelse, timing og alternativet karakteren har.",
+          "distractors": [
+            "At alle billetter symboliserer nøling.",
+            "At handlingen står med store bokstaver.",
+            "At scenen foregår utendørs."
+          ],
+          "explanation": "Handlingens betydning oppstår i sammenheng."
+        },
+        {
+          "id": "fordypning-A118-6",
+          "prompt": "En manuslinje sier at et rom er preget av ensomhet. Hva er en nyttig revisjonsprøve?",
+          "correct": "Prøv konkrete synlige eller hørbare detaljer som kan bære stemningen.",
+          "distractors": [
+            "Legg til flere abstrakte følelsesord.",
+            "Gjør alle møbler til symboler uten funksjon.",
+            "Forklar rommets betydning i hver replikk."
+          ],
+          "explanation": "Sansbart materiale gjør filmens formidling mulig."
+        },
+        {
+          "id": "fordypning-A118-7",
+          "prompt": "Når bør et manus nevne et bestemt utsnitt?",
+          "correct": "Når en visuell relasjon eller avsløring avhenger av det, ikke nødvendigvis ved hver handling.",
+          "distractors": [
+            "Ved alle verb i handlingsbeskrivelsen.",
+            "Aldri, selv om informasjonen avhenger av utsnittet.",
+            "Bare når scenen har dialog."
+          ],
+          "explanation": "Manuset kan være presist uten overflødig instruksjon."
+        },
+        {
+          "id": "fordypning-A118-8",
+          "prompt": "En ordløs scene har ingen replikker, men en avgjørende lyd. Er den forenlig med oppgaven?",
+          "correct": "Ja; ordløs betyr her uten dialog, ikke uten lyd.",
+          "distractors": [
+            "Nei; alle filmfortellinger må ha dialog.",
+            "Nei; lyd gjør scenen til radiodrama.",
+            "Ja, men bare dersom lyden beskrives som musikk."
+          ],
+          "explanation": "Audiovisuell handling kan utvikles uten talte ord."
+        }
+      ]
+    }
+  },
+  "A119": {
+    "id": "A119",
+    "method": "Scenens vendingsprøve",
+    "exercise": "Skriv to sammenhengende scener på totalt 200–320 ord. Angi mål, hindring, valg og konsekvens; prøv en alternativ inngang i første scene.",
+    "criteria": [
+      "Gi scenen en konkret dramatisk funksjon",
+      "Utvikle hindring og valg gjennom handling",
+      "La konsekvensen påvirke neste scene"
+    ],
+    "source": "spesialist/spesialist-manus.md",
+    "model": "spesialist/spesialist-manus-verksted.md",
+    "test": {
+      "id": "fordypning-A119",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A119-1",
+          "prompt": "En karakter vil hente en pakke, men skranken er stengt. Hva er hindringen?",
+          "correct": "Den stengte skranken som gjør målet vanskelig å nå.",
+          "distractors": [
+            "At karakteren står i en sceneoverskrift.",
+            "At pakken er scenens rekvisitt.",
+            "At publikum ser karakteren."
+          ],
+          "explanation": "Hindringen virker mot det lokale målet."
+        },
+        {
+          "id": "fordypning-A119-2",
+          "prompt": "Hva gjør et valg dramatisk betydningsfullt?",
+          "correct": "Alternativene har forskjellige konsekvenser for karakterens mål eller relasjoner.",
+          "distractors": [
+            "Valget må være voldelig.",
+            "Karakteren nevner alle alternativer i dialog.",
+            "Valget forekommer alltid i siste bilde."
+          ],
+          "explanation": "Konsekvenser gir valget dramatisk vekt."
+        },
+        {
+          "id": "fordypning-A119-3",
+          "prompt": "En scene ender med at karakteren mister nøkkelen, men neste scene åpner med at hun låser opp som vanlig. Hva må undersøkes?",
+          "correct": "Om nøkkeltapets konsekvens er håndtert, eller om kontinuiteten brytes.",
+          "distractors": [
+            "Om neste scene har en lengre overskrift.",
+            "Om alle scener må ende med et spørsmål.",
+            "Om nøkkelen kan ha en mer symbolsk farge."
+          ],
+          "explanation": "Handlingsendringen må være forenlig med fortsettelsen."
+        },
+        {
+          "id": "fordypning-A119-4",
+          "prompt": "En samtale bruker to sider før det egentlige ærendet kommer frem. Hva er en relevant motprøve?",
+          "correct": "Begynn nær ærendet og tilbakefør nødvendig orientering og forberedelse.",
+          "distractors": [
+            "Stryk alltid de første to sidene uansett funksjon.",
+            "Gjør alt før ærendet til fortellerstemme.",
+            "Flytt ærendet til slutten uten å lese virkningen."
+          ],
+          "explanation": "En sen sceneinngang er et forsøk, ikke en absolutt regel."
+        },
+        {
+          "id": "fordypning-A119-5",
+          "prompt": "Hva kan være en vending i en stille scene?",
+          "correct": "En ny opplysning som endrer karakterens forståelse av situasjonen.",
+          "distractors": [
+            "Bare en fysisk konfrontasjon.",
+            "Bare et skifte fra dag til natt.",
+            "Bare en ny skuespiller i bildet."
+          ],
+          "explanation": "Vendinger kan være informasjonsmessige eller relasjonelle."
+        },
+        {
+          "id": "fordypning-A119-6",
+          "prompt": "Publikum ser at en mappe byttes, men karakteren gjør ikke det. Hva oppstår?",
+          "correct": "En forskjell mellom publikums og karakterens kunnskap.",
+          "distractors": [
+            "En automatisk fortellerfeil.",
+            "En sikker indikasjon på tilbakeblikk.",
+            "Et krav om å forklare byttet umiddelbart i dialog."
+          ],
+          "explanation": "Kunnskapsasymmetri kan gi dramatisk spenning."
+        },
+        {
+          "id": "fordypning-A119-7",
+          "prompt": "En scene uten direkte konflikt etablerer et rom som senere forsvinner. Hvordan vurderes den?",
+          "correct": "Undersøk motiv, orientering og senere kontrast før den strykes.",
+          "distractors": [
+            "Stryk den fordi alle scener må ha verbal konflikt.",
+            "Legg inn en krangel uavhengig av sammenheng.",
+            "Behold den bare hvis den er lengst i manuset."
+          ],
+          "explanation": "En scene kan ha kompositorisk funksjon uten åpen konflikt."
+        },
+        {
+          "id": "fordypning-A119-8",
+          "prompt": "Hvilken kontroll prøver årsakssammenhengen mellom to scener?",
+          "correct": "Undersøk om utfallet av den første endrer handling eller muligheter i den neste.",
+          "distractors": [
+            "Tell antall personer i begge.",
+            "Kontroller at de har identisk scenested.",
+            "Gjør begge scenene like lange."
+          ],
+          "explanation": "Scenekjeden styrkes når endringer får konsekvenser."
+        }
+      ]
+    }
+  },
+  "A120": {
+    "id": "A120",
+    "method": "Replikkens handlingsprøve",
+    "exercise": "Skriv en dialogscene med 12–20 replikker. Gi partene ulike mål, legg inn én handling som endrer forhandlingen, og revider minst tre replikker.",
+    "criteria": [
+      "Gi replikkene ulike handlingsfunksjoner",
+      "Bygg undertekst gjennom situasjon og motstridende mål",
+      "Bevar karakterenes særpreg og kunnskapsgrenser"
+    ],
+    "source": "spesialist/spesialist-manus.md",
+    "model": "spesialist/spesialist-manus-verksted.md",
+    "test": {
+      "id": "fordypning-A120",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A120-1",
+          "prompt": "En person spør «Har du nøkkelen?» for å undersøke om den andre planlegger å dra. Hva kan dette vise?",
+          "correct": "En konkret replikk kan ha en underliggende handlingsfunksjon.",
+          "distractors": [
+            "Alle spørsmål er bokstavelige uten undertekst.",
+            "Nøkkelen må nødvendigvis symbolisere død.",
+            "Replikken gir sikker tilgang til forfatterens tanker."
+          ],
+          "explanation": "Undertekst avhenger av mål og situasjon."
+        },
+        {
+          "id": "fordypning-A120-2",
+          "prompt": "To søsken forklarer hverandre hele sin felles familiehistorie uten situasjonsgrunn. Hva bør prøves?",
+          "correct": "Gi nødvendig informasjon en aktuell konflikt eller handlingsfunksjon.",
+          "distractors": [
+            "Gjør forklaringen dobbelt så lang.",
+            "Flytt alt til en ny replikk fra samme person.",
+            "Fjern alle opplysninger om fortiden uansett relevans."
+          ],
+          "explanation": "Eksposisjon blir mer naturlig når den tjener karakterenes aktuelle handling."
+        },
+        {
+          "id": "fordypning-A120-3",
+          "prompt": "En karakter svarer ved å lukke en koffert i stedet for å snakke. Hva kan handlingen gjøre?",
+          "correct": "Fungere som svar og endre den andres handlingsrom.",
+          "distractors": [
+            "Oppheve dialogens sammenheng.",
+            "Bevise én bestemt følelse i alle kontekster.",
+            "Kreve at alle replikker fjernes fra manuset."
+          ],
+          "explanation": "Fysisk handling kan være en dramatisk ytring."
+        },
+        {
+          "id": "fordypning-A120-4",
+          "prompt": "Hva gir karakterstemmer særpreg?",
+          "correct": "Ordvalg, syntaks, rytme og strategi i relasjon til situasjonen.",
+          "distractors": [
+            "At alle karakterer har ulik aksent uansett bakgrunn.",
+            "At alle bruker hver sin obligatoriske metafor.",
+            "At de alltid har like lange replikker."
+          ],
+          "explanation": "Stemmer kan skilles gjennom flere språklige og handlingsmessige trekk."
+        },
+        {
+          "id": "fordypning-A120-5",
+          "prompt": "En person avslører en opplysning hun ikke har fått i noen scene. Hva må kontrolleres?",
+          "correct": "Hvordan hun kan vite opplysningen, og om et informasjonsledd mangler.",
+          "distractors": [
+            "Om replikken er skrevet med store bokstaver.",
+            "Om karakteren har for få replikker totalt.",
+            "Om alle andre også må få opplysningen samtidig."
+          ],
+          "explanation": "Karakterenes kunnskap må følge fortellingens etablerte informasjon."
+        },
+        {
+          "id": "fordypning-A120-6",
+          "prompt": "En replikk er direkte: «Jeg vil at du går.» Må den skrives om til undertekst?",
+          "correct": "Nei; direkte språk kan være nødvendig og dramatisk virksomt.",
+          "distractors": [
+            "Ja; alle gode replikker må skjule målet.",
+            "Ja; en karakter kan aldri uttrykke et ønske.",
+            "Nei, men bare hvis scenen er komisk."
+          ],
+          "explanation": "Undertekst er et virkemiddel, ikke et absolutt krav."
+        },
+        {
+          "id": "fordypning-A120-7",
+          "prompt": "En høytlesning viser at replikkene er vanskelige å uttale. Hva prøves?",
+          "correct": "Sammenlign rytme og ordvalg med karakterens mål og nødvendige informasjon.",
+          "distractors": [
+            "Fjern alle pauser uten å prøve.",
+            "Gjør alle setninger grammatisk identiske.",
+            "Registrer en ekstern skuespillerprøve som ikke er utført."
+          ],
+          "explanation": "Høytlesning gir konkret grunnlag for lokal revisjon."
+        },
+        {
+          "id": "fordypning-A120-8",
+          "prompt": "To karakterer er enige om målet, men ønsker forskjellige løsninger. Hva kan dialogen utvikle?",
+          "correct": "En forhandling om strategi, kostnad og ansvar.",
+          "distractors": [
+            "Ingen konflikt fordi målet er felles.",
+            "En obligatorisk ny antagonist.",
+            "Bare en forklaring av tidligere hendelser."
+          ],
+          "explanation": "Ulike strategier kan skape dramatisk motstand."
+        }
+      ]
+    }
+  },
+  "A121": {
+    "id": "A121",
+    "method": "Fortellingens informasjonskart",
+    "exercise": "Lag et scenekart på 6–8 scener for en kortfilm. Prøv to rekkefølger, marker hva publikum og hovedpersonen vet, og skriv en alternativ avslutning.",
+    "criteria": [
+      "Bygg handlingsforløp med konsekvenser og kompositoriske forbindelser",
+      "Styr publikums og karakterenes kunnskap",
+      "Prøv kronologi, ellipse og avslutning funksjonelt"
+    ],
+    "source": "spesialist/spesialist-manus.md",
+    "model": "spesialist/spesialist-manus-verksted.md",
+    "test": {
+      "id": "fordypning-A121",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A121-1",
+          "prompt": "Hva er en ellipse i filmfortelling?",
+          "correct": "Et utelatt tidsrom eller handlingsledd mellom framstilte hendelser.",
+          "distractors": [
+            "Enhver scene med en rund gjenstand.",
+            "En replikk som gjentas ordrett.",
+            "En obligatorisk tilbakevending til åpningen."
+          ],
+          "explanation": "Ellipsen komprimerer fortelling ved å utelate ledd."
+        },
+        {
+          "id": "fordypning-A121-2",
+          "prompt": "En film viser to handlinger vekselvis. Hva må undersøkes før de beskrives som samtidige?",
+          "correct": "Om filmen etablerer at de skjer på samme tid.",
+          "distractors": [
+            "Om begge har like mange bilder.",
+            "Om de foregår på samme sted.",
+            "Om hovedpersonen er med i begge."
+          ],
+          "explanation": "Veksling kan også knytte sammen ulike tider."
+        },
+        {
+          "id": "fordypning-A121-3",
+          "prompt": "En avsløring avhenger av en opplysning manuset tidligere motsier som sikker. Hva bør prøves?",
+          "correct": "Revider den tidligere informasjonen til en begrenset antakelse eller etabler en holdbar forklaring.",
+          "distractors": [
+            "Behold motsigelsen fordi overraskelse er viktigst.",
+            "Legg til musikk som forklarer den bort.",
+            "Fjern alle tidlige holdepunkter."
+          ],
+          "explanation": "En avsløring bør tåle kontroll av fortellingens etablerte fakta."
+        },
+        {
+          "id": "fordypning-A121-4",
+          "prompt": "Hva bør et scenekart registrere om publikums kunnskap?",
+          "correct": "Hvilken informasjon som er tilgjengelig før og etter hver scene.",
+          "distractors": [
+            "Hvor mange skuespillere publikum kjenner privat.",
+            "Hvilken tolkning alle tilskuere må ha.",
+            "Bare filmens totale spilletid."
+          ],
+          "explanation": "Informasjonskartet gjør forventninger og avsløringer etterprøvbare."
+        },
+        {
+          "id": "fordypning-A121-5",
+          "prompt": "En åpen slutt viser at en karakter tar en beslutning, men ikke hvordan livet senere blir. Hva kan gjøre den helhetlig?",
+          "correct": "Beslutningen svarer på eller forskyver den etablerte konflikten.",
+          "distractors": [
+            "Alle framtidige konsekvenser må forklares i tekstplakat.",
+            "En åpen slutt kan aldri ha dramatisk fullføring.",
+            "En ny konflikt må introduseres uten forberedelse."
+          ],
+          "explanation": "Åpenhet om framtiden er forenlig med avsluttet dramatisk bevegelse."
+        },
+        {
+          "id": "fordypning-A121-6",
+          "prompt": "En film flytter en tidlig scene til slutten. Hva bør forfatteren undersøke?",
+          "correct": "Endringen i orientering, forventning, perspektiv og motivets funksjon.",
+          "distractors": [
+            "Bare om filnavnet endres.",
+            "Om scenen får identisk betydning uansett plassering.",
+            "Om hver akt må ha like mange scener."
+          ],
+          "explanation": "Rekkefølge påvirker informasjon og betydning."
+        },
+        {
+          "id": "fordypning-A121-7",
+          "prompt": "Hva skiller en handlingsbue fra en obligatorisk tre-akt-oppskrift?",
+          "correct": "En handlingsbue beskriver utvikling og konsekvenser; aktmodeller er mulige organiseringsverktøy.",
+          "distractors": [
+            "Handlingsbuer krever alltid nøyaktig tre akter.",
+            "Aktmodeller kan aldri være nyttige.",
+            "Handlingsbuer gjelder bare TV-serier."
+          ],
+          "explanation": "Komposisjon kan beskrives uten å gjøre én modell universell."
+        },
+        {
+          "id": "fordypning-A121-8",
+          "prompt": "Et tilbakeblikk viser hvorfor karakteren kjenner en adresse. Hva må være lesbart?",
+          "correct": "At hendelsen tilhører en tidligere tid, og hvordan den påvirker nåtidshandlingen.",
+          "distractors": [
+            "At alle tilbakeblikk må vises i svart-hvitt.",
+            "At fortellingen stanser i nøyaktig ett minutt.",
+            "At karakteren forklarer hele tilbakeblikket i dialog."
+          ],
+          "explanation": "Tidsorientering og funksjon kan formidles på flere måter."
+        }
+      ]
+    }
+  },
+  "A122": {
+    "id": "A122",
+    "method": "Seriens fortsettelsesprøve",
+    "exercise": "Utvikle et originalt seriekonsept med logline, hovedkonflikt, seks episodebeskrivelser og en pilotscene på 120–200 ord. Skill episodisk avslutning fra sesongbue.",
+    "criteria": [
+      "Definer et seriebærende premiss og tilbakevendende handlingsmuligheter",
+      "Knytt episodekonflikter til karakter- og sesongutvikling",
+      "Skill pilotens funksjon fra forklaring av hele serien"
+    ],
+    "source": "spesialist/spesialist-manus.md",
+    "model": "spesialist/spesialist-manus-verksted.md",
+    "test": {
+      "id": "fordypning-A122",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A122-1",
+          "prompt": "Hva er et seriebærende premiss?",
+          "correct": "En situasjon eller konflikt som kan generere flere forskjellige episoder.",
+          "distractors": [
+            "Et sammendrag av bare siste scene.",
+            "En regel om identiske hendelser i alle episoder.",
+            "En liste over alle kameraer i produksjonen."
+          ],
+          "explanation": "Premisset gir tilbakevendende fortellingsmuligheter."
+        },
+        {
+          "id": "fordypning-A122-2",
+          "prompt": "Hva bør en pilot først og fremst etablere?",
+          "correct": "Verden, sentrale relasjoner og seriens handlingsmuligheter gjennom konkret fortelling.",
+          "distractors": [
+            "En uttømmende forklaring av alle fremtidige episoder.",
+            "Alle karakterers fullstendige barndom.",
+            "En avslutning som gjør videre episoder umulige."
+          ],
+          "explanation": "Piloten åpner serien gjennom handling og forventning."
+        },
+        {
+          "id": "fordypning-A122-3",
+          "prompt": "Hva skiller episodekonflikt fra sesongbue?",
+          "correct": "Episodekonflikten utvikles lokalt, mens sesongbuen samler endringer over flere episoder.",
+          "distractors": [
+            "Episodekonflikt må alltid være komisk.",
+            "Sesongbuen må være uendret gjennom hele sesongen.",
+            "De er identiske dersom samme hovedperson deltar."
+          ],
+          "explanation": "De beskriver ulike kompositoriske omfang."
+        },
+        {
+          "id": "fordypning-A122-4",
+          "prompt": "En episode løser sitt lokale problem, men karakterens relasjon forverres. Hva kan dette gjøre?",
+          "correct": "Gi lokal avslutning samtidig som sesongens relasjonsbue utvikles.",
+          "distractors": [
+            "Gjøre episoden uforenlig med alle serieformer.",
+            "Kreve at det lokale problemet åpnes igjen umiddelbart.",
+            "Fjerne muligheten for videre handling."
+          ],
+          "explanation": "Episode- og sesongutvikling kan gå i ulike retninger."
+        },
+        {
+          "id": "fordypning-A122-5",
+          "prompt": "Hva er en cliffhanger?",
+          "correct": "En avslutning som holder et viktig utfall eller spørsmål åpent for fortsettelsen.",
+          "distractors": [
+            "Enhver avslutning som foregår utendørs.",
+            "Et krav om vold i hver episode.",
+            "En fullstendig forklaring av sesongens konflikt."
+          ],
+          "explanation": "Cliffhanger er en forventningsskapende avslutningsform."
+        },
+        {
+          "id": "fordypning-A122-6",
+          "prompt": "Seks episoder har samme problem og identisk løsning. Hva bør revideres?",
+          "correct": "Varier motstand, strategi og konsekvens innenfor det seriebærende premisset.",
+          "distractors": [
+            "Endre alle episoder til forskjellige sjangre uten forbindelse.",
+            "Legg til samme replikk på slutten av alle.",
+            "Fjern enhver gjenkjennelig struktur."
+          ],
+          "explanation": "Serieformatet trenger både gjenkjennelighet og utvikling."
+        },
+        {
+          "id": "fordypning-A122-7",
+          "prompt": "Hva bør en episodematrise vise?",
+          "correct": "Lokale mål, hindringer, endringer og forbindelser til videre forløp.",
+          "distractors": [
+            "Bare episodenes ordtelling.",
+            "Alle skuespilleres private kontaktopplysninger.",
+            "Kun planlagt sendetid uten handlingsinnhold."
+          ],
+          "explanation": "Matrisen gjør utvikling på flere nivåer oversiktlig."
+        },
+        {
+          "id": "fordypning-A122-8",
+          "prompt": "En pilot åpner med fem sider bakgrunnsforklaring. Hva er en relevant motprøve?",
+          "correct": "Start med en konkret situasjon som demonstrerer premisset og tilbakefør nødvendig informasjon.",
+          "distractors": [
+            "Fjern all bakgrunn også når den er nødvendig.",
+            "Flytt forklaringen uendret til siste episode.",
+            "Gjør bakgrunnsteksten til en obligatorisk voiceover."
+          ],
+          "explanation": "Piloten kan etablere verden gjennom dramatisk handling."
+        }
+      ]
+    }
+  },
+  "A123": {
+    "id": "A123",
+    "method": "Manusets kontinuitetsprøve",
+    "exercise": "Revider et manusutdrag på minst 180 ord. Lever ett strukturelt inngrep, fem linjeinngrep, kontinuitetskontroll og et alternativ med færre produksjonsbehov.",
+    "criteria": [
+      "Prioriter fortellingsfunksjon og kontinuitet før språkvask",
+      "Dokumenter scene- og linjerevisjon med begrunnelser",
+      "Skill manusets produksjonsbehov fra estetisk vurdering"
+    ],
+    "source": "spesialist/spesialist-manus.md",
+    "model": "spesialist/spesialist-manus-verksted.md",
+    "test": {
+      "id": "fordypning-A123",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A123-1",
+          "prompt": "En karakter bærer en rød mappe inn, men den blir blå uten forklaring. Hvilken kontroll er relevant?",
+          "correct": "Rekvisittkontinuitet og eventuell synlig overgang.",
+          "distractors": [
+            "Om alle karakterer bør bruke samme farge.",
+            "Om replikkene har samme stavelsestall.",
+            "Om scenen er skrevet i presens alene."
+          ],
+          "explanation": "Kontinuitet gjelder etablerte fysiske forhold."
+        },
+        {
+          "id": "fordypning-A123-2",
+          "prompt": "En scene krever en stor folkemengde, men konflikten er mellom to personer. Hva bør prøves?",
+          "correct": "En enklere location eller utsnitt som bevarer konfliktens funksjon.",
+          "distractors": [
+            "Fjern konflikten for å spare alle kostnader.",
+            "Anta at folkemengden kan skaffes gratis.",
+            "Kall scenen ferdig budsjettert uten beregning."
+          ],
+          "explanation": "Produksjonsalternativet må vurderes mot fortellingen."
+        },
+        {
+          "id": "fordypning-A123-3",
+          "prompt": "Hva er forskjellen på bordlesning og ferdig film?",
+          "correct": "Bordlesning prøver blant annet dialog og manusforløp, men realiserer ikke hele den audiovisuelle formen.",
+          "distractors": [
+            "Bordlesning er identisk med ferdig klipping.",
+            "Ferdig film kan alltid vurderes fullt ut fra bordlesning.",
+            "Bordlesning dokumenterer automatisk publikumsreaksjon."
+          ],
+          "explanation": "Prøveformer har forskjellige vurderingsgrunnlag."
+        },
+        {
+          "id": "fordypning-A123-4",
+          "prompt": "En linjeendring gjør at karakteren plutselig vet hemmeligheten før avsløringen. Hva må kontrolleres?",
+          "correct": "Informasjonsforløpet i alle berørte scener.",
+          "distractors": [
+            "Bare setningens lengde.",
+            "Om manusfonten endres.",
+            "Om hemmeligheten nevnes i tittelen."
+          ],
+          "explanation": "Lokal revisjon kan skape globale kontinuitetsfeil."
+        },
+        {
+          "id": "fordypning-A123-5",
+          "prompt": "Hva bør en konkret revisjonslogg vise?",
+          "correct": "Tidligere og ny formulering eller sceneplassering, med funksjonell begrunnelse.",
+          "distractors": [
+            "Bare datoen for siste fil.",
+            "At alle endringer er forbedringer uten eksempler.",
+            "En oppdiktet anmeldelse av filmen."
+          ],
+          "explanation": "Sporbarhet krever sammenlignbare versjoner."
+        },
+        {
+          "id": "fordypning-A123-6",
+          "prompt": "Et ordløst manus har få ord, men flere langvarige handlinger. Hva kan sluttes om spilletiden?",
+          "correct": "Ordantallet alene fastslår ikke varigheten; den må anslås og prøves i realisering.",
+          "distractors": [
+            "Filmen varer nøyaktig ett minutt per hundre ord.",
+            "Alle ordløse scener varer under ti sekunder.",
+            "Filmen er ferdig tidsmålt fordi den har sceneoverskrifter."
+          ],
+          "explanation": "Spilletid avhenger av handling, tempo, bilde og klipp."
+        },
+        {
+          "id": "fordypning-A123-7",
+          "prompt": "En regissør foreslår å fjerne et tidligere motiv. Hva er en faglig revisjonsprøve?",
+          "correct": "Undersøk om senere avsløring eller motivforbindelse fortsatt fungerer uten det.",
+          "distractors": [
+            "Følg alltid forslaget uten å lese resten.",
+            "Avvis alle innspill fra regi.",
+            "Legg motivet inn i alle replikker."
+          ],
+          "explanation": "Revisjon prøver både endring og bevaring mot helheten."
+        },
+        {
+          "id": "fordypning-A123-8",
+          "prompt": "En student har skrevet et produksjonsalternativ, men ikke innhentet priser. Hva kan notatet hevde?",
+          "correct": "At alternativet reduserer identifiserte behov, ikke at et bestemt beløp er spart.",
+          "distractors": [
+            "At budsjettet er godkjent av produsent.",
+            "At alle kostnader er dokumentert.",
+            "At opptaket er sikkerhetsgodkjent."
+          ],
+          "explanation": "Et konseptuelt produksjonsnotat er ikke et faktisk budsjett."
+        }
+      ]
+    }
+  },
+  "A124": {
+    "id": "A124",
+    "method": "Manusprøven",
+    "exercise": "Lever et originalt kortfilmmanus med 6–9 scener og 650–1000 ord i sceneoverskrifter, handling, talernavn og replikker. Lever tidligere utdrag på minst 150 ord, scenekart, karakter- og informasjonsnotat, visuelt produksjonsnotat, revisjonslogg, egenvurdering og seks fagspørsmål.",
+    "criteria": [
+      "Skap et sammenhengende filmmanus med synlig og hørbar handling",
+      "Begrunn sceneutvikling, dialog, perspektiv og komposisjon",
+      "Dokumenter kontinuitet, produksjonsalternativ og reell revisjon"
+    ],
+    "source": "spesialist/spesialist-manus.md",
+    "model": "spesialist/spesialist-manus-verksted.md",
+    "capstone": true,
+    "fullModel": "spesialist/sluttarbeid-a124.md",
+    "deliverables": [
+      {
+        "id": "manus",
+        "label": "Originalt kortfilmmanus",
+        "hint": "6–9 scener, 650–1000 ord, uten tittel og vedlegg"
+      },
+      {
+        "id": "tidligere",
+        "label": "Tidligere manusutdrag",
+        "hint": "Minst 150 ord fra samme manus"
+      },
+      {
+        "id": "scenekart",
+        "label": "Scenekart",
+        "hint": "Endringer, årsaksforbindelser og alternativ komposisjon"
+      },
+      {
+        "id": "karakter",
+        "label": "Karakter- og informasjonsnotat",
+        "hint": "Mål, relasjon, kunnskap og publikum"
+      },
+      {
+        "id": "produksjon",
+        "label": "Visuelt produksjonsnotat",
+        "hint": "Bilde, lyd og ett enklere produksjonsalternativ"
+      },
+      {
+        "id": "revisjon",
+        "label": "Revisjonslogg og kontinuitetskontroll",
+        "hint": "Ett større inngrep, fem linjevalg og kontinuitet"
+      },
+      {
+        "id": "vurdering",
+        "label": "Faglig egenvurdering",
+        "hint": "Faktisk utførte prøver, styrker og uløste problemer"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Fire alternativer, fasit og forklaring"
+      }
+    ],
+    "test": {
+      "id": "fordypning-A124",
+      "version": 1,
+      "attemptSize": 10,
+      "questions": [
+        {
+          "id": "fordypning-A124-1",
+          "prompt": "En student leverer et treatment på 800 ord uten scener eller dialogformat. Hva mangler?",
+          "correct": "Et faktisk kortfilmmanus med scenisk handling og relevant manusstruktur.",
+          "distractors": [
+            "Bare en ny tittel.",
+            "En ekstra synopsis på 200 ord.",
+            "En liste over planlagte skuespillere."
+          ],
+          "explanation": "Treatment kan forberede manus, men erstatter det ikke."
+        },
+        {
+          "id": "fordypning-A124-2",
+          "prompt": "Manuset har fem scener og 800 ord. Hva gjenstår etter oppgavens formkrav?",
+          "correct": "Utvikle minst seks scener gjennom et begrunnet sceneforløp.",
+          "distractors": [
+            "Telle alle vedleggsoverskrifter som scener.",
+            "Forkorte manuset til 500 ord.",
+            "Erstatte scenekartet med en ekstra test."
+          ],
+          "explanation": "Både sceneomfang og ordkrav gjelder."
+        },
+        {
+          "id": "fordypning-A124-3",
+          "prompt": "Hva kan et manus på 800 ord fastslå om filmens varighet?",
+          "correct": "Ingen eksakt spilletid uten videre prøve eller realisering.",
+          "distractors": [
+            "Nøyaktig åtte minutter.",
+            "At filmen varer under ett minutt.",
+            "At filmen alltid er lengre enn en TV-episode."
+          ],
+          "explanation": "Ordkravet er pedagogisk, ikke en tidsmåling."
+        },
+        {
+          "id": "fordypning-A124-4",
+          "prompt": "Et tidligere utdrag gjelder en annen film med samme tema. Hva mangler?",
+          "correct": "En tidligere versjon fra det aktuelle sluttmanuset.",
+          "distractors": [
+            "En felles tittel på de to filmene.",
+            "En plan for å publisere begge.",
+            "En ny rollebeskrivelse uten manus."
+          ],
+          "explanation": "Sporbar revisjon krever samme arbeid."
+        },
+        {
+          "id": "fordypning-A124-5",
+          "prompt": "Hva bør karakter- og informasjonsnotatet skille?",
+          "correct": "Hva karakterene ønsker og vet, og hva publikum får vite.",
+          "distractors": [
+            "Bare hvilke skuespillere som er mest kjente.",
+            "Alle replikkers antall ord.",
+            "Alle locations etter størrelse."
+          ],
+          "explanation": "Notatet klargjør motivasjon og kunnskapsgrenser."
+        },
+        {
+          "id": "fordypning-A124-6",
+          "prompt": "Et visuelt notat foreslår én location i stedet for tre. Hva bør begrunnes?",
+          "correct": "Hvilke produksjonsbehov endres og hvordan fortellingsfunksjonen bevares.",
+          "distractors": [
+            "At filmen automatisk blir kunstnerisk bedre.",
+            "At den sparer et eksakt beløp uten kalkyle.",
+            "At all visuell variasjon må fjernes."
+          ],
+          "explanation": "Produksjonsalternativet må vurderes konkret."
+        },
+        {
+          "id": "fordypning-A124-7",
+          "prompt": "Hva er en relevant kontinuitetskontroll?",
+          "correct": "Følg en viktig rekvisitt og karakterenes kunnskap gjennom scenerekken.",
+          "distractors": [
+            "Tell bare antall sceneoverskrifter.",
+            "Kontroller at alle scener varer like lenge.",
+            "Slett alle objekter som vises flere ganger."
+          ],
+          "explanation": "Kontinuitet omfatter fysiske og informasjonsmessige forbindelser."
+        },
+        {
+          "id": "fordypning-A124-8",
+          "prompt": "Hvilket fagspørsmål om eget manus har mest etterprøvbart grunnlag?",
+          "correct": "Hvilken tidligere handling gjør avsløringen i siste scene mulig?",
+          "distractors": [
+            "Hvilken film vil alle seere foretrekke?",
+            "Hvilken skuespiller vil garantert vinne en pris?",
+            "Hvilken tolkning må alle ha av hovedpersonen?"
+          ],
+          "explanation": "Prøven undersøker konkrete manusfunksjoner."
+        },
+        {
+          "id": "fordypning-A124-9",
+          "prompt": "Studenten har bestått sluttprøven, men mangler revisjonsloggen. Hva er status?",
+          "correct": "Sluttarbeidet må fullføres og egenvurderes før bevis.",
+          "distractors": [
+            "Beviset er opptjent på testresultatet alene.",
+            "Alle tidligere kursresultater må slettes.",
+            "Loggen kan erstattes av en ekstra replikk."
+          ],
+          "explanation": "Praktisk arbeid og prøve er separate krav."
+        },
+        {
+          "id": "fordypning-A124-10",
+          "prompt": "Studenten endrer en avgjørende scene etter egenbekreftelse. Hva kreves?",
+          "correct": "Oppdater berørt dokumentasjon og bekreft det reviderte arbeidet på nytt.",
+          "distractors": [
+            "Behold bekreftelsen fordi filnavnet er likt.",
+            "Slett alle tidligere studiemerker.",
+            "Registrer automatisk ekstern godkjenning."
+          ],
+          "explanation": "Egenvurderingen skal gjelde aktuell versjon."
+        },
+        {
+          "id": "fordypning-A124-11",
+          "prompt": "En modell er skrevet og skriftlig kontrollert, men ikke filmet. Hva kan den kalles?",
+          "correct": "En manusmodell, ikke en ferdig kortfilm eller gjennomført opptaksprøve.",
+          "distractors": [
+            "En ferdig produsert film.",
+            "En dokumentert festivalvisning.",
+            "En godkjent produksjonsplan med faktisk budsjett."
+          ],
+          "explanation": "Arbeidsstadiene må beskrives korrekt."
+        },
+        {
+          "id": "fordypning-A124-12",
+          "prompt": "Hva dokumenterer det interne manusbeviset?",
+          "correct": "Registrert egenarbeid, interne kriterier og beståtte prøver.",
+          "distractors": [
+            "At en produsent har kjøpt manuset.",
+            "At en filmskole har akkreditert utdanningen.",
+            "At en ekstern jury har vurdert den ferdige filmen."
+          ],
+          "explanation": "Beviset må beskrive det faktiske kontrollnivået."
         }
       ]
     }
