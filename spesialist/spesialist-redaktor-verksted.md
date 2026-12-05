@@ -14,6 +14,18 @@ Konstruerte øvingscase. Ingen virkelige personer, vedtak eller redaksjonelle go
 
 **Vurdering:** Diagnosen går fra faktarisiko til struktur og språk. Ingen påstand om faktisk bedre tilgang er lagt til.
 
+### Utvidet øvingsmanus
+
+Biblioteket har lenge vært et viktig sted i kommunen. Nå vil kommunen skape en ny tid for alle som bor her. Utvalget har vedtatt et åtteukers forsøk på 80 000 kroner. Alle vil få bedre tilgang, og det vil sikkert komme mange nye besøkende. Startdatoen er ukjent.
+
+Det er ønskelig å gi innbyggerne et bedre tilbud. I den forbindelse har det vært diskutert ulike løsninger. Den løsningen utvalget har valgt, vil på mange måter ha betydning for bibliotekets framtid. Forsøket gjelder lengre åpningstid. Hvilke klokkeslett som skal gjelde, er ikke bestemt.
+
+De som ønsker å besøke biblioteket, må vente på nærmere informasjon om når tilbudet begynner. Det er naturlig å tro at særlig mange vil benytte seg av muligheten. Dette kan på sikt føre til en større interesse for biblioteket enn det som har vært tilfelle tidligere.
+
+Kommunen skal bruke forsøket til å undersøke behovet. Når prøveperioden er over, kan det tas stilling til en eventuell videreføring.
+
+**Tilleggsgrunnlag:** I dette konstruerte caset gjelder vedtaket lengre bibliotekåpning, og utvalget skal senere vurdere eventuell videreføring. Klokkeslett og oppstart er ikke fastsatt. Redaktørnotatet over gjelder også dette lengre manuset. I tillegg fjernes antakelsene om besøkstall og framtidig interesse. Bevar setningen om ny vurdering etter prøveperioden, dersom vedtaksdokumentet bekrefter den.
+
 ## A91 – Strukturredigering og komposisjon
 
 **Eksempelgrunnlag:** Fem konstruerte avsnittsfunksjoner i en stedshistorie: dagens museumsbruk; detaljert romliste; bygging av lager i 1880; kommunal overtakelse i 1960; museumsåpning i 1975. Romlisten gjelder 1975.
@@ -38,6 +50,22 @@ Konstruerte øvingscase. Ingen virkelige personer, vedtak eller redaksjonelle go
 
 **Endringslogg:** 1 «foreligger en beslutning» → vedtatt; 2 presist subjekt: utvalget; 3 «i tiden fremover» → åtte uker; 4 «utvidelse» → forsøk; 5 vag betydningspåstand fjernet; 6 ramme presisert, ikke faktisk kostnad; 7 evaluering omtales bare dersom dokumentert; 8 kunnskapsstatus bevart. Stilside: skriv 80 000 med mellomrom; bruk samme betegnelse «forsøk» gjennom teksten. Dette er et kort modellutdrag; sluttarbeidet viser et lengre manus.
 
+### Fullt språkverksted
+
+**Original:**
+
+Det foreligger nå en beslutning om at det i tiden fremover skal foretas en utvidelse. Dette vil på mange måter ha stor betydning for kommunens innbyggere. Det er avsatt et beløp på 80 000 kroner til gjennomføringen, noe som betyr at kommunen allerede har brukt pengene på tiltaket. I den forbindelse skal det etableres en ordning som vil være av åtte ukers varighet.
+
+Det er ennå ikke kommet en nærmere avklaring av hvilket tidspunkt oppstarten skal finne sted. Det er likevel på det rene at ordningen kommer til å gi alle bedre tilgang. For dem som ønsker å ta biblioteket i bruk, vil det etter hvert komme mer informasjon om dette. Det er på nåværende tidspunkt ikke oppgitt hvilke klokkeslett den utvidede åpningstiden vil gjelde.
+
+**Revidert manus:**
+
+Utvalget har vedtatt et åtteukers forsøk med lengre åpningstid ved biblioteket. Budsjettrammen er 80 000 kroner. De faktiske utgiftene er ikke dokumentert.
+
+Startdato og klokkeslett er ennå ikke fastsatt. Biblioteket skal gi nærmere informasjon om åpningstidene før forsøket begynner. Det foreligger ingen måling av tiltakets virkning.
+
+**Supplerende logg:** «har brukt pengene» korrigeres til budsjettramme; «av åtte ukers varighet» blir «åtteukers»; «nærmere avklaring av hvilket tidspunkt oppstarten skal finne sted» blir «startdato»; ubelagt universell effekt fjernes; «dette» erstattes av konkret referent; uavklart klokkeslett beholdes. Kortere tekst er her en konsekvens av mindre gjentakelse, ikke et mål i seg selv.
+
 ## A93 – Faktaredigering, konsistens og korrektur
 
 **Eksempelgrunnlag:** Konstruert datasett: 250 besøk i periode A, 225 i periode B; sammenlignbar registrering. Budsjettramme 80 000 kroner; faktiske utgifter ukjent. Vedtak om forsøk, ingen oppstart.
@@ -53,7 +81,7 @@ Konstruerte øvingscase. Ingen virkelige personer, vedtak eller redaksjonelle go
 | Faktisk utgift | Ikke dokumentert | Ikke oppgi |
 | Oppstart | Ikke dokumentert | Ikke annonser dato |
 
-**Stilside:** «registrerte besøk», «bud­sjettramme», 80 000 kroner, 10 prosent i løpende tekst. **Korrekturgrunnlag:** tittel «Ti prosent færre registrerte besøk»; ingress med begge tall; diagram med enhet besøk og perioder A/B. Kontroller lenker og lesbarhet i faktisk layout før publisering. Ingen faktisk nettleservisning inngår i modellen.
+**Stilside:** «registrerte besøk», «budsjettramme», 80 000 kroner, 10 prosent i løpende tekst. **Korrekturgrunnlag:** tittel «Ti prosent færre registrerte besøk»; ingress med begge tall; diagram med enhet besøk og perioder A/B. Kontroller lenker og lesbarhet i faktisk layout før publisering. Ingen faktisk nettleservisning inngår i modellen.
 
 ## A94 – Redaksjonell ledelse og prioritering
 
@@ -69,7 +97,7 @@ Konstruerte øvingscase. Ingen virkelige personer, vedtak eller redaksjonelle go
 | Beskyldning | Ansvarlig redaktør | Dokumentasjon og konkret foreleggelse | Vesentlig belegg eller svarmulighet mangler |
 | Novelle | Manusredaktør | Korrektur etter avtalt redigering | Uavklart meningsendring |
 
-**Beslutning:** Prioriter biblioteknotisen og korrekturen parallelt. Hold de øvrige i arbeid med avgrensede kontrollpunkter. Ingen oppdiktede klokkeslett; beslutningsfrist settes av ansvarlig redaktør før publisering. Eierpress føres i beslutningslogg, ikke i teksten som fakta.
+**Beslutning:** Prioriter biblioteknotisen og korrekturen parallelt. Hold de øvrige i arbeid med avgrensede kontrollpunkter. **Simulerte beslutningsfrister:** Bibliotek og novelle: innen dagens redaksjonsslutt, forutsatt bestått relevant kontroll. Menypris og historie: ved neste avtalte redaksjonsmøte etter kildeavklaring. Beskyldning: først etter dokumentkontroll, konkret foreleggelse og rimelig svarfrist; ingen automatisk publisering når en tidsfrist utløper. Eierpress føres i beslutningslogg, ikke i teksten som fakta.
 
 ## A95 – Publiseringsintegritet, imøtegåelse og rettelser
 
