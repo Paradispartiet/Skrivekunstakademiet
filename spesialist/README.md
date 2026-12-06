@@ -1,6 +1,6 @@
 # Spesialistakademiet
 
-Elleve praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbeid. Hvert trinn har egne praktiske oppgaver, modellutdrag, kriterier og flervalgstest. De fem opprinnelige kursene krever minst fire av fem riktige i sluttprøven; redaktør-, forfatter-, lyrikk-, essay-, manus- og biografiutdanningen krever åtte av ti. Alle tidligere trinn og sluttarbeidets leveranser må være gjennomført. Kursbevis er interne selvstudiebevis.
+Tolv praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbeid. Hvert trinn har egne praktiske oppgaver, modellutdrag, kriterier og flervalgstest. De fem opprinnelige kursene krever minst fire av fem riktige i sluttprøven; redaktør-, forfatter-, lyrikk-, essay-, manus-, biografi- og barne- og ungdomslitteraturutdanningen krever åtte av ti. Alle tidligere trinn og sluttarbeidets leveranser må være gjennomført. Kursbevis er interne selvstudiebevis.
 
 | Kurs | Studier | Undervisning | Løsningsverksted |
 |---|---|---|---|
@@ -15,6 +15,7 @@ Elleve praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagar
 | Essayistikk og litterær sakprosa | A111–117 | [Les](spesialist-essay.md) | [Løsningsverksted](spesialist-essay-verksted.md) |
 | Manusforfatterskap for film og TV | A118–124 | [Les](spesialist-manus.md) | [Løsningsverksted](spesialist-manus-verksted.md) |
 | Biografisk og selvbiografisk skrivekunst | A125–131 | [Les](spesialist-biografi.md) | [Løsningsverksted](spesialist-biografi-verksted.md) |
+| Barne- og ungdomslitteratur | A132–138 | [Les](spesialist-barn-ungdom.md) | [Løsningsverksted](spesialist-barn-ungdom-verksted.md) |
 
 Undervisningscasene er konstruerte. Studenten må bruke kontrollert kildemateriale eller tydelig merke et fiktivt case. Tegningsoppgaver krever egne arbeider; modellene omfatter skjematiske tegninger og skissebeskrivelser. Filer lagres utenfor plattformen og kan refereres til i leveransefeltene. Ingen automatisk faglig vurdering eller ekstern godkjenning hevdes.
 
@@ -33,6 +34,7 @@ Undervisningscasene er konstruerte. Studenten må bruke kontrollert kildemateria
 | Essayistikk og litterær sakprosa | [A117 – Stolen ved døra, fullengdemodell](sluttarbeid-a117.md) |
 | Manusforfatterskap for film og TV | [A124 – Den siste skuffen, kortfilmmanus](sluttarbeid-a124.md) |
 | Biografisk og selvbiografisk skrivekunst | [A131 – Mellom pressa og arbeidsbenken, biografisk modellmappe](sluttarbeid-a131.md) |
+| Barne- og ungdomslitteratur | [A138 – Båten under brua, bildebokmanus](sluttarbeid-a138.md) |
 
 De fire tekstmodellene følger oppgavenes lengdekrav. Tegningsmappen inneholder tre enkle originale vektortegninger og ni tegnede idéskisser, men ingen utført leserprøve. Alt er konstruert øvingsmateriale. De fem opprinnelige kursenes prøvebanker har seks spørsmål per undervisningstrinn og åtte per sluttarbeid; tre eller fem trekkes som før. Redaktør- og forfatterutdanningen har åtte spørsmål per undervisningstrinn (fem trekkes) og tolv i sluttbanken (ti trekkes).
 
@@ -53,3 +55,6 @@ Manusforfatterutdanningen: seks undervisningstrinn, 60 spørsmål, 21 kriterier 
 
 
 Biografiutdanningen: seks undervisningstrinn, 60 spørsmål, 21 kriterier og åtte sluttarbeidsleveranser. Sluttmanus 800–1200 ord. Modellen har 893 ord, tidligere utdrag 176 ord, ti tidslinjeposter, seks komplette konstruerte kilder, en dateringskonflikt og elleve påstandskoblinger. Alle personer, dokumenter og sitater i modellen er fiktive; faktisk kildeverifisering og etisk publiseringsvurdering er nødvendig ved arbeid med virkelige personer. Internt selvstudiebevis.
+
+
+Barne- og ungdomslitteratur: seks undervisningstrinn, 60 spørsmål, 21 kriterier og åtte sluttarbeidsleveranser. Sluttarbeid: bildebokmanus med 10–12 oppslag og 250–450 tekstord, eller romanfragment på 800–1200 ord i minst to kapitler med plan for seks kapitler. Bildebokmodellen har 12 oppslag, 255 fortellingsord og 115 ord i tidligere utdrag. Komplett tekstlig bildeplan, ikke ferdige illustrasjoner. Ingen faktisk barneleserrespons, muntlig prøve eller ekstern litterær godkjenning hevdes. Internt selvstudiebevis.
