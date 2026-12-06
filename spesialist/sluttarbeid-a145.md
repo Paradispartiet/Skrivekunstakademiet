@@ -1,12 +1,12 @@
 # A145 – Den ekstra stolen
 
-Original enakter, fiksjon. Fem spillsekvenser, tre roller, 838 ord i sceneanvisninger, rollenavn og replikker (mellomromsbasert telling, uten overskrifter), tidligere utdrag 166 ord. Samme teaterrom uten aktpause. Ingen faktisk bordlesning, sceneprøve, tidsmåling eller oppsetning.
+Original enakter, fiksjon. Fem spillsekvenser, tre roller, 841 ord i sceneanvisninger, rollenavn og replikker (mellomromsbasert telling, uten overskrifter), tidligere utdrag 166 ord. Samme teaterrom uten aktpause. Ingen faktisk bordlesning, sceneprøve, tidsmåling eller oppsetning.
 
 ## 1. Sluttmanus
 
 ### Sekvens 1 – Lista
 
-*Et øvingsrom. Et bord ved bakveggen. Tre stoler står langs den ene siden. En fjerde stol står ved døra. På bordet ligger en liste og en nøkkel. LIV bærer en tom eske. MIKKEL står ved bordet med en blyant.*
+*Et øvingsrom. Et bord ved bakveggen. Tre stoler står langs den ene siden. En fjerde stol står ved døra. På bordet ligger en liste og en nøkkel. LIV bærer en eske med et sammenlagt notestativ. MIKKEL står ved bordet med en blyant.*
 
 **LIV:** Tre stoler.
 
@@ -255,7 +255,7 @@ Alternativ slutt: Sara tar stolen tilbake til gangen, og Liv stanser henne fordi
 | «Nå skjønner du vel at vi må være snille» | «Kan vi skrive hvor den står, i stedet for hvem som eier den?» | Lar innsikt få en konkret handlingsfunksjon. |
 | Alle er fornøyde; rommet er tomt. | Den ekstra stolen blir stående under bordenden. | Avslutter med en synlig endring, ikke en pålagt følelse. |
 
-Større grep: Førversjonen ordner konflikten som moralsk seier og fjerner stolen. Sluttmanuset fordeler opplysninger mellom tre roller og utvikler en fysisk plassprøve før en avgrenset avlevering. Kontinuitet: tre registrerte stoler forlater rommet i sekvens 5; den gule stolen blir. Lista går fra bord til Livs eske; nøkkelen ligger på bordet til Liv tar den ved avslutningen. Notearket går fra Saras hånd til stolen og tilbake til lomma. Sara kommer inn i sekvens 2 og alle forlater rommet i sekvens 5. Eierforholdet forblir ukjent. Tidligere påstand om eierskap er ikke videreført.
+Større grep: Førversjonen ordner konflikten som moralsk seier og fjerner stolen. Sluttmanuset fordeler opplysninger mellom tre roller og utvikler en fysisk plassprøve før en avgrenset avlevering. Kontinuitet: tre registrerte stoler forlater rommet i sekvens 5; den gule stolen blir. Lista går fra bord til Livs eske; nøkkelen ligger på bordet i sekvens 1–3, tas opp og legges tilbake ved lista i sekvens 4, og tas med av Liv ved avslutningen. Notearket går fra Saras hånd til stolen og tilbake til lomma. Sara kommer inn i sekvens 2 og alle forlater rommet i sekvens 5. Eierforholdet forblir ukjent. Tidligere påstand om eierskap er ikke videreført.
 
 ## 7. Egenvurdering og prøveplan
 
