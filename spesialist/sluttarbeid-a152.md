@@ -1,6 +1,6 @@
 # A152 – The Pencil / Blyanten · At the Window / Ved vinduet
 
-Fullstendig litterær oversettermodell. Engelsk → norsk bokmål. Kildeprosa 412 ord, målprosa 366 ord; 14 avsnitt eller replikkledd i hver. Tidligere oversettelse dekker 174 kildeord og har 128 måltekstord. Diktkilden har 16 verslinjer, og begge målversjonene har 16. Ordtelling etter mellomrom. Begge kilder og samtlige oversettelsesvarianter er konstruert med ChatGPT til denne undervisningen. Ingen virkelig utgitt forfatter, ekstern oversetter, uavhengig språkvurdering eller publiseringsrett for tredjepartsmateriale påstås.
+Fullstendig litterær oversettermodell. Engelsk → norsk bokmål. Kildeprosa 412 ord, målprosa 364 ord; 14 avsnitt eller replikkledd i hver. Tidligere oversettelse dekker 174 kildeord og har 128 måltekstord. Diktkilden har 16 verslinjer, og begge målversjonene har 16. Ordtelling etter mellomrom. Begge kilder og samtlige oversettelsesvarianter er konstruert med ChatGPT til denne undervisningen. Ingen virkelig utgitt forfatter, ekstern oversetter, uavhengig språkvurdering eller publiseringsrett for tredjepartsmateriale påstås.
 
 ## 1. Prosakilde – The Pencil
 
@@ -38,9 +38,9 @@ Blyanten lå på hylla under vinduet. Den var kortere enn de andre blyantene i r
 
 Hun var kommet til lesesalen for å levere tilbake ei bok. Rommet var nesten tomt. Ved bordet lengst borte satt en mann og bladde i en avis uten å ta av seg frakken. En kvinne sto ved døra og prøvde å få to bøker ned i en veske som allerede var full. Ingen så ut til å lete etter en blyant.
 
-Ellen åpnet boka hun hadde med seg. På den siste sida var det et lite kart over byen. Kartet viste ei bru som hadde vært stengt i flere år. I margen hadde noen tegnet en tynn strek fra brua til et torg nede ved elva. Streken var ikke trykt. Hun kunne se hvor blyanten hadde glidd ut ved et hjørne.
+Ellen åpnet boka hun hadde med seg. På den siste sida var det et lite kart over byen. Kartet viste ei bru som hadde vært stengt i flere år. I margen hadde noen tegnet en tynn strek fra brua til et torg ved elva. Streken var ikke trykt. Hun kunne se hvor blyanten hadde glidd ut ved et hjørne.
 
-Hun la den korte blyanten på sida. Det blå papiret dekket stedet der hun vanligvis ville ha holdt fingrene. Hun lurte på om streken på kartet var tegnet med denne blyanten. Det var umulig å vite. Hun snudde boka og fulgte streken fra torget tilbake til brua.
+Hun la den korte blyanten på sida. Det blå papiret dekket stedet der fingrene hennes vanligvis ville hvilt. Hun lurte på om streken på kartet var tegnet med denne blyanten. Det var umulig å vite. Hun snudde boka og fulgte streken fra torget tilbake til brua.
 
 «Er du ferdig med den?» spurte kvinnen ved døra.
 
@@ -58,7 +58,7 @@ Ellen rakte henne blyanten. Kvinnen la den ene boka si på bordet og skrev av en
 
 «Nei. Jeg vet bare hvor jeg finner den.»
 
-Kvinnen gikk. Ellen lukket boka uten å forandre noe på kartet. Hun hadde tenkt å spørre om streken i skranken, men det var ingen der. Hun la boka på returtralla og gikk tilbake til vinduet.
+Kvinnen gikk. Ellen lukket boka uten å forandre noe på kartet. Hun hadde tenkt å spørre i skranken om streken, men det var ingen der. Hun la boka på returtralla og gikk tilbake til vinduet.
 
 Ute stanset en buss på hjørnet. To personer gikk av. Mannen med avisa vendte enda ei side. Ellen la blyanten på hylla med det blå papiret vendt inn mot rommet. Så flyttet hun den litt mot venstre, der den kunne sees fra døra. Hun visste ikke hvem som ville komme inn neste gang.
 
@@ -145,7 +145,7 @@ Kildetekstene ovenfor er hele det konstruerte materialet. Versjon 1: original en
 | narrow strip of blue paper | smal remse blått papir | Remse og farge er viktige for gjenkjenning; bare blått papir mister formen. |
 | could not remember whether | kunne ikke huske om | Bevarer hukommelsens usikkerhet. |
 | reading room | lesesalen | Et naturlig norsk romord; leserommet er mulig, men mindre institusjonelt i denne situasjonen. |
-| square near the river | torg nede ved elva | I kartets bykontekst leses square som et byrom; firkant ville antydet geometrisk markering. «Nede ved» er et lokalt idiomatisk valg uten sikker høydeangivelse. «Et torg ved elva» er et nærmere alternativ. |
+| square near the river | torg nede ved elva | I kartets bykontekst leses square som et byrom; firkant ville antydet geometrisk markering. «Nede ved elva» ble vurdert, men er forkastet fordi kilden ikke angir høydeforhold. |
 | pencil had slipped at a corner | blyanten hadde glidd ut ved et hjørne | Gjengir sporet av en skrivebevegelse, ikke en sikker identifikasjon av blyanten. |
 | noticeboard | oppslagstavla | Funksjonell referanse; ingen ny institusjon innføres. |
 | I only know where to find it | Jeg vet bare hvor jeg finner den | Bevarer forskjellen mellom eierskap og tilgjengelighet. |
@@ -155,7 +155,7 @@ Kildetekstene ovenfor er hele det konstruerte materialet. Versjon 1: original en
 
 **Kontinuitet i prosa:** Ellen finner blyanten, legger den på kartet, gir den til kvinnen, får den tilbake og legger den på hylla. Den blå papirremse er samme kjennetegn i åpning og slutt. Kartstreken er tegnet av noen ukjent; Ellen spør seg om det er samme blyant, men får aldri svar. Ingen av måltekstens formuleringer skal fastslå det. «Almost empty» og «seemed» må bevare gradering og perspektiv. Bykartets bru har vært stengt i flere år; stengingen beskrives som en vedvarende tilstand, ikke bare en dato. Ingen negasjon er strøket med vilje.
 
-**Form i diktet:** Fire grupper på fire linjer kan leses som en gradvis lysbevegelse. Kilden bruker blant annet lydforbindelsen floor/door og sight/light. Ingen norsk versjon hevder å gjenskape dette mønsteret fullt ut. A beholder linjebruddet i «Ingen klokke kan si meg når rommet / vil miste ...». B komprimerer «the dust moves slowly» til «støvet driver langsomt», og gjentar «treverk» for å gi trykk. Det siste er et tillegg på formnivå, ikke en ny gjenstand. «Nytt lys» i B er mindre presist enn lys som forandrer seg; det er et konkret tap i denne varianten. Begge bevarer det åpne siste utsagnet om rommet.
+**Form i diktet:** Fire sekvenser på fire linjer kan leses som en gradvis lysbevegelse, selv om diktet ikke er delt inn i strofer her. Kilden bruker blant annet lydforbindelsen floor/door og sight/light. Ingen norsk versjon hevder å gjenskape dette mønsteret fullt ut. A beholder linjebruddet i «Ingen klokke kan si meg når rommet / vil miste ...». B komprimerer «the dust moves slowly» til «støvet driver langsomt», og gjentar «treverk» for å gi trykk. Det siste er et tillegg på formnivå, ikke en ny gjenstand. «Nytt lys» i B er mindre presist enn lys som forandrer seg; det er et konkret tap i denne varianten. Begge bevarer det åpne siste utsagnet om rommet.
 
 ## 6. Revisjonslogg
 
@@ -168,15 +168,15 @@ Kildetekstene ovenfor er hele det konstruerte materialet. Versjon 1: original en
 | trying to fit | la to bøker | prøvde å få to bøker ned | Skiller forsøk fra fullført handling. |
 | seemed to be looking | lette | så ut til å lete | Gjenoppretter fortellerens begrensede tilgang. |
 | had been closed for several years | ble stengt for flere år siden | hadde vært stengt i flere år | Bevarer varighet. |
-| square near the river | en firkant ved elven | et torg nede ved elva | Kontekstuell betydning av square; «ved elva» er en mulig ytterligere presisering. |
+| square near the river | en firkant ved elven | et torg ved elva | Kontekstuell betydning av square uten ubegrunnet høydeangivelse. |
 | The line was not printed | Linjen var tegnet med blyanten | Streken var ikke trykt | Fjerner ubegrunnet identifikasjon av redskap. |
 | pencil had slipped | en feil | blyanten hadde glidd ut | Bevarer det konkrete sporet. |
 
-Større grep: Førutkastet gjør fortellerens observasjoner til sikre opplysninger, blant annet om papirremse og tegneredskap. Revidert tekst gjenoppretter usikkerhet og skiller objekt, spor og antakelse. Den avsluttende plasseringen av blyanten kan dermed leses som en handling som gjør den lettere tilgjengelig, ikke som oppklaring av eierskapet. «Et torg ved elva» kan prøves mot det valgte «nede ved» dersom man ønsker enda mindre romlig tillegg. Ingen slik usikkerhet er skjult.
+Større grep: Førutkastet gjør fortellerens observasjoner til sikre opplysninger, blant annet om papirremse og tegneredskap. Revidert tekst gjenoppretter usikkerhet og skiller objekt, spor og antakelse. Den avsluttende plasseringen av blyanten kan dermed leses som en handling som gjør den lettere tilgjengelig, ikke som oppklaring av eierskapet. Den første idiomatiske formuleringen «nede ved elva» er ytterligere presisert til «ved elva» for å unngå en romlig nyanse som ikke er etablert.
 
 ## 7. Egenvurdering og hjelpemidler
 
-Styrke: målprosaen bevarer avsnitts- og replikkrekkefølge, sentrale gjenstander, kunnskapsgrenser og en nøktern fortellerstemme. Bokmål med hunkjønnsformer er brukt som et begrunnet måltekstregister; ingen bestemt geografisk bakgrunn tillegges Ellen. Svakhet: diktets klangstruktur er ikke fullt overført. Rytmevariant B er et alternativ for sammenligning, ikke en dokumentert forbedring. En rimprøve kunne prioritere floor/door og sight/light uten å ofre de sentrale bildene, men dette er ikke gjort. Prosauttrykket «nede ved elva» gir en svak romlig nyanse som ikke nødvendigvis er eksplisitt i kilden. Videre prøve kan bruke «ved elva». 
+Styrke: målprosaen bevarer avsnitts- og replikkrekkefølge, sentrale gjenstander, kunnskapsgrenser og en nøktern fortellerstemme. Bokmål med hunkjønnsformer er brukt som et begrunnet måltekstregister; ingen bestemt geografisk bakgrunn tillegges Ellen. Svakhet: diktets klangstruktur er ikke fullt overført. Rytmevariant B er et alternativ for sammenligning, ikke en dokumentert forbedring. En rimprøve kunne prioritere floor/door og sight/light uten å ofre de sentrale bildene, men dette er ikke gjort. Prosauttrykket «nede ved elva» ble forkastet ved sluttkontroll til fordel for «ved elva». En uavhengig leser kan fortsatt prøve registeret og uttrykk som «returtralla». 
 
 Faktisk arbeid: ChatGPT har generert kilder, førversjon, begge måltekster og denne skriftlige analysen. Ordtelling, sammenlignbar avsnittsstruktur, verslinjer og konkrete kilde–måltekstforbindelser er kontrollert skriftlig. Ingen eksterne språkverktøy, ordbokoppslag, menneskelig oversetterrespons, muntlig opplesning, ekstern kvalitetsgodkjenning eller publisering er gjennomført. Det er ikke dokumentert hvordan virkelige lesere opplever oversettelsen. En senere uavhengig fagleser kan kontrollere idiom, prosarytme og poesiform; faktisk respons må registreres separat.
 
