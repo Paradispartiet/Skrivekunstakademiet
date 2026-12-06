@@ -1,6 +1,6 @@
 # Spesialistakademiet
 
-Tretten praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbeid. Hvert trinn har egne praktiske oppgaver, modellutdrag, kriterier og flervalgstest. De fem opprinnelige kursene krever minst fire av fem riktige i sluttprøven; redaktør-, forfatter-, lyrikk-, essay-, manus-, biografi-, barne- og ungdomslitteratur- og dramatikkutdanningen krever åtte av ti. Alle tidligere trinn og sluttarbeidets leveranser må være gjennomført. Kursbevis er interne selvstudiebevis.
+Fjorten praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbeid. Hvert trinn har egne praktiske oppgaver, modellutdrag, kriterier og flervalgstest. De fem opprinnelige kursene krever minst fire av fem riktige i sluttprøven; redaktør-, forfatter-, lyrikk-, essay-, manus-, biografi-, barne- og ungdomslitteratur-, dramatikk- og oversetterutdanningen krever åtte av ti. Alle tidligere trinn og sluttarbeidets leveranser må være gjennomført. Kursbevis er interne selvstudiebevis.
 
 | Kurs | Studier | Undervisning | Løsningsverksted |
 |---|---|---|---|
@@ -17,6 +17,7 @@ Tretten praktiske kurs med tre eller seks undervisningstrinn og avsluttende faga
 | Biografisk og selvbiografisk skrivekunst | A125–131 | [Les](spesialist-biografi.md) | [Løsningsverksted](spesialist-biografi-verksted.md) |
 | Barne- og ungdomslitteratur | A132–138 | [Les](spesialist-barn-ungdom.md) | [Løsningsverksted](spesialist-barn-ungdom-verksted.md) |
 | Dramatikk og teaterkunst | A139–145 | [Les](spesialist-dramatikk.md) | [Løsningsverksted](spesialist-dramatikk-verksted.md) |
+| Litterær oversettelseskunst | A146–152 | [Les](spesialist-oversettelse.md) | [Løsningsverksted](spesialist-oversettelse-verksted.md) |
 
 Undervisningscasene er konstruerte. Studenten må bruke kontrollert kildemateriale eller tydelig merke et fiktivt case. Tegningsoppgaver krever egne arbeider; modellene omfatter skjematiske tegninger og skissebeskrivelser. Filer lagres utenfor plattformen og kan refereres til i leveransefeltene. Ingen automatisk faglig vurdering eller ekstern godkjenning hevdes.
 
@@ -37,6 +38,7 @@ Undervisningscasene er konstruerte. Studenten må bruke kontrollert kildemateria
 | Biografisk og selvbiografisk skrivekunst | [A131 – Mellom pressa og arbeidsbenken, biografisk modellmappe](sluttarbeid-a131.md) |
 | Barne- og ungdomslitteratur | [A138 – Båten under brua, bildebokmanus](sluttarbeid-a138.md) |
 | Dramatikk og teaterkunst | [A145 – Den ekstra stolen, enakter](sluttarbeid-a145.md) |
+| Litterær oversettelseskunst | [A152 – Blyanten og Ved vinduet, oversettermappe](sluttarbeid-a152.md) |
 
 De fire tekstmodellene følger oppgavenes lengdekrav. Tegningsmappen inneholder tre enkle originale vektortegninger og ni tegnede idéskisser, men ingen utført leserprøve. Alt er konstruert øvingsmateriale. De fem opprinnelige kursenes prøvebanker har seks spørsmål per undervisningstrinn og åtte per sluttarbeid; tre eller fem trekkes som før. Redaktør- og forfatterutdanningen har åtte spørsmål per undervisningstrinn (fem trekkes) og tolv i sluttbanken (ti trekkes).
 
@@ -66,3 +68,6 @@ A138 har nå også en [komplett modellmappe for romanvarianten – Plass til bus
 
 
 Dramatikkutdanningen: seks undervisningstrinn, 60 spørsmål, 21 kriterier og åtte sluttarbeidsleveranser. Enakter på 800–1200 ord, fire til seks spillsekvenser, minst to roller. Modellen har 841 ord, tidligere utdrag 166 ord, fem spillsekvenser, tre roller, komposisjonskart, sceneplan, seks linjevalg og større strukturelt grep. Ingen faktisk bordlesning, tidsmåling eller oppsetning. Internt selvstudiebevis.
+
+
+Oversetterutdanningen: seks undervisningstrinn, 60 spørsmål, 21 kriterier og åtte sluttarbeidsleveranser. Prosa 350–550 kildeord med full måltekst, dikt 12–20 linjer med to fullstendige målversjoner. Modellen har 412 engelske kildeord, 364 norske måltekstord, tidligere versjon av 174 kildeord, 16 verslinjer i hver av tre dikttekster, kilde- og stilnotat, ti revisjonsvalg og seks fagspørsmål. Kilder og oversettelser er konstruert med ChatGPT. Ingen uavhengig språkbedømmelse, opplesning, publiseringsklarering eller autorisasjon.
