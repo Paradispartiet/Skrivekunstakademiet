@@ -308,6 +308,21 @@ const deepTracks = [
       "A123",
       "A124"
     ]
+  },
+  {
+    "id": "spesialist-biografi",
+    "title": "Biografisk og selvbiografisk skrivekunst",
+    "kind": "spesialist",
+    "goal": "Utvikle originale livsfortellinger gjennom avgrensning, erindring, personportrett, biografisk kildearbeid, narrativ komposisjon og etisk revisjon.",
+    "studies": [
+      "A125",
+      "A126",
+      "A127",
+      "A128",
+      "A129",
+      "A130",
+      "A131"
+    ]
   }
 ];
 const deepStudies = {
@@ -10848,6 +10863,843 @@ const deepStudies = {
             "At en ekstern jury har vurdert den ferdige filmen."
           ],
           "explanation": "Beviset må beskrive det faktiske kontrollnivået."
+        }
+      ]
+    }
+  },
+  "A125": {
+    "id": "A125",
+    "method": "Livsløpets utvalgsprøve",
+    "exercise": "Lag en tidslinje med minst åtte hendelser og skriv et biografisk utdrag på 350–500 ord. Velg en tydelig periode og begrunn tre utelatelser.",
+    "criteria": [
+      "Avgrens livsperiode og undersøkelsesspørsmål",
+      "Skill livshendelse fra biografisk betydning",
+      "Unngå å gjøre senere utfall til forutbestemt utvikling"
+    ],
+    "source": "spesialist/spesialist-biografi.md",
+    "model": "spesialist/spesialist-biografi-verksted.md",
+    "test": {
+      "id": "fordypning-A125",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A125-1",
+          "prompt": "Hva skiller en kronologi fra en biografisk komposisjon?",
+          "correct": "Kronologien ordner hendelser i tid; komposisjonen velger og organiserer dem for en framstilling.",
+          "distractors": [
+            "Kronologien må inneholde fortolkning, mens komposisjonen ikke kan det.",
+            "Begge må alltid ha nøyaktig samme rekkefølge.",
+            "Komposisjon betyr bare sidetall."
+          ],
+          "explanation": "En tidslinje er grunnmateriale som kan organiseres på flere måter."
+        },
+        {
+          "id": "fordypning-A125-2",
+          "prompt": "En kjent musiker lekte med en gryte som barn. Hva er problemet med å kalle dette begynnelsen på karrieren uten mer belegg?",
+          "correct": "Senere utfall brukes til å tillegge en tidligere hendelse forutbestemt betydning.",
+          "distractors": [
+            "Barndom kan aldri være relevant i en biografi.",
+            "Musikere kan ikke beskrives gjennom hverdagslige detaljer.",
+            "Biografier må begynne med voksenlivet."
+          ],
+          "explanation": "Et senere livsutfall forklarer ikke automatisk tidligere hendelser."
+        },
+        {
+          "id": "fordypning-A125-3",
+          "prompt": "To dokumenter angir ulike år for en flytting. Hva bør tidslinjen gjøre?",
+          "correct": "Registrere begge dateringer og undersøke hvilken hendelse og hvilket grunnlag de gjelder.",
+          "distractors": [
+            "Velge det tidligste året uten kontroll.",
+            "Slå sammen årene til et gjennomsnitt.",
+            "Fjerne flyttingen uten å undersøke relevansen."
+          ],
+          "explanation": "Uavklart datering skal ikke gjøres sikkert ved vilkårlig valg."
+        },
+        {
+          "id": "fordypning-A125-4",
+          "prompt": "Hva er en faglig holdbar avgrensning?",
+          "correct": "Undersøke hvordan et dokumentert yrkesskifte utviklet seg i en bestemt periode.",
+          "distractors": [
+            "Beskrive alle hendelser i et helt liv med like mye plass.",
+            "Forklare hele personligheten gjennom ett sitat.",
+            "Velge bare hendelser som bekrefter konklusjonen."
+          ],
+          "explanation": "En avgrensning gjør undersøkelsen gjennomførbar og presis."
+        },
+        {
+          "id": "fordypning-A125-5",
+          "prompt": "En hendelse er godt dokumentert, men uten forbindelse til tekstens spørsmål. Hva kan forfatteren gjøre?",
+          "correct": "Utelate den etter en begrunnet relevansvurdering.",
+          "distractors": [
+            "Ta den med fordi alle dokumenterte detaljer er obligatoriske.",
+            "Endre detaljen så den passer spørsmålet.",
+            "Bruke den som bevis for en annen hendelse."
+          ],
+          "explanation": "Dokumentasjon alene avgjør ikke litterær relevans."
+        },
+        {
+          "id": "fordypning-A125-6",
+          "prompt": "Hva er en fare ved å velge bare livshendelser som bekrefter en fast tese?",
+          "correct": "Motstridende materiale kan bli oversett og portrettet ensidig.",
+          "distractors": [
+            "Tidslinjen blir automatisk mer presis.",
+            "Leseren får for mye dokumentasjon.",
+            "Teksten blir nødvendigvis kronologisk."
+          ],
+          "explanation": "Utvalget må prøves mot materiale som utfordrer fortolkningen."
+        },
+        {
+          "id": "fordypning-A125-7",
+          "prompt": "En biografi handler om fem arbeidsår. Hva bør innledningen klargjøre?",
+          "correct": "Perioden, hovedspørsmålet og hvorfor disse årene er relevante.",
+          "distractors": [
+            "At alle andre deler av livet var uten betydning.",
+            "At personen bare hadde én identitet.",
+            "At biografien dokumenterer hele livsløpet."
+          ],
+          "explanation": "Perioden avgrenser hva framstillingen kan hevde."
+        },
+        {
+          "id": "fordypning-A125-8",
+          "prompt": "Hvordan kan et dokumentert vendepunkt vurderes?",
+          "correct": "Undersøk situasjonen før og etter, og hvilke alternativer som faktisk var tilgjengelige.",
+          "distractors": [
+            "Anta at personen på forhånd kjente alle følger.",
+            "Definer enhver ny adresse som et vendepunkt.",
+            "Bruk ordet vendepunkt i hver overskrift."
+          ],
+          "explanation": "En vending må knyttes til endrede vilkår eller handlinger."
+        }
+      ]
+    }
+  },
+  "A126": {
+    "id": "A126",
+    "method": "Erindringens dobbeltperspektiv",
+    "exercise": "Skriv et erindringsutdrag på 350–500 ord med fortidens og nåtidens perspektiv. Marker to usikre detaljer og prøv en versjon uten rekonstruert dialog.",
+    "criteria": [
+      "Skill opplevelsesøyeblikk fra senere fortolkning",
+      "Avgrens erindringens sikkerhet og rekonstruerte detaljer",
+      "Utvikle en litterær jegstemme uten å dikte dokumentasjon"
+    ],
+    "source": "spesialist/spesialist-biografi.md",
+    "model": "spesialist/spesialist-biografi-verksted.md",
+    "test": {
+      "id": "fordypning-A126",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A126-1",
+          "prompt": "Hva er forskjellen på det opplevende og det fortellende jeget?",
+          "correct": "Det opplevende jeget er i hendelsen; det fortellende jeget framstiller den senere.",
+          "distractors": [
+            "Det fortellende jeget må alltid være en annen person.",
+            "Det opplevende jeget kjenner nødvendigvis framtiden.",
+            "Forskjellen gjelder bare grammatisk person."
+          ],
+          "explanation": "Tidsavstanden gir ulike kunnskapsposisjoner."
+        },
+        {
+          "id": "fordypning-A126-2",
+          "prompt": "En replikk fra ungdomstiden huskes bare omtrent. Hva er redelig?",
+          "correct": "Gjengi meningen indirekte og marker usikkerheten hvis den er vesentlig.",
+          "distractors": [
+            "Forbedre ordlyden og kall den ordrett.",
+            "Bruk en oppdiktet lydfil som kilde.",
+            "Tilskriv replikken en annen person for å gjøre den troverdig."
+          ],
+          "explanation": "Manglende ordlyd skal ikke erstattes av et falskt direkte sitat."
+        },
+        {
+          "id": "fordypning-A126-3",
+          "prompt": "Et fotografi viser et barn med en koffert. Hva dokumenterer det alene?",
+          "correct": "Det som er synlig i bildet, med forbehold om identitet, tid og kontekst.",
+          "distractors": [
+            "At barnet gledet seg til reisen.",
+            "At barnet aldri kom tilbake.",
+            "At familien eide kofferten."
+          ],
+          "explanation": "Et bilde viser ikke nødvendigvis motiv, årsak eller hele forløpet."
+        },
+        {
+          "id": "fordypning-A126-4",
+          "prompt": "Hva kan en eldre forteller gjøre med en misforståelse fra barndommen?",
+          "correct": "Vise både den tidligere forståelsen og hva som senere ble kjent.",
+          "distractors": [
+            "Gi barnet den voksnes kunnskap i alle scener.",
+            "Fjerne misforståelsen for å virke konsekvent.",
+            "Påstå at alle barn tolker situasjonen likt."
+          ],
+          "explanation": "Dobbeltperspektivet gir rom for erkjennelse."
+        },
+        {
+          "id": "fordypning-A126-5",
+          "prompt": "En dagbok og et senere minne motsier hverandre. Hva bør forfatteren gjøre?",
+          "correct": "Undersøke forskjellen i tid, formål og kunnskapsgrunnlag og gjengi den redelig.",
+          "distractors": [
+            "Anta at dagboken alltid er ufeilbarlig.",
+            "Velge den mest dramatiske versjonen uten merking.",
+            "Slette begge spor fra eget arbeidsregister."
+          ],
+          "explanation": "Samtidighet er relevant, men gir ingen automatisk sannhetsgaranti."
+        },
+        {
+          "id": "fordypning-A126-6",
+          "prompt": "En sansedetalj er usikker og uviktig for hendelsen. Hva er et mulig litterært valg?",
+          "correct": "Utelate den eller beskrive det som faktisk huskes.",
+          "distractors": [
+            "Oppfinne en mer presis farge.",
+            "Presentere usikkerheten som sikker for å få flyt.",
+            "Gjøre detaljen til bevis for en bestemt følelse."
+          ],
+          "explanation": "Litterær økonomi og redelighet kan forenes."
+        },
+        {
+          "id": "fordypning-A126-7",
+          "prompt": "Hva er en selvkritisk fortellerhandling?",
+          "correct": "Prøve egen tidligere tolkning mot det man faktisk vet nå.",
+          "distractors": [
+            "Tillegge alle andre negative motiver.",
+            "Gjenta at jeget alltid hadde rett.",
+            "Erstatte alle minner med en moralsk regel."
+          ],
+          "explanation": "Selvkritikk undersøker egne forståelsesrammer."
+        },
+        {
+          "id": "fordypning-A126-8",
+          "prompt": "Et øvingsminne er skrevet av en oppdiktet forteller. Hvordan presenteres det?",
+          "correct": "Som tydelig merket fiktiv modell, ikke faktisk selvbiografi.",
+          "distractors": [
+            "Som forfatterens dokumenterte barndom.",
+            "Som anonymisert intervju uten intervju.",
+            "Som historisk kilde fordi det virker realistisk."
+          ],
+          "explanation": "En pedagogisk fiksjon kan ikke fungere som faktisk erindringskilde."
+        }
+      ]
+    }
+  },
+  "A127": {
+    "id": "A127",
+    "method": "Portrettets perspektivprøve",
+    "exercise": "Skriv et portrett på 350–500 ord fra et avtalt intervju eller et tydelig merket modellcase. Lag seks åpne spørsmål og skill sitat, observasjon og tolkning.",
+    "criteria": [
+      "Bruk presise observasjoner og personens egne utsagn",
+      "Still åpne spørsmål og følg opp konkret",
+      "Avgrens tolkning, identifikasjon og representasjon"
+    ],
+    "source": "spesialist/spesialist-biografi.md",
+    "model": "spesialist/spesialist-biografi-verksted.md",
+    "test": {
+      "id": "fordypning-A127",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A127-1",
+          "prompt": "Hvilket spørsmål er mest åpent?",
+          "correct": "Hvordan opplevde du overgangen til det nye arbeidet?",
+          "distractors": [
+            "Du var vel lettet da du sluttet?",
+            "Du angrer sikkert på valget?",
+            "Var den andre personen problemet?"
+          ],
+          "explanation": "Åpne spørsmål gir rom for personens egne beskrivelser."
+        },
+        {
+          "id": "fordypning-A127-2",
+          "prompt": "En informant sier «jeg sluttet fordi jeg var ferdig med oppgaven». Hva kan sitatet støtte?",
+          "correct": "Personens uttalte forklaring på beslutningen.",
+          "distractors": [
+            "At forklaringen er den eneste faktiske årsaken.",
+            "At alle kollegaer var enige.",
+            "At arbeidsplassen nødvendigvis var dårlig."
+          ],
+          "explanation": "Et intervju dokumenterer utsagn, ikke automatisk hele årsaksbildet."
+        },
+        {
+          "id": "fordypning-A127-3",
+          "prompt": "En person tar en lang pause. Hva kan portrettet hevde direkte?",
+          "correct": "At personen tok en pause, dersom den ble observert.",
+          "distractors": [
+            "At personen skjulte en løgn.",
+            "At personen følte skyld.",
+            "At personen hadde et bestemt traume."
+          ],
+          "explanation": "Observerbar atferd og indre motiv er forskjellige."
+        },
+        {
+          "id": "fordypning-A127-4",
+          "prompt": "Et intervju er planlagt, men ikke gjennomført. Hva er forsvarlig i en modell?",
+          "correct": "Merk eventuelt oppdiktet dialog som konstruert og ikke som faktisk intervju.",
+          "distractors": [
+            "Lag sitater og tilskriv dem den virkelige personen.",
+            "Oppgi en fiktiv opptaksdato som dokumentasjon.",
+            "Kall planen et ordrett referat."
+          ],
+          "explanation": "Planlagt arbeid er ikke innhentet kildemateriale."
+        },
+        {
+          "id": "fordypning-A127-5",
+          "prompt": "Hva bør et oppfølgingsspørsmål etter en generell påstand gjøre?",
+          "correct": "Be om et konkret eksempel eller avklare hva personen mener.",
+          "distractors": [
+            "Legge ønsket svar inn i spørsmålet.",
+            "Gjenta påstanden som dokumentert faktum.",
+            "Avslutte alle spørsmål om temaet."
+          ],
+          "explanation": "Oppfølging kan gi presisjon og konkret materiale."
+        },
+        {
+          "id": "fordypning-A127-6",
+          "prompt": "Et direkte sitat forkortes slik at et viktig forbehold forsvinner. Hva er problemet?",
+          "correct": "Forkortelsen kan endre utsagnets mening og må rettes.",
+          "distractors": [
+            "Sitatet blir alltid mer korrekt når det blir kortere.",
+            "Forbehold er aldri relevante i portretter.",
+            "Anførselstegn gjør endringen redelig."
+          ],
+          "explanation": "Sitatredigering må bevare meningen."
+        },
+        {
+          "id": "fordypning-A127-7",
+          "prompt": "En portrettert person kan gjenkjennes uten navn gjennom yrke og familieopplysninger. Hva bør vurderes?",
+          "correct": "Om kombinasjonen identifiserer personen og om detaljene er relevante og forsvarlige.",
+          "distractors": [
+            "Bare om pseudonymet har riktig antall bokstaver.",
+            "Om flere private detaljer gir bedre litterær effekt.",
+            "Om fjerning av navn automatisk løser risikoen."
+          ],
+          "explanation": "Identifisering kan skje gjennom flere opplysninger samlet."
+        },
+        {
+          "id": "fordypning-A127-8",
+          "prompt": "Hva gjør et personportrett mindre ensidig?",
+          "correct": "Prøve flere relevante situasjoner og perspektiver uten å dikte motsetninger.",
+          "distractors": [
+            "Tillegge personen flest mulig skjulte motiver.",
+            "Velge bare sitater som bekrefter tittelen.",
+            "Gi alle situasjoner samme moralske betydning."
+          ],
+          "explanation": "Et sammensatt portrett bygger på relevant variasjon i materialet."
+        }
+      ]
+    }
+  },
+  "A128": {
+    "id": "A128",
+    "method": "Kildens rekkeviddeprøve",
+    "exercise": "Bygg et register med minst seks utsagn fra tre kilder. Skriv 350–500 ord som bruker materialet, inkludert en reell kildekonflikt og en avgrenset rekonstruksjon.",
+    "criteria": [
+      "Registrer opphav, datering og kildetype",
+      "Prøv uavhengighet, samtidighet, formål og motstrid",
+      "Knytt hver faktisk påstand til relevant dokumentasjon"
+    ],
+    "source": "spesialist/spesialist-biografi.md",
+    "model": "spesialist/spesialist-biografi-verksted.md",
+    "test": {
+      "id": "fordypning-A128",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A128-1",
+          "prompt": "Hva kan en møteprotokoll normalt dokumentere direkte?",
+          "correct": "Den protokollførte beslutningen eller det registrerte møtet.",
+          "distractors": [
+            "At alle deltakerne privat støttet beslutningen.",
+            "At beslutningen alltid ble gjennomført.",
+            "Alle uuttalte årsaker til vedtaket."
+          ],
+          "explanation": "Formell registrering og praktisk handling er ikke identiske."
+        },
+        {
+          "id": "fordypning-A128-2",
+          "prompt": "To artikler bygger på samme intervju. Hva betyr det for kildeuavhengigheten?",
+          "correct": "De er ikke to uavhengige bekreftelser av intervjuets påstand.",
+          "distractors": [
+            "De blir uavhengige hvis titlene er ulike.",
+            "De beviser påstanden fordi de er publisert to steder.",
+            "Den nyeste blir automatisk en primærkilde."
+          ],
+          "explanation": "Kildeavhengighet må undersøkes før triangulering."
+        },
+        {
+          "id": "fordypning-A128-3",
+          "prompt": "Et brev forsøker å få en mottaker til å gi penger. Hva er relevant ved kildekritikken?",
+          "correct": "Brevets formål og hva avsenderen kan ha ønsket å framheve.",
+          "distractors": [
+            "At brev alltid er mer troverdige enn protokoller.",
+            "At alle påstander i brevet derfor er usanne.",
+            "At mottakerens navn avgjør alle faktaspørsmål."
+          ],
+          "explanation": "Formålet påvirker hvordan kilden bør leses."
+        },
+        {
+          "id": "fordypning-A128-4",
+          "prompt": "En kildes datering er sikker, men hendelsen omtales som «for lenge siden». Hva bør gjøres?",
+          "correct": "Skill dokumentets dato fra den omtalte hendelsens usikre dato.",
+          "distractors": [
+            "Bruk dokumentets dato som hendelsesdato.",
+            "Velg et tilfeldig år før dokumentet.",
+            "Registrer hendelsen som samtidig med brevet."
+          ],
+          "explanation": "Dokumenttid og hendelsestid må holdes fra hverandre."
+        },
+        {
+          "id": "fordypning-A128-5",
+          "prompt": "Et arkiv inneholder ingen opplysning om et møte. Hva kan det alene vise?",
+          "correct": "At møtet ikke er dokumentert i det undersøkte materialet.",
+          "distractors": [
+            "At møtet sikkert aldri fant sted.",
+            "At alle deltakerne løy.",
+            "At arkivet er fullstendig."
+          ],
+          "explanation": "Fravær av opplysning er ikke uten videre bevis for fravær av hendelse."
+        },
+        {
+          "id": "fordypning-A128-6",
+          "prompt": "Hva gjør et påstandsregister etterprøvbart?",
+          "correct": "En konkret påstand kobles til identifiserbar kilde og sted i materialet.",
+          "distractors": [
+            "Alle kilder listes uten kobling til teksten.",
+            "Bare datoen for siste søk oppgis.",
+            "Forfatterens tillit til personen erstatter kilde-ID."
+          ],
+          "explanation": "Påstandskobling gjør kontroll av rekkevidde mulig."
+        },
+        {
+          "id": "fordypning-A128-7",
+          "prompt": "En rekonstruksjon har dokumentert sted og tid, men ingen ordrett dialog. Hva er forsvarlig?",
+          "correct": "Gjengi de belagte forholdene og la dialogen være uoppgitt eller tydelig hypotetisk.",
+          "distractors": [
+            "Skriv sannsynlig dialog som faktisk sitat.",
+            "Oppgi en kilde som aldri ble funnet.",
+            "Bruk anførselstegn for å vise at dialogen må ha skjedd."
+          ],
+          "explanation": "Rekonstruksjon skal ikke utvide dokumentasjon i det skjulte."
+        },
+        {
+          "id": "fordypning-A128-8",
+          "prompt": "To kilder motsier hverandre om en avgangsdato. Ingen avgjør saken. Hva er riktig?",
+          "correct": "Presenter den vesentlige uenigheten og avgrens hva som kan fastslås.",
+          "distractors": [
+            "Velg den datoen som gir finest komposisjon.",
+            "Gjør begge til sikre datoer for samme hendelse.",
+            "Skjul uenigheten i en generell kildeoversikt."
+          ],
+          "explanation": "Kildekonflikter kan være en del av kunnskapsgrunnlaget."
+        }
+      ]
+    }
+  },
+  "A129": {
+    "id": "A129",
+    "method": "Livsfortellingens motprøve",
+    "exercise": "Skriv to alternative åpninger til samme livsfortelling, 150–220 ord hver. Lag to disposisjoner og prøv hvordan et motiv eller en livsrolle endrer betydning.",
+    "criteria": [
+      "Skill personens selvfortelling fra forfatterens tolkningsramme",
+      "Bygg motiver og tidsbevegelser med dokumentert grunnlag",
+      "Prøv alternative fortolkninger uten å redusere livet til én tese"
+    ],
+    "source": "spesialist/spesialist-biografi.md",
+    "model": "spesialist/spesialist-biografi-verksted.md",
+    "test": {
+      "id": "fordypning-A129",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A129-1",
+          "prompt": "Hva betyr narrativ identitet i dette kursets arbeidsramme?",
+          "correct": "Hvordan mennesker forteller og skaper sammenheng i egne livserfaringer.",
+          "distractors": [
+            "En sikker diagnose ut fra tekststil.",
+            "En fullstendig biologisk forklaring av personlighet.",
+            "En regel om at alle liv må følge tre akter."
+          ],
+          "explanation": "Begrepet gjelder selvfortelling og meningsdannelse."
+        },
+        {
+          "id": "fordypning-A129-2",
+          "prompt": "En person beskriver samme jobb ulikt i et brev og et senere intervju. Hva bør undersøkes?",
+          "correct": "Situasjon, formål, tidspunkt og forskjeller i ordlyd før en forklaring gis.",
+          "distractors": [
+            "Hvilken beskrivelse som er lengst, og dermed sann.",
+            "Om personen nødvendigvis løy i brevet.",
+            "Om alle forskjeller bør slettes."
+          ],
+          "explanation": "Ulike selvframstillinger kan ha ulike sammenhenger."
+        },
+        {
+          "id": "fordypning-A129-3",
+          "prompt": "Et arbeidsredskap gjentas i flere scener. Hva kan det fungere som?",
+          "correct": "Et kompositorisk motiv dersom forbindelsene har grunnlag i materialet.",
+          "distractors": [
+            "Bevis på én bestemt ubevisst konflikt.",
+            "En garanti for at alle hendelser er samtidige.",
+            "Erstatning for kildedokumentasjon."
+          ],
+          "explanation": "Motiver organiserer framstillingen, ikke psykologisk bevis."
+        },
+        {
+          "id": "fordypning-A129-4",
+          "prompt": "En tematisk biografi flytter mellom flere år. Hva er viktig?",
+          "correct": "Gi tilstrekkelige tidsmarkører og tydelige forbindelser.",
+          "distractors": [
+            "Fjern alle dateringer for å skape flyt.",
+            "Lat som alle hendelsene skjer samme dag.",
+            "Bruk bare framtidsform."
+          ],
+          "explanation": "Tematisk struktur krever lesbar tidsorientering."
+        },
+        {
+          "id": "fordypning-A129-5",
+          "prompt": "Hvorfor prøve to åpninger til samme livsfortelling?",
+          "correct": "For å undersøke hvordan utvalg, perspektiv og forventning påvirker lesningen.",
+          "distractors": [
+            "For å avgjøre hvilken åpning alle lesere vil foretrekke.",
+            "For å kunne endre kildenes ordlyd.",
+            "For å sikre at begge har identisk antall ord."
+          ],
+          "explanation": "Komposisjon kan prøves uten å endre faktagrunnlaget."
+        },
+        {
+          "id": "fordypning-A129-6",
+          "prompt": "En biografi fremstiller en person utelukkende som arbeidstaker. Hva er en relevant motprøve?",
+          "correct": "Undersøk andre dokumenterte roller dersom de har betydning for spørsmålet.",
+          "distractors": [
+            "Legg til oppdiktede familiekonflikter.",
+            "Anta at arbeid alltid forklarer alt.",
+            "Fjern alle opplysninger om arbeidet."
+          ],
+          "explanation": "Flere relevante roller kan gi et mer sammensatt portrett."
+        },
+        {
+          "id": "fordypning-A129-7",
+          "prompt": "Hva er en holdbar slutt i en periodebiografi?",
+          "correct": "Avslutt den valgte undersøkelsen uten å late som resten av livet er forklart.",
+          "distractors": [
+            "Fastslå hva personen vil gjøre resten av livet.",
+            "Gjenta alle datoene i en ny liste.",
+            "Tillegge personen en siste tanke uten kilde."
+          ],
+          "explanation": "En avgrenset biografi trenger ikke totalforklaring."
+        },
+        {
+          "id": "fordypning-A129-8",
+          "prompt": "En forfatter bruker en annens selvbeskrivelse som hovedtolkning. Hva bør markeres?",
+          "correct": "At selvbeskrivelsen tilhører personen og ikke automatisk er forfatterens dokumenterte konklusjon.",
+          "distractors": [
+            "At selvbeskrivelsen beviser alle ytre fakta.",
+            "At personen aldri kan endre sin fortelling.",
+            "At enhver annen kilde er irrelevant."
+          ],
+          "explanation": "Kildens stemme og biografens stemme må holdes fra hverandre."
+        }
+      ]
+    }
+  },
+  "A130": {
+    "id": "A130",
+    "method": "Framstillingens redelighetsprøve",
+    "exercise": "Revider et utdrag på minst 250 ord. Gjennomfør ett større kompositorisk grep, fem linjeinngrep og en vurdering av identifisering, sitatbruk, usikkerhet og berørte personer.",
+    "criteria": [
+      "Vurder nødvendighet og mulig skade ved personopplysninger",
+      "Bevar presis forskjell mellom dokumentasjon og fortolkning",
+      "Dokumenter revisjon uten å fjerne vesentlig motmateriale"
+    ],
+    "source": "spesialist/spesialist-biografi.md",
+    "model": "spesialist/spesialist-biografi-verksted.md",
+    "test": {
+      "id": "fordypning-A130",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A130-1",
+          "prompt": "En privat detalj er dokumentert, men uten betydning for tekstens spørsmål. Hva er et forsvarlig valg?",
+          "correct": "Vurder å utelate den fordi den ikke er nødvendig.",
+          "distractors": [
+            "Publiser den automatisk fordi den er dokumentert.",
+            "Gjør den mer dramatisk ved å legge til nye detaljer.",
+            "Bruk den som bevis for hele personligheten."
+          ],
+          "explanation": "Dokumentasjon og publiseringsrelevans er forskjellige vurderinger."
+        },
+        {
+          "id": "fordypning-A130-2",
+          "prompt": "En person godtar et intervju om arbeid. Hva følger ikke automatisk?",
+          "correct": "Tillatelse til enhver senere bruk av følsomme familieopplysninger.",
+          "distractors": [
+            "At intervjuet kan handle om den avtalte tematikken.",
+            "At forfatteren bør registrere datoen.",
+            "At intervjuets faktiske utsagn kan kontrolleres."
+          ],
+          "explanation": "Formål og bruksrammer må vurderes konkret."
+        },
+        {
+          "id": "fordypning-A130-3",
+          "prompt": "Hva er en relevant faktakontroll med en portrettert person?",
+          "correct": "Be personen korrigere konkrete faktiske feil og registrere vesentlig uenighet.",
+          "distractors": [
+            "Be personen garantere alle leseres fortolkning.",
+            "La personen slette alle ubehagelige, relevante fakta automatisk.",
+            "La en oppdiktet respons fungere som godkjenning."
+          ],
+          "explanation": "Faktakontroll og redaksjonell vurdering har ulike funksjoner."
+        },
+        {
+          "id": "fordypning-A130-4",
+          "prompt": "Et utdrag kaller en person manipulerende uten konkret belegg. Hva bør revideres?",
+          "correct": "Beskriv dokumenterte handlinger og avgrens tolkningen.",
+          "distractors": [
+            "Tilføye en diagnose for å styrke påstanden.",
+            "Gjenta merkelappen flere ganger.",
+            "Bytte til en like ubestemt negativ merkelapp."
+          ],
+          "explanation": "Presis handling er mer etterprøvbar enn ubegrunnet karakterdom."
+        },
+        {
+          "id": "fordypning-A130-5",
+          "prompt": "En alvorlig beskyldning framgår av bare én ukontrollert kilde. Hva bør skje før eventuell publisering?",
+          "correct": "Undersøk dokumentasjon, relevant svarmulighet og redaksjonelt ansvar.",
+          "distractors": [
+            "Publiser beskyldningen som faktum fordi den er interessant.",
+            "Fjern kildehenvisningen for å beskytte flyten.",
+            "Tillegg andre beskyldninger for balanse."
+          ],
+          "explanation": "Høy skade- og feilrisiko krever særlig grundig vurdering."
+        },
+        {
+          "id": "fordypning-A130-6",
+          "prompt": "En omskriving fjerner ordet «ifølge» fra et omstridt utsagn. Hva må kontrolleres?",
+          "correct": "Om omskrivingen feilaktig gjør et kildeutsagn til etablert faktum.",
+          "distractors": [
+            "Bare om setningen blir kortere.",
+            "Om ordet har tre stavelser.",
+            "Om avsnittet har riktig antall linjer."
+          ],
+          "explanation": "Språklig stramming må ikke endre utsagnets status."
+        },
+        {
+          "id": "fordypning-A130-7",
+          "prompt": "Hva bør revisjonsloggen vise ved fjerning av et privat avsnitt?",
+          "correct": "Hvilket materiale som ble fjernet og den relevante begrunnelsen, uten å spre unødige detaljer.",
+          "distractors": [
+            "Alle private opplysninger på nytt i offentlig logg.",
+            "At enhver fjerning er sensur.",
+            "Bare tidspunktet for endringen."
+          ],
+          "explanation": "Også revisjonsdokumentasjon bør være proporsjonal."
+        },
+        {
+          "id": "fordypning-A130-8",
+          "prompt": "En modell er gjennomgått av forfatteren, men ingen portrettert person har lest den. Hva skal egenvurderingen si?",
+          "correct": "At egenkontroll er utført, men ingen faktisk personrespons foreligger.",
+          "distractors": [
+            "At faktakontroll med personen er fullført.",
+            "At forestilt respons er dokumentert samtykke.",
+            "At modellen er godkjent for offentlig publisering."
+          ],
+          "explanation": "Kontrollnivå og samtykke må ikke overdrives."
+        }
+      ]
+    }
+  },
+  "A131": {
+    "id": "A131",
+    "method": "Biografiprøven",
+    "exercise": "Lever et originalt biografisk eller selvbiografisk manus på 800–1200 ord, tidligere utdrag på minst 150 ord, tidslinje med åtte hendelser, to disposisjoner, kilde- og påstandsregister med minst seks utsagn, etikk- og perspektivnotat, revisjonslogg med egenvurdering og seks fagspørsmål.",
+    "criteria": [
+      "Utvikle en sammenhengende livsfortelling med presis avgrensning",
+      "Begrunn komposisjon, kildebruk, perspektiv og etiske valg",
+      "Dokumenter reell revisjon og faktisk kontrollnivå"
+    ],
+    "source": "spesialist/spesialist-biografi.md",
+    "model": "spesialist/spesialist-biografi-verksted.md",
+    "capstone": true,
+    "fullModel": "spesialist/sluttarbeid-a131.md",
+    "deliverables": [
+      {
+        "id": "manus",
+        "label": "Originalt biografisk manus",
+        "hint": "800–1200 ord uten vedlegg"
+      },
+      {
+        "id": "tidligere",
+        "label": "Tidligere utdrag",
+        "hint": "Minst 150 ord fra samme manus"
+      },
+      {
+        "id": "tidslinje",
+        "label": "Biografisk tidslinje",
+        "hint": "Minst åtte hendelser med kildegrunnlag"
+      },
+      {
+        "id": "disposisjon",
+        "label": "To disposisjoner",
+        "hint": "Sammenlign åpning og rekkefølge"
+      },
+      {
+        "id": "kilder",
+        "label": "Kilde- og påstandsregister",
+        "hint": "Minst seks utsagn, tre kilder/materialdeler og en konflikt eller vesentlig begrensning"
+      },
+      {
+        "id": "etikk",
+        "label": "Etikk- og perspektivnotat",
+        "hint": "Identifisering, sitater, privatliv og tolkning"
+      },
+      {
+        "id": "revisjon",
+        "label": "Revisjonslogg og egenvurdering",
+        "hint": "Ett større grep, fem linjevalg og faktisk utførte kontroller"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Fire alternativer, begrunnet fasit"
+      }
+    ],
+    "test": {
+      "id": "fordypning-A131",
+      "version": 1,
+      "attemptSize": 10,
+      "questions": [
+        {
+          "id": "fordypning-A131-1",
+          "prompt": "En student leverer en liste over et livs hendelser på 900 ord. Hva mangler?",
+          "correct": "En sammenhengende biografisk framstilling med utvalg, perspektiv og komposisjon.",
+          "distractors": [
+            "En ny tittel på tidslinjen.",
+            "En niende kilde uten tekst.",
+            "Et løfte om senere manus."
+          ],
+          "explanation": "Tidslinjen er et vedlegg, ikke selve manusarbeidet."
+        },
+        {
+          "id": "fordypning-A131-2",
+          "prompt": "Manuset er på 770 ord, mens vedleggene er på 500 ord. Hva er status?",
+          "correct": "Manuset må nå minst 800 ord gjennom relevant tekstutvikling.",
+          "distractors": [
+            "Ordkravet er oppfylt med vedlegg.",
+            "Tidslinjen kan telles to ganger.",
+            "Sluttprøven erstatter lengdekravet."
+          ],
+          "explanation": "Ordkravet gjelder selve framstillingen."
+        },
+        {
+          "id": "fordypning-A131-3",
+          "prompt": "En modell bruker oppdiktede brev og dagbøker. Hva må framgå?",
+          "correct": "At kildene er konstruerte og ikke faktisk historisk dokumentasjon.",
+          "distractors": [
+            "At de er funnet i et offentlig arkiv.",
+            "At de er ekte fordi datoene er realistiske.",
+            "At de dokumenterer en virkelig persons liv."
+          ],
+          "explanation": "Fiktive kilder må være tydelig merket."
+        },
+        {
+          "id": "fordypning-A131-4",
+          "prompt": "Hva bør en biografisk tidslinje gjøre med en usikker dato?",
+          "correct": "Registrere den som usikker med relevant kildegrunnlag.",
+          "distractors": [
+            "Gjøre den eksakt for å få penere kronologi.",
+            "Flytte hendelsen til en tilfeldig dato.",
+            "Fjerne alle kildehenvisninger."
+          ],
+          "explanation": "Tidslinjen må gjengi kunnskapsstatus."
+        },
+        {
+          "id": "fordypning-A131-5",
+          "prompt": "Hva viser et godt register over kildekonflikter?",
+          "correct": "Hvilke konkrete utsagn som er motstridende, og hva som kan og ikke kan avgjøres.",
+          "distractors": [
+            "Bare at én kilde ble valgt uten begrunnelse.",
+            "At alle motstridende utsagn er usanne.",
+            "At den lengste kilden alltid vinner."
+          ],
+          "explanation": "Konflikten skal analyseres, ikke skjules."
+        },
+        {
+          "id": "fordypning-A131-6",
+          "prompt": "Et tidligere utdrag kommer fra en annen biografi. Hva gjenstår?",
+          "correct": "Levere en tidligere versjon fra det aktuelle sluttmanuset.",
+          "distractors": [
+            "Gi begge biografiene samme tittel.",
+            "Erstatte revisjonsloggen med en ekstra quiz.",
+            "Legge til en ny person i tidslinjen."
+          ],
+          "explanation": "Sporbar revisjon må gjelde samme tekst."
+        },
+        {
+          "id": "fordypning-A131-7",
+          "prompt": "Hva bør et etikk- og perspektivnotat vise?",
+          "correct": "Relevans, identifisering, sitatgrunnlag, berørte personer og tolkningsgrenser.",
+          "distractors": [
+            "Bare forfatterens foretrukne sjanger.",
+            "At alle private opplysninger må brukes.",
+            "At ingen faktiske kilder kan kontrolleres."
+          ],
+          "explanation": "Notatet synliggjør sentrale framstillingsvalg."
+        },
+        {
+          "id": "fordypning-A131-8",
+          "prompt": "Hva er et holdbart fagspørsmål om egen biografi?",
+          "correct": "Hvilken kilde dokumenterer den formelle avgjørelsen uten å dokumentere praktisk gjennomføring?",
+          "distractors": [
+            "Hvilken person er objektivt mest interessant?",
+            "Hvilken forfatter vil alle lesere like?",
+            "Hvilket skjult motiv hadde personen sikkert?"
+          ],
+          "explanation": "Fagspørsmål tester etterprøvbare tekst- og kildefunksjoner."
+        },
+        {
+          "id": "fordypning-A131-9",
+          "prompt": "En student består sluttprøven, men mangler kilde- og påstandsregisteret. Hva er status?",
+          "correct": "Den obligatoriske leveransen og egenvurderingen gjenstår før bevis.",
+          "distractors": [
+            "Beviset er opptjent fordi prøven er bestått.",
+            "Alle tidligere prøver må tas om.",
+            "Registeret kan erstattes av flere titler."
+          ],
+          "explanation": "Praktiske leveranser er selvstendige krav."
+        },
+        {
+          "id": "fordypning-A131-10",
+          "prompt": "Studenten endrer en kildebelagt påstand etter egenbekreftelse. Hva bør skje?",
+          "correct": "Oppdater register og egenvurdering, og bekreft den aktuelle versjonen på nytt.",
+          "distractors": [
+            "Behold bekreftelsen uansett endring.",
+            "Slett alle tidligere kursresultater.",
+            "Gjør påstanden umerket."
+          ],
+          "explanation": "Dokumentasjonen må gjelde gjeldende tekst."
+        },
+        {
+          "id": "fordypning-A131-11",
+          "prompt": "En student har ikke fått respons fra en virkelig intervjuet person. Hva kan egenvurderingen ikke hevde?",
+          "correct": "At personen har godkjent framstillingen.",
+          "distractors": [
+            "At en skriftlig egenkontroll er gjort hvis den er gjort.",
+            "At intervjuet er gjennomført hvis det faktisk er gjennomført.",
+            "At videre faktakontroll kan være nyttig."
+          ],
+          "explanation": "En forestilt respons er ikke en faktisk godkjenning."
+        },
+        {
+          "id": "fordypning-A131-12",
+          "prompt": "Hva dokumenterer akademiets interne biografibevis?",
+          "correct": "Registrert egenarbeid, interne kriterier og beståtte prøver.",
+          "distractors": [
+            "En ekstern historikers godkjenning.",
+            "At en biografi er antatt av et forlag.",
+            "Offentlig akkreditering eller juridisk publiseringsklarering."
+          ],
+          "explanation": "Beviset må avgrenses til faktisk vurdering."
         }
       ]
     }
