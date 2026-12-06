@@ -1,6 +1,6 @@
 # Spesialistakademiet
 
-Ti praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbeid. Hvert trinn har egne praktiske oppgaver, modellutdrag, kriterier og flervalgstest. De fem opprinnelige kursene krever minst fire av fem riktige i sluttprøven; redaktør-, forfatter-, lyrikk-, essay- og manusutdanningen krever åtte av ti. Alle tidligere trinn og sluttarbeidets leveranser må være gjennomført. Kursbevis er interne selvstudiebevis.
+Elleve praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbeid. Hvert trinn har egne praktiske oppgaver, modellutdrag, kriterier og flervalgstest. De fem opprinnelige kursene krever minst fire av fem riktige i sluttprøven; redaktør-, forfatter-, lyrikk-, essay-, manus- og biografiutdanningen krever åtte av ti. Alle tidligere trinn og sluttarbeidets leveranser må være gjennomført. Kursbevis er interne selvstudiebevis.
 
 | Kurs | Studier | Undervisning | Løsningsverksted |
 |---|---|---|---|
@@ -14,6 +14,7 @@ Ti praktiske kurs med tre eller seks undervisningstrinn og avsluttende fagarbeid
 | Lyrikk og poetisk skrivekunst | A104–110 | [Les](spesialist-lyrikk.md) | [Løsningsverksted](spesialist-lyrikk-verksted.md) |
 | Essayistikk og litterær sakprosa | A111–117 | [Les](spesialist-essay.md) | [Løsningsverksted](spesialist-essay-verksted.md) |
 | Manusforfatterskap for film og TV | A118–124 | [Les](spesialist-manus.md) | [Løsningsverksted](spesialist-manus-verksted.md) |
+| Biografisk og selvbiografisk skrivekunst | A125–131 | [Les](spesialist-biografi.md) | [Løsningsverksted](spesialist-biografi-verksted.md) |
 
 Undervisningscasene er konstruerte. Studenten må bruke kontrollert kildemateriale eller tydelig merke et fiktivt case. Tegningsoppgaver krever egne arbeider; modellene omfatter skjematiske tegninger og skissebeskrivelser. Filer lagres utenfor plattformen og kan refereres til i leveransefeltene. Ingen automatisk faglig vurdering eller ekstern godkjenning hevdes.
 
@@ -31,6 +32,7 @@ Undervisningscasene er konstruerte. Studenten må bruke kontrollert kildemateria
 | Lyrikk og poetisk skrivekunst | [A110 – Rom for avreise, modellmappe](sluttarbeid-a110.md) |
 | Essayistikk og litterær sakprosa | [A117 – Stolen ved døra, fullengdemodell](sluttarbeid-a117.md) |
 | Manusforfatterskap for film og TV | [A124 – Den siste skuffen, kortfilmmanus](sluttarbeid-a124.md) |
+| Biografisk og selvbiografisk skrivekunst | [A131 – Mellom pressa og arbeidsbenken, biografisk modellmappe](sluttarbeid-a131.md) |
 
 De fire tekstmodellene følger oppgavenes lengdekrav. Tegningsmappen inneholder tre enkle originale vektortegninger og ni tegnede idéskisser, men ingen utført leserprøve. Alt er konstruert øvingsmateriale. De fem opprinnelige kursenes prøvebanker har seks spørsmål per undervisningstrinn og åtte per sluttarbeid; tre eller fem trekkes som før. Redaktør- og forfatterutdanningen har åtte spørsmål per undervisningstrinn (fem trekkes) og tolv i sluttbanken (ti trekkes).
 
@@ -48,3 +50,6 @@ Essayutdanningen: seks undervisningstrinn, 60 flervalgsspørsmål, 21 kriterier 
 
 
 Manusforfatterutdanningen: seks undervisningstrinn, 60 spørsmål, 21 kriterier og åtte sluttarbeidsleveranser. Kortfilmmanus med 6–9 sceneblokker og 650–1000 ord. Modellen har åtte sceneblokker, 770 ord og tidligere utdrag på 167 ord. Fiksjon i forenklet lesemanusformat, ikke bransjestandardisert paginering, realisert film, tidsmålt opptaksprøve eller ekstern godkjenning. Flere sceneblokker på samme location kan grupperes i produksjonsmanus.
+
+
+Biografiutdanningen: seks undervisningstrinn, 60 spørsmål, 21 kriterier og åtte sluttarbeidsleveranser. Sluttmanus 800–1200 ord. Modellen har 893 ord, tidligere utdrag 176 ord, ti tidslinjeposter, seks komplette konstruerte kilder, en dateringskonflikt og elleve påstandskoblinger. Alle personer, dokumenter og sitater i modellen er fiktive; faktisk kildeverifisering og etisk publiseringsvurdering er nødvendig ved arbeid med virkelige personer. Internt selvstudiebevis.
