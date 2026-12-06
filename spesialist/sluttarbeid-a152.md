@@ -145,7 +145,7 @@ Kildetekstene ovenfor er hele det konstruerte materialet. Versjon 1: original en
 | narrow strip of blue paper | smal remse blått papir | Remse og farge er viktige for gjenkjenning; bare blått papir mister formen. |
 | could not remember whether | kunne ikke huske om | Bevarer hukommelsens usikkerhet. |
 | reading room | lesesalen | Et naturlig norsk romord; leserommet er mulig, men mindre institusjonelt i denne situasjonen. |
-| square near the river | torg nede ved elva | I kartets bykontekst leses square som et byrom; firkant ville antydet geometrisk markering. «Nede ved elva» ble vurdert, men er forkastet fordi kilden ikke angir høydeforhold. |
+| square near the river | torg ved elva | I kartets bykontekst leses square som et byrom; firkant ville antydet geometrisk markering. «Nede ved elva» ble vurdert, men er forkastet fordi kilden ikke angir høydeforhold. |
 | pencil had slipped at a corner | blyanten hadde glidd ut ved et hjørne | Gjengir sporet av en skrivebevegelse, ikke en sikker identifikasjon av blyanten. |
 | noticeboard | oppslagstavla | Funksjonell referanse; ingen ny institusjon innføres. |
 | I only know where to find it | Jeg vet bare hvor jeg finner den | Bevarer forskjellen mellom eierskap og tilgjengelighet. |
