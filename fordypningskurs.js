@@ -353,6 +353,21 @@ const deepTracks = [
       "A144",
       "A145"
     ]
+  },
+  {
+    "id": "spesialist-oversettelse",
+    "title": "Litterær oversettelseskunst",
+    "kind": "spesialist",
+    "goal": "Utvikle litterære oversettelser gjennom kildelesning, stiloverføring, kulturelle referanser, poesi, prosa og dokumentert oversetterkritikk.",
+    "studies": [
+      "A146",
+      "A147",
+      "A148",
+      "A149",
+      "A150",
+      "A151",
+      "A152"
+    ]
   }
 ];
 const deepStudies = {
@@ -13404,6 +13419,843 @@ const deepStudies = {
             "At en ekstern jury har vurdert en oppsetning."
           ],
           "explanation": "Beviset må avgrenses til faktisk vurdering."
+        }
+      ]
+    }
+  },
+  "A146": {
+    "id": "A146",
+    "method": "Betydningens motprøve",
+    "exercise": "Velg en tillatt litterær kildetekst på 150–220 ord. Lag en nær og en mer idiomatisk oversettelse. Begrunn fem forskjeller i betydning, funksjon og form.",
+    "criteria": [
+      "Analyser kildetekstens konkrete betydning og litterære funksjon",
+      "Skill idiomatisk oversettelse fra ubegrunnet meningsendring",
+      "Begrunn strategier med tekstnære sammenligninger"
+    ],
+    "source": "spesialist/spesialist-oversettelse.md",
+    "model": "spesialist/spesialist-oversettelse-verksted.md",
+    "test": {
+      "id": "fordypning-A146",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A146-1",
+          "prompt": "Hva er ekvivalens i denne arbeidsrammen?",
+          "correct": "En begrunnet forbindelse mellom kilde- og måltekst på relevante språklige og litterære nivåer.",
+          "distractors": [
+            "Identisk ordstilling i alle språk.",
+            "En garanti for identiske leserreaksjoner.",
+            "Fri adgang til å endre handlingen."
+          ],
+          "explanation": "Ekvivalens beskriver hva oversettelsen forsøker å ivareta."
+        },
+        {
+          "id": "fordypning-A146-2",
+          "prompt": "Hva er første oppgave før valg av enkeltord?",
+          "correct": "Forstå situasjon, perspektiv og funksjon i kildeteksten.",
+          "distractors": [
+            "Bytt hvert ord med det første ordboktreffet.",
+            "Slett alle tvetydigheter.",
+            "Tilpass alle steder til Norge."
+          ],
+          "explanation": "Helhetslesning gir grunnlag for lokale valg."
+        },
+        {
+          "id": "fordypning-A146-3",
+          "prompt": "Kilden sier at en person kanskje kommer. Oversettelsen sier at hun kommer. Hva er endret?",
+          "correct": "Graden av sikkerhet i utsagnet.",
+          "distractors": [
+            "Bare ordlengden.",
+            "Bare typografien.",
+            "Personens navn, men ikke meningen."
+          ],
+          "explanation": "Modalitet er en betydningsbærende del av teksten."
+        },
+        {
+          "id": "fordypning-A146-4",
+          "prompt": "Når kan en idiomatisk formulering være bedre enn en ordrett?",
+          "correct": "Når den gjengir uttrykkets mening og funksjon mer presist i målspråket.",
+          "distractors": [
+            "Når den innfører en ny hendelse uten grunn.",
+            "Når den alltid fjerner kulturelle forskjeller.",
+            "Når den utelater alle vanskelige ord."
+          ],
+          "explanation": "Naturlig målspråk kan ivareta kildens mening."
+        },
+        {
+          "id": "fordypning-A146-5",
+          "prompt": "Hvorfor lage to oversettelsesvarianter?",
+          "correct": "For å sammenligne hvilke språklige og litterære trekk som bevares eller forskyves.",
+          "distractors": [
+            "For å bevise at bare én ordstilling er mulig.",
+            "For å skjule kildebruken.",
+            "For å telle flest mulige synonymer uten kontekst."
+          ],
+          "explanation": "Motprøver gjør valgene tydeligere."
+        },
+        {
+          "id": "fordypning-A146-6",
+          "prompt": "Et uttrykk har flere mulige betydninger. Hva bør undersøkes?",
+          "correct": "Sammenhengen, oppslagsgrunnlaget og om flertydigheten bør bevares.",
+          "distractors": [
+            "Hvilket ord som er kortest uansett mening.",
+            "Hvordan uttrykket kan erstattes med en oppdiktet detalj.",
+            "At første ordboktreff alltid er fasit."
+          ],
+          "explanation": "Kontekst og tvetydighet må vurderes konkret."
+        },
+        {
+          "id": "fordypning-A146-7",
+          "prompt": "Hva bør en kildebeskrivelse oppgi?",
+          "correct": "Identifiserbar tekst, versjon, språk og grunnlag for bruk.",
+          "distractors": [
+            "Bare oversetterens navn.",
+            "En kilde som aldri er lest.",
+            "At alle tekster på nettet kan publiseres fritt."
+          ],
+          "explanation": "Kilde og bruksgrunnlag må kunne etterprøves."
+        },
+        {
+          "id": "fordypning-A146-8",
+          "prompt": "En student har brukt maskinoversettelse som førsteutkast. Hva er korrekt dokumentasjon?",
+          "correct": "Oppgi faktisk hjelpemiddel og beskriv eget revisjonsarbeid.",
+          "distractors": [
+            "Kall arbeidet uassistert uansett bruk.",
+            "Skjul alle maskinelle bidrag.",
+            "Påstå at verktøyet har godkjent litterær kvalitet."
+          ],
+          "explanation": "Arbeidsmåte og eget bidrag må beskrives redelig."
+        }
+      ]
+    }
+  },
+  "A147": {
+    "id": "A147",
+    "method": "Stemmeoverføringens prøve",
+    "exercise": "Oversett et utdrag på 180–250 ord. Kartlegg fem stiltrekk og prøv to varianter av samme avsnitt med forskjellig syntaks eller register.",
+    "criteria": [
+      "Identifiser fortellerstemme og register før lokal språkvask",
+      "Bevar funksjonelle kontraster i rytme og syntaks",
+      "Unngå standardisering som visker ut særpreg"
+    ],
+    "source": "spesialist/spesialist-oversettelse.md",
+    "model": "spesialist/spesialist-oversettelse-verksted.md",
+    "test": {
+      "id": "fordypning-A147",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A147-1",
+          "prompt": "Hva kan en lang setning gjøre litterært?",
+          "correct": "Organisere tempo, oppmerksomhet og sammenheng gjennom syntaks.",
+          "distractors": [
+            "Alltid være dårligere enn en kort setning.",
+            "Alltid uttrykke den samme følelsen.",
+            "Gjøre fortellerperspektivet irrelevant."
+          ],
+          "explanation": "Setningslengde får funksjon i sammenheng."
+        },
+        {
+          "id": "fordypning-A147-2",
+          "prompt": "En oversettelse gjør to svært ulike karakterstemmer identiske. Hva bør prøves?",
+          "correct": "Gjenskap relevante kontraster i register, rytme og ordvalg.",
+          "distractors": [
+            "Gjør begge enda mer ensartede.",
+            "Legg identisk slang i alle replikker.",
+            "Fjern alle talermarkører uten grunn."
+          ],
+          "explanation": "Stemmeforskjeller kan bære karakter og relasjon."
+        },
+        {
+          "id": "fordypning-A147-3",
+          "prompt": "Hva betyr register i denne sammenhengen?",
+          "correct": "Språkets stilnivå og situasjonsbundne bruk.",
+          "distractors": [
+            "En liste over alle bokstaver.",
+            "En sikker måling av karakterens intelligens.",
+            "Bare grammatisk tid."
+          ],
+          "explanation": "Register påvirkes av relasjon, formål og situasjon."
+        },
+        {
+          "id": "fordypning-A147-4",
+          "prompt": "Kilden gjentar ett enkelt ord tre ganger. Hva bør oversetteren undersøke?",
+          "correct": "Om gjentakelsen bygger rytme, motiv eller understrekning.",
+          "distractors": [
+            "At alle gjentakelser alltid må erstattes med synonymer.",
+            "At ordet må oversettes ulikt hver gang.",
+            "At gjentakelsen er en trykkfeil."
+          ],
+          "explanation": "Variasjon kan ødelegge en bevisst gjentakelse."
+        },
+        {
+          "id": "fordypning-A147-5",
+          "prompt": "En kopiert kildeordstilling virker utilsiktet stiv på norsk. Hva er en relevant motprøve?",
+          "correct": "Prøv norsk syntaks som ivaretar mening og stilfunksjon.",
+          "distractors": [
+            "Behold alltid ordstillingen uansett virkning.",
+            "Fjern hele setningen.",
+            "Legg til et nytt motiv for å kompensere tilfeldig."
+          ],
+          "explanation": "Form og funksjon må vurderes sammen."
+        },
+        {
+          "id": "fordypning-A147-6",
+          "prompt": "Hva kan selvstendig lesning av målteksten avdekke?",
+          "correct": "Uklare referanser, unaturlig rytme og stemmebrudd.",
+          "distractors": [
+            "At kildeteksten ikke lenger trenger kontroll.",
+            "At alle ordvalg er korrekte uten sammenligning.",
+            "At oversettelsen er ekstern godkjent."
+          ],
+          "explanation": "Måltekstlesning er ett av flere kontrolltrinn."
+        },
+        {
+          "id": "fordypning-A147-7",
+          "prompt": "En figur veksler fra formell til fortrolig tale. Hva kan endringen vise?",
+          "correct": "En relasjonell eller situasjonsbetinget forskyvning.",
+          "distractors": [
+            "At figuren nødvendigvis er to forskjellige personer.",
+            "At all formell tale er ironisk.",
+            "At register ikke har litterær funksjon."
+          ],
+          "explanation": "Registerendring kan være en del av handlingsutviklingen."
+        },
+        {
+          "id": "fordypning-A147-8",
+          "prompt": "Hva er en god stilkommentar?",
+          "correct": "Sammenlign konkret kildetrekk, oversettelsesvalg og funksjon.",
+          "distractors": [
+            "Si bare at teksten lyder bedre.",
+            "Oppgi en fiktiv leseranmeldelse.",
+            "Ranger språkene etter verdi."
+          ],
+          "explanation": "Tekstnær begrunnelse gjør stilvalg etterprøvbare."
+        }
+      ]
+    }
+  },
+  "A148": {
+    "id": "A148",
+    "method": "Referansens kontekstprøve",
+    "exercise": "Lag et register over seks uttrykk eller referanser fra et tillatt utdrag. Prøv minst to løsninger for hver av tre krevende enheter og begrunn endelig valg.",
+    "criteria": [
+      "Undersøk kulturell og språklig kontekst uten generalisering",
+      "Bevar betydningsbærende fremmedhet og flertydighet",
+      "Vurder forklaring, bevaring og tilpasning proporsjonalt"
+    ],
+    "source": "spesialist/spesialist-oversettelse.md",
+    "model": "spesialist/spesialist-oversettelse-verksted.md",
+    "test": {
+      "id": "fordypning-A148",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A148-1",
+          "prompt": "Hva bør undersøkes før en kulturell referanse tilpasses?",
+          "correct": "Hva den betyr og gjør i kildens konkrete situasjon.",
+          "distractors": [
+            "Hvilken norsk detalj som ligner mest visuelt uten kontekst.",
+            "Om alle fremmede navn kan fjernes.",
+            "Om referansen kan få en tilfeldig ny betydning."
+          ],
+          "explanation": "Referansens funksjon styrer strategien."
+        },
+        {
+          "id": "fordypning-A148-2",
+          "prompt": "Et navn på en lokal institusjon erstattes med en norsk institusjon med andre oppgaver. Hva kan problemet være?",
+          "correct": "Miljøet og den faktiske referansen forskyves.",
+          "distractors": [
+            "Alle institusjoner betyr det samme.",
+            "Oversettelsen blir automatisk mer presis.",
+            "Navn har aldri fortellingsfunksjon."
+          ],
+          "explanation": "Tilpasning kan endre saklig og kulturell informasjon."
+        },
+        {
+          "id": "fordypning-A148-3",
+          "prompt": "Hva er en mulig funksjon for en kort innvevd forklaring?",
+          "correct": "Gi nødvendig orientering uten å erstatte selve referansen.",
+          "distractors": [
+            "Garantere at alle lesere forstår alle kulturelle nyanser.",
+            "Fjerne all fremmedhet fra kilden.",
+            "Gjøre forklaringen til et dokumentert sitat fra forfatteren."
+          ],
+          "explanation": "Forklaring kan støtte lesning, men må ikke forvrenge."
+        },
+        {
+          "id": "fordypning-A148-4",
+          "prompt": "Et idiom betyr noe annet enn ordene isolert. Hva bør oversettes?",
+          "correct": "Uttrykkets situerte mening og relevante stilfunksjon.",
+          "distractors": [
+            "Alltid bare ordets første bokstavelige betydning.",
+            "Et tilfeldig norsk ord med samme lengde.",
+            "Alle mulige betydninger samtidig uansett sammenheng."
+          ],
+          "explanation": "Idiom krever kontekstuell lesning."
+        },
+        {
+          "id": "fordypning-A148-5",
+          "prompt": "Et ordspill lar seg ikke overføre med samme lyd og mening. Hva er en faglig løsning?",
+          "correct": "Prøv alternativer, prioriter relevante funksjoner og dokumenter eventuelt tap.",
+          "distractors": [
+            "Påstå at ingen egenskaper går tapt uansett løsning.",
+            "Slett hele scenen uten vurdering.",
+            "Legg inn et helt nytt handlingsforløp."
+          ],
+          "explanation": "Ordspill kan kreve en begrunnet avveining."
+        },
+        {
+          "id": "fordypning-A148-6",
+          "prompt": "En referanse er oppdiktet i en øvingsfortelling. Hva skal notatet si?",
+          "correct": "At den er fiktiv, og at analysen gjelder den etablerte modellkonteksten.",
+          "distractors": [
+            "At den er historisk dokumentert.",
+            "At en virkelig institusjon er kontrollert uten oppslag.",
+            "At fiksjon ikke trenger intern kontinuitet."
+          ],
+          "explanation": "Modellgrunnlag må ikke forveksles med faktisk dokumentasjon."
+        },
+        {
+          "id": "fordypning-A148-7",
+          "prompt": "Når kan en fotnote være en relevant løsning?",
+          "correct": "Når utgaven og lesesituasjonen gir rom for nødvendig forklaring uten å svekke fortellingens funksjon.",
+          "distractors": [
+            "Alltid etter hvert fremmedord.",
+            "Aldri i noen litterær oversettelse.",
+            "Når den kan erstatte all oversettelse."
+          ],
+          "explanation": "Merknader vurderes ut fra tekst og utgave."
+        },
+        {
+          "id": "fordypning-A148-8",
+          "prompt": "Hva bør et referanseregister vise?",
+          "correct": "Kildeuttrykk, kontekst, alternativer, valgt løsning og kontrollgrunnlag.",
+          "distractors": [
+            "Bare alfabetisk liste over fremmede ord.",
+            "En liste med antatte kulturelle egenskaper.",
+            "En garanti for korrekthet uten oppslag."
+          ],
+          "explanation": "Registeret gjør prioriteringer og usikkerhet synlige."
+        }
+      ]
+    }
+  },
+  "A149": {
+    "id": "A149",
+    "method": "Diktets form- og meningsprøve",
+    "exercise": "Oversett et eget eller tillatt dikt på 12–20 verslinjer i to fullstendige versjoner. Prøv rytme, linjebrudd og klang, og kommenter minst fem valg.",
+    "criteria": [
+      "Bevar diktets sentrale bilder og semantiske forbindelser",
+      "Prøv klang, rytme og versform uten tvungen mening",
+      "Begrunn formtap og kompensasjon med konkrete linjer"
+    ],
+    "source": "spesialist/spesialist-oversettelse.md",
+    "model": "spesialist/spesialist-oversettelse-verksted.md",
+    "test": {
+      "id": "fordypning-A149",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A149-1",
+          "prompt": "Hva kan et linjebrudd gjøre i et dikt?",
+          "correct": "Forsinke en syntaktisk forbindelse eller skape en midlertidig lesning.",
+          "distractors": [
+            "Bare bestemme papirets størrelse.",
+            "Alltid avslutte en hel setning.",
+            "Fjerne ordenes betydning."
+          ],
+          "explanation": "Linjeorganisering kan påvirke mening og rytme."
+        },
+        {
+          "id": "fordypning-A149-2",
+          "prompt": "Hva er enjambement i denne arbeidsrammen?",
+          "correct": "Syntaktisk fortsettelse over et verslinjebrudd.",
+          "distractors": [
+            "Et obligatorisk enderim.",
+            "Et dikt uten linjer.",
+            "En liste over stavelser uten syntaks."
+          ],
+          "explanation": "Linje og grammatisk enhet kan være forskjellige."
+        },
+        {
+          "id": "fordypning-A149-3",
+          "prompt": "Et tvunget rim innfører en fugl som ikke finnes i kilden. Hva bør prøves?",
+          "correct": "En annen rim- eller rytmeløsning som ikke endrer det sentrale bildet uten grunn.",
+          "distractors": [
+            "Behold fuglen uansett funksjon.",
+            "Legg til flere dyr for å skjule endringen.",
+            "Fjern alle kildehenvisninger."
+          ],
+          "explanation": "Klangvalg må prøves mot semantisk innhold."
+        },
+        {
+          "id": "fordypning-A149-4",
+          "prompt": "Hva er en mulig kompensasjonsstrategi?",
+          "correct": "Gjenskap en viktig lydeffekt et annet relevant sted og begrunn forskyvningen.",
+          "distractors": [
+            "Endre enhver hendelse til et motsatt utfall.",
+            "Påstå identisk form uten kontroll.",
+            "Bytt alle bilder tilfeldig."
+          ],
+          "explanation": "Kompensasjon søker funksjonell forbindelse, ikke vilkårlighet."
+        },
+        {
+          "id": "fordypning-A149-5",
+          "prompt": "Hvorfor lage to fullstendige diktoversettelser?",
+          "correct": "For å undersøke sammenhengen mellom ulike prioriteringer gjennom hele diktet.",
+          "distractors": [
+            "For å unngå å kontrollere noen av versjonene.",
+            "For å bevise at alle lesere foretrekker rim.",
+            "For å oversette bare første linje to ganger."
+          ],
+          "explanation": "Helhetsvarianter viser følger for komposisjonen."
+        },
+        {
+          "id": "fordypning-A149-6",
+          "prompt": "Hva bør kontrolleres før identisk metrum hevdes?",
+          "correct": "Trykkmønster, stavelser og rytmisk organisering i begge tekster.",
+          "distractors": [
+            "Bare antall avsnitt.",
+            "Bare ordets fargeassosiasjoner.",
+            "Om tittelen har samme lengde."
+          ],
+          "explanation": "Metrisk likhet krever faktisk formkontroll."
+        },
+        {
+          "id": "fordypning-A149-7",
+          "prompt": "En student har ikke lest diktet høyt. Hva kan sies?",
+          "correct": "Skriftlig rytmeanalyse er utført dersom den er gjort; muntlig prøve gjenstår.",
+          "distractors": [
+            "Opplesningen er dokumentert.",
+            "En skuespiller har godkjent klangen.",
+            "Publikum har reagert positivt."
+          ],
+          "explanation": "Arbeidsstadiet skal beskrives presist."
+        },
+        {
+          "id": "fordypning-A149-8",
+          "prompt": "Kildediktet gjentar samme bilde i siste linje med en liten endring. Hva bør oversettelsen undersøke?",
+          "correct": "Om både gjenkjennelsen og endringen ivaretas.",
+          "distractors": [
+            "Om alle bilder bør byttes ut.",
+            "Om gjentakelsen automatisk er overflødig.",
+            "Om slutten kan gjøres til en forklarende moral."
+          ],
+          "explanation": "Motivets variasjon kan bære diktets komposisjon."
+        }
+      ]
+    }
+  },
+  "A150": {
+    "id": "A150",
+    "method": "Prosaens kontinuitetsprøve",
+    "exercise": "Oversett et prosautdrag på 300–450 kildeord. Lag en oversikt over perspektiv, tidsforløp, tre motivord og dialogregister; prøv en alternativ avsnittsoversettelse.",
+    "criteria": [
+      "Bevar fortellerens kunnskap, tidsstruktur og handlingsforbindelser",
+      "Utvikle en naturlig måltekst med differensiert dialog",
+      "Kontroller kontinuitet i motiver, pronomen og betydning"
+    ],
+    "source": "spesialist/spesialist-oversettelse.md",
+    "model": "spesialist/spesialist-oversettelse-verksted.md",
+    "test": {
+      "id": "fordypning-A150",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A150-1",
+          "prompt": "En forteller skriver at hun antok at døra var åpen. Hva må målteksten unngå?",
+          "correct": "Å gjøre antakelsen til sikker kunnskap uten grunn.",
+          "distractors": [
+            "Å bevare forskjellen mellom antakelse og faktum.",
+            "Å bruke en naturlig norsk formulering.",
+            "Å beholde døra som gjenstand."
+          ],
+          "explanation": "Perspektiv kan endres når kunnskapsstatus endres."
+        },
+        {
+          "id": "fordypning-A150-2",
+          "prompt": "Hva bør undersøkes når grammatisk tid ikke har direkte parallell?",
+          "correct": "Hvordan rekkefølge, varighet og fullføring formidles i sammenhengen.",
+          "distractors": [
+            "At alle verb må ha identisk endelse.",
+            "At tidsforløpet kan fjernes.",
+            "At alle hendelser må bli samtidige."
+          ],
+          "explanation": "Språk uttrykker tid og aspekt på ulike måter."
+        },
+        {
+          "id": "fordypning-A150-3",
+          "prompt": "To personer omtales med samme pronomen. Hva er en nyttig motprøve?",
+          "correct": "Tydeliggjør referansen uten å innføre ny informasjon.",
+          "distractors": [
+            "Fjern alle navn fra målteksten.",
+            "Gjør alle personer til én figur.",
+            "La pronomenet alltid vise til den siste personen uansett kilde."
+          ],
+          "explanation": "Referansekontroll ivaretar handlingen."
+        },
+        {
+          "id": "fordypning-A150-4",
+          "prompt": "Et motivord gjentas i ulik betydning. Hva bør oversetteren gjøre?",
+          "correct": "Prøv både semantisk presisjon og motivgjenkjennelse i kontekst.",
+          "distractors": [
+            "Bruk alltid identisk norsk ord uansett mening.",
+            "Erstatt alle gjentakelser med tilfeldige synonymer.",
+            "Fjern motivet fra alle avsnitt."
+          ],
+          "explanation": "Konsekvens må vurderes sammen med faktisk betydning."
+        },
+        {
+          "id": "fordypning-A150-5",
+          "prompt": "Hva bør dialogoversettelse unngå uten kildegrunnlag?",
+          "correct": "Å tillegge en figur ny geografisk eller sosial identitet gjennom dialektvalg.",
+          "distractors": [
+            "Å bevare replikkens funksjon.",
+            "Å undersøke registerforskjeller.",
+            "Å bruke idiomatisk måltekst."
+          ],
+          "explanation": "Stemmeoverføring må ikke dikte karakterbakgrunn."
+        },
+        {
+          "id": "fordypning-A150-6",
+          "prompt": "Hva kan en kontroll av negasjoner avdekke?",
+          "correct": "At en handling eller påstand utilsiktet har fått motsatt betydning.",
+          "distractors": [
+            "Bare forskjeller i tegnsetting.",
+            "At alle setninger er like lange.",
+            "At en karakter nødvendigvis lyver."
+          ],
+          "explanation": "Små grammatiske ord kan bære avgjørende mening."
+        },
+        {
+          "id": "fordypning-A150-7",
+          "prompt": "Hvorfor lese målteksten sammenhengende før ny kildekontroll?",
+          "correct": "For å undersøke om flyt, perspektiv og forbindelser fungerer som litterær tekst.",
+          "distractors": [
+            "For å slippe å sjekke kilden senere.",
+            "For å bevise at kilden ikke er nødvendig.",
+            "For å måle alle leseres reaksjoner."
+          ],
+          "explanation": "Måltekstlesning og kildekontroll utfyller hverandre."
+        },
+        {
+          "id": "fordypning-A150-8",
+          "prompt": "Hva er en relevant prosakontinuitetsliste?",
+          "correct": "Motiver, tidsledd, talere, gjenstander og karakterenes kunnskap.",
+          "distractors": [
+            "Bare forfatterens private opplysninger.",
+            "Kun filstørrelse og skrifttype.",
+            "En liste over alle mulige synonymer uten sammenheng."
+          ],
+          "explanation": "Kontinuitetslisten knytter lokale valg til helheten."
+        }
+      ]
+    }
+  },
+  "A151": {
+    "id": "A151",
+    "method": "Oversettelsens sammenligningsprøve",
+    "exercise": "Revider minst 250 kildeord fra eget oversettelsesarbeid. Dokumenter ett større grep, minst fem lokale valg, kilde- og måltekstkontroll og faktisk bruk av hjelpemidler.",
+    "criteria": [
+      "Prioriter meningsfeil og kompositoriske forskyvninger før språkvask",
+      "Dokumenter førtekst, ettertekst og kildegrunnlag",
+      "Avgrens kvalitetssikring, opphavsgrunnlag og faktisk bistand"
+    ],
+    "source": "spesialist/spesialist-oversettelse.md",
+    "model": "spesialist/spesialist-oversettelse-verksted.md",
+    "test": {
+      "id": "fordypning-A151",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A151-1",
+          "prompt": "Hva bør kontrolleres først i en omfattende revisjon?",
+          "correct": "Meningsforbindelser, utelatelser, tillegg og større perspektiv- eller handlingsforskyvninger.",
+          "distractors": [
+            "Bare komma og skrifttype.",
+            "Alle tilfeldige synonymer før kilden leses.",
+            "Antall bokstaver i tittelen."
+          ],
+          "explanation": "Større betydningsfeil må fanges før detaljpolering."
+        },
+        {
+          "id": "fordypning-A151-2",
+          "prompt": "To oversettelser velger ulike, men forsvarlige rytmer. Hva er en faglig vurdering?",
+          "correct": "Sammenlign deres konkrete prioriteringer og virkninger mot kilden.",
+          "distractors": [
+            "Kall automatisk den lengste feil.",
+            "Påstå at bare én norsk formulering kan eksistere.",
+            "Velg etter oversetterens navn alene."
+          ],
+          "explanation": "Estetiske valg kan være ulike uten å være meningsfeil."
+        },
+        {
+          "id": "fordypning-A151-3",
+          "prompt": "Hva bør en revisjonslogg inneholde?",
+          "correct": "Kildeutdrag, førversjon, etterversjon og tekstnær begrunnelse.",
+          "distractors": [
+            "Bare en dato og ordet forbedret.",
+            "En oppdiktet ekstern vurdering.",
+            "Målteksten uten mulighet for sammenligning."
+          ],
+          "explanation": "Sporbarhet krever sammenlignbart materiale."
+        },
+        {
+          "id": "fordypning-A151-4",
+          "prompt": "En oversetter har brukt en ordbok og en språkmodell. Hva skal dokumenteres?",
+          "correct": "Den faktiske bruken og hvilke valg oversetteren selv har kontrollert.",
+          "distractors": [
+            "At ingen hjelpemidler er brukt.",
+            "At språkmodellen er ekstern litterær jury.",
+            "At alle forslag automatisk er riktige."
+          ],
+          "explanation": "Hjelpemidler må beskrives uten å overdrive kontrollnivå."
+        },
+        {
+          "id": "fordypning-A151-5",
+          "prompt": "En bok finnes gratis på nettet. Hva kan ikke sluttes alene?",
+          "correct": "At enhver publisering av en oversettelse er tillatt.",
+          "distractors": [
+            "At teksten kan identifiseres som kilde hvis opphavet er kjent.",
+            "At tilgang og publiseringsrett er forskjellige spørsmål.",
+            "At bruksgrunnlaget bør undersøkes."
+          ],
+          "explanation": "Tilgjengelighet alene avgjør ikke alle rettigheter."
+        },
+        {
+          "id": "fordypning-A151-6",
+          "prompt": "Hva er forskjellen på en meningsfeil og et estetisk valg?",
+          "correct": "En meningsfeil forvansker relevant kildeinnhold; et estetisk valg kan være begrunnet innenfor tekstens rammer.",
+          "distractors": [
+            "Alle stilvalg er meningsfeil.",
+            "Alle endringer er like gode.",
+            "Meningsfeil kan bare finnes i tittelen."
+          ],
+          "explanation": "Kritikk må knyttes til konkrete tekstforhold."
+        },
+        {
+          "id": "fordypning-A151-7",
+          "prompt": "En ekstern leser er ikke kontaktet. Hva kan ikke hevdes?",
+          "correct": "At en ekstern kompetent leser har godkjent oversettelsen.",
+          "distractors": [
+            "At egenkontroll er gjort hvis den er gjort.",
+            "At videre lesning kan planlegges.",
+            "At oversetteren har skrevet to versjoner hvis de finnes."
+          ],
+          "explanation": "Planlagt eller forestilt respons er ikke faktisk respons."
+        },
+        {
+          "id": "fordypning-A151-8",
+          "prompt": "Hva er et godt siste kontrolltrinn?",
+          "correct": "Les målteksten som helhet og sammenlign deretter kritiske steder på nytt med kilden.",
+          "distractors": [
+            "Slett alle tidligere versjoner.",
+            "Skjul usikre uttrykk uten å kontrollere dem.",
+            "Registrer publisering som gjennomført uten faktisk publisering."
+          ],
+          "explanation": "Avsluttende kontroll kombinerer lesbarhet og kildepresisjon."
+        }
+      ]
+    }
+  },
+  "A152": {
+    "id": "A152",
+    "method": "Oversetterprøven",
+    "exercise": "Lever et originalt oversettelsesarbeid fra et valgt språkpar: prosa 350–550 kildeord i full oversettelse og poesi 12–20 verslinjer i to fullstendige oversettelser. Lever kildetekster og bruksgrunnlag, tidligere prosaversjon på minst 120 kildeord, stil- og referansenotat, revisjonslogg, egenvurdering med hjelpemidler og seks fagspørsmål.",
+    "criteria": [
+      "Overfør sentrale betydninger, perspektiv, stemme og form på en dokumentert måte",
+      "Begrunn forskjeller mellom prosa- og poesistrategier med tekstnære eksempler",
+      "Dokumenter reell revisjon, kilder, hjelpemidler og faktisk kontrollnivå"
+    ],
+    "source": "spesialist/spesialist-oversettelse.md",
+    "model": "spesialist/spesialist-oversettelse-verksted.md",
+    "capstone": true,
+    "fullModel": "spesialist/sluttarbeid-a152.md",
+    "deliverables": [
+      {
+        "id": "prosa",
+        "label": "Fullstendig prosaoversettelse",
+        "hint": "350–550 kildeord og full måltekst"
+      },
+      {
+        "id": "poesi",
+        "label": "To fullstendige diktoversettelser",
+        "hint": "12–20 kildeverslinjer, to begrunnede versjoner"
+      },
+      {
+        "id": "kilder",
+        "label": "Kildetekster og bruksgrunnlag",
+        "hint": "Språkpar, opphav, versjon og nødvendig tillatelse"
+      },
+      {
+        "id": "tidligere",
+        "label": "Tidligere prosaversjon",
+        "hint": "Minst 120 kildeord fra samme arbeid"
+      },
+      {
+        "id": "notat",
+        "label": "Stil-, referanse- og kontinuitetsnotat",
+        "hint": "Minst seks konkrete valg"
+      },
+      {
+        "id": "revisjon",
+        "label": "Revisjonslogg",
+        "hint": "Ett større grep og fem lokale endringer"
+      },
+      {
+        "id": "vurdering",
+        "label": "Egenvurdering og hjelpemidler",
+        "hint": "Faktisk bistand, kontroller og begrensninger"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Fire alternativer, begrunnet fasit"
+      }
+    ],
+    "test": {
+      "id": "fordypning-A152",
+      "version": 1,
+      "attemptSize": 10,
+      "questions": [
+        {
+          "id": "fordypning-A152-1",
+          "prompt": "En student leverer bare målteksten uten identifiserbar kilde. Hva mangler?",
+          "correct": "Kildetekst og opplysninger om opphav, versjon og bruksgrunnlag.",
+          "distractors": [
+            "Bare en ny tittel.",
+            "En ekstra flervalgstest i stedet for kilden.",
+            "En garanti om at ingen kilde finnes."
+          ],
+          "explanation": "Sammenligning krever tilgjengelig kildegrunnlag."
+        },
+        {
+          "id": "fordypning-A152-2",
+          "prompt": "Prosakilden har 310 ord, målteksten 410. Hva er status etter oppgaven?",
+          "correct": "Kilden oppfyller ikke minstekravet på 350 ord.",
+          "distractors": [
+            "Måltekstens lengde erstatter kildekravet.",
+            "Ordkravet gjelder bare tittelen.",
+            "Poesiversjonen kan telles som prosa."
+          ],
+          "explanation": "Omfanget er definert i kildeord."
+        },
+        {
+          "id": "fordypning-A152-3",
+          "prompt": "Diktet har 16 linjer og bare én oversettelse. Hva gjenstår?",
+          "correct": "En andre fullstendig oversettelse med begrunnet alternativ prioritering.",
+          "distractors": [
+            "En ekstra strofe i kilden uten grunn.",
+            "En prosasynopsis i stedet for andre versjon.",
+            "En liste over mulige titler."
+          ],
+          "explanation": "To helhetsvarianter er en del av oppgaven."
+        },
+        {
+          "id": "fordypning-A152-4",
+          "prompt": "En tidligere oversettelse gjelder en annen novelle. Hva må endres?",
+          "correct": "Lever en tidligere versjon av minst 120 kildeord fra den aktuelle prosakilden.",
+          "distractors": [
+            "Bruk samme tittel på begge noveller.",
+            "Erstatt loggen med en ny prøve.",
+            "Skriv bare et løfte om senere revisjon."
+          ],
+          "explanation": "Sporbar revisjon gjelder samme kilde."
+        },
+        {
+          "id": "fordypning-A152-5",
+          "prompt": "Hva skal stil- og referansenotatet gjøre?",
+          "correct": "Koble konkrete kilde- og måltekstvalg til betydning, stil og funksjon.",
+          "distractors": [
+            "Bare rangere språkene etter skjønnhet.",
+            "Oppgi et salgstall for en upublisert bok.",
+            "Påstå at alle ord er entydige."
+          ],
+          "explanation": "Notatet begrunner litterære oversettelsesvalg."
+        },
+        {
+          "id": "fordypning-A152-6",
+          "prompt": "Hva er et godt kontinuitetsgrep i prosaoversettelsen?",
+          "correct": "Følg motivord, tid, perspektiv og negasjoner gjennom hele utdraget.",
+          "distractors": [
+            "Bytt alle gjentakelser tilfeldig.",
+            "Slett alle tidsuttrykk.",
+            "Gi fortelleren mer kunnskap enn i kilden."
+          ],
+          "explanation": "Lokale valg må kontrolleres i helheten."
+        },
+        {
+          "id": "fordypning-A152-7",
+          "prompt": "Hva bør egenvurderingen oppgi om språkmodellbruk?",
+          "correct": "Hvordan hjelpemiddelet faktisk inngikk og hva som er kontrollert.",
+          "distractors": [
+            "At arbeidet alltid er uassistert.",
+            "At språkmodellen har autorisert oversetteren.",
+            "At alle forslag er verifisert uten gjennomgang."
+          ],
+          "explanation": "Arbeidsmåten må beskrives redelig."
+        },
+        {
+          "id": "fordypning-A152-8",
+          "prompt": "En student består sluttprøven, men mangler andre diktoversettelse. Hva er status?",
+          "correct": "Den obligatoriske praktiske leveransen gjenstår før bevis.",
+          "distractors": [
+            "Beviset er opptjent på prøvepoeng alene.",
+            "Alle tidligere trinn må slettes.",
+            "En tittel kan erstatte oversettelsen."
+          ],
+          "explanation": "Praktiske leveranser og prøve er separate krav."
+        },
+        {
+          "id": "fordypning-A152-9",
+          "prompt": "Hva er et egnet fagspørsmål om egen oversettelse?",
+          "correct": "Hvilket konkret valg bevarer usikkerheten i fortellerens utsagn?",
+          "distractors": [
+            "Hvilken oversettelse vil alle lesere elske?",
+            "Hvilket språk er objektivt best?",
+            "Hvilket forlag vil garantert kjøpe teksten?"
+          ],
+          "explanation": "Spørsmålet bør prøve etterprøvbare tekstforbindelser."
+        },
+        {
+          "id": "fordypning-A152-10",
+          "prompt": "Målteksten endres etter egenbekreftelse. Hva bør skje?",
+          "correct": "Oppdater relevant sammenligning og bekreft aktuell versjon på nytt.",
+          "distractors": [
+            "Behold alltid den gamle bekreftelsen.",
+            "Slett alle tidligere prøver.",
+            "Registrer ekstern godkjenning."
+          ],
+          "explanation": "Dokumentasjonen skal gjelde den nye teksten."
+        },
+        {
+          "id": "fordypning-A152-11",
+          "prompt": "En modell bruker egne fiktive kildetekster. Hva kan sies?",
+          "correct": "Den viser oversettelsesarbeid med et identifisert konstruert kildegrunnlag.",
+          "distractors": [
+            "Den er en dokumentert oversettelse av en kjent forfatters verk.",
+            "Den er vurdert av et forlag uten kontakt.",
+            "Den er offentlig autorisert."
+          ],
+          "explanation": "Modellens faktiske opphav må framgå."
+        },
+        {
+          "id": "fordypning-A152-12",
+          "prompt": "Hva dokumenterer det interne oversetterbeviset?",
+          "correct": "Registrert egenarbeid, interne krav og beståtte prøver.",
+          "distractors": [
+            "Offentlig autorisasjon som translatør.",
+            "At et forlag har utgitt oversettelsen.",
+            "Ekstern godkjenning av alle språkpar."
+          ],
+          "explanation": "Beviset avgrenses til akademiets læringsløp."
         }
       ]
     }
