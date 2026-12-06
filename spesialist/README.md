@@ -58,3 +58,6 @@ Biografiutdanningen: seks undervisningstrinn, 60 spørsmål, 21 kriterier og åt
 
 
 Barne- og ungdomslitteratur: seks undervisningstrinn, 60 spørsmål, 21 kriterier og åtte sluttarbeidsleveranser. Sluttarbeid: bildebokmanus med 10–12 oppslag og 250–450 tekstord, eller romanfragment på 800–1200 ord i minst to kapitler med plan for seks kapitler. Bildebokmodellen har 12 oppslag, 255 fortellingsord og 115 ord i tidligere utdrag. Komplett tekstlig bildeplan, ikke ferdige illustrasjoner. Ingen faktisk barneleserrespons, muntlig prøve eller ekstern litterær godkjenning hevdes. Internt selvstudiebevis.
+
+
+A138 har nå også en [komplett modellmappe for romanvarianten – Plass til bussen](sluttarbeid-a138-roman.md): to kapitler, 1033 ord, tidligere utdrag 130 ord, sekskapitlers plan, to disposisjoner, motivkart, perspektivnotat, sju linjerevisjoner, større kompositorisk inngrep, egenvurdering og seks fagspørsmål. Fire senere kapitler er planlagt, ikke skrevet. Begge sluttarbeidsspor er tilgjengelige fra eksisterende A138-modell. Ingen endring i prøvebank eller krav.
