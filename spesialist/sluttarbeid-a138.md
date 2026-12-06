@@ -2,6 +2,8 @@
 
 Originalt bildebokmanus, fiksjon. 12 oppslag; 255 ord fortellingstekst, uten bildeplan og overskrifter; tidligere utdrag 115 ord. Telling etter mellomrom. Bildeplanen er et tekstlig illustrasjonsgrunnlag, ikke ferdige illustrasjoner. Målgruppehypotese: høytlesning med bilde for barn omkring 4–7 år, med variasjon i lesererfaring. Ingen barn har prøvd modellen.
 
+**Alternativ sluttarbeidsmodell:** [Plass til bussen – romanutdrag i to kapitler med full forfattermappe](sluttarbeid-a138-roman.md).
+
 ## 1. Sluttmanus og bildeplan
 
 ### Oppslag 1
