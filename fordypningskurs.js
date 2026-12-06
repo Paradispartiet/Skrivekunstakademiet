@@ -338,6 +338,21 @@ const deepTracks = [
       "A137",
       "A138"
     ]
+  },
+  {
+    "id": "spesialist-dramatikk",
+    "title": "Dramatikk og teaterkunst",
+    "kind": "spesialist",
+    "goal": "Utvikle original scenisk dramatikk gjennom spillbar handling, dramatisk dialog, monolog, teaterkomposisjon, ensemblearbeid og dokumentert revisjon.",
+    "studies": [
+      "A139",
+      "A140",
+      "A141",
+      "A142",
+      "A143",
+      "A144",
+      "A145"
+    ]
   }
 ];
 const deepStudies = {
@@ -12552,6 +12567,843 @@ const deepStudies = {
             "Offentlig akkreditering eller en ferdig bokutgivelse."
           ],
           "explanation": "Beviset avgrenses til akademiets interne læringsløp."
+        }
+      ]
+    }
+  },
+  "A139": {
+    "id": "A139",
+    "method": "Handlingens romprøve",
+    "exercise": "Skriv en scene på 250–400 ord der en rekvisitt, avstand og en fysisk handling endrer forholdet mellom to personer. Prøv to romlige disposisjoner.",
+    "criteria": [
+      "Gjør handling spillbar i et konkret teaterrom",
+      "Bruk plassering og rekvisitt dramaturgisk",
+      "Skill dramatisk tekst fra en bestemt regiløsning"
+    ],
+    "source": "spesialist/spesialist-dramatikk.md",
+    "model": "spesialist/spesialist-dramatikk-verksted.md",
+    "test": {
+      "id": "fordypning-A139",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A139-1",
+          "prompt": "To personer griper samme stol. Hva gjør rekvisitten dramatisk virksom?",
+          "correct": "Den blir del av en konflikt om hvem som kan bruke plassen.",
+          "distractors": [
+            "Den har en bestemt farge uavhengig av handling.",
+            "Den beskrives i en lang fotnote.",
+            "Den står alltid midt på scenen."
+          ],
+          "explanation": "Rekvisittens funksjon oppstår gjennom bruk og konflikt."
+        },
+        {
+          "id": "fordypning-A139-2",
+          "prompt": "Hva skiller en spillbar handling fra en ren indre forklaring?",
+          "correct": "Den gir utøverne noe konkret å gjøre eller formidle på scenen.",
+          "distractors": [
+            "Den må alltid være uten ord.",
+            "Den krever alltid realistisk scenografi.",
+            "Den kan aldri uttrykke følelse."
+          ],
+          "explanation": "Spillbarhet omfatter kropp, stemme og situasjon."
+        },
+        {
+          "id": "fordypning-A139-3",
+          "prompt": "En skuespiller vender ryggen til den andre under en replikk. Hva kan dette undersøke?",
+          "correct": "Hvordan plassering og avstand påvirker replikkens relasjonelle funksjon.",
+          "distractors": [
+            "Om replikkens grammatikk automatisk blir feil.",
+            "Om alle publikummere tolker likt.",
+            "Om scenen må flyttes utendørs."
+          ],
+          "explanation": "Romlig handling kan endre betydningen av ord."
+        },
+        {
+          "id": "fordypning-A139-4",
+          "prompt": "Hva bør en nødvendig sceneanvisning angi?",
+          "correct": "En hendelse eller betingelse som fortellingen avhenger av.",
+          "distractors": [
+            "Samtlige bevegelser uansett funksjon.",
+            "En garanti for publikums reaksjon.",
+            "Alle utøvernes private følelser."
+          ],
+          "explanation": "Anvisningen kan presisere det nødvendige og åpne for regi."
+        },
+        {
+          "id": "fordypning-A139-5",
+          "prompt": "Hva er en nyttig romlig motprøve?",
+          "correct": "Prøv samme handling med endret avstand og plassering, og sammenlign relasjonen.",
+          "distractors": [
+            "Endre alle replikker samtidig uten sammenligning.",
+            "Fjern all handling og behold møbler.",
+            "Avgjør at ett rom alltid passer alle stykker."
+          ],
+          "explanation": "En avgrenset endring gjør virkningen lettere å undersøke."
+        },
+        {
+          "id": "fordypning-A139-6",
+          "prompt": "Et manus krever at publikum ser en liten lapp. Hva må vurderes?",
+          "correct": "Om informasjonen faktisk kan oppfattes fra det valgte publikumsrommet.",
+          "distractors": [
+            "Bare om lappen er realistisk stor.",
+            "At alle tilskuere kan lese enhver skriftstørrelse.",
+            "At en fotnote løser det sceniske problemet."
+          ],
+          "explanation": "Publikums orientering er et konkret scenisk vilkår."
+        },
+        {
+          "id": "fordypning-A139-7",
+          "prompt": "Hva er status for en tegnet scenografi uten prøve?",
+          "correct": "Et romlig forslag, ikke dokumentert realisering.",
+          "distractors": [
+            "En gjennomført forestilling.",
+            "En verifisert sikkerhetsgodkjenning.",
+            "En ferdig regiproduksjon."
+          ],
+          "explanation": "Plan og faktisk prøve er forskjellige stadier."
+        },
+        {
+          "id": "fordypning-A139-8",
+          "prompt": "Hva bør en prøve med fysisk berøring ta hensyn til?",
+          "correct": "Avtalte grenser, samtykke og trygg gjennomføring.",
+          "distractors": [
+            "At manus alltid overstyrer utøverens grenser.",
+            "At improvisasjon ikke trenger avklaringer.",
+            "At skriftlig plan erstatter all praktisk kontroll."
+          ],
+          "explanation": "Faktisk scenearbeid krever forsvarlige rammer."
+        }
+      ]
+    }
+  },
+  "A140": {
+    "id": "A140",
+    "method": "Replikkens motstands-prøve",
+    "exercise": "Skriv en dialogscene på 300–450 ord med to ulike mål, minst ett strategisk skifte og en taus handling. Revider fire replikker.",
+    "criteria": [
+      "Gi hver replikk en situert handlingsfunksjon",
+      "Utvikle konflikt gjennom strategisk motstand og statusendring",
+      "Bevar ulike stemmer uten overforklarende dialog"
+    ],
+    "source": "spesialist/spesialist-dramatikk.md",
+    "model": "spesialist/spesialist-dramatikk-verksted.md",
+    "test": {
+      "id": "fordypning-A140",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A140-1",
+          "prompt": "En person spør om klokka for å få den andre til å avslutte et møte. Hva er replikkens mulige funksjon?",
+          "correct": "Å presse fram avslutning gjennom et tilsynelatende enkelt spørsmål.",
+          "distractors": [
+            "Å fastslå alle personens skjulte motiver.",
+            "Å gi nøyaktig tid uten annen betydning i alle sammenhenger.",
+            "Å erstatte enhver konflikt med scenografi."
+          ],
+          "explanation": "Replikkens handling avhenger av situasjonen."
+        },
+        {
+          "id": "fordypning-A140-2",
+          "prompt": "Hva menes med status i denne arbeidsmetoden?",
+          "correct": "En skiftende posisjon i situasjonens makt- og relasjonsforhold.",
+          "distractors": [
+            "En uforanderlig rang som person.",
+            "Skuespillerens lønn.",
+            "Antall replikker i hele stykket."
+          ],
+          "explanation": "Status kan skifte gjennom handling."
+        },
+        {
+          "id": "fordypning-A140-3",
+          "prompt": "En karakter får avslag og forsøker deretter å inngå en avtale. Hva skjer?",
+          "correct": "Strategien endres som følge av motstand.",
+          "distractors": [
+            "Konflikten blir nødvendigvis borte.",
+            "Karakterens mål må være helt nytt.",
+            "Dialogen kan ikke lenger være dramatisk."
+          ],
+          "explanation": "Nytt handlingsmiddel kan tjene samme mål."
+        },
+        {
+          "id": "fordypning-A140-4",
+          "prompt": "Hva kan taushet etter et spørsmål gjøre?",
+          "correct": "Avvise, utsette eller forskyve svaret avhengig av konteksten.",
+          "distractors": [
+            "Ha én sikker betydning i alle stykker.",
+            "Alltid bety skyld.",
+            "Oppheve alle tidligere replikker."
+          ],
+          "explanation": "Taushet er et scenisk virkemiddel med situert betydning."
+        },
+        {
+          "id": "fordypning-A140-5",
+          "prompt": "To personer forteller hverandre noe begge vet. Hva bør prøves?",
+          "correct": "Gi opplysningen en aktuell handlingsfunksjon eller formidle den på annen måte.",
+          "distractors": [
+            "Fjern alltid alle bakgrunnsopplysninger.",
+            "Gjør alle replikker dobbelt så lange.",
+            "La begge gjenta samme forklaring ordrett."
+          ],
+          "explanation": "Eksposisjon bør tjene scenens handling."
+        },
+        {
+          "id": "fordypning-A140-6",
+          "prompt": "Hva er en god replikkmotprøve?",
+          "correct": "Prøv en direkte og en indirekte formulering med samme mål, og sammenlign konsekvensene.",
+          "distractors": [
+            "Endre karakterenes mål, rom og alle replikker samtidig.",
+            "Tell bare antall vokaler.",
+            "Anta at indirekte tale alltid er bedre."
+          ],
+          "explanation": "Sammenlign virkemåter i en avgrenset situasjon."
+        },
+        {
+          "id": "fordypning-A140-7",
+          "prompt": "Begge personer vil beholde rommet, men på ulike vilkår. Hva kan dette gi?",
+          "correct": "Konflikt mellom strategier selv om det overordnede målet er felles.",
+          "distractors": [
+            "Ingen mulig konflikt fordi målet ligner.",
+            "Et krav om en tredje antagonist.",
+            "En automatisk lykkelig slutt."
+          ],
+          "explanation": "Ulike interesser kan ligge innenfor felles mål."
+        },
+        {
+          "id": "fordypning-A140-8",
+          "prompt": "Hva kan en bordlesning dokumentere?",
+          "correct": "Konkrete observasjoner av replikk, tempo og forståelse under lesningen.",
+          "distractors": [
+            "Den ferdige forestillingens publikumsrespons.",
+            "At alle regiløsninger er prøvd.",
+            "At stykket er antatt av et teater."
+          ],
+          "explanation": "Bordlesning prøver et avgrenset arbeidsstadium."
+        }
+      ]
+    }
+  },
+  "A141": {
+    "id": "A141",
+    "method": "Adressatens perspektivprøve",
+    "exercise": "Skriv en monolog på 250–400 ord med tydelig adressat, et skifte i strategi og en konkret scenisk handling. Lag en variant med endret adressat.",
+    "criteria": [
+      "Etabler hvem talen er rettet mot og hvorfor",
+      "Utvikle tankebevegelse og scenisk konsekvens",
+      "Skille karakterens utsagn fra etablerte fakta"
+    ],
+    "source": "spesialist/spesialist-dramatikk.md",
+    "model": "spesialist/spesialist-dramatikk-verksted.md",
+    "test": {
+      "id": "fordypning-A141",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A141-1",
+          "prompt": "Hva kan endret adressat gjøre med en monolog?",
+          "correct": "Endre ordvalg, fortrolighet, strategi og hvilke opplysninger som sies.",
+          "distractors": [
+            "Bare endre manusets skrifttype.",
+            "Garantere identisk mening.",
+            "Gjøre talen til et faktisk intervju."
+          ],
+          "explanation": "Adressaten påvirker talens situasjon."
+        },
+        {
+          "id": "fordypning-A141-2",
+          "prompt": "Hva betegner soliloquium i dette kurset?",
+          "correct": "En scenisk framstilling av tanker uten ordinær samtalepartner.",
+          "distractors": [
+            "Enhver dialog med fire personer.",
+            "En scene uten tale.",
+            "En ferdig scenografi."
+          ],
+          "explanation": "Begrepet beskriver en form for scenisk tale."
+        },
+        {
+          "id": "fordypning-A141-3",
+          "prompt": "Hvordan kan en monolog få dramatisk bevegelse?",
+          "correct": "La karakterens strategi eller forståelse endres under talen.",
+          "distractors": [
+            "La alle avsnitt gjenta samme påstand uten endring.",
+            "Fjern alle konkrete handlinger.",
+            "Bruk bare opplysninger om fortiden."
+          ],
+          "explanation": "Tankebevegelse kan være handling."
+        },
+        {
+          "id": "fordypning-A141-4",
+          "prompt": "En karakter sier at hun aldri lyver, mens hun skjuler et brev. Hva kan oppstå?",
+          "correct": "En spenning mellom selvframstilling og synlig handling.",
+          "distractors": [
+            "Sikkert bevis for at hun aldri har løyet.",
+            "Et krav om å fjerne brevet.",
+            "En regel om at alle monologer er falske."
+          ],
+          "explanation": "Ord og handling kan utfordre hverandre."
+        },
+        {
+          "id": "fordypning-A141-5",
+          "prompt": "Hva er en funksjonell fysisk handling under en monolog?",
+          "correct": "En handling som endrer situasjonen eller talens retning.",
+          "distractors": [
+            "Tilfeldig bevegelse uten forbindelse til teksten.",
+            "En obligatorisk dans i alle monologer.",
+            "En scenebeskrivelse som ingen kan oppfatte."
+          ],
+          "explanation": "Fysisk handling kan organisere talens utvikling."
+        },
+        {
+          "id": "fordypning-A141-6",
+          "prompt": "En monolog henvender seg til salen. Hva kan det bety?",
+          "correct": "Forholdet mellom scene og publikum blir en del av formen.",
+          "distractors": [
+            "Alle tilskuere må svare høyt.",
+            "Alle tilskuere er enige med figuren.",
+            "Stykket mister nødvendigvis fiksjonskarakteren."
+          ],
+          "explanation": "Direkte adresse kan ha ulike dramaturgiske funksjoner."
+        },
+        {
+          "id": "fordypning-A141-7",
+          "prompt": "Hva bør en monolog med mye bakgrunnsstoff undersøke?",
+          "correct": "Hvorfor karakteren forteller dette akkurat nå og til denne adressaten.",
+          "distractors": [
+            "Hvor mange ekstra årstall som kan legges inn.",
+            "Om alt kan sies uten nåsituasjon.",
+            "At bakgrunn alltid er irrelevant."
+          ],
+          "explanation": "Talens nåværende funksjon gir stoffet retning."
+        },
+        {
+          "id": "fordypning-A141-8",
+          "prompt": "En karakter endrer fortelling etter å ha sett en gjenstand. Hva kan det være?",
+          "correct": "Et tankeskifte motivert av en konkret scenisk hendelse.",
+          "distractors": [
+            "En automatisk kontinuitetsfeil.",
+            "Et krav om ny akt.",
+            "Et bevis for at gjenstanden har én universell symbolbetydning."
+          ],
+          "explanation": "Gjenstanden kan utløse ny forståelse."
+        }
+      ]
+    }
+  },
+  "A142": {
+    "id": "A142",
+    "method": "Enakterens komposisjonsprøve",
+    "exercise": "Lag en plan for en enakter med fire til seks spillsekvenser. Skriv to alternative overganger og én alternativ slutt.",
+    "criteria": [
+      "Bygg scenisk utvikling gjennom endrede vilkår og valg",
+      "Prøv tid, rom og publikumsinformasjon i helheten",
+      "Bruk sjanger som mulighet, ikke mekanisk oppskrift"
+    ],
+    "source": "spesialist/spesialist-dramatikk.md",
+    "model": "spesialist/spesialist-dramatikk-verksted.md",
+    "test": {
+      "id": "fordypning-A142",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A142-1",
+          "prompt": "Hva er en enakter i kursets arbeidsramme?",
+          "correct": "Et sammenhengende dramatisk arbeid uten planlagt aktpause.",
+          "distractors": [
+            "Et stykke med nøyaktig én replikk.",
+            "Et stykke som bare har én rolle.",
+            "Et manus som alltid varer én time."
+          ],
+          "explanation": "En enakter kan romme flere sekvenser eller scener."
+        },
+        {
+          "id": "fordypning-A142-2",
+          "prompt": "Hva kan utgjøre en dramatisk vending?",
+          "correct": "En ny opplysning som endrer personenes mulige valg.",
+          "distractors": [
+            "Bare et nytt kostyme uten funksjon.",
+            "Bare et scenenummer.",
+            "At alle ord blir lengre."
+          ],
+          "explanation": "Vendingen endrer situasjonens vilkår."
+        },
+        {
+          "id": "fordypning-A142-3",
+          "prompt": "Hva kan en gjentakelse med avvik gjøre i en komisk sekvens?",
+          "correct": "Bryte en etablert forventning.",
+          "distractors": [
+            "Garantere at alle i salen ler.",
+            "Oppheve karakterenes mål.",
+            "Kreve at alle scener blir komiske."
+          ],
+          "explanation": "Mønster og avvik kan skape komisk virkning."
+        },
+        {
+          "id": "fordypning-A142-4",
+          "prompt": "Hva er en mulig funksjon for fragmentarisk form?",
+          "correct": "Undersøke brudd i kommunikasjon eller tid gjennom komposisjonen.",
+          "distractors": [
+            "Bevise at ingen sammenheng er nødvendig.",
+            "Fjerne all mulighet for fortolkning.",
+            "Erstatte alle praktiske scenevalg."
+          ],
+          "explanation": "Brudd kan være et organisert virkemiddel."
+        },
+        {
+          "id": "fordypning-A142-5",
+          "prompt": "En opplysning gis til publikum før karakteren oppdager den. Hva oppstår?",
+          "correct": "Et informasjonsforsprang som kan påvirke forventning og tolkning.",
+          "distractors": [
+            "En feil i enhver dramatisk tekst.",
+            "Et krav om filmklipp.",
+            "En garanti for samme reaksjon hos alle."
+          ],
+          "explanation": "Fordeling av kunnskap er dramaturgisk."
+        },
+        {
+          "id": "fordypning-A142-6",
+          "prompt": "Hva bør to alternative slutter sammenlignes etter?",
+          "correct": "Hvordan de viderefører eller endrer den etablerte konflikten og motivene.",
+          "distractors": [
+            "Bare antall replikker.",
+            "Hvilken som alle kritikere vil foretrekke.",
+            "Hvilken som krever flest møbler."
+          ],
+          "explanation": "Sluttens funksjon vurderes i helheten."
+        },
+        {
+          "id": "fordypning-A142-7",
+          "prompt": "Hva kan lys eller lyd bidra med i en overgang?",
+          "correct": "Markere endret tid, rom, stemning eller fokus når det er lesbart.",
+          "distractors": [
+            "Erstatte all sammenheng automatisk.",
+            "Gjøre alle stykker til musikaler.",
+            "Fastslå figurens indre tanker sikkert."
+          ],
+          "explanation": "Overgangsvirkemidler kan organisere publikums orientering."
+        },
+        {
+          "id": "fordypning-A142-8",
+          "prompt": "Hva er en holdbar bruk av sjangerbegreper?",
+          "correct": "Bruke dem som arbeidsredskaper for forventning og form, ikke ufravikelige regler.",
+          "distractors": [
+            "Kreve at alle stykker følger identisk aktstruktur.",
+            "Forby blanding av komiske og alvorlige trekk.",
+            "Avgjøre kvalitet ut fra etiketten alene."
+          ],
+          "explanation": "Sjanger åpner muligheter uten å fastsette kvalitet."
+        }
+      ]
+    }
+  },
+  "A143": {
+    "id": "A143",
+    "method": "Ensemblets handlingskart",
+    "exercise": "Skriv en scene på 300–450 ord med tre roller, individuelle mål og minst to statusforskyvninger. Lag et handlingskart og en prøvevariant.",
+    "criteria": [
+      "Gi alle roller relevante handlinger og individuelle mål",
+      "Styr oppmerksomhet, rytme og relasjonsendring i ensemblet",
+      "Prøv dramaturgiske og romlige alternativer med tydelig begrunnelse"
+    ],
+    "source": "spesialist/spesialist-dramatikk.md",
+    "model": "spesialist/spesialist-dramatikk-verksted.md",
+    "test": {
+      "id": "fordypning-A143",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A143-1",
+          "prompt": "Tre roller har svært ulikt antall replikker. Hva avgjør om scenen kan fungere?",
+          "correct": "Om rollene har lesbar dramatisk funksjon og relevant handlingsrom.",
+          "distractors": [
+            "At alle må ha nøyaktig like mange ord.",
+            "At den tause rollen må fjernes.",
+            "At alle må ha samme mål."
+          ],
+          "explanation": "Ensemblefunksjon er ikke bare replikkmengde."
+        },
+        {
+          "id": "fordypning-A143-2",
+          "prompt": "En taus person holder en nødvendig nøkkel. Hva kan rollen gjøre?",
+          "correct": "Påvirke situasjonen gjennom handling eller tilbakeholdelse.",
+          "distractors": [
+            "Ikke ha noen dramaturgisk betydning.",
+            "Automatisk bli stykkets antagonist.",
+            "Kreve at alle andre slutter å snakke."
+          ],
+          "explanation": "Fysisk handling kan endre maktforhold."
+        },
+        {
+          "id": "fordypning-A143-3",
+          "prompt": "Hva bør et handlingskart for tre roller angi?",
+          "correct": "Mål, kunnskap, virkemidler og endringer for hver rolle.",
+          "distractors": [
+            "Bare rollelisten alfabetisk.",
+            "Hvilken skuespiller er best uten prøve.",
+            "Alle mulige publikumsreaksjoner."
+          ],
+          "explanation": "Kartet hjelper med å prøve ensemblets utvikling."
+        },
+        {
+          "id": "fordypning-A143-4",
+          "prompt": "To personer danner en allianse, men en tredje får ny informasjon. Hva kan skje?",
+          "correct": "Alliansen og statusforholdet kan endres.",
+          "distractors": [
+            "Alle må automatisk ha samme mening.",
+            "Scenen kan ikke fortsette.",
+            "En ny akt er alltid påkrevd."
+          ],
+          "explanation": "Kunnskapsendring kan forskyve relasjoner."
+        },
+        {
+          "id": "fordypning-A143-5",
+          "prompt": "Hva er en relevant romlig ensembleprøve?",
+          "correct": "Sammenlign hvem som får oppmerksomhet når plassering og bevegelse endres.",
+          "distractors": [
+            "Flytt alle møbler uten å vurdere handlingen.",
+            "Anta at midtplassen alltid er viktigst.",
+            "Gjør all scenehandling lik i alle varianter."
+          ],
+          "explanation": "Oppmerksomhet kan styres gjennom romlig komposisjon."
+        },
+        {
+          "id": "fordypning-A143-6",
+          "prompt": "En improvisasjon gir en ny replikk fra en medvirkende. Hva bør avklares?",
+          "correct": "Bidragets bruk og kreditering før eventuell publisering.",
+          "distractors": [
+            "At forfatteren alltid eier alt uten avtale.",
+            "At medvirkende aldri kan krediteres.",
+            "At improvisasjonen må skjules fra revisjonsloggen."
+          ],
+          "explanation": "Skapende bidrag krever redelig håndtering."
+        },
+        {
+          "id": "fordypning-A143-7",
+          "prompt": "Hva gjør dramaturgisk tilbakemelding konkret?",
+          "correct": "Den peker på en bestemt scene eller forbindelse og prøver en alternativ løsning.",
+          "distractors": [
+            "Den sier bare at stykket er dårlig.",
+            "Den gir alle personer samme private motiv.",
+            "Den fastsetter en universell rangering av sjangre."
+          ],
+          "explanation": "Tilbakemelding kan knyttes til observerbar tekstfunksjon."
+        },
+        {
+          "id": "fordypning-A143-8",
+          "prompt": "En ensembleprøve er bare beskrevet som en plan. Hva kan dokumenteres?",
+          "correct": "En planlagt prøve, ikke faktisk utøverrespons.",
+          "distractors": [
+            "En gjennomført improvisasjon.",
+            "Et opptak av en forestilling.",
+            "En dokumentert publikumsreaksjon."
+          ],
+          "explanation": "Arbeidsstadiene må holdes fra hverandre."
+        }
+      ]
+    }
+  },
+  "A144": {
+    "id": "A144",
+    "method": "Manusets spillbarhetsprøve",
+    "exercise": "Revider minst 250 ord fra eget dramatisk manus. Dokumenter ett strukturelt grep, fem lokale endringer, rom- og rekvisittkontinuitet og en bordlesningsplan.",
+    "criteria": [
+      "Prioriter dramatisk helhet, konflikt og spillbarhet før språkvask",
+      "Dokumenter førtekst, ettertekst og begrunnet scenisk funksjon",
+      "Skill manusvurdering, praktisk prøve og ferdig oppsetning"
+    ],
+    "source": "spesialist/spesialist-dramatikk.md",
+    "model": "spesialist/spesialist-dramatikk-verksted.md",
+    "test": {
+      "id": "fordypning-A144",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A144-1",
+          "prompt": "En rolle har forlatt scenen, men svarer uten ny entré eller lydanvisning. Hva må kontrolleres?",
+          "correct": "Om romlig kontinuitet og talens plassering er lesbar.",
+          "distractors": [
+            "Bare om replikken rimer.",
+            "Om alle roller trenger flere replikker.",
+            "Om scenografien har riktig farge."
+          ],
+          "explanation": "Entré, sorti og lydplassering må henge sammen."
+        },
+        {
+          "id": "fordypning-A144-2",
+          "prompt": "Hva skiller bordlesning fra sceneprøve?",
+          "correct": "Sceneprøven kan i tillegg undersøke kroppslig handling og rom.",
+          "distractors": [
+            "Bordlesning dokumenterer alltid all scenografi.",
+            "De er nødvendigvis identiske aktiviteter.",
+            "Sceneprøve krever alltid publikum."
+          ],
+          "explanation": "De prøver ulike sider ved manuset."
+        },
+        {
+          "id": "fordypning-A144-3",
+          "prompt": "En replikk forklarer en handling som publikum nettopp så. Hva bør prøves?",
+          "correct": "Om replikken tilfører et mål eller ny informasjon, eller kan strykes.",
+          "distractors": [
+            "At enhver gjentakelse alltid er feil.",
+            "At handlingen må fjernes for å beholde forklaringen.",
+            "At alle replikker må fordobles."
+          ],
+          "explanation": "Repetisjon vurderes etter dramatisk funksjon."
+        },
+        {
+          "id": "fordypning-A144-4",
+          "prompt": "Hva bør en revisjonslogg vise?",
+          "correct": "Sammenlignbar førtekst, ettertekst og konkret begrunnelse.",
+          "distractors": [
+            "Bare datoen på siste fil.",
+            "At alle endringer er forbedringer uten tekstbelegg.",
+            "En oppdiktet teateranmeldelse."
+          ],
+          "explanation": "Sporbarhet krever konkrete endringer."
+        },
+        {
+          "id": "fordypning-A144-5",
+          "prompt": "Et stykke kan bruke én dør i stedet for tre rom. Hva bør vurderes?",
+          "correct": "Om endringen bevarer nødvendig orientering og dramatisk funksjon.",
+          "distractors": [
+            "At det automatisk blir kunstnerisk bedre.",
+            "At kostnaden er kjent uten kalkyle.",
+            "At alle romlige skiller må fjernes."
+          ],
+          "explanation": "Produksjonsalternativer må prøves mot handlingen."
+        },
+        {
+          "id": "fordypning-A144-6",
+          "prompt": "Et manus har 900 ord og lange pauser. Hva vet vi sikkert om spilletid?",
+          "correct": "Ordantallet fastslår ikke nøyaktig varighet uten praktisk tidsprøve.",
+          "distractors": [
+            "Det varer nøyaktig ni minutter.",
+            "Det varer alltid under fem minutter.",
+            "Pausene har ingen betydning."
+          ],
+          "explanation": "Tempo og handling påvirker spilletid."
+        },
+        {
+          "id": "fordypning-A144-7",
+          "prompt": "En faktisk bordlesning avdekker at en vending er uklar. Hva er et godt neste grep?",
+          "correct": "Prøv en tydeligere forberedelse og sammenlign den med originalen.",
+          "distractors": [
+            "Slett hele stykket umiddelbart.",
+            "Lat som vendingen var forstått av alle.",
+            "Legg inn et tilfeldig ekstra rollebytte."
+          ],
+          "explanation": "Tilbakemelding gir grunnlag for målrettet revisjon."
+        },
+        {
+          "id": "fordypning-A144-8",
+          "prompt": "Hva kan et utestet scenografiutkast dokumentere?",
+          "correct": "Et foreslått romlig arrangement med identifiserte behov.",
+          "distractors": [
+            "En ferdig sikkerhetsgodkjenning.",
+            "En verifisert budsjettbesparelse.",
+            "En gjennomført publikumsprøve."
+          ],
+          "explanation": "Plan og faktisk produksjonskontroll er forskjellige."
+        }
+      ]
+    }
+  },
+  "A145": {
+    "id": "A145",
+    "method": "Dramatikerprøven",
+    "exercise": "Lever en original enakter på 800–1200 ord med fire til seks spillsekvenser, minst to roller, tidligere utdrag på minst 150 ord, komposisjonskart, rolle- og undertekstnotat, sceneplan, revisjonslogg, egenvurdering med prøveplan og seks fagspørsmål.",
+    "criteria": [
+      "Skap et sammenhengende spillbart enaktermanus med relasjonell utvikling",
+      "Begrunn dramatisk komposisjon, replikkhandling, rom og publikumsinformasjon",
+      "Dokumenter reell revisjon og avgrens praktisk kontrollnivå"
+    ],
+    "source": "spesialist/spesialist-dramatikk.md",
+    "model": "spesialist/spesialist-dramatikk-verksted.md",
+    "capstone": true,
+    "fullModel": "spesialist/sluttarbeid-a145.md",
+    "deliverables": [
+      {
+        "id": "manus",
+        "label": "Original enakter",
+        "hint": "800–1200 ord, 4–6 spillsekvenser, minst to roller"
+      },
+      {
+        "id": "tidligere",
+        "label": "Tidligere utdrag",
+        "hint": "Minst 150 ord fra samme arbeid"
+      },
+      {
+        "id": "komposisjon",
+        "label": "Komposisjonskart",
+        "hint": "Sekvensutvikling og alternativ slutt eller rekkefølge"
+      },
+      {
+        "id": "roller",
+        "label": "Rolle- og undertekstnotat",
+        "hint": "Mål, strategier, kunnskap og relasjon"
+      },
+      {
+        "id": "scene",
+        "label": "Sceneplan",
+        "hint": "Rom, rekvisitter, entré/sorti og enklere alternativ"
+      },
+      {
+        "id": "revisjon",
+        "label": "Revisjonslogg",
+        "hint": "Ett større grep og minst fem lokale endringer"
+      },
+      {
+        "id": "vurdering",
+        "label": "Egenvurdering og prøveplan",
+        "hint": "Faktisk utført kontroll og plan for bordlesning eller sceneprøve"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Fire alternativer, fasit og begrunnelse"
+      }
+    ],
+    "test": {
+      "id": "fordypning-A145",
+      "version": 1,
+      "attemptSize": 10,
+      "questions": [
+        {
+          "id": "fordypning-A145-1",
+          "prompt": "En student leverer en synopsis på 950 ord. Hva mangler?",
+          "correct": "Faktisk enaktermanus med replikker og spillbare sceneanvisninger.",
+          "distractors": [
+            "Bare en lengre tittel.",
+            "En ny plakat.",
+            "En ekstra synopsis på 500 ord."
+          ],
+          "explanation": "Synopsis erstatter ikke skrevet dramatisk tekst."
+        },
+        {
+          "id": "fordypning-A145-2",
+          "prompt": "Manuset har 760 ord og 400 ord i vedlegg. Hva er status?",
+          "correct": "Selve manuset må oppfylle minstekravet på 800 ord.",
+          "distractors": [
+            "Vedleggene kan telles som replikker.",
+            "Ordkravet bortfaller ved to roller.",
+            "Det er nok å legge til en tittel."
+          ],
+          "explanation": "Omfanget gjelder manusdelen."
+        },
+        {
+          "id": "fordypning-A145-3",
+          "prompt": "Hva krever oppgaven av spillsekvensene?",
+          "correct": "Fire til seks sekvenser med lokal utvikling, som kan foregå i samme rom.",
+          "distractors": [
+            "Nøyaktig seks fysiske scenografier.",
+            "En aktpause mellom hver sekvens.",
+            "Et krav om filmklipp."
+          ],
+          "explanation": "Spillsekvenser organiserer dramatisk utvikling."
+        },
+        {
+          "id": "fordypning-A145-4",
+          "prompt": "Et tidligere utdrag gjelder et annet stykke. Hva må leveres?",
+          "correct": "En tidligere versjon fra samme enakter.",
+          "distractors": [
+            "En rolle med samme navn i begge.",
+            "En ekstra prøve uten tekst.",
+            "En plan om fremtidig revisjon."
+          ],
+          "explanation": "Sporbar revisjon krever samme arbeid."
+        },
+        {
+          "id": "fordypning-A145-5",
+          "prompt": "Hva bør rolle- og undertekstnotatet registrere?",
+          "correct": "Mål, strategier, kunnskapsgrenser og forhold mellom ord og handling.",
+          "distractors": [
+            "Bare skuespillernes alder.",
+            "En sikker psykologisk diagnose av hver rolle.",
+            "At alle replikker har én universell mening."
+          ],
+          "explanation": "Notatet analyserer konkrete sceniske funksjoner."
+        },
+        {
+          "id": "fordypning-A145-6",
+          "prompt": "Hva bør en alternativ sceneplan begrunne?",
+          "correct": "Hvordan enklere rom eller rekvisitter kan bevare fortellingens nødvendige funksjon.",
+          "distractors": [
+            "At oppsetningen er budsjettert uten kalkyle.",
+            "At alle skuespillere er valgt.",
+            "At scenen er sikkerhetsgodkjent uten prøve."
+          ],
+          "explanation": "Alternativer er forslag, ikke produksjonsgodkjenning."
+        },
+        {
+          "id": "fordypning-A145-7",
+          "prompt": "Hva er en relevant kontinuitetskontroll?",
+          "correct": "Følge nøkkelrekvisitter, entréer, sortier og personenes kunnskap.",
+          "distractors": [
+            "Bare telle overskrifter.",
+            "Kreve samme replikklengde for alle.",
+            "Fjerne alle gjentatte gjenstander."
+          ],
+          "explanation": "Kontinuitet omfatter fysiske og informasjonsmessige vilkår."
+        },
+        {
+          "id": "fordypning-A145-8",
+          "prompt": "En student har bestått sluttprøven, men mangler revisjonsloggen. Hva gjenstår?",
+          "correct": "Den obligatoriske praktiske leveransen før bevis.",
+          "distractors": [
+            "Ingenting; testen erstatter manuset.",
+            "Alle tidligere kurs må slettes.",
+            "En ekstra tittel er nok."
+          ],
+          "explanation": "Praktiske leveranser og prøve er separate krav."
+        },
+        {
+          "id": "fordypning-A145-9",
+          "prompt": "Hvilket eget fagspørsmål passer til enakteren?",
+          "correct": "Hvilken tidligere handling forbereder statusendringen i siste sekvens?",
+          "distractors": [
+            "Hvilket stykke vil alle mennesker foretrekke?",
+            "Hvilken rolle må alle tilskuere like best?",
+            "Hvilken oppsetning vil sikkert vinne en pris?"
+          ],
+          "explanation": "Prøven undersøker konkrete dramaturgiske forbindelser."
+        },
+        {
+          "id": "fordypning-A145-10",
+          "prompt": "Manuset endres etter egenbekreftelse. Hva kreves?",
+          "correct": "Oppdater dokumentasjonen og bekreft den aktuelle versjonen på nytt.",
+          "distractors": [
+            "Behold alltid gammel bekreftelse.",
+            "Slett alle tidligere prøver.",
+            "Registrer en ekstern jurygodkjenning."
+          ],
+          "explanation": "Egenvurderingen skal gjelde gjeldende tekst."
+        },
+        {
+          "id": "fordypning-A145-11",
+          "prompt": "En bordlesning er planlagt, men ikke utført. Hva er korrekt status?",
+          "correct": "Skriftlig manus og prøveplan foreligger, ikke gjennomført bordlesning.",
+          "distractors": [
+            "Oppsetningen er ferdig.",
+            "Publikumsreaksjon er verifisert.",
+            "Skuespillerne har godkjent stykket."
+          ],
+          "explanation": "Planlagt og utført arbeid er forskjellige."
+        },
+        {
+          "id": "fordypning-A145-12",
+          "prompt": "Hva dokumenterer akademiets interne dramatikerbevis?",
+          "correct": "Registrert egenarbeid, interne kriterier og beståtte prøver.",
+          "distractors": [
+            "At et teater har antatt stykket.",
+            "Offentlig akkreditering som dramatiker.",
+            "At en ekstern jury har vurdert en oppsetning."
+          ],
+          "explanation": "Beviset må avgrenses til faktisk vurdering."
         }
       ]
     }
