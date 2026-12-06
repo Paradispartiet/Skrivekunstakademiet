@@ -110,4 +110,4 @@ Bildeplan før: én isolert elev. Etter, bilde 1: tre elever rundt arket, Selma 
 
 **Eksempelgrunnlag:** Original bildebokfortelling om en liten papirbåt som ikke kan seile forbi en kvist uten hjelp. Fortellingen undersøker samarbeid, det å endre en plan og skillet mellom hjelp og overtakelse.
 
-Se [A138 – Båten under brua](sluttarbeid-a138.md) for 12 oppslag, full fortellingstekst, bildeplan, tidligere versjon, alternative disposisjoner, revisjonslogg og fagspørsmål. Romanalternativet er tillatt i kurset; den fullstendige modellmappen viser bildeboksporet.
+Se [A138 – Båten under brua](sluttarbeid-a138.md) for 12 oppslag, full fortellingstekst, bildeplan, tidligere versjon, alternative disposisjoner, revisjonslogg og fagspørsmål. Se også [A138 – Plass til bussen](sluttarbeid-a138-roman.md), komplett modellmappe for romanvarianten: to kapitler på til sammen 1033 ord, tidligere utdrag på 130 ord, sekskapitlers plan, motivkart og øvrige åtte leveranser. Begge spor har nå fullstendig modellmappe.
