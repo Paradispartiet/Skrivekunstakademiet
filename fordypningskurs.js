@@ -323,6 +323,21 @@ const deepTracks = [
       "A130",
       "A131"
     ]
+  },
+  {
+    "id": "spesialist-barn-ungdom",
+    "title": "Barne- og ungdomslitteratur",
+    "kind": "spesialist",
+    "goal": "Utvikle original litteratur for ulike lesesituasjoner gjennom barneleserperspektiv, bildebok, høytlesning, roman, tekst–bilde-samspill og sporbar revisjon.",
+    "studies": [
+      "A132",
+      "A133",
+      "A134",
+      "A135",
+      "A136",
+      "A137",
+      "A138"
+    ]
   }
 ];
 const deepStudies = {
@@ -11700,6 +11715,843 @@ const deepStudies = {
             "Offentlig akkreditering eller juridisk publiseringsklarering."
           ],
           "explanation": "Beviset må avgrenses til faktisk vurdering."
+        }
+      ]
+    }
+  },
+  "A132": {
+    "id": "A132",
+    "method": "Leserens orienteringsprøve",
+    "exercise": "Skriv samme hendelse i to versjoner på 180–250 ord: én for en tenkt høytlesningssituasjon og én for selvstendig lesning. Begrunn tre endringer.",
+    "criteria": [
+      "Tilpass språklige og narrative krav til en definert lesesituasjon",
+      "Bevar barnets handlingsrom og kunnskapsposisjon",
+      "Prøv konkret språk uten å forenkle bort fortellingens konflikt"
+    ],
+    "source": "spesialist/spesialist-barn-ungdom.md",
+    "model": "spesialist/spesialist-barn-ungdom-verksted.md",
+    "test": {
+      "id": "fordypning-A132",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A132-1",
+          "prompt": "Hva er en presis målgruppebeskrivelse?",
+          "correct": "En tenkt høytlesningssituasjon med bilde, voksen stemme og barnets mulighet til å følge handlingen.",
+          "distractors": [
+            "Alle barn på samme alder har identisk ordforråd.",
+            "Barn må alltid lese korte setninger.",
+            "Alle unge lesere foretrekker samme sjanger."
+          ],
+          "explanation": "Lesesituasjonen gir mer konkret grunnlag enn alder alene."
+        },
+        {
+          "id": "fordypning-A132-2",
+          "prompt": "Et barn i fortellingen vet ikke hvorfor en venn er borte. Hva bør kontrolleres?",
+          "correct": "Hvilken informasjon barnet faktisk har, og hva fortelleren eventuelt vet utover dette.",
+          "distractors": [
+            "At barnet straks forklarer vennens indre motiv.",
+            "At alle usikre opplysninger fjernes.",
+            "At leseren aldri kan vite mer enn barnet."
+          ],
+          "explanation": "Kunnskapsposisjoner kan være forskjellige, men må være konsistente."
+        },
+        {
+          "id": "fordypning-A132-3",
+          "prompt": "Hva kan en høytleser bidra med som en selvstendig leser ikke nødvendigvis får?",
+          "correct": "Stemme, betoning og støtte til orientering i tekst og bilde.",
+          "distractors": [
+            "En garanti for at alle ord blir forstått.",
+            "En erstatning for enhver fortellingsstruktur.",
+            "En sikker måling av litterær kvalitet."
+          ],
+          "explanation": "Høytlesning er en egen formidlingssituasjon."
+        },
+        {
+          "id": "fordypning-A132-4",
+          "prompt": "En tekst har korte setninger, men uklare pronomen. Hva bør revideres?",
+          "correct": "Gjør referansene tydelige og prøv sammenhengen mellom setningene.",
+          "distractors": [
+            "Forkort alle setningene ytterligere.",
+            "Fjern alle navn fra teksten.",
+            "Bruk samme pronomen om alle personer."
+          ],
+          "explanation": "Lesbarhet avhenger også av referanser og sammenheng."
+        },
+        {
+          "id": "fordypning-A132-5",
+          "prompt": "Hva kan et konkret ordvalg gjøre i en sammensatt konflikt?",
+          "correct": "Gi leseren tilgang til handlingen uten at motsetningene må fjernes.",
+          "distractors": [
+            "Gjøre alle konflikter enkle å løse.",
+            "Erstatte karakterens valg.",
+            "Garantere at alle lesere tolker likt."
+          ],
+          "explanation": "Språklig tilgjengelighet er ikke det samme som tematisk enkelhet."
+        },
+        {
+          "id": "fordypning-A132-6",
+          "prompt": "En voksen har selv lest en tekst rettet mot barn. Hva er dokumentert?",
+          "correct": "Voksen egenlesning, ikke faktisk respons fra målgruppen.",
+          "distractors": [
+            "At alle barn vil forstå teksten.",
+            "At teksten er prøvd i en skoleklasse.",
+            "At ingen revisjon kan være nødvendig."
+          ],
+          "explanation": "Prøveform og faktisk deltakergruppe må beskrives riktig."
+        },
+        {
+          "id": "fordypning-A132-7",
+          "prompt": "En forfatter endrer bare vanskelige ord for å tilpasse en fortelling. Hva bør også prøves?",
+          "correct": "Fortellingsorientering, kunnskapskrav, tempo og karakterens handling.",
+          "distractors": [
+            "Bare bokstavstørrelsen.",
+            "Om fortelleren kan forklare alle tanker.",
+            "Om slutten kan fjernes."
+          ],
+          "explanation": "Tilpasning handler om mer enn enkeltord."
+        },
+        {
+          "id": "fordypning-A132-8",
+          "prompt": "Hva bevarer barnets handlingsrom?",
+          "correct": "La barnets valg få en reell konsekvens innenfor den etablerte situasjonen.",
+          "distractors": [
+            "La voksne alltid løse alle problemer uten barnets medvirkning.",
+            "Gjør alle barns valg riktige.",
+            "Fjern enhver motstand i handlingen."
+          ],
+          "explanation": "Handlingsrom innebærer at karakteren kan påvirke forløpet."
+        }
+      ]
+    }
+  },
+  "A133": {
+    "id": "A133",
+    "method": "Oppslagets samspillsprøve",
+    "exercise": "Planlegg åtte oppslag med original tekst, bildebeskrivelse og sidevending. Skriv to alternative versjoner av ett oppslag der bildet gir ulik informasjon.",
+    "criteria": [
+      "Fordel informasjon mellom tekst og bilde",
+      "Bruk oppslag og sidevending til fortellingsutvikling",
+      "Begrunn visuelle motiver, utsnitt og forholdet mellom tekst og illustrasjon"
+    ],
+    "source": "spesialist/spesialist-barn-ungdom.md",
+    "model": "spesialist/spesialist-barn-ungdom-verksted.md",
+    "test": {
+      "id": "fordypning-A133",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A133-1",
+          "prompt": "Hva betegner ikonotekst i kurset?",
+          "correct": "Meningen som oppstår gjennom samspillet mellom ord og bilde.",
+          "distractors": [
+            "Bare all tekst trykt under et bilde.",
+            "Illustrasjonens filformat.",
+            "En bok uten fortelling."
+          ],
+          "explanation": "Tekst og bilde kan i fellesskap skape betydning."
+        },
+        {
+          "id": "fordypning-A133-2",
+          "prompt": "Teksten sier «ingen kom», mens bildet viser en figur bak et tre. Hva kan samspillet gi?",
+          "correct": "Leseren får informasjon som den tekstlige stemmen ikke nødvendigvis har.",
+          "distractors": [
+            "Bildet må alltid fjernes fordi teksten er fasit.",
+            "Figuren er automatisk en trykkfeil.",
+            "Teksten må beskrive alle detaljer i bildet."
+          ],
+          "explanation": "Forskjell i informasjon kan gi spenning eller ironi."
+        },
+        {
+          "id": "fordypning-A133-3",
+          "prompt": "Hva kan en sidevending gjøre?",
+          "correct": "Holde tilbake en avsløring til neste oppslag.",
+          "distractors": [
+            "Garantere at alle lesere blir overrasket.",
+            "Gjøre all tidligere informasjon irrelevant.",
+            "Erstatte et nødvendig årsaksledd uansett sammenheng."
+          ],
+          "explanation": "Sidevendingen kan organisere forventning og avsløring."
+        },
+        {
+          "id": "fordypning-A133-4",
+          "prompt": "Når kan gjentakelse mellom tekst og bilde være nyttig?",
+          "correct": "Når den støtter orientering, rytme eller gjenkjenning.",
+          "distractors": [
+            "Aldri, fordi all gjentakelse er feil.",
+            "Bare når illustrasjonen ikke har noen funksjon.",
+            "Bare når boken er skrevet for voksne."
+          ],
+          "explanation": "Samspillet vurderes etter funksjon, ikke en absolutt regel."
+        },
+        {
+          "id": "fordypning-A133-5",
+          "prompt": "Hva bør en bildebeskrivelse først og fremst angi?",
+          "correct": "Hvilken fortellingsinformasjon og visuell funksjon oppslaget trenger.",
+          "distractors": [
+            "Alle penselstrøk en illustratør må bruke.",
+            "At alle bilder skal ha samme utsnitt.",
+            "En bestemt farge uten sammenheng med handlingen."
+          ],
+          "explanation": "Bildeplanen gir rom for illustratørens kunstneriske løsning."
+        },
+        {
+          "id": "fordypning-A133-6",
+          "prompt": "En figur har en rød pose i ett oppslag og en blå i det neste uten forklaring. Hva undersøkes?",
+          "correct": "Om endringen er en tilsiktet fortellingsopplysning eller en kontinuitetsfeil.",
+          "distractors": [
+            "Om alle poser må være røde.",
+            "Om teksten kan få flere rim.",
+            "Om alle oppslag må vise posen."
+          ],
+          "explanation": "Visuell kontinuitet må være lesbar i sammenheng."
+        },
+        {
+          "id": "fordypning-A133-7",
+          "prompt": "Et manus har åtte bildebeskrivelser uten tegninger. Hva kan det kalles?",
+          "correct": "Et bildebokmanus med bildeplan, ikke en ferdig illustrert bok.",
+          "distractors": [
+            "En ferdig trykt bildebok.",
+            "En dokumentert illustratørleveranse.",
+            "En ferdig publisert digital bok."
+          ],
+          "explanation": "Arbeidsstadiet skal beskrives presist."
+        },
+        {
+          "id": "fordypning-A133-8",
+          "prompt": "Hvordan kan et oppslag med lite tekst være dramatisk viktig?",
+          "correct": "Bildet kan vise et avgjørende valg eller en konsekvens.",
+          "distractors": [
+            "Et oppslag uten mange ord kan ikke endre handlingen.",
+            "Det må erstattes av en forklarende dialog.",
+            "Det kan bare fungere som dekorasjon."
+          ],
+          "explanation": "Visuell handling kan bære et sentralt fortellingsledd."
+        }
+      ]
+    }
+  },
+  "A134": {
+    "id": "A134",
+    "method": "Den muntlige fortellingsprøven",
+    "exercise": "Skriv en høytlesningsfortelling på 300–450 ord med tre funksjonelle gjentakelser og en endring i den siste. Marker pauser og prøv en alternativ rytme.",
+    "criteria": [
+      "Bruk setningsrytme og gjentakelse med fortellingsfunksjon",
+      "Bygg forventning gjennom variasjon og pauser",
+      "Dokumenter egenlesning eller faktisk høytlesningsprøve presist"
+    ],
+    "source": "spesialist/spesialist-barn-ungdom.md",
+    "model": "spesialist/spesialist-barn-ungdom-verksted.md",
+    "test": {
+      "id": "fordypning-A134",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A134-1",
+          "prompt": "En fortelling gjentar «Ikke ennå» tre ganger, men den siste gangen endres svaret. Hva kan dette skape?",
+          "correct": "En vending gjennom etablert forventning og variasjon.",
+          "distractors": [
+            "En sikker feil fordi alle gjentakelser må være identiske.",
+            "Et krav om å fjerne handlingen.",
+            "En garanti for at alle lyttere ler."
+          ],
+          "explanation": "Mønsterbrudd kan få betydning når mønsteret er etablert."
+        },
+        {
+          "id": "fordypning-A134-2",
+          "prompt": "Et rim gjør at karakteren utfører en uforklarlig handling. Hva bør prøves?",
+          "correct": "En urimet eller omarbeidet variant som bevarer fortellingens sammenheng.",
+          "distractors": [
+            "Behold rimet uansett handling.",
+            "Fjern karakterens mål.",
+            "Legg til flere rim uten funksjon."
+          ],
+          "explanation": "Rytme og lyd bør vurderes sammen med handling."
+        },
+        {
+          "id": "fordypning-A134-3",
+          "prompt": "Hva kan en markert pause gjøre?",
+          "correct": "Gi plass til forventning, orientering eller en reaksjon før neste ledd.",
+          "distractors": [
+            "Bestemme nøyaktig lesetid for alle framførere.",
+            "Gjøre enhver setning dramatisk.",
+            "Erstatte alle tekstlige forbindelser."
+          ],
+          "explanation": "Pauser er fleksible muntlige virkemidler."
+        },
+        {
+          "id": "fordypning-A134-4",
+          "prompt": "En student leser bare teksten lydløst. Hva kan ikke hevdes?",
+          "correct": "At en faktisk muntlig høytlesningsprøve er gjennomført.",
+          "distractors": [
+            "At teksten er skrevet.",
+            "At en skriftlig rytmevurdering er mulig.",
+            "At en videre prøve kan planlegges."
+          ],
+          "explanation": "Skriftlig og muntlig prøve er forskjellige."
+        },
+        {
+          "id": "fordypning-A134-5",
+          "prompt": "Hvilket virkemiddel kan gi rytme uten enderim?",
+          "correct": "Gjentatt setningsstruktur med kontrollert variasjon.",
+          "distractors": [
+            "Bare større skrift.",
+            "En tilfeldig sideinndeling.",
+            "En liste over alle figurene."
+          ],
+          "explanation": "Syntaks, lyder og gjentakelser kan skape muntlig rytme."
+        },
+        {
+          "id": "fordypning-A134-6",
+          "prompt": "En lytter vet ikke hvem «hun» viser til etter en pause. Hva er et relevant grep?",
+          "correct": "Prøv en tydeligere referanse før eller etter pausen.",
+          "distractors": [
+            "Legg inn en lengre pause uten å endre referansen.",
+            "Erstatt alle navn med pronomen.",
+            "Fjern alle tegn fra setningen."
+          ],
+          "explanation": "Orientering må fungere i den muntlige sammenhengen."
+        },
+        {
+          "id": "fordypning-A134-7",
+          "prompt": "Hva bør en faktisk høytlesningslogg registrere?",
+          "correct": "Hvem som leste, hva som ble prøvd og konkrete steder der framføringen ga ny informasjon.",
+          "distractors": [
+            "En oppdiktet reaksjon fra et barn.",
+            "Bare forfatterens forventede suksess.",
+            "At alle fremtidige lesninger blir like."
+          ],
+          "explanation": "Prøveloggen skal gjengi faktisk arbeid."
+        },
+        {
+          "id": "fordypning-A134-8",
+          "prompt": "Gjentakelsene er morsomme, men fører aldri handlingen videre. Hva bør undersøkes?",
+          "correct": "Om de har en annen funksjon, eller om variasjon kan gi nye konsekvenser.",
+          "distractors": [
+            "At hver gjentakelse må være dobbelt så lang.",
+            "At humoren alltid er tilstrekkelig.",
+            "At alle lydord må fjernes."
+          ],
+          "explanation": "Gjentakelse bør prøves mot fortellingens helhet."
+        }
+      ]
+    }
+  },
+  "A135": {
+    "id": "A135",
+    "method": "Kapittelets konsekvensprøve",
+    "exercise": "Skriv et romanutdrag på 400–600 ord fordelt på to kapitler. Lag et kart over seks kapitler med valg, konsekvenser og et motiv som utvikles.",
+    "criteria": [
+      "Bygg et sammenhengende handlingsforløp gjennom kapitler",
+      "Gi hovedpersonen handlekraft innenfor troverdige begrensninger",
+      "Bruk kapittelavslutning, motiv og relasjon med funksjon"
+    ],
+    "source": "spesialist/spesialist-barn-ungdom.md",
+    "model": "spesialist/spesialist-barn-ungdom-verksted.md",
+    "test": {
+      "id": "fordypning-A135",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A135-1",
+          "prompt": "Hva er en funksjonell kapittelavslutning?",
+          "correct": "En avslutning som gir en meningsfull overgang, forventning eller lokal fullføring.",
+          "distractors": [
+            "Alltid en fare uten løsning.",
+            "Alltid et nytt navn uten forberedelse.",
+            "Alltid en oppsummering av hele romanen."
+          ],
+          "explanation": "Kapitler kan avsluttes på flere virksomme måter."
+        },
+        {
+          "id": "fordypning-A135-2",
+          "prompt": "En voksen gir hovedpersonen et redskap, men barnet velger selv hvordan det brukes. Hva kan dette vise?",
+          "correct": "Hjelp og barnets egen handlekraft kan eksistere samtidig.",
+          "distractors": [
+            "At voksne alltid har overtatt handlingen.",
+            "At barnet må løse alt uten hjelp.",
+            "At redskapet ikke kan få konsekvens."
+          ],
+          "explanation": "Handlekraft innebærer meningsfulle valg, ikke absolutt uavhengighet."
+        },
+        {
+          "id": "fordypning-A135-3",
+          "prompt": "Hva bør et kapittelkart vise?",
+          "correct": "Lokale hendelser, valg, konsekvenser og forbindelser til helheten.",
+          "distractors": [
+            "Bare antall sider per kapittel.",
+            "Alle ord som begynner på samme bokstav.",
+            "At hvert kapittel har identisk handling."
+          ],
+          "explanation": "Kartet gjør den større utviklingen synlig."
+        },
+        {
+          "id": "fordypning-A135-4",
+          "prompt": "Et kart introduseres først i samme øyeblikk som det løser hele problemet. Hva bør prøves?",
+          "correct": "Etabler kartet tidligere og prøv at løsningen følger av karakterens valg.",
+          "distractors": [
+            "Gi kartet en lengre beskrivelse i siste setning.",
+            "Fjern alle tidligere gjenstander.",
+            "La en ukjent figur forklare løsningen uten forberedelse."
+          ],
+          "explanation": "Forberedelse kan gjøre en løsning sammenhengende."
+        },
+        {
+          "id": "fordypning-A135-5",
+          "prompt": "En sidehandling om vennskap endrer hovedpersonens valg i neste kapittel. Hva kan den bidra med?",
+          "correct": "En relasjonell konsekvens som knytter sidehandlingen til hovedforløpet.",
+          "distractors": [
+            "Et sikkert brudd med alle romanformer.",
+            "Bare unødvendig informasjon.",
+            "En regel om at alle vennskap må ende likt."
+          ],
+          "explanation": "Sidehandlinger kan ha både tematisk og kausal funksjon."
+        },
+        {
+          "id": "fordypning-A135-6",
+          "prompt": "Et rolig kapittel etablerer en relasjon som senere blir prøvd. Hva er riktig vurdering?",
+          "correct": "Undersøk relasjonens funksjon før kapitlet eventuelt forkortes.",
+          "distractors": [
+            "Stryk kapitlet fordi det ikke har en jakt.",
+            "Behold det bare hvis det har flest sider.",
+            "Gjør alle relasjoner til direkte konflikt."
+          ],
+          "explanation": "Dramatisk funksjon kan bygges uten høy ytre intensitet."
+        },
+        {
+          "id": "fordypning-A135-7",
+          "prompt": "Hva kjennetegner et motiv som utvikler seg?",
+          "correct": "En tilbakevendende detalj får ny funksjon eller betydning gjennom hendelsene.",
+          "distractors": [
+            "Detaljen gjentas uten noen forbindelse til handlingen.",
+            "Alle figurer forklarer motivets symbolikk.",
+            "Motivet byttes tilfeldig ut i hvert kapittel."
+          ],
+          "explanation": "Motivutvikling knytter sammen ulike deler av fortellingen."
+        },
+        {
+          "id": "fordypning-A135-8",
+          "prompt": "Et romanutdrag lar barnet handle på informasjon det aldri har fått. Hva må rettes?",
+          "correct": "Etabler informasjonsgrunnlaget eller endre barnets handling.",
+          "distractors": [
+            "Gjør handlingen mer dramatisk uten forklaring.",
+            "Fjern alle tidligere kapitler.",
+            "La fortelleren hevde at barn alltid vet dette."
+          ],
+          "explanation": "Kunnskapskontinuitet må bevares."
+        }
+      ]
+    }
+  },
+  "A136": {
+    "id": "A136",
+    "method": "Perspektivets spenningsprøve",
+    "exercise": "Skriv to scener på til sammen 400–600 ord med en ungdommelig hovedperson, motstridende lojaliteter og et valg. Prøv en alternativ replikk og et annet perspektiv.",
+    "criteria": [
+      "Utvikle en sammensatt karakter med egne mål og motstridende hensyn",
+      "Bygg relasjoner, dialog og perspektiv uten stereotypier",
+      "Unngå moraliserende forklaring som erstatter dramatisk utvikling"
+    ],
+    "source": "spesialist/spesialist-barn-ungdom.md",
+    "model": "spesialist/spesialist-barn-ungdom-verksted.md",
+    "test": {
+      "id": "fordypning-A136",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A136-1",
+          "prompt": "Hva gjør et ungdommelig dilemma sammensatt?",
+          "correct": "Karakteren må velge mellom hensyn som begge har en forståelig verdi eller kostnad.",
+          "distractors": [
+            "Alle valg har samme konsekvens.",
+            "En voksen oppgir alltid riktig svar på forhånd.",
+            "Hovedpersonen har ingen egne mål."
+          ],
+          "explanation": "Motstridende hensyn skaper et konkret handlingsproblem."
+        },
+        {
+          "id": "fordypning-A136-2",
+          "prompt": "En forfatter legger samme slang i alle ungdomsreplikker. Hva bør prøves?",
+          "correct": "Ulike karakterstemmer som følger relasjon, sted og situasjon.",
+          "distractors": [
+            "Mer av den samme slangen i alle setninger.",
+            "Fjern alle replikker fra ungdomsfigurer.",
+            "La alle snakke identisk med fortelleren."
+          ],
+          "explanation": "Språkvariasjon kan bygge person og relasjon."
+        },
+        {
+          "id": "fordypning-A136-3",
+          "prompt": "En tett jegforteller mener en venn er sint. Hva kan teksten tydeliggjøre?",
+          "correct": "At dette er fortellerens tolkning med et begrenset kunnskapsgrunnlag.",
+          "distractors": [
+            "At alle fortellerens antakelser er objektive fakta.",
+            "At vennen sikkert har en bestemt diagnose.",
+            "At perspektivet aldri kan ta feil."
+          ],
+          "explanation": "Tett perspektiv gir tilgang til en posisjon, ikke allvitende sannhet."
+        },
+        {
+          "id": "fordypning-A136-4",
+          "prompt": "En karakter tar et vanskelig valg, og slutten forklarer hva alle lesere bør mene. Hva kan prøves?",
+          "correct": "La valgets konsekvenser og relasjoner bære en del av betydningen.",
+          "distractors": [
+            "Fjern alle konsekvenser og behold budskapet.",
+            "Gjør forklaringen enda mer detaljert.",
+            "Gjør alle andre karakterer enige med fortelleren."
+          ],
+          "explanation": "Dramatisk utvikling kan formidle mening uten påtvunget fasit."
+        },
+        {
+          "id": "fordypning-A136-5",
+          "prompt": "Hva kan en alternativ synsvinkel undersøke?",
+          "correct": "Hvordan den samme situasjonen kan oppleves fra en annen kunnskapsposisjon.",
+          "distractors": [
+            "Hvilken person som nødvendigvis har rett i alt.",
+            "At alle tidligere fakta må endres.",
+            "At fortellingen alltid må ha flere fortellere."
+          ],
+          "explanation": "Perspektivprøver kan avdekke blindsoner uten å kreve bestemt form."
+        },
+        {
+          "id": "fordypning-A136-6",
+          "prompt": "En ungdomsroman bruker en følsom erfaring som eneste kjennetegn ved en figur. Hva bør vurderes?",
+          "correct": "Gi figuren andre konkrete mål, relasjoner og sider som er relevante for handlingen.",
+          "distractors": [
+            "Gjør erfaringen mer grafisk uansett funksjon.",
+            "La figuren forklare alle andres liv.",
+            "Fjern alle relasjoner fra fortellingen."
+          ],
+          "explanation": "En person bør ikke reduseres til én erfaring."
+        },
+        {
+          "id": "fordypning-A136-7",
+          "prompt": "En vennskapsscene endrer seg når hovedpersonen velger å si sannheten. Hva bør fortsettelsen vise?",
+          "correct": "Hvordan valget påvirker relasjonen eller karakterens muligheter.",
+          "distractors": [
+            "At vennskapet automatisk blir bedre i alle tilfeller.",
+            "At den samme konflikten forsvinner uten konsekvens.",
+            "At alle personer får samme reaksjon."
+          ],
+          "explanation": "Konsekvensen må utvikles ut fra den konkrete situasjonen."
+        },
+        {
+          "id": "fordypning-A136-8",
+          "prompt": "Hva er en holdbar vurdering av ungdomslitteraturens tema?",
+          "correct": "Identitet og tilhørighet er mulige temaer, ikke obligatoriske krav til alle verk.",
+          "distractors": [
+            "Alle ungdomsromaner må handle om identitet på samme måte.",
+            "Ungdomsromaner kan aldri være fantastiske fortellinger.",
+            "Alle ungdomslesere foretrekker samme konflikt."
+          ],
+          "explanation": "Sjangeren rommer ulike estetiske og tematiske valg."
+        }
+      ]
+    }
+  },
+  "A137": {
+    "id": "A137",
+    "method": "Lesbarhets- og representasjonsprøven",
+    "exercise": "Revider minst 200 ord fra et eget manus og to bildeplaner. Dokumenter fem linjevalg, ett større grep, referanse- og bildekontinuitet og en vurdering av representasjon.",
+    "criteria": [
+      "Bevar sammenheng mellom handling, språk og bildeplan",
+      "Prøv representasjon uten å redusere karakterer til merkelapper",
+      "Dokumenter konkrete revisjoner og faktisk kontrollnivå"
+    ],
+    "source": "spesialist/spesialist-barn-ungdom.md",
+    "model": "spesialist/spesialist-barn-ungdom-verksted.md",
+    "test": {
+      "id": "fordypning-A137",
+      "version": 1,
+      "attemptSize": 5,
+      "questions": [
+        {
+          "id": "fordypning-A137-1",
+          "prompt": "Et bilde viser at en karakter har forlatt rommet, men neste tekst lar henne svare fra rommet uten overgang. Hva må undersøkes?",
+          "correct": "Kontinuiteten mellom tekst, bilde og handlingsforløp.",
+          "distractors": [
+            "Om bildet kan få flere farger.",
+            "Om alle replikker må rime.",
+            "Om karakteren har et kort navn."
+          ],
+          "explanation": "Informasjon på tvers av uttrykksformene må henge sammen."
+        },
+        {
+          "id": "fordypning-A137-2",
+          "prompt": "En figur beskrives bare med en gruppemerking. Hva kan styrke framstillingen?",
+          "correct": "Gi figuren konkrete mål, handlinger og relasjoner uten å bruke gruppetilhørighet som automatisk forklaring.",
+          "distractors": [
+            "Tillegg flere merkelapper i stedet for handling.",
+            "La figuren representere alle i gruppen.",
+            "Fjern alle individuelle trekk."
+          ],
+          "explanation": "Karakterarbeid gir rom for individuell variasjon."
+        },
+        {
+          "id": "fordypning-A137-3",
+          "prompt": "En kompetent leser påpeker en mulig stereotypi. Hva er en god revisjonsprøve?",
+          "correct": "Undersøk konkret tekstgrunnlag, relevante kilder og alternative formuleringer eller scener.",
+          "distractors": [
+            "Anta at én leser godkjenner alle mulige framstillinger.",
+            "Avvis innspillet fordi teksten er fiksjon.",
+            "Erstatt alle karakterer med abstrakte typer."
+          ],
+          "explanation": "Tilbakemelding gir materiale for begrunnet revisjon, ikke universell fasit."
+        },
+        {
+          "id": "fordypning-A137-4",
+          "prompt": "Et manus er skrevet, men ikke lest av barn. Hva skal egenvurderingen si?",
+          "correct": "At målgruppehypotesen er prøvd gjennom egenanalyse, ikke faktisk barnelesning.",
+          "distractors": [
+            "At alle barn har godkjent manuset.",
+            "At en forestilt reaksjon er dokumentert respons.",
+            "At barnelesning alltid er påkrevd for enhver øvelse."
+          ],
+          "explanation": "Faktisk kontroll og planlagt prøve skal holdes adskilt."
+        },
+        {
+          "id": "fordypning-A137-5",
+          "prompt": "En student vil prøve teksten med en gruppe barn. Hva er et grunnleggende hensyn?",
+          "correct": "Et frivillig, alderspassende og forsvarlig opplegg uten unødvendig innsamling av personopplysninger.",
+          "distractors": [
+            "Samle mest mulig privat informasjon for å tolke reaksjonene.",
+            "Kreve at alle gir samme tilbakemelding.",
+            "Publisere navn og reaksjoner uten avklaring."
+          ],
+          "explanation": "Prøveopplegget må ta hensyn til deltakerne."
+        },
+        {
+          "id": "fordypning-A137-6",
+          "prompt": "Hva bør en linjerevisjon dokumentere?",
+          "correct": "Førtekst, ettertekst og konkret endring i språk- eller fortellingsfunksjon.",
+          "distractors": [
+            "Bare at forfatteren likte ny versjon bedre.",
+            "En fiktiv anmeldelse fra en elev.",
+            "Antall tegn uten tekstsammenligning."
+          ],
+          "explanation": "Sporbar revisjon krever sammenlignbart materiale."
+        },
+        {
+          "id": "fordypning-A137-7",
+          "prompt": "En tekst er lett å avkode, men leseren kan ikke forstå hvorfor figuren går. Hva bør prioriteres?",
+          "correct": "Handlingsgrunnlag og årsaksforbindelse før ytterligere ordforenkling.",
+          "distractors": [
+            "Fjern flere korte ord.",
+            "Gjør alle kapitler like lange.",
+            "Legg inn en tilfeldig illustrasjon uten funksjon."
+          ],
+          "explanation": "Lesbarhet omfatter forståelse av fortellingens sammenheng."
+        },
+        {
+          "id": "fordypning-A137-8",
+          "prompt": "En bildeplan har ikke ferdige illustrasjoner. Hva bør leveransen kalles?",
+          "correct": "Bildeplan eller skissegrunnlag, med tydelig avgrensning av utført arbeid.",
+          "distractors": [
+            "En ferdig illustrert bok.",
+            "Et faktisk trykkeksemplar.",
+            "En ekstern illustratørgodkjenning."
+          ],
+          "explanation": "Presis status skiller plan og ferdig kunstnerisk realisering."
+        }
+      ]
+    }
+  },
+  "A138": {
+    "id": "A138",
+    "method": "Forfattermappens målgruppeprøve",
+    "exercise": "Lever enten et bildebokmanus med 10–12 oppslag og 250–450 ord fortellingstekst, eller et barne-/ungdomsromanutdrag på 800–1200 ord fordelt på minst to kapitler. Lever tidligere tekst (minst 100 ord), to disposisjoner, målgruppe- og perspektivnotat, bilde-/motivplan, revisjonslogg, egenvurdering og seks fagspørsmål.",
+    "criteria": [
+      "Skap en sammenhengende original fortelling for en begrunnet lesesituasjon",
+      "Begrunn perspektiv, komposisjon og bilde- eller motivfunksjon",
+      "Dokumenter reell revisjon og avgrens faktisk leser- og fagkontroll"
+    ],
+    "source": "spesialist/spesialist-barn-ungdom.md",
+    "model": "spesialist/spesialist-barn-ungdom-verksted.md",
+    "capstone": true,
+    "fullModel": "spesialist/sluttarbeid-a138.md",
+    "deliverables": [
+      {
+        "id": "manus",
+        "label": "Originalt bildebokmanus eller romanutdrag",
+        "hint": "10–12 oppslag, 250–450 tekstord; eller 800–1200 ord i minst to kapitler"
+      },
+      {
+        "id": "tidligere",
+        "label": "Tidligere tekstversjon",
+        "hint": "Minst 100 ord fra samme arbeid"
+      },
+      {
+        "id": "disposisjon",
+        "label": "To disposisjoner",
+        "hint": "Roman: også minst seks planlagte kapitler"
+      },
+      {
+        "id": "maalgruppe",
+        "label": "Målgruppe- og perspektivnotat",
+        "hint": "Begrunn lesesituasjon og kunnskapsposisjon"
+      },
+      {
+        "id": "bilde",
+        "label": "Bilde- eller motivplan",
+        "hint": "Bildebok: alle oppslag; roman: motivutvikling"
+      },
+      {
+        "id": "revisjon",
+        "label": "Revisjonslogg",
+        "hint": "Minst ett større grep og fem linjevalg"
+      },
+      {
+        "id": "vurdering",
+        "label": "Egenvurdering",
+        "hint": "Lesbarhet, representasjon og faktisk utført kontroll"
+      },
+      {
+        "id": "quiz",
+        "label": "Seks fagspørsmål",
+        "hint": "Fire alternativer og begrunnet fasit"
+      }
+    ],
+    "test": {
+      "id": "fordypning-A138",
+      "version": 1,
+      "attemptSize": 10,
+      "questions": [
+        {
+          "id": "fordypning-A138-1",
+          "prompt": "Et bildebokmanus har 11 oppslag og 190 ord fortellingstekst. Hva gjenstår?",
+          "correct": "Oppfylle minstekravet på 250 ord gjennom relevant tekstutvikling.",
+          "distractors": [
+            "Telle alle bildebeskrivelser som fortellingstekst.",
+            "Erstatte teksten med en lang tittel.",
+            "Redusere antall oppslag til fem."
+          ],
+          "explanation": "Ordkravet gjelder fortellingsteksten alene."
+        },
+        {
+          "id": "fordypning-A138-2",
+          "prompt": "Hva kreves i romanvarianten?",
+          "correct": "800–1200 ord i minst to kapitler og en plan for minst seks kapitler.",
+          "distractors": [
+            "En ferdig roman på nøyaktig 100 sider.",
+            "Ti bildebokoppslag uansett sjanger.",
+            "Bare et sammendrag av seks kapitler."
+          ],
+          "explanation": "Romanutdrag og kapittelplan har forskjellige funksjoner."
+        },
+        {
+          "id": "fordypning-A138-3",
+          "prompt": "En student leverer bildebeskrivelser for alle oppslag, men ingen ferdige bilder. Hva er riktig status?",
+          "correct": "Bildebokmanus med bildeplan; ferdig illustrasjon er ikke påstått.",
+          "distractors": [
+            "Ferdig illustrert bok.",
+            "En publisert bokutgave.",
+            "En gjennomført trykkprøve."
+          ],
+          "explanation": "Sluttarbeidet kan oppfylle manuskrav uten ferdige illustrasjoner."
+        },
+        {
+          "id": "fordypning-A138-4",
+          "prompt": "Hva skal målgruppenotatet begrunne?",
+          "correct": "En tenkt lesesituasjon og hvordan språklige og narrative valg støtter den.",
+          "distractors": [
+            "At alle barn på samme alder reagerer identisk.",
+            "At alder alene avgjør litterær kvalitet.",
+            "At alle ungdomsromaner må ha samme tema."
+          ],
+          "explanation": "Målgruppevalget er en begrunnet arbeidshypotese."
+        },
+        {
+          "id": "fordypning-A138-5",
+          "prompt": "Et tidligere utdrag er fra en annen fortelling. Hva må endres?",
+          "correct": "Lever en tidligere versjon fra samme sluttarbeid.",
+          "distractors": [
+            "Bruk samme tittel på begge fortellinger.",
+            "Erstatt revisjonen med en ny oppgave.",
+            "Oppgi et antatt reaksjonstall."
+          ],
+          "explanation": "Revisjonen må være sporbar til det aktuelle manuset."
+        },
+        {
+          "id": "fordypning-A138-6",
+          "prompt": "Hva kan bilde-/motivplanen for et romanutdrag inneholde?",
+          "correct": "Hvordan en tilbakevendende gjenstand eller situasjon endrer funksjon gjennom kapitlene.",
+          "distractors": [
+            "En obligatorisk ferdig illustrasjon for hver setning.",
+            "Bare en tilfeldig liste med farger.",
+            "En liste over alle ord i teksten."
+          ],
+          "explanation": "Romanvarianten kan bruke motivkart i stedet for illustrasjonsplan."
+        },
+        {
+          "id": "fordypning-A138-7",
+          "prompt": "Hva bør en dokumentert sidevendingsprøve sammenligne?",
+          "correct": "Hvordan alternativ plassering av informasjon påvirker forventning og orientering.",
+          "distractors": [
+            "Bare papirets pris uten å se teksten.",
+            "Hvilken versjon alle lesere vil foretrekke sikkert.",
+            "Om alle oppslag får identisk ordantall."
+          ],
+          "explanation": "Komposisjonsprøven undersøker konkrete funksjoner."
+        },
+        {
+          "id": "fordypning-A138-8",
+          "prompt": "Ingen barn har lest manuset. Hva er riktig etter kursets krav?",
+          "correct": "Egenanalyse kan brukes, men ingen faktisk barneleserrespons skal hevdes.",
+          "distractors": [
+            "Kurset kan aldri fullføres.",
+            "En oppdiktet barnereaksjon må skrives inn.",
+            "En voksen leser teller automatisk som barn."
+          ],
+          "explanation": "Faktisk barnelesning er ikke en obligatorisk leveranse."
+        },
+        {
+          "id": "fordypning-A138-9",
+          "prompt": "En student består sluttprøven, men mangler motiv- eller bildeplanen. Hva gjenstår?",
+          "correct": "Den obligatoriske praktiske leveransen før bevis.",
+          "distractors": [
+            "Ingen ting fordi testen er bestått.",
+            "Alle tidligere kapitler må slettes.",
+            "En ny boktittel erstatter planen."
+          ],
+          "explanation": "Praktiske krav og flervalgsprøve er separate."
+        },
+        {
+          "id": "fordypning-A138-10",
+          "prompt": "Et egnet fagspørsmål om eget bildebokmanus spør om hva?",
+          "correct": "Hvilket oppslag etablerer informasjonen som får ny betydning ved en sidevending?",
+          "distractors": [
+            "Hvilken bok alle barn må like best?",
+            "Hvilket bilde alle foreldre vil kjøpe?",
+            "Hva alle lesere nødvendigvis føler?"
+          ],
+          "explanation": "Spørsmålet prøver en konkret kompositorisk funksjon."
+        },
+        {
+          "id": "fordypning-A138-11",
+          "prompt": "En student reviderer avslutningen etter egenbekreftelsen. Hva skal gjøres?",
+          "correct": "Oppdater relevante planer og egenvurdering og bekreft den aktuelle teksten.",
+          "distractors": [
+            "Behold alle bekreftelser uansett endring.",
+            "Slett alle tidligere prøver.",
+            "Registrer en ekstern godkjenning."
+          ],
+          "explanation": "Dokumentasjonen skal gjelde gjeldende versjon."
+        },
+        {
+          "id": "fordypning-A138-12",
+          "prompt": "Hva dokumenterer det interne beviset?",
+          "correct": "Registrert egenarbeid, oppfylte interne krav og beståtte prøver.",
+          "distractors": [
+            "At et forlag har antatt boka.",
+            "At barn har testet teksten dersom det ikke er gjort.",
+            "Offentlig akkreditering eller en ferdig bokutgivelse."
+          ],
+          "explanation": "Beviset avgrenses til akademiets interne læringsløp."
         }
       ]
     }
