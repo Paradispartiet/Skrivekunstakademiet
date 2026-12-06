@@ -72,6 +72,8 @@ Sluttarbeidet har to likeverdige spor. Bildeboksporet krever 10–12 oppslag og 
 
 **Kriterier:** Skap en sammenhengende original fortelling for en begrunnet lesesituasjon; Begrunn perspektiv, komposisjon og bilde- eller motivfunksjon; Dokumenter reell revisjon og avgrens faktisk leser- og fagkontroll.
 
+**Fullstendige modeller:** [Båten under brua – bildebok](sluttarbeid-a138.md) og [Plass til bussen – romanutdrag](sluttarbeid-a138-roman.md).
+
 ## Faglig ramme
 
 Viderefører [avansert forfatterutdanning](spesialist-forfatter.md), [lyrikk og poetisk skrivekunst](spesialist-lyrikk.md) og [manusforfatterskap](spesialist-manus.md). Ikonotekst, perspektiv, motiv og lesesituasjon brukes som pedagogiske arbeidsbegreper. En faktisk publisering krever egen redaksjonell og kunstnerisk vurdering. Ingen ekstern akkreditering.
