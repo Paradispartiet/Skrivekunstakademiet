@@ -1,5 +1,10 @@
 # Skrivekunstakademiet
 
+## Videre fagutvikling
+
+Nye felles fag- og undervisningsendringer forberedes i [AHA-EchoNet](https://github.com/EchoNetAHA/AHA-EchoNet), ikke i et nytt parallelt akademi. Dette repositoriet, eksisterende drift, åpne kilde-PR-er og historiske filer beholdes. Se [overleveringsreglene](AHA_FAGKILDE_OVERGANG.md). Endelig kildeeierskap aktiveres først etter dokumentert godkjenning og produksjonskontroll.
+
+
 Et faglig verksted for å utvikle budskap gjennom språk, fortelling, argumentasjon og bilder.
 
 ## Fagområder
