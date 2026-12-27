@@ -59,9 +59,11 @@ jobs:
               assert.equal(await page.locator('#draft').inputValue(),'Nettlesertest – lokalt utkast.');
               assert.equal(await page.locator('#complete').isChecked(),true);
               await page.getByRole('link',{name:'Neste kapittel',exact:true}).click();
-              await page.waitForURL('**#fag/skrivekunst/2');
+              await page.waitForURL(url=>url.hash==='#fag/skrivekunst/2');
+              await page.locator('.lesson-nav a[aria-current="page"][href="#fag/skrivekunst/2"]').waitFor();
               await page.getByRole('link',{name:'Forrige kapittel',exact:true}).click();
-              await page.waitForURL('**#fag/skrivekunst/1');
+              await page.waitForURL(url=>url.hash==='#fag/skrivekunst/1');
+              await page.locator('.lesson-nav a[aria-current="page"][href="#fag/skrivekunst/1"]').waitFor();
               await open('#min-side');
               const [download]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'Eksporter egne utkast'}).click()]);
               assert.equal(download.suggestedFilename(),'skrivekunstakademiet-egne-utkast.json');
