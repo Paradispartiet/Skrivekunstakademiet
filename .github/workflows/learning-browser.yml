@@ -1,0 +1,81 @@
+name: Læringsplattform – nettleserkontroll
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Installer nettlesertest
+        run: |
+          npm install --no-save --package-lock=false --ignore-scripts playwright@1.51.1
+          npx playwright install --with-deps chromium webkit
+      - name: Kontroller fag, navigasjon og lokal skriveprogresjon
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/akademi-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in {1..30}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node <<'JS'
+          const assert = require('node:assert/strict');
+          const {chromium, webkit}=require('playwright');
+          const base='http://127.0.0.1:8765/';
+          const courses=[['skrivekunst',12],['retorikk',14],['journalistikk',16],['historieskriving',16],['avistegning',19]];
+          const routes=['#start','#bibliotek','#min-side','#bevis','#fordypning','#spesialist','#ovelser','#studier','#verksted'];
+          for(const [f,n] of courses) routes.push('#fag/'+f,'#fag/'+f+'/1','#fag/'+f+'/'+n);
+          async function verify(engine,name,viewport){
+            const browser=await engine.launch();
+            try {
+              const page=await browser.newPage({viewport,acceptDownloads:true});
+              const errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              const open=async route=>{
+                await page.goto(base+'?test='+encodeURIComponent(route)+route);
+                await page.locator('#app h1').waitFor({state:'visible'});
+                assert.equal(await page.locator('#app .error').count(),0,route+': '+await page.locator('#app').innerText());
+              };
+              for(const route of routes){
+                await open(route);
+                console.log(name,route,'OK');
+              }
+              for(const [f,n] of courses){
+                await open('#fag/'+f);
+                assert.equal(await page.locator('#app .lesson-list li').count(),n);
+              }
+              await open('#fag/skrivekunst/1');
+              await page.locator('#draft').fill('Nettlesertest – lokalt utkast.');
+              await page.locator('#complete').check();
+              await page.reload();
+              await page.locator('#draft').waitFor();
+              assert.equal(await page.locator('#draft').inputValue(),'Nettlesertest – lokalt utkast.');
+              assert.equal(await page.locator('#complete').isChecked(),true);
+              await page.getByRole('link',{name:'Neste kapittel',exact:true}).click();
+              await page.waitForURL(url=>url.hash==='#fag/skrivekunst/2');
+              await page.locator('.lesson-nav a[aria-current="page"][href="#fag/skrivekunst/2"]').waitFor();
+              await page.getByRole('link',{name:'Forrige kapittel',exact:true}).click();
+              await page.waitForURL(url=>url.hash==='#fag/skrivekunst/1');
+              await page.locator('.lesson-nav a[aria-current="page"][href="#fag/skrivekunst/1"]').waitFor();
+              await open('#min-side');
+              const [download]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'Eksporter egne utkast'}).click()]);
+              assert.equal(download.suggestedFilename(),'skrivekunstakademiet-egne-utkast.json');
+              const data=JSON.parse(require('node:fs').readFileSync(await download.path(),'utf8'));
+              assert.equal(data.drafts['skrivekunst:1'],'Nettlesertest – lokalt utkast.');
+              assert.equal(data.done['skrivekunst:1'],true);
+              assert.deepEqual(errors,[]);
+            } finally { await browser.close(); }
+          }
+          (async()=>{
+            await verify(chromium,'Chromium desktop',{width:1280,height:900});
+            await verify(chromium,'Chromium mobil',{width:390,height:844});
+            await verify(webkit,'WebKit iPad',{width:834,height:1194});
+          })().catch(e=>{console.error(e);process.exit(1);});
+          JS
